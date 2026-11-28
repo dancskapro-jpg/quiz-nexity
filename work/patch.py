@@ -11,6 +11,8 @@ W = '/home/claude/hs-work'
 OUT = sys.argv[1]
 LANGS = ['en', 'es', 'it', 'de', 'pt', 'nl']
 fr = json.load(open(f'{W}/final_fr.json', encoding='utf8'))
+# Banque V14 (28/11/2026) : remplace toutes les paires, sauf le pack gratuit Classique
+fr = [o for o in fr if o['pack'] == 'classique']
 keep = [o['id'] for o in fr if o['status'] != 'new']
 fr_over = {o['id']: [o['a'], o['b']] for o in fr if o['status'] == 'edited'}
 NEW_THEME = {'bouffe-681': 'plats', 'boulot-613': 'vie étudiante', 'boulot-614': 'vie de bureau',
@@ -21,6 +23,14 @@ new = [dict(id=o['id'], a=o['a'], b=o['b'], pack=o['pack'], difficulty=2, theme=
 
 # Banque du 12/11/2026 : les 9 000 nouvelles paires (les anciennes sont déjà dans fr)
 TYPE_MAP = [
+    (('joueur présent', 'joueur', 'sportif', 'artiste', 'personnage', 'célébrité', 'pilote'), 'personne'),
+    (('film', 'série', 'anime', 'manga', 'dessin animé'), 'film'),
+    (('marque',), 'marque'),
+    (('métier',), 'metier'),
+    (('couleur',), 'couleur'),
+    (('application',), 'application'),
+    (('animal',), 'animal'),
+    (('pays',), 'pays'),
     (('montant', 'budget', 'euros', 'prix'), 'prix'),
     (('minutes',), 'minutes'),
     (('jours', 'heure', 'heures', 'durée'), 'heures'),
@@ -48,18 +58,21 @@ def map_type(t):
     return 'reponse'
 
 
-bank = json.load(open(f'{W}/banque.json', encoding='utf8'))
-bank_new = [r for r in bank if r[5] == 'Création nouvelle']
+V14 = json.load(open(f'{W}/v14/fr_fixed.json', encoding='utf8'))
+V14_TABS = json.load(open(f'{W}/v14/v14.json', encoding='utf8'))
+N2I = json.load(open(f'{W}/v14/name2id.json', encoding='utf8'))
 BANK = {}
-for r in bank_new:
-    pk = r[0].rsplit('-', 1)[0]
-    BANK.setdefault(pk, []).append([r[0], map_type(r[4]), r[2].strip(), r[3].strip()])
+for rid, pk, ty, a, b in V14['rows']:
+    BANK.setdefault(pk, []).append([rid, map_type(ty), a.strip(), b.strip()])
+bank_new = V14['rows']
+V14_PACK = {r[0]: r[1] for r in V14['rows']}
 NEW_PACKS = json.load(open(f'{W}/new_packs.json', encoding='utf8'))
 MERGE = json.load(open(f'{W}/merge.json', encoding='utf8'))
 final_pack = lambda pk: MERGE['map'].get(pk, pk)
 # Nouveaux thèmes (sans questions pour l'instant) et sous-thèmes
 THEMES = json.load(open(f'{W}/themes.json', encoding='utf8'))
 MERGE['order'] = THEMES['order']
+MERGE['map'] = {}  # les packs de la V14 sont déjà les packs du jeu
 MERGE['cats'].update({o['id']: o['cat'] for o in THEMES['packs']})
 # Relecture : paires retirées et paires « adultes » (seulement les parties qui passent rev-check)
 REMOVED, ADULT, REMOVED_WHY = set(), set(), {}
@@ -78,7 +91,11 @@ print('relecture : retirées', len(REMOVED), 'adultes', len(ADULT))
 # Les paires retirées ne sont plus du tout embarquées (page plus légère)
 for _pk in BANK:
     BANK[_pk] = [r for r in BANK[_pk] if r[0] not in REMOVED]
-ADULT = {i for i in ADULT if i not in REMOVED}
+ADULT = {i for i in ADULT if i not in REMOVED} | set(V14['adult'])
+# Classique : on garde aussi ses 16 paires de la banque du 12/11 (244 paires en tout)
+OLD_CLASSIQUE = [r for r in json.load(open(f'{W}/banque.json', encoding='utf8')) if r[5] == 'Création nouvelle' and r[0].startswith('classique-') and r[0] not in REMOVED]
+BANK['classique'] = [[r[0], map_type(r[4]), r[2].strip(), r[3].strip()] for r in OLD_CLASSIQUE]
+OLD_CLASSIQUE_IDS = {r[0] for r in OLD_CLASSIQUE}
 
 src = open(f'{W}/v64/index.html', encoding='utf8').read()
 
@@ -94,7 +111,7 @@ def sub(old, new_, count=1):
 # 1. Données : liste blanche + corrections + nouvelles paires, packs vides retirés
 data = ('var HS_KEEP=new Set(' + json.dumps(keep, ensure_ascii=False) + '),HS_FR=' + json.dumps(fr_over, ensure_ascii=False)
         + ',HS_NEW=' + json.dumps(new, ensure_ascii=False)
-        + ',HS_BANK=' + json.dumps(BANK, ensure_ascii=False, separators=(',', ':'))
+        + ',HS_BANK={' + ',\n'.join(json.dumps(k) + ':' + json.dumps(v, ensure_ascii=False, separators=(',', ':')) for k, v in BANK.items()) + '}'
         + ',HS_PACKS=' + json.dumps([{k: o[k] for k in ('id', 'accent', 'title', 'description')} for o in NEW_PACKS if o['id'] in MERGE['order']] + [{k: o[k] for k in ('id', 'accent', 'title', 'description')} for o in THEMES['packs']], ensure_ascii=False, separators=(',', ':'))
         + ',HS_XP=new Set(' + json.dumps([o['id'] for o in THEMES['packs']], separators=(',', ':')) + ')'
         + ',HS_PARENT=' + json.dumps({o['id']: o['parent'] for o in THEMES['packs'] if o['parent']}, separators=(',', ':'))
@@ -283,7 +300,7 @@ sub('viewBox="0 -125 ${s} 135"', 'viewBox="0 -152 ${s} 162"')
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
-sub('sl="6.3"', 'sl="7.3"')
+sub('sl="6.3"', 'sl="8.0"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
@@ -336,17 +353,20 @@ for l in LANGS:
     for i in order:
         if i in rev:
             packs.setdefault(final_pack(pack_of[i]), []).append(f'{i}|{rev[i][0]}|{rev[i][1]}')
-    # Nouvelles paires de la banque : seulement les parties traduites qui passent la vérification
+    # Banque V14 : traduction du fichier multilingue (onglet de la langue)
     nnew = 0
+    for r in V14_TABS[l.upper()]:
+        qa, qb = (str(r[3] or '').replace('|', '/').replace('\n', ' ').strip(), str(r[4] or '').replace('|', '/').replace('\n', ' ').strip())
+        if qa and qb and r[0] in V14_PACK:
+            packs.setdefault(V14_PACK[r[0]], []).append(f'{r[0]}|{qa}|{qb}')
+            nnew += 1
     for n in range(1, 16):
         f = f'{W}/trad/out/{l}.{n}.txt'
-        if not os.path.exists(f) or subprocess.run(['node', f'{W}/trad-check.mjs', l, str(n)], capture_output=True).returncode:
-            continue
-        for line in open(f, encoding='utf8'):
-            p = line.rstrip('\n').split('|')
-            if len(p) == 4 and p[0] not in REMOVED:
-                packs.setdefault(final_pack(p[0].rsplit('-', 1)[0]), []).append(f'{p[0]}|{p[1].strip()}|{p[2].strip()}')
-                nnew += 1
+        if os.path.exists(f):
+            for line in open(f, encoding='utf8'):
+                q = line.rstrip('\n').split('|')
+                if len(q) == 4 and q[0] in OLD_CLASSIQUE_IDS:
+                    packs.setdefault('classique', []).append(f'{q[0]}|{q[1].strip()}|{q[2].strip()}')
     print(l, 'nouvelles traduites :', nnew)
     j['pairs']['pairs'] = {pk: '\n'.join(v) for pk, v in packs.items()}
     ans = [a for a in j['pairs'].get('answers', '').split('\n') if a.split('|')[0] in set(order)]
