@@ -1,0 +1,477 @@
+P|classique-001|Berapa menit kamu mandi?|Berapa menit kamu sanggup menunggu bus tanpa kesal?
+P|classique-002|Berapa menit kamu butuh untuk siap-siap di pagi hari?|Berapa menit kamu habiskan untuk memilih tontonan di malam hari?
+P|classique-004|Jam berapa kamu tidur pada Sabtu malam?|Menurutmu, jam berapa pesta yang seru berakhir?
+P|classique-005|Berapa kali sehari kamu melihat jam?|Berapa kali sehari kamu membuka kulkas?
+P|classique-006|Berapa pasang sepatu yang kamu punya?|Berapa banyak cangkir dan mug yang ada di rumahmu?
+P|classique-009|Berapa jam kamu tidur pada malam biasa?|Berapa jam kamu sanggup di pesawat tanpa stres?
+P|classique-010|Berapa menit durasi tidur siang idealmu?|Berapa menit kamu tahan di ruang tunggu tanpa ponsel?
+P|classique-011|Dalam berapa menit kamu menghabiskan makan siangmu?|Berapa menit jalan kaki dari rumahmu ke toko roti terdekat?
+P|classique-012|Biasanya jam berapa kamu makan malam?|Biasanya jam berapa kamu berhenti bekerja?
+P|classique-013|Berapa jam sehari kamu main ponsel?|Berapa jam seminggu kamu habiskan untuk memasak?
+P|classique-014|Berapa kali seminggu kamu makan pasta?|Berapa kali seminggu kamu berolahraga?
+P|classique-016|Berapa gelas air yang kamu minum sehari?|Berapa kali sehari kamu cuci tangan?
+P|classique-017|Barang apa yang paling sering kamu hilangkan?|Barang apa yang selalu kamu cek sebelum keluar rumah?
+P|classique-018|Barang apa yang akan kamu bawa ke pulau terpencil?|Barang apa yang tidak akan pernah kamu pinjamkan?
+P|classique-019|Barang apa yang selalu tergeletak di meja samping tempat tidurmu?|Barang apa yang selalu ada di tasmu?
+P|classique-020|Barang apa di rumahmu yang bisa kamu buang tanpa menyesal?|Barang apa yang pertama kamu kemas saat pindahan?
+P|classique-021|Hadiah apa yang ingin kamu terima?|Hadiah apa yang paling sering kamu berikan?
+P|classique-022|Kamu paling suka naik apa?|Kendaraan apa yang paling sering kamu pakai?
+P|classique-024|Barang apa yang kamu beli tapi tidak pernah dipakai?|Barang apa yang kamu beli karena impulsif?
+P|classique-025|Warna apa yang paling mendominasi lemari bajumu?|Warna apa yang akan kamu pilih untuk mengecat ulang kamarmu?
+P|classique-027|Warna apa mobil impianmu?|Warna apa yang akan kamu pakai ke pernikahan?
+P|classique-030|Hewan apa yang menurutmu paling imut?|Hewan apa yang kamu takut temui di hutan?
+P|classique-032|Apa makanan favoritmu?|Masakan apa yang bisa kamu buat tanpa resep?
+P|classique-033|Buah apa yang paling sering kamu makan?|Buah apa yang akan kamu masukkan ke es buah yang sempurna?
+P|classique-034|Apa yang kamu makan untuk sarapan?|Apa yang kamu makan saat lapar jam 4 sore?
+P|classique-035|Sayuran apa yang kamu benci waktu kecil?|Sayuran apa yang paling sering kamu makan sekarang?
+P|classique-036|Rasa es krim apa yang selalu kamu pilih?|Permen rasa apa yang paling kamu suka?
+P|classique-037|Menurutmu, negara mana yang makanannya paling enak?|Di negara mana kamu ingin menghabiskan masa pensiun?
+P|classique-038|Negara mana yang ingin kamu lihat juara Piala Dunia?|Menurutmu, negara mana yang atletnya paling hebat?
+P|classique-040|Aplikasi apa yang paling sering kamu buka?|Aplikasi apa yang bisa kamu hapus tanpa menyesal?
+P|classique-042|Olahraga apa yang ingin kamu coba?|Olahraga apa yang enak kamu tonton di TV?
+P|classique-043|Apa yang kamu lakukan di Minggu sore?|Apa yang kamu lakukan saat hujan seharian?
+P|classique-046|Apa hal pertama yang kamu lakukan begitu sampai rumah?|Apa hal pertama yang kamu lakukan begitu bangun tidur?
+P|classique-048|Permainan apa yang paling sering kamu mainkan di halaman sekolah?|Permainan masa kecil apa yang ingin kamu mainkan lagi?
+P|classique-051|Serial apa yang paling cepat kamu tamatkan?|Serial apa yang bisa kamu tonton ulang dari awal?
+P|classique-053|Alat musik apa yang ingin kamu bisa mainkan?|Alat musik apa yang menurutmu paling bikin kesal?
+P|classique-057|Waktu kecil, kamu bercita-cita jadi apa?|Pekerjaan apa yang mau kamu jalani setahun hanya untuk coba-coba?
+P|classique-058|Pekerjaan apa yang menurutmu paling sulit?|Pekerjaan apa yang paling kamu kagumi?
+P|classique-061|Apa musim favoritmu?|Menurutmu, musim apa yang paling cepat berlalu?
+P|classique-062|Merek pakaian apa yang paling sering kamu pakai?|Merek sepatu apa yang kamu incar?
+P|classique-063|Merek mobil apa yang kamu impikan?|Merek mobil apa yang paling sering kamu lihat di jalanmu?
+P|classique-064|Nama depan apa yang ingin kamu punya?|Nama apa yang akan kamu berikan untuk seekor kucing?
+P|classique-065|Tokoh fiksi mana yang ingin kamu temui?|Tokoh fiksi mana yang paling mirip denganmu?
+P|classique-067|Ruangan apa di rumah yang paling kamu suka?|Di ruangan mana kamu paling banyak menghabiskan waktu?
+P|classique-070|Apa yang kamu ucapkan saat jari kelingking kakimu terantuk?|Apa yang kamu ucapkan saat nyaris ketinggalan bus?
+P|classique-071|Umur berapa kamu punya ponsel pertama?|Umur berapa kamu pertama kali naik pesawat?
+P|classique-073|Menurutmu, berapa harga makan enak di restoran (dalam rupiah)?|Berapa yang bersedia kamu bayar untuk konser yang bagus (dalam rupiah)?
+P|classique-074|Mulai harga berapa (dalam rupiah) kopi jadi terlalu mahal?|Mulai harga berapa (dalam rupiah) sebungkus roti tawar jadi terlalu mahal?
+P|classique-075|Berapa rupiah yang kamu keluarkan untuk kado ulang tahun?|Berapa rupiah yang kamu keluarkan untuk makanan pesan antar?
+P|classique-076|Sudah berapa negara yang kamu kunjungi?|Berapa bahasa yang ingin kamu kuasai?
+P|classique-077|Berapa orang yang akan kamu undang ke pesta ulang tahun impianmu?|Berapa orang yang muat di ruang tamumu?
+P|classique-079|Berapa buku yang kamu baca per tahun?|Berapa kali kamu ke bioskop per tahun?
+P|classique-080|Berapa hari kamu tahan tanpa gula?|Berapa hari kamu tahan tanpa media sosial?
+P|classique-081|Berapa grup chat yang ada di ponselmu?|Berapa orang yang benar-benar kamu telepon tiap bulan?
+P|classique-083|Berapa derajat suhu kamar yang pas untuk tidur nyenyak?|Berapa derajat suhu di luar supaya kamu berani keluar pakai kaus?
+P|classique-084|Berapa menit kamu betah berendam?|Berapa menit kamu mau antre untuk restoran yang enak?
+P|classique-085|Berapa kilometer kamu sanggup jalan kaki tanpa berhenti?|Berapa kilometer kamu rela menempuh demi restoran yang enak?
+P|classique-086|Berapa jam kamu bisa maraton nonton serial sekaligus?|Berapa jam kamu betah di museum?
+P|classique-087|Berapa episode yang kamu tonton berturut-turut di malam akhir pekan?|Berapa episode kamu kasih kesempatan sebuah serial sebelum menyerah?
+P|classique-088|Berapa menit yang dibutuhkan sampai film menarik perhatianmu?|Berapa menit iklan yang sanggup kamu tahan sebelum film dimulai?
+P|classique-089|Dari 10, seberapa kamu tipe orang pagi?|Dari 10, seberapa kamu suka kejutan?
+P|classique-091|Dari 10, seberapa kamu suka cuaca dingin?|Dari 10, seberapa kamu suka makanan pedas?
+P|classique-092|Dari 10, berapa nilai yang kamu beri untuk minggumu?|Dari 10, berapa nilai yang kamu beri untuk makan terakhirmu?
+P|classique-094|Dari 10, seberapa kamu suka film horor?|Dari 10, seberapa kamu suka roller coaster?
+P|classique-096|Dari 10, seberapa kamu suka belanja kebutuhan harian?|Dari 10, seberapa kamu suka bersih-bersih rumah?
+P|classique-097|Dari 10, seberapa lapang dada kamu saat kalah?|Dari 10, seberapa kompetitif kamu?
+P|classique-101|Jam berapa alarmmu berbunyi di hari kerja?|Jam berapa kamu ingin bangun tanpa alarm?
+P|classique-102|Berapa menit kamu masih di tempat tidur setelah alarm berbunyi?|Berapa menit yang kamu butuhkan sampai benar-benar melek?
+P|classique-104|Barang apa yang kamu colokkan begitu sampai rumah?|Barang apa yang selalu kamu taruh di dekat pintu masuk?
+P|classique-105|Berapa menit kamu siap-siap di hari kerja?|Berapa menit kamu siap-siap untuk acara spesial?
+P|classique-106|Apa yang kamu makan di pagi hari saat buru-buru?|Apa yang kamu makan di pagi hari saat punya banyak waktu?
+P|classique-109|Berapa kali kamu cek ponsel sebelum bangun dari tempat tidur?|Berapa kali kamu melihat jam saat siap-siap?
+P|classique-110|Jam berapa kamu berangkat dari rumah di pagi hari?|Jam berapa kamu tiba di tujuan di pagi hari?
+P|classique-114|Di ruangan mana kamu sarapan?|Di ruangan mana kamu melakukan telepon pertama hari itu?
+P|classique-115|Jam berapa kamu bangun di hari kerja?|Jam berapa kamu bangun saat liburan?
+P|classique-116|Apa yang kamu lakukan di perjalanan pagi?|Apa yang kamu lakukan di ruang tunggu?
+P|classique-118|Roti manis apa yang kamu beli di Minggu pagi?|Roti manis apa yang akan kamu bawa untuk menyenangkan rekan kerja?
+P|classique-119|Berapa kali kamu terlambat bulan ini?|Berapa kali kamu ketinggalan bus atau kereta bulan ini?
+P|classique-122|Berapa menit kamu butuh untuk tertidur?|Berapa menit kamu main ponsel setelah berbaring di tempat tidur?
+P|classique-123|Apa yang kamu makan saat malas masak di malam hari?|Apa yang kamu makan sambil nonton film bagus?
+P|classique-126|Berapa bantal yang ada di tempat tidurmu?|Berapa bantal sofa yang ada di sofamu?
+P|classique-129|Apa yang kamu katakan untuk pamit dari pesta tanpa menyinggung siapa pun?|Apa yang kamu katakan untuk mengakhiri telepon yang kelamaan?
+P|classique-132|Berapa jam tidur yang kamu butuhkan supaya bugar?|Berapa jam kamu tidur tadi malam?
+P|classique-133|Selain di kasurmu, di mana kamu paling nyenyak tidur?|Di mana kamu tidur siang paling nyaman?
+P|classique-135|Apa hal pertama yang kamu lakukan di Sabtu pagi?|Apa hal pertama yang kamu lakukan begitu tiba di tempat liburan?
+P|classique-140|Apa yang kamu makan saat sendirian di rumah malam hari?|Apa yang kamu makan saat pulang larut dan kelaparan?
+P|classique-141|Berapa kali sebulan kamu bangun siang?|Berapa kali sebulan kamu bersih-bersih besar-besaran?
+P|classique-142|Berapa hari idealnya akhir pekan itu?|Berapa hari libur yang kamu butuhkan untuk benar-benar melepas penat?
+P|classique-146|Satu kata apa yang menggambarkan akhir pekan idealmu?|Satu kata apa yang menggambarkan akhir pekan terakhirmu?
+P|classique-148|Berapa jam kamu betah di pasar barang bekas?|Berapa jam kamu betah di taman saat cuaca cerah?
+P|classique-150|Berapa aplikasi yang benar-benar kamu pakai setiap hari?|Berapa aplikasi yang bisa kamu hapus tanpa kehilangan apa-apa?
+P|classique-151|Mulai berapa persen baterai kamu mulai panik?|Mulai berapa persen baterai kamu mengisi daya ponselmu?
+P|classique-153|Berapa menit kamu sanggup menunggu balasan chat sebelum mulai cemas?|Biasanya berapa menit kamu butuh untuk membalas chat?
+P|classique-154|Emoji apa yang paling sering kamu kirim?|Emoji apa yang kamu pakai saat bingung mau membalas apa?
+P|classique-158|Berapa jam kamu tahan tanpa melihat ponsel?|Berapa jam kamu tahan tanpa bicara dengan siapa pun?
+P|classique-159|Berapa kali sehari kamu cek cuaca?|Berapa kali sehari kamu cek email?
+P|classique-160|Aplikasi apa yang akan kamu pertahankan kalau hanya boleh satu?|Aplikasi apa yang paling banyak menyita waktumu?
+P|classique-165|Berapa toko berbeda yang kamu datangi untuk belanja mingguan?|Berapa toko roti yang kamu tahu di sekitar rumahmu?
+P|classique-166|Produk apa yang selalu kamu beli setiap belanja?|Produk apa yang selalu lupa kamu beli?
+P|classique-167|Produk apa yang kamu borong saat lagi diskon?|Produk apa yang selalu ada stoknya di lemarimu?
+P|classique-168|Biasanya berapa menit kamu habiskan di supermarket?|Berapa menit kamu mau antre di kasir?
+P|classique-169|Berapa rupiah yang kamu keluarkan untuk belanja mingguan?|Berapa rupiah yang kamu keluarkan untuk mengisi bensin sampai penuh?
+P|classique-170|Lorong mana di supermarket yang bikin kamu ingin beli semuanya?|Lorong mana di supermarket yang kamu lewati tanpa berhenti?
+P|classique-173|Supermarket mana yang paling sering kamu datangi?|Menurutmu, supermarket mana yang paling murah?
+P|classique-176|Hari apa supermarket paling penuh?|Hari apa transportasi umum paling penuh?
+P|classique-177|Makanan apa yang masuk ke troli saat kamu belanja dalam keadaan lapar?|Makanan apa yang dulu kamu sembunyikan di dasar troli waktu kecil?
+P|classique-178|Menurutmu, berapa harga sebungkus pasta (dalam rupiah)?|Menurutmu, berapa harga sebungkus mentega (dalam rupiah)?
+P|classique-180|Mulai berapa derajat kamu menyalakan AC?|Mulai berapa derajat kamu memakai jaket tebal?
+P|classique-181|Berapa suhu di ruang tamumu saat musim hujan (dalam derajat)?|Berapa suhu yang pas untuk makan malam di luar ruangan (dalam derajat)?
+P|classique-182|Barang apa yang kamu keluarkan begitu matahari bersinar?|Barang apa yang pertama kamu simpan di akhir musim panas?
+P|classique-184|Apa yang kamu lakukan di siang yang panas terik?|Apa yang kamu lakukan di siang yang hujan deras?
+P|classique-186|Bulan apa yang paling bagus untuk liburan?|Bulan apa yang paling bagus untuk di rumah saja?
+P|classique-190|Barang apa yang selalu kamu sesali karena ketinggalan saat hujan deras?|Barang apa yang paling sering kamu tinggalkan di transportasi umum?
+P|classique-193|Berapa hari hujan berturut-turut yang sanggup kamu tahan?|Berapa hari panas terik berturut-turut yang sanggup kamu tahan?
+P|classique-194|Apa yang kamu katakan saat keluar rumah dan cuacanya dingin sekali?|Apa yang kamu katakan saat masuk ke ruangan yang terlalu panas?
+P|classique-196|Berapa menit perjalananmu yang paling sering?|Berapa menit kamu rela jalan kaki supaya tidak naik bus?
+P|classique-197|Kamu duduk di mana di dalam bus?|Kamu duduk di mana di bioskop?
+P|classique-198|Kendaraan apa yang paling bikin moodmu jelek?|Kendaraan apa yang paling bikin kamu tenang?
+P|classique-199|Berapa menit lebih awal kamu datang untuk mengejar kereta?|Berapa menit keterlambatan teman yang kamu toleransi?
+P|classique-200|Apa yang kamu lakukan saat kereta terlambat?|Apa yang kamu lakukan saat menunggu orang yang terlambat?
+P|classique-201|Apa yang kamu katakan saat seseorang menabrakmu di KRL?|Apa yang kamu katakan saat seseorang menyerobot antreanmu?
+P|classique-204|Jam berapa bus atau kereta terakhir berangkat di dekat rumahmu?|Paling malam jam berapa kamu pulang saat keluar di hari kerja?
+P|classique-205|Barang apa yang tidak pernah lepas dari saku jaketmu?|Barang apa yang selalu kamu temukan di dasar tasmu?
+P|classique-206|Menurutmu, berapa harga tiket bus (dalam rupiah)?|Menurutmu, berapa harga majalah di kios (dalam rupiah)?
+P|classique-207|Berapa kali kamu naik kereta tahun ini?|Berapa akhir pekan yang kamu habiskan di luar rumah tahun ini?
+P|classique-208|Berapa menit untuk sampai ke halte atau stasiun terdekat?|Berapa menit jalan kaki ke supermarket?
+P|classique-210|Berapa kali kamu naik taksi tahun ini?|Berapa kali kamu menyewa sepeda atau skuter tahun ini?
+P|classique-211|Berapa gantungan kunci yang menempel di kuncimu?|Berapa kartu member yang kamu punya?
+P|classique-215|Berapa cermin yang ada di rumahmu?|Berapa jam dinding atau jam meja yang ada di rumahmu?
+P|classique-216|Berapa payung yang kamu punya di rumah?|Berapa kupluk yang kamu punya di rumah?
+P|classique-217|Peralatan apa di rumahmu yang paling berisik?|Peralatan apa di rumahmu yang selalu rusak di saat yang paling tidak tepat?
+P|classique-221|Berapa kabel charger yang ada di rumahmu?|Berapa kacamata hitam yang kamu punya di rumah?
+P|classique-222|Jam berapa tetanggamu paling terdengar?|Jam berapa jalan di depan rumahmu paling berisik?
+P|classique-223|Ruangan mana di rumahmu yang paling dingin?|Ruangan mana di rumahmu yang paling berantakan?
+P|classique-239|Camilan sore apa yang membawamu kembali ke masa kecil?|Makanan penutup apa yang kamu pesan tanpa ragu?
+P|classique-240|Kegiatan apa yang kamu lakukan untuk menyenangkan diri tanpa keluar uang sepeser pun?|Kegiatan gratis apa yang akan kamu usulkan ke teman yang lagi bosan?
+P|classique-241|Berapa lilin yang kamu punya di rumah?|Berapa selimut tipis yang kamu punya di rumah?
+P|classique-242|Barang apa yang kamu cari ke mana-mana padahal ada di tanganmu?|Barang apa yang selalu kamu temukan di mesin cuci?
+P|classique-243|Apa yang kamu katakan saat kopimu tumpah?|Apa yang kamu katakan saat ponselmu jatuh ke lantai?
+P|classique-244|Berapa kali kamu terkunci di luar tanpa kunci?|Berapa kali layar ponselmu pecah?
+P|classique-245|Di mana tempat terburuk untuk kehabisan baterai ponsel?|Di mana tempat terburuk untuk tertawa terpingkal-pingkal?
+P|classique-246|Barang apa yang paling sering kamu pecahkan atau rusakkan?|Barang apa yang paling sering kamu beli ulang?
+P|classique-248|Berapa menit kamu sanggup menunggu di telepon layanan pelanggan?|Berapa menit kamu sanggup menunggu pesanan di restoran tanpa mengeluh?
+P|classique-249|Kapan waktu terburuk untuk menerima telepon?|Kapan waktu terburuk bagi seseorang untuk mengetuk pintumu?
+P|classique-250|Pakaian apa yang paling sering kamu noda?|Pakaian apa yang paling sering kamu hilangkan?
+P|classique-251|Berapa kali sebulan kamu klik Lupa kata sandi?|Berapa kali sebulan kamu mencari kacamata atau kuncimu?
+P|classique-253|Apa yang kamu katakan ke orang yang menginjak kakimu?|Apa yang kamu katakan ke orang yang menahan pintu untukmu?
+P|classique-254|Menurutmu, berapa biaya perbaikan layar ponsel (dalam rupiah)?|Menurutmu, berapa harga sepasang sneakers yang lumayan (dalam rupiah)?
+P|classique-255|Siapa yang pertama kamu telepon untuk berbagi kabar baik?|Siapa yang kamu telepon saat bosan di hari Minggu?
+P|classique-256|Berapa teman yang bisa membantumu pindahan besok?|Berapa teman yang tahu makanan favoritmu?
+P|classique-258|Di mana kamu paling sering kumpul dengan teman-temanmu?|Di mana kamu mengajak ketemuan orang yang belum kamu kenal?
+P|classique-259|Berapa orang yang dibutuhkan untuk malam main game yang seru?|Berapa orang yang bisa kamu undang makan malam tanpa stres?
+P|classique-260|Jam berapa kamu pamit dari makan malam di rumah teman?|Jam berapa kamu pamit dari pesta ulang tahun?
+P|classique-261|Panggilan sayang apa yang kamu berikan untuk bayi?|Panggilan sayang apa yang kamu berikan untuk anak anjing?
+P|classique-262|Apa yang kamu bawa saat diundang ke rumah teman?|Apa yang kamu suguhkan saat teman mampir tanpa kabar?
+P|classique-263|Siapa yang akan kamu telepon untuk membantu merakit furnitur?|Siapa yang akan kamu telepon untuk membantu memilih baju?
+P|classique-265|Sudah berapa tahun kamu kenal sahabatmu?|Sudah berapa tahun kamu tinggal di kotamu?
+P|classique-266|Hari apa yang ideal untuk bertemu teman?|Hari apa yang ideal untuk tidak melakukan apa-apa?
+P|classique-271|Barang apa yang refleks kamu mainkan saat sedang berpikir?|Barang apa yang kamu gigit-gigit tanpa sadar?
+P|classique-274|Kamu apakan tanganmu saat sedang menelepon?|Kamu apakan tanganmu saat menunggu seseorang?
+P|classique-275|Berapa sendok gula yang kamu masukkan ke kopimu?|Berapa es batu yang kamu masukkan ke gelasmu?
+P|classique-278|Pakaian apa yang kamu pakai saat bingung mau pakai apa?|Pakaian apa yang kamu pakai sampai bolong-bolong?
+P|classique-283|Kota mana di Eropa yang ingin kamu kunjungi pertama kali?|Kota mana di Eropa yang akan kamu rekomendasikan untuk liburan akhir pekan?
+P|classique-284|Pekerjaan apa yang menurutmu paling berguna?|Pekerjaan apa yang kamu impikan waktu berumur sepuluh tahun?
+P|classique-286|Menurutmu, umur berapa seseorang benar-benar jadi dewasa?|Umur berapa kamu pertama kali belanja sendirian?
+P|classique-294|Berapa toples kosong yang kamu simpan di rumah?|Berapa kardus yang kamu simpan buat jaga-jaga?
+P|classique-295|Berapa tetangga yang kamu tahu nama depannya?|Berapa pedagang di lingkunganmu yang mengenalimu?
+P|classique-296|Berapa permainan papan yang kamu punya di rumah?|Berapa puzzle yang pernah kamu selesaikan?
+P|classique-297|Berapa tanggal ulang tahun yang kamu hafal?|Berapa kode pintu yang kamu hafal?
+P|classique-298|Berapa menit kamu merapikan tempat tidur?|Berapa menit kamu mencuci piring?
+P|classique-299|Berapa ponsel yang pernah kamu punya seumur hidup?|Berapa komputer yang pernah kamu punya seumur hidup?
+P|classique-300|Menurutmu, berapa harga tiket bioskop (dalam rupiah)?|Menurutmu, berapa harga paket makan di restoran cepat saji (dalam rupiah)?
+P|classique-301|Berapa resolusi yang kamu buat tiap Tahun Baru?|Berapa kebiasaan baru yang berhasil kamu pertahankan tahun ini?
+P|classique-302|Berapa buku belum terbaca yang menunggu di rakmu?|Berapa buku yang kamu pinjamkan dan tidak pernah kembali?
+P|classique-304|Berapa kali seminggu kamu masak makanan yang layak?|Berapa kali seminggu kamu makan di luar?
+P|classique-305|Berapa jam seminggu kamu habiskan di perjalanan?|Berapa jam seminggu kamu habiskan untuk bersih-bersih?
+P|classique-306|Berapa jendela di rumahmu yang menghadap jalan?|Berapa pintu yang harus dibuka dari tempat tidur ke dapur?
+P|classique-307|Jam berapa kamu pasang alarm di hari Senin?|Jam berapa kamu pasang alarm di hari Sabtu?
+P|classique-309|Kata pertama apa yang terlintas saat alarmmu berbunyi?|Kata pertama apa yang terlintas saat kamu lihat di luar hujan?
+P|classique-310|Berapa menit sebelum berangkat kamu bangun?|Berapa menit lebih awal kamu tiba di janji temu?
+P|classique-312|Pakaian apa yang pertama kamu kenakan di pagi hari?|Pakaian apa yang pertama kamu lepas begitu pulang di malam hari?
+P|classique-314|Berapa menit kamu butuh untuk bangkit dari tempat tidur di hari Minggu?|Berapa menit kamu butuh untuk keluar dari kamar mandi saat cuaca dingin?
+P|classique-317|Apa yang kamu lakukan saat bangun lima menit sebelum alarm?|Apa yang kamu lakukan saat terbangun di tengah malam?
+P|classique-323|Berapa cangkir kopi atau teh yang kamu minum sehari?|Berapa kali sehari kamu mengisi ulang botol minummu?
+P|classique-325|Berapa harga kroisan di toko rotimu (dalam rupiah)?|Berapa harga sebungkus roti tawar di toko rotimu (dalam rupiah)?
+P|classique-329|Sekitar jam berapa kamu pertama kali lapar di pagi hari?|Sekitar jam berapa kamu pertama kali lemas di siang hari?
+P|classique-330|Barang apa yang kamu masukkan ke saku tepat sebelum keluar rumah?|Barang apa yang kamu keluarkan dari saku begitu sampai rumah?
+P|classique-333|Jam berapa kamu mulai menguap di malam hari?|Jam berapa kamu mulai lapar di malam hari?
+P|classique-334|Ada apa di bawah tempat tidurmu?|Ada apa di atas lemarimu?
+P|classique-335|Apa yang kamu katakan ke orang yang membangunkanmu tanpa alasan?|Apa yang kamu katakan ke orang yang mendengkur di sebelahmu?
+P|classique-355|Apa yang kamu temukan di sakumu saat menyalakan mesin cuci?|Apa yang kamu temukan di dasar jaket lama setahun kemudian?
+P|classique-358|Menurutmu, berapa harga payung yang bagus (dalam rupiah)?|Menurutmu, berapa harga ransel yang bagus (dalam rupiah)?
+P|classique-360|Berapa kunci yang ada di gantungan kuncimu?|Berapa pulpen yang ada di tas atau kotak pensilmu?
+P|classique-365|Berapa struk belanja yang berserakan di dompetmu?|Berapa koin yang berserakan di dompetmu?
+P|classique-373|Berapa menit kamu menyikat gigi?|Berapa menit kamu mengeringkan rambut?
+P|classique-394|Berapa masakan yang bisa kamu buat tanpa resep?|Berapa resep kue yang kamu hafal di luar kepala?
+P|classique-407|Menurutmu, berapa harga satu toples selai cokelat (dalam rupiah)?|Menurutmu, berapa harga satu kotak sereal (dalam rupiah)?
+P|classique-414|Mulai diskon berapa persen kamu beli barang yang tidak berguna?|Mulai diskon berapa persen kamu bilang ini harga bagus?
+P|classique-416|Apa yang kamu katakan ke pramuniaga yang bertanya kamu cari sesuatu atau tidak?|Apa yang kamu katakan saat ditanya apakah punya kartu member toko?
+P|classique-417|Paling mahal berapa yang akan kamu keluarkan untuk payung (dalam rupiah)?|Paling mahal berapa yang akan kamu keluarkan untuk cangkir (dalam rupiah)?
+P|classique-419|Berapa paket yang kamu terima per bulan?|Berapa surat yang kamu terima per bulan?
+P|classique-422|Apa yang kamu lakukan di kereta saat perjalanan jauh?|Apa yang kamu lakukan di mobil saat tidak menyetir?
+P|classique-424|Berapa kilometer rumahmu dari laut?|Berapa kilometer rumahmu dari gunung terdekat?
+P|classique-426|Apa yang kamu katakan saat kereta berhenti di antara dua stasiun?|Apa yang kamu katakan saat GPS menyuruhmu putar balik?
+P|classique-427|Berapa jam kamu bisa menyetir tanpa istirahat?|Berapa jam kamu bisa naik kereta tanpa bosan?
+P|classique-428|Berapa kali kamu naik kereta tahun lalu?|Berapa kali kamu naik pesawat tahun lalu?
+P|classique-435|Berapa harga sandwich di stasiun (dalam rupiah)?|Berapa harga kopi di stasiun (dalam rupiah)?
+P|classique-445|Apa yang kamu lakukan saat baterai ponselmu habis?|Apa yang kamu lakukan saat ponselmu ketinggalan di rumah?
+P|classique-452|Kamu tidur dengan berapa bantal?|Kamu tidur dengan berapa selimut saat musim hujan?
+P|classique-458|Saat bangun siang, kamu tidur berapa jam?|Malam sebelum bangun pagi-pagi sekali, kamu tidur berapa jam?
+P|classique-482|Menurutmu, berapa harga tiket masuk museum (dalam rupiah)?|Menurutmu, berapa harga tiket masuk kolam renang (dalam rupiah)?
+P|classique-493|Apa yang kamu katakan saat tamu datang dan semuanya berantakan?|Apa yang kamu katakan saat seseorang membuka lemari barang berantakanmu?
+P|classique-494|Berapa jam bersih-bersih besar-besaran di rumahmu?|Berapa jam kamu merakit furnitur rakitan?
+P|classique-495|Peralatan rumah tangga apa yang paling sering kamu pakai?|Peralatan rumah tangga apa yang akan kamu beli pertama saat pindah rumah?
+P|classique-505|Berapa menit kamu habiskan di ruang ganti toko?|Berapa menit kamu habiskan untuk menyetrika kemeja?
+P|classique-517|Pada suhu berapa derajat kamu mau keluar pakai celana pendek?|Pada suhu berapa derajat kamu mau berenang di laut?
+P|classique-520|Apa yang kamu katakan saat tiba-tiba hujan persis saat kamu keluar rumah?|Apa yang kamu katakan saat matahari muncul lagi persis saat kamu pulang?
+P|classique-534|Apa yang kamu katakan ke tetangga yang kamu temui di lift?|Apa yang kamu katakan ke kurir yang kamu temui?
+P|classique-539|Berapa lantai di gedung atau rumahmu?|Berapa toko roti dalam jarak sepuluh menit dari rumahmu?
+P|classique-548|Serial apa yang sedang kamu tonton sekarang?|Serial apa yang kamu rekomendasikan ke semua orang?
+P|classique-551|Film apa yang kamu tonton setiap tahun di waktu yang sama?|Film apa yang hampir kamu hafal?
+P|classique-556|Berapa layar yang ada di rumahmu, termasuk ponsel?|Berapa remote yang ada di rumahmu?
+P|classique-569|Apa angka kebetulan keberuntunganmu?|Nomor berapa yang akan kamu pilih untuk jersey olahraga?
+P|classique-573|Berapa yang bersedia kamu bayar untuk kroisan yang enak (dalam rupiah)?|Berapa yang bersedia kamu bayar untuk kopi yang enak (dalam rupiah)?
+P|classique-579|Kira-kira berapa kata sandi berbeda yang kamu punya?|Kira-kira berapa akun online yang kamu punya?
+P|classique-600|Bagaimana kamu menyapa rekan kerja di pagi hari?|Bagaimana kamu menyapa teman-temanmu saat tiba di pesta?
+P|classique-606|Jam berapa kamu mulai lapar sebelum makan siang?|Jam berapa kamu mulai melirik jam di kantor?
+P|classique-607|Apa hal pertama yang kamu lakukan begitu tiba di kantor?|Apa hal pertama yang kamu lakukan begitu tiba di rumah teman?
+P|classique-617|Ke mana kamu pergi untuk membeli bantal berkualitas?|Ke mana kamu pergi untuk membeli wajan yang bagus?
+P|classique-618|Menurutmu, berapa harga jam tangan yang sederhana (dalam rupiah)?|Menurutmu, berapa harga bantal berkualitas (dalam rupiah)?
+P|classique-625|Apa yang akan kamu katakan kalau bertemu teman SMP yang sudah sepuluh tahun hilang kontak di jalan?|Apa yang akan kamu katakan kalau menerima hadiah yang tidak kamu suka?
+P|classique-627|Menurutmu, berapa harga koper kabin keras ukuran 55 cm (dalam rupiah)?|Menurutmu, berapa harga ransel yang kokoh (dalam rupiah)?
+P|classique-630|Paling mahal berapa yang akan kamu bayar untuk karpet ruang tamu (dalam rupiah)?|Paling mahal berapa yang akan kamu bayar untuk satu set seprai katun ukuran double (dalam rupiah)?
+P|classique-632|Bagaimana reaksimu kalau seharian charger-mu ketinggalan?|Bagaimana reaksimu kalau restoran kehabisan makanan favoritmu?
+P|classique-641|Berapa anggaran maksimal untuk sepasang sepatu yang nyaman (dalam rupiah)?|Berapa anggaran maksimal untuk power bank (dalam rupiah)?
+P|classique-643|Apa refleks pertamamu kalau lupa janji temu?|Apa refleks pertamamu kalau orang asing menanyakan arah?
+P|classique-644|Bagaimana reaksimu kalau menerima hadiah yang tidak kamu suka?|Bagaimana reaksimu kalau tetangga terlalu berisik?
+P|classique-645|Bagaimana reaksimu kalau teman membatalkan di menit terakhir?|Bagaimana reaksimu kalau seseorang lupa namamu?
+P|classique-654|Di atas harga berapa kamu akan berpikir dua kali untuk membeli bantal berkualitas (dalam rupiah)?|Di atas harga berapa kamu akan berpikir dua kali untuk membeli wajan yang bagus (dalam rupiah)?
+P|classique-657|Kalimat apa yang keluar dari mulutmu kalau orang dekat meneleponmu saat nonton film?|Kalimat apa yang keluar dari mulutmu kalau kamu lupa janji temu?
+P|classique-677|Apa refleks pertamamu kalau seseorang lupa namamu?|Apa refleks pertamamu kalau kamu dibawakan makanan yang salah?
+P|classique-708|Apa refleks pertamamu kalau restoran kehabisan makanan favoritmu?|Apa refleks pertamamu kalau diajak rencana yang tidak menarik buatmu?
+P|classique-721|Apa reaksi pertamamu kalau teman meminjamkan sesuatu yang mudah pecah?|Apa reaksi pertamamu kalau menerima undangan dadakan?
+P|classique-746|Menurutmu, berapa harga botol minum berkualitas (dalam rupiah)?|Menurutmu, berapa harga alarm yang bangunin dengan cahaya matahari (dalam rupiah)?
+R|classique-001|10 menit;15 menit;5 menit|10 menit;15 menit;20 menit
+R|classique-002|30 menit;45 menit;20 menit|20 menit;30 menit;10 menit
+R|classique-004|jam 2 pagi;jam 1 pagi;jam 3 pagi|jam 2 pagi;jam 3 pagi;jam 1.30 pagi
+R|classique-005|10 kali;20 kali;50 kali|5 kali;10 kali;15 kali
+R|classique-006|10;15;8|20;12;30
+R|classique-009|7 jam;8 jam;6,5 jam|5 jam;8 jam;10 jam
+R|classique-010|20 menit;30 menit;15 menit|10 menit;15 menit;5 menit
+R|classique-011|20 menit;15 menit;30 menit|5 menit;10 menit;3 menit
+R|classique-012|jam 8 malam;jam 7.30 malam;jam 9 malam|jam 6 sore;jam 5.30 sore;jam 7 malam
+R|classique-013|3 jam;4 jam;2 jam|5 jam;7 jam;10 jam
+R|classique-014|3 kali;2 kali;4 kali|2 kali;3 kali;sekali
+R|classique-016|5 gelas;6 gelas;3 gelas|8 kali;10 kali;5 kali
+R|classique-017|kunci;ponsel;kacamata|kunci;dompet;ponsel
+R|classique-018|pisau lipat serbaguna;buku;pancing|ponsel;buku catatan;mobil
+R|classique-019|ponsel;buku;segelas air|ponsel;kunci;dompet
+R|classique-020|kursi tua;pernak-pernik;pemanggang roti|piring lama;sofa tua;TV
+R|classique-021|liburan;buku;voucer pijat|buku;cokelat;lilin
+R|classique-022|kereta;pesawat;mobil|MRT;sepeda;mobil
+R|classique-024|mesin pembuat roti;matras yoga;air fryer|sepatu kets;gadget;video game
+R|classique-025|hitam;biru;putih|abu-abu;krem;hitam
+R|classique-027|hitam;merah;biru|biru tua;hitam;krem
+R|classique-030|anak kucing;panda;kelinci|serigala;babi hutan;beruang
+R|classique-032|nasi goreng;pizza;lasagna|telur dadar;mi goreng;tumis kangkung
+R|classique-033|apel;pisang;stroberi|stroberi;apel;mangga
+R|classique-034|sereal;roti panggang;nasi goreng|sebatang cokelat;yogurt;sepotong buah
+R|classique-035|brokoli;bayam;kubis brussel|wortel;tomat;timun
+R|classique-036|vanila;cokelat;stroberi|stroberi;lemon;cola
+R|classique-037|Italia;Jepang;Prancis|Portugal;Spanyol;Yunani
+R|classique-038|Prancis;Brasil;Argentina|Maroko;Senegal;Belgia
+R|classique-040|Instagram;WhatsApp;TikTok|Facebook;X;Snapchat
+R|classique-042|selancar;tenis;panjat tebing|sepak bola;bulu tangkis;tenis
+R|classique-043|istirahat;nonton serial;jalan-jalan|baca buku;nonton film;main puzzle
+R|classique-046|lepas sepatu;taruh kunci;ganti baju|cek ponsel;minum air;buka tirai
+R|classique-048|engklek;sepak bola;kejar-kejaran|kelereng;petak umpet;lompat tali
+R|classique-051|Squid Game;Stranger Things;Lupin|Friends;Game of Thrones;The Office
+R|classique-053|gitar;piano;drum|biola;saksofon;piano
+R|classique-057|pemadam kebakaran;dokter hewan;astronot|tukang roti;tukang kebun;pilot
+R|classique-058|dokter bedah;petugas kebersihan;guru|perawat;pemadam kebakaran;petani
+R|classique-061|musim kemarau;musim hujan;musim semi|musim hujan;musim kemarau;musim dingin
+R|classique-062|Zara;Nike;Levi's|Adidas;Nike;Puma
+R|classique-063|Ferrari;Porsche;Tesla|Toyota;Honda;Suzuki
+R|classique-064|Leo;Louis;Emma|Mimi;Oyen;Tom
+R|classique-065|Harry Potter;Sherlock Holmes;Doraemon|Bugs Bunny;Mulan;Gandalf
+R|classique-067|ruang tamu;dapur;kamar tidur|ruang tamu;dapur;ruang kerja
+R|classique-070|aduh;aw;sial|yah;sial;serius nih?
+R|classique-071|12 tahun;14 tahun;16 tahun|8 tahun;10 tahun;18 tahun
+R|classique-073|Rp 100.000;Rp 150.000;Rp 200.000|Rp 500.000;Rp 750.000;Rp 1.000.000
+R|classique-074|Rp 50.000;Rp 40.000;Rp 60.000|Rp 20.000;Rp 15.000;Rp 30.000
+R|classique-075|Rp 150.000;Rp 200.000;Rp 300.000|Rp 50.000;Rp 75.000;Rp 100.000
+R|classique-076|10 negara;15 negara;5 negara|5 bahasa;3 bahasa;4 bahasa
+R|classique-077|20 orang;10 orang;30 orang|10 orang;15 orang;20 orang
+R|classique-079|10 buku;5 buku;20 buku|5 kali;10 kali;3 kali
+R|classique-080|2 hari;3 hari;seminggu|3 hari;seminggu;1 hari
+R|classique-081|10 grup;15 grup;20 grup|5 orang;3 orang;10 orang
+R|classique-083|18 °C;19 °C;20 °C|20 °C;22 °C;25 °C
+R|classique-084|30 menit;45 menit;1 jam|30 menit;45 menit;1 jam
+R|classique-085|10 km;15 km;20 km|20 km;50 km;100 km
+R|classique-086|3 jam;4 jam;5 jam|2 jam;3 jam;1 jam
+R|classique-087|3 episode;4 episode;2 episode|3 episode;2 episode;5 episode
+R|classique-088|10 menit;15 menit;5 menit|10 menit;15 menit;20 menit
+R|classique-089|3 dari 10;5 dari 10;8 dari 10|5 dari 10;7 dari 10;9 dari 10
+R|classique-091|3 dari 10;5 dari 10;8 dari 10|4 dari 10;6 dari 10;8 dari 10
+R|classique-092|7 dari 10;6 dari 10;8 dari 10|8 dari 10;7 dari 10;9 dari 10
+R|classique-094|2 dari 10;5 dari 10;8 dari 10|3 dari 10;6 dari 10;9 dari 10
+R|classique-096|3 dari 10;5 dari 10;2 dari 10|2 dari 10;4 dari 10;1 dari 10
+R|classique-097|5 dari 10;7 dari 10;3 dari 10|6 dari 10;8 dari 10;4 dari 10
+R|classique-101|jam 7 pagi;jam 6.30 pagi;jam 7.30 pagi|jam 9 pagi;jam 10 pagi;jam 8.30 pagi
+R|classique-102|5 menit;10 menit;15 menit|10 menit;20 menit;30 menit
+R|classique-104|ponsel;laptop;tablet|kunci;jaket;sepatu
+R|classique-105|30 menit;45 menit;20 menit|1 jam;1,5 jam;2 jam
+R|classique-106|biskuit;pisang;kopi|pancake;roti panggang;telur
+R|classique-109|3 kali;5 kali;10 kali|5 kali;10 kali;15 kali
+R|classique-110|jam 8 pagi;jam 7.30 pagi;jam 8.30 pagi|jam 8.30 pagi;jam 9 pagi;jam 9.15 pagi
+R|classique-114|dapur;ruang tamu;kamar tidur|ruang tamu;dapur;lorong
+R|classique-115|jam 7 pagi;jam 6.30 pagi;jam 7.30 pagi|jam 7 pagi;jam 6 pagi;jam 6.45 pagi
+R|classique-116|dengar musik;scroll ponsel;baca|scroll ponsel;baca majalah;lihat ponsel
+R|classique-118|kroisan;pain au chocolat;roti kayu manis|kroisan;donat;muffin
+R|classique-119|dua kali;3 kali;sekali|sekali;dua kali;3 kali
+R|classique-122|10 menit;15 menit;5 menit|20 menit;30 menit;15 menit
+R|classique-123|mi instan;pizza;sandwich|popcorn;keripik;cokelat
+R|classique-126|2 bantal;1 bantal;3 bantal|4 bantal;3 bantal;5 bantal
+R|classique-129|aku harus pergi;rumahku jauh;aku capek banget|nanti aku telepon balik;aku ada urusan;sampai nanti
+R|classique-132|8 jam;7 jam;9 jam|6 jam;7 jam;5 jam
+R|classique-133|sofa;di kereta;di rumah teman|sofa;hammock;pantai
+R|classique-135|minum kopi;tidur lagi;pergi ke pasar|bongkar koper;ke pantai;taruh tas
+R|classique-140|mi instan;telur dadar;pizza|nasi goreng;sandwich;telur
+R|classique-141|2;4;1|1;2;3
+R|classique-142|3 hari;2 hari;4 hari|2 minggu;10 hari;3 minggu
+R|classique-146|istirahat;santai;cerah|cepat;melelahkan;sibuk
+R|classique-148|2 jam;3 jam;1 jam|3 jam;4 jam;5 jam
+R|classique-150|5;8;10|10;15;20
+R|classique-151|20 persen;10 persen;15 persen|30 persen;20 persen;50 persen
+R|classique-153|30 menit;1 jam;15 menit|5 menit;10 menit;20 menit
+R|classique-154|😂;👍;😅|🤷;😅;👍
+R|classique-158|2 jam;4 jam;1 jam|3 jam;6 jam;8 jam
+R|classique-159|dua kali;3 kali;sekali|5 kali;10 kali;3 kali
+R|classique-160|WhatsApp;Google Maps;Instagram|TikTok;Instagram;YouTube
+R|classique-165|2;3;1|3;5;2
+R|classique-166|roti;susu;telur|garam;mentega;gula
+R|classique-167|mi instan;tisu toilet;kopi|beras;minyak goreng;makanan kaleng
+R|classique-168|30 menit;45 menit;20 menit|5 menit;10 menit;15 menit
+R|classique-169|Rp 500.000;Rp 700.000;Rp 400.000|Rp 300.000;Rp 400.000;Rp 200.000
+R|classique-170|rak biskuit;bagian roti;konter keju|produk pembersih;makanan beku;rak makanan hewan
+R|classique-173|Indomaret;Alfamart;Hypermart|Alfamart;Indomaret;Superindo
+R|classique-176|Sabtu;Jumat malam;Minggu|Senin;Jumat;Selasa
+R|classique-177|biskuit;cokelat;keripik|permen;kue;sereal
+R|classique-178|Rp 15.000;Rp 20.000;Rp 25.000|Rp 25.000;Rp 30.000;Rp 35.000
+R|classique-180|28 °C;30 °C;27 °C|20 °C;18 °C;15 °C
+R|classique-181|26 °C;27 °C;25 °C|25 °C;24 °C;27 °C
+R|classique-182|kacamata hitam;payung;topi|kipas angin;baju renang;tabir surya
+R|classique-184|tidur siang;berteduh;berenang|nonton film;baca buku;di rumah saja
+R|classique-186|Juli;Agustus;Juni|Desember;November;Januari
+R|classique-190|payung;jas hujan;tudung|payung;kunci;earphone
+R|classique-193|3 hari;5 hari;2 hari|3 hari;5 hari;7 hari
+R|classique-194|dingin banget;brr;aku beku|panas banget;pengap;huh
+R|classique-196|20 menit;30 menit;15 menit|15 menit;20 menit;10 menit
+R|classique-197|dekat jendela;di belakang;dekat pintu|di tengah;di pinggir lorong;di belakang
+R|classique-198|MRT;bus;KRL|kereta;sepeda;jalan kaki
+R|classique-199|15 menit;10 menit;30 menit|10 menit;15 menit;20 menit
+R|classique-200|dengar musik;baca;lihat ponsel|lihat ponsel;sabar menunggu;telepon dia
+R|classique-201|maaf;tidak apa-apa;permisi|wah;permisi;diam saja
+R|classique-204|tengah malam;jam 11.30 malam;jam 1 pagi|jam 11 malam;tengah malam;jam 10.30 malam
+R|classique-205|sarung tangan;ponsel;kunci|permen karet;tisu;kunci
+R|classique-206|Rp 3.500;Rp 5.000;Rp 10.000|Rp 50.000;Rp 40.000;Rp 75.000
+R|classique-207|5;3;10|10;5;15
+R|classique-208|5 menit;10 menit;3 menit|10 menit;15 menit;5 menit
+R|classique-210|dua kali;sekali;tidak pernah|3 kali;sekali;5 kali
+R|classique-211|2;3;1|5;8;10
+R|classique-215|3;2;4|2;1;3
+R|classique-216|2;3;1|4;5;3
+R|classique-217|mesin cuci;penyedot debu;kulkas|mesin cuci;router Wi-Fi;oven
+R|classique-221|5;4;8|2;3;1
+R|classique-222|malam hari;jam 10 malam;pagi hari|jam 6 sore;jam 8 pagi;siang hari
+R|classique-223|kamar mandi;kamar tidur;lorong|ruang tamu;ruang kerja;kamar tidur
+R|classique-239|roti bakar cokelat;bolu;biskuit|kue;yogurt;puding
+R|classique-240|jalan kaki;baca buku;nonton film|jalan kaki;main permainan papan;ke taman
+R|classique-241|3;5;2|2;3;1
+R|classique-242|kacamata;ponsel;kunci|tisu;kaus kaki;pulpen
+R|classique-243|waduh;sial;serius|waduh;sial;lagi-lagi
+R|classique-244|dua kali;sekali;3 kali|sekali;dua kali;3 kali
+R|classique-245|di kereta;saat bepergian;di tengah jalan|saat rapat;di kelas;saat ujian
+R|classique-246|kacamata;piring;ponsel|earphone;charger;pulpen
+R|classique-248|10 menit;15 menit;20 menit|30 menit;45 menit;20 menit
+R|classique-249|saat makan malam;malam hari;saat mandi|saat tidur siang;Minggu pagi;malam hari
+R|classique-250|kaus;kemeja;sweter putih|kaus kaki;sarung tangan;syal
+R|classique-251|sekali;dua kali;5 kali|10 kali;5 kali;3 kali
+R|classique-253|aduh;maaf;tidak apa-apa|terima kasih;terima kasih banyak;makasih
+R|classique-254|Rp 500.000;Rp 1.000.000;Rp 750.000|Rp 500.000;Rp 700.000;Rp 1.000.000
+R|classique-255|ibuku;sahabatku;saudaraku|sahabatku;ibuku;saudaraku
+R|classique-256|3;5;2|5;2;3
+R|classique-258|kafe;rumahku;tempat nongkrong|kafe;depan stasiun;taman
+R|classique-259|5;6;4|8;10;6
+R|classique-260|jam 11 malam;tengah malam;jam 10 malam|tengah malam;jam 1 pagi;jam 11 malam
+R|classique-261|sayang;malaikat kecilku;lucu|anak baik;teman kecil;lucu
+R|classique-262|bunga;cokelat;makanan penutup|keripik;camilan;kopi
+R|classique-263|kakakku;ayahku;temanku|adikku;sahabatku;ibuku
+R|classique-265|10;15;20|20;10;5
+R|classique-266|Sabtu;Jumat;Minggu|Minggu;Senin;Kamis
+R|classique-271|pulpenku;rambutku;jenggotku|pulpenku;kacamataku;bibirku
+R|classique-274|mencoret-coret;mondar-mandir;tangan di saku|melipat tangan;lihat ponsel;tangan di saku
+R|classique-275|satu;dua;nol|3;4;2
+R|classique-278|jeans;kaus hitam;sweter|jeans;sweter;sepasang kaus kaki
+R|classique-283|Roma;Lisbon;Praha|Barcelona;Amsterdam;Lisbon
+R|classique-284|perawat;tukang roti;guru|pemadam kebakaran;dokter hewan;astronot
+R|classique-286|18 tahun;25 tahun;30 tahun|10 tahun;12 tahun;15 tahun
+R|classique-294|3;5;10|2;4;5
+R|classique-295|5;3;10|3;5;2
+R|classique-296|10;5;15|3;5;10
+R|classique-297|5;10;3|4;6;8
+R|classique-298|2 menit;5 menit;1 menit|15 menit;10 menit;20 menit
+R|classique-299|5;6;8|3;2;4
+R|classique-300|Rp 50.000;Rp 60.000;Rp 40.000|Rp 50.000;Rp 40.000;Rp 60.000
+R|classique-301|3;2;5|2;1;3
+R|classique-302|10;5;20|3;5;2
+R|classique-304|3 kali;5 kali;4 kali|dua kali;3 kali;4 kali
+R|classique-305|5 jam;8 jam;10 jam|3 jam;2 jam;5 jam
+R|classique-306|3;2;4|2;3;4
+R|classique-307|jam 6.30 pagi;jam 7 pagi;jam 6.45 pagi|jam 8 pagi;jam 9 pagi;tanpa alarm
+R|classique-309|lagi;sudah;nggak|waduh;asyik;duh
+R|classique-310|30 menit;45 menit;20 menit|5 menit;10 menit;15 menit
+R|classique-312|kaus;sweter;kaus kaki|sepatu;jaket;celana
+R|classique-314|10 menit;30 menit;1 jam|3 menit;5 menit;10 menit
+R|classique-317|tidur lagi;cek ponsel;tetap di tempat tidur|lihat jam;berguling;minum segelas air
+R|classique-323|3;2;5|2;3;4
+R|classique-325|Rp 25.000;Rp 30.000;Rp 20.000|Rp 15.000;Rp 20.000;Rp 12.000
+R|classique-329|jam 10 pagi;jam 9.30 pagi;jam 11 pagi|jam 3 sore;jam 2.30 siang;jam 4 sore
+R|classique-330|kunci;ponsel;dompet|kunci;ponsel;kartu transportasi
+R|classique-333|jam 10 malam;jam 9.30 malam;jam 11 malam|jam 7 malam;jam 8 malam;jam 7.30 malam
+R|classique-334|sepatu;kardus;debu|koper;kardus;tas
+R|classique-335|biarkan aku tidur;nggak lucu;tidur sana|berguling;berhenti mendengkur;miring dong
+R|classique-355|tisu;struk;koin|struk lama;koin;tisu
+R|classique-358|Rp 100.000;Rp 75.000;Rp 150.000|Rp 300.000;Rp 400.000;Rp 500.000
+R|classique-360|5;3;8|3;5;10
+R|classique-365|5;10;3|6;10;2
+R|classique-373|2 menit;3 menit;1 menit|5 menit;10 menit;15 menit
+R|classique-394|5;10;3|3;5;1
+R|classique-407|Rp 40.000;Rp 50.000;Rp 60.000|Rp 30.000;Rp 40.000;Rp 50.000
+R|classique-414|50;30;70|30;40;50
+R|classique-416|tidak, makasih;lihat-lihat aja;nggak usah, makasih|tidak, makasih;lain kali;nggak punya
+R|classique-417|Rp 100.000;Rp 75.000;Rp 150.000|Rp 50.000;Rp 75.000;Rp 25.000
+R|classique-419|2;3;1|0;1;4
+R|classique-422|baca;nonton film;dengar musik|lihat keluar jendela;tidur;dengar musik
+R|classique-424|50 km;150 km;500 km|15 km;100 km;300 km
+R|classique-426|lagi?;astaga, lagi;yang benar saja|nggak mungkin;serius;salah deh
+R|classique-427|3 jam;4 jam;2 jam|4 jam;5 jam;3 jam
+R|classique-428|5 kali;dua kali;10 kali|sekali;dua kali;tidak pernah
+R|classique-435|Rp 50.000;Rp 40.000;Rp 60.000|Rp 30.000;Rp 25.000;Rp 40.000
+R|classique-445|cari charger;bosan;beres-beres|panik;balik mengambilnya;tanpa ponsel pun bisa
+R|classique-452|2;1;3|1;2;3
+R|classique-458|10 jam;9 jam;11 jam|4 jam;5 jam;6 jam
+R|classique-482|Rp 20.000;Rp 30.000;Rp 50.000|Rp 25.000;Rp 20.000;Rp 30.000
+R|classique-493|maaf berantakan;anggap rumah sendiri;jangan dilihat|jangan sentuh apa-apa;tutup pintunya;itu berantakanku
+R|classique-494|3 jam;4 jam;5 jam|2 jam;3 jam;1 jam
+R|classique-495|mesin cuci;microwave;penanak nasi|mesin cuci;kulkas;penyedot debu
+R|classique-505|10 menit;15 menit;20 menit|5 menit;10 menit;15 menit
+R|classique-517|20 °C;25 °C;22 °C|22 °C;25 °C;20 °C
+R|classique-520|sial banget;yang benar saja;selalu aku|ya ampun;ironis banget;sudah telat
+R|classique-534|halo;semangat ya;apa kabar|halo;semangat ya;makasih
+R|classique-539|5;4;6|2;1;3
+R|classique-548|The Crown;Stranger Things;Lupin|Breaking Bad;Friends;Game of Thrones
+R|classique-551|Love Actually;Home Alone;Elf|Shrek;The Lion King;Mean Girls
+R|classique-556|5;7;6|2;3;4
+R|classique-569|7;3;13|10;7;23
+R|classique-573|Rp 25.000;Rp 30.000;Rp 40.000|Rp 30.000;Rp 40.000;Rp 25.000
+R|classique-579|5;10;15|20;30;50
+R|classique-600|selamat pagi;hai;apa kabar|hei;hai semua;halo
+R|classique-606|jam 11.30 pagi;jam 11 pagi;jam 12 siang|jam 4 sore;jam 5 sore;jam 3.30 sore
+R|classique-607|ambil kopi;baca email;menyapa|menyapa;taruh barang;cari minum
+T|quotidien|keseharian
+T|objets|benda
+T|goûts|selera
+T|chiffres|angka
+T|sur 10|skala 10

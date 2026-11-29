@@ -1,0 +1,477 @@
+P|classique-001|Combien de minutes passes-tu sous la douche ?|Combien de minutes peux-tu attendre un bus sans t’énerver ?|How many minutes do you spend in the shower?|How many minutes can you wait for a bus without getting annoyed?
+P|classique-002|Combien de minutes te faut-il pour te préparer le matin ?|Combien de minutes passes-tu à choisir quoi regarder le soir ?|How many minutes does it take you to get ready in the morning?|How many minutes do you spend picking what to watch in the evening?
+P|classique-004|À quelle heure te couches-tu un samedi soir ?|À quelle heure finit une soirée réussie selon toi ?|What time do you go to bed on a Saturday night?|What time does a really good party end, in your opinion?
+P|classique-005|Combien de fois par jour regardes-tu l’heure ?|Combien de fois par jour ouvres-tu ton frigo ?|How many times a day do you check the time?|How many times a day do you open the fridge?
+P|classique-006|Combien de paires de chaussures possèdes-tu ?|Combien de tasses et de mugs y a-t-il chez toi ?|How many pairs of shoes do you own?|How many cups and mugs are there in your home?
+P|classique-009|Combien d’heures dors-tu une nuit normale ?|Combien d’heures pourrais-tu passer dans un avion sans craquer ?|How many hours do you sleep on a normal night?|How many hours could you spend on a plane without losing it?
+P|classique-010|Combien de minutes dure ta sieste idéale ?|Combien de minutes peux-tu rester sans ton téléphone dans une salle d’attente ?|How many minutes does your ideal nap last?|How many minutes can you sit in a waiting room without your phone?
+P|classique-011|En combien de minutes manges-tu ton déjeuner ?|Combien de minutes faut-il pour aller de chez toi à la boulangerie ?|How many minutes does it take you to eat lunch?|How many minutes does it take to walk from your place to the nearest bakery?
+P|classique-012|À quelle heure dînes-tu en général ?|À quelle heure arrêtes-tu de travailler en général ?|What time do you usually have dinner?|What time do you usually stop working?
+P|classique-013|Combien d’heures par jour passes-tu sur ton téléphone ?|Combien d’heures par semaine passes-tu à cuisiner ?|How many hours a day do you spend on your phone?|How many hours a week do you spend cooking?
+P|classique-014|Combien de fois par semaine manges-tu des pâtes ?|Combien de fois par semaine fais-tu du sport ?|How many times a week do you eat pasta?|How many times a week do you work out?
+P|classique-016|Combien de verres d’eau bois-tu par jour ?|Combien de fois par jour te laves-tu les mains ?|How many glasses of water do you drink a day?|How many times a day do you wash your hands?
+P|classique-017|Quel objet perds-tu le plus souvent ?|Quel objet vérifies-tu toujours avant de sortir ?|What object do you lose most often?|What object do you always check you have before leaving the house?
+P|classique-018|Quel objet emporterais-tu sur une île déserte ?|Quel objet ne prêterais-tu jamais ?|What object would you take to a desert island?|What object would you never lend to anyone?
+P|classique-019|Quel objet traîne toujours sur ta table de nuit ?|Quel objet as-tu toujours dans ton sac ?|What object is always lying on your bedside table?|What object do you always have in your bag?
+P|classique-020|Quel objet de ta maison pourrais-tu jeter sans regret ?|Quel objet emballerais-tu en premier lors d’un déménagement ?|What object in your home could you throw away without regret?|What object would you pack first when moving house?
+P|classique-021|Quel cadeau aimerais-tu recevoir ?|Quel cadeau offres-tu le plus souvent ?|What gift would you love to receive?|What gift do you give most often?
+P|classique-022|Quel moyen de transport préfères-tu ?|Quel moyen de transport utilises-tu le plus ?|What's your favourite mode of transport?|Which mode of transport do you use the most?
+P|classique-024|Quel objet as-tu acheté et jamais utilisé ?|Quel objet as-tu acheté sur un coup de tête ?|What's something you bought and never used?|What's something you bought on impulse?
+P|classique-025|Quelle couleur domine dans ta garde-robe ?|Quelle couleur choisirais-tu pour repeindre ta chambre ?|What colour dominates your wardrobe?|What colour would you choose to repaint your bedroom?
+P|classique-027|De quelle couleur serait ta voiture de rêve ?|Quelle couleur porterais-tu pour un mariage ?|What colour would your dream car be?|What colour would you wear to a wedding?
+P|classique-030|Quel animal trouves-tu le plus mignon ?|Quel animal aurais-tu peur de croiser en forêt ?|What animal do you find the cutest?|What animal would you be scared to run into in the woods?
+P|classique-032|Quel est ton plat préféré ?|Quel plat sais-tu cuisiner sans recette ?|What's your favourite dish?|What dish can you cook without a recipe?
+P|classique-033|Quel fruit manges-tu le plus souvent ?|Quel fruit mettrais-tu dans une salade de fruits parfaite ?|What fruit do you eat most often?|What fruit would you put in the perfect fruit salad?
+P|classique-034|Que manges-tu au petit-déjeuner ?|Que manges-tu quand tu as un petit creux à 16 h ?|What do you eat for breakfast?|What do you eat when you get the munchies at 4 pm?
+P|classique-035|Quel légume détestais-tu enfant ?|Quel légume manges-tu le plus aujourd’hui ?|What vegetable did you hate as a kid?|What vegetable do you eat the most these days?
+P|classique-036|Quel parfum de glace choisis-tu toujours ?|Quel parfum de bonbon préfères-tu ?|What ice cream flavour do you always pick?|What's your favourite flavour of sweets?
+P|classique-037|Quel pays a la meilleure cuisine selon toi ?|Dans quel pays aimerais-tu passer ta retraite ?|Which country has the best food, in your opinion?|Which country would you like to retire in?
+P|classique-038|Quel pays aimerais-tu voir gagner une Coupe du monde ?|Quel pays a les meilleurs sportifs selon toi ?|Which country would you like to see win a World Cup?|Which country has the best athletes, in your opinion?
+P|classique-040|Quelle application ouvres-tu le plus souvent ?|Quelle application pourrais-tu supprimer sans regret ?|Which app do you open most often?|Which app could you delete without regret?
+P|classique-042|Quel sport aimerais-tu essayer ?|Quel sport regardes-tu volontiers à la télé ?|What sport would you like to try?|What sport do you enjoy watching on TV?
+P|classique-043|Que fais-tu le dimanche après-midi ?|Que fais-tu quand il pleut toute la journée ?|What do you do on Sunday afternoons?|What do you do when it rains all day?
+P|classique-046|Que fais-tu en premier en rentrant chez toi ?|Que fais-tu en premier en te réveillant ?|What's the first thing you do when you get home?|What's the first thing you do when you wake up?
+P|classique-048|À quel jeu jouais-tu le plus dans la cour de récré ?|À quel jeu de ton enfance aimerais-tu rejouer ?|What game did you play most in the school playground?|What childhood game would you like to play again?
+P|classique-051|Quelle série as-tu terminée le plus vite ?|Quelle série pourrais-tu recommencer depuis le début ?|Which TV series did you finish the fastest?|Which TV series could you rewatch from the beginning?
+P|classique-053|Quel instrument aimerais-tu savoir jouer ?|Quel instrument trouves-tu le plus agaçant ?|What instrument would you like to be able to play?|What instrument do you find the most annoying?
+P|classique-057|Quel métier rêvais-tu de faire enfant ?|Quel métier pourrais-tu faire pendant un an juste pour essayer ?|What job did you dream of doing as a kid?|What job could you do for a year just to try it out?
+P|classique-058|Quel métier te semble le plus difficile ?|Quel métier admires-tu le plus ?|Which job seems the hardest to you?|Which job do you admire the most?
+P|classique-061|Quelle est ta saison préférée ?|Quelle saison passe le plus vite selon toi ?|What's your favourite season?|Which season goes by the fastest, in your opinion?
+P|classique-062|Quelle marque de vêtements portes-tu le plus ?|Quelle marque de chaussures te fait envie ?|Which clothing brand do you wear the most?|Which shoe brand do you have your eye on?
+P|classique-063|Quelle marque de voiture te fait rêver ?|Quelle marque de voiture croises-tu le plus dans ta rue ?|Which car brand do you dream of?|Which car brand do you see the most on your street?
+P|classique-064|Quel prénom aurais-tu aimé porter ?|Quel prénom donnerais-tu à un chat ?|What first name would you have liked to have?|What name would you give a cat?
+P|classique-065|Quel personnage de fiction aimerais-tu rencontrer ?|Quel personnage de fiction te ressemble le plus ?|Which fictional character would you like to meet?|Which fictional character is most like you?
+P|classique-067|Quelle pièce de la maison préfères-tu ?|Dans quelle pièce de la maison passes-tu le plus de temps ?|What's your favourite room in the house?|Which room in the house do you spend the most time in?
+P|classique-070|Que dis-tu quand tu te cognes le petit orteil ?|Que dis-tu quand tu rates ton bus de justesse ?|What do you say when you stub your little toe?|What do you say when you just miss your bus?
+P|classique-071|À quel âge as-tu eu ton premier téléphone ?|À quel âge as-tu pris l’avion pour la première fois ?|How old were you when you got your first phone?|How old were you when you first flew on a plane?
+P|classique-073|Combien coûte un bon repas au restaurant selon toi (en euros) ?|Combien serais-tu prêt à payer pour un bon concert (en euros) ?|How much does a good restaurant meal cost, in your opinion (in pounds)?|How much would you be willing to pay for a good concert (in pounds)?
+P|classique-074|À partir de combien d’euros un café devient-il trop cher ?|À partir de combien d’euros une baguette devient-elle trop chère ?|At what price (in pounds) does a coffee become too expensive?|At what price (in pounds) does a loaf of bread become too expensive?
+P|classique-075|Combien d’euros mets-tu dans un cadeau d’anniversaire ?|Combien d’euros dépenses-tu pour un repas à emporter ?|How much do you spend on a birthday present (in pounds)?|How much do you spend on a takeaway (in pounds)?
+P|classique-076|Combien de pays as-tu visités ?|Combien de langues aimerais-tu parler ?|How many countries have you visited?|How many languages would you like to speak?
+P|classique-077|Combien de personnes inviterais-tu à ton anniversaire idéal ?|Combien de personnes peut-on faire tenir dans ton salon ?|How many people would you invite to your ideal birthday party?|How many people can you fit in your living room?
+P|classique-079|Combien de livres lis-tu par an ?|Combien de fois vas-tu au cinéma par an ?|How many books do you read a year?|How many times a year do you go to the cinema?
+P|classique-080|Combien de jours peux-tu tenir sans sucre ?|Combien de jours peux-tu tenir sans réseaux sociaux ?|How many days could you last without sugar?|How many days could you last without social media?
+P|classique-081|Combien de groupes de discussion as-tu sur ton téléphone ?|Combien de personnes appelles-tu vraiment chaque mois ?|How many group chats do you have on your phone?|How many people do you actually call each month?
+P|classique-083|Combien de degrés faut-il dans une chambre pour bien dormir ?|Combien de degrés faut-il dehors pour sortir en t-shirt ?|What temperature (in °C) should a bedroom be for a good night's sleep?|What temperature (in °C) does it need to be outside for you to go out in a T-shirt?
+P|classique-084|Combien de minutes peux-tu rester dans un bain ?|Combien de minutes peux-tu faire la queue pour un bon restaurant ?|How many minutes can you stay in a bath?|How many minutes would you queue for a good restaurant?
+P|classique-085|Combien de kilomètres pourrais-tu marcher sans t’arrêter ?|Combien de kilomètres es-tu prêt à faire pour un bon restaurant ?|How many miles could you walk without stopping?|How many miles would you travel for a good restaurant?
+P|classique-086|Combien d’heures peux-tu passer devant une série d’affilée ?|Combien d’heures peux-tu passer dans un musée ?|How many hours can you binge a series in one go?|How many hours can you spend in a museum?
+P|classique-087|Combien d’épisodes regardes-tu d’affilée un soir de week-end ?|Combien d’épisodes laisses-tu à une série avant d’abandonner ?|How many episodes do you watch in a row on a weekend night?|How many episodes do you give a series before giving up?
+P|classique-088|Combien de minutes faut-il pour qu’un film t’accroche ?|Combien de minutes de pubs peux-tu supporter avant un film ?|How many minutes does it take for a film to hook you?|How many minutes of adverts can you put up with before a film?
+P|classique-089|Sur 10, à quel point es-tu du matin ?|Sur 10, à quel point aimes-tu les surprises ?|Out of 10, how much of a morning person are you?|Out of 10, how much do you like surprises?
+P|classique-091|Sur 10, à quel point aimes-tu le froid ?|Sur 10, à quel point aimes-tu la cuisine épicée ?|Out of 10, how much do you like the cold?|Out of 10, how much do you like spicy food?
+P|classique-092|Sur 10, quelle note donnerais-tu à ta semaine ?|Sur 10, quelle note donnerais-tu à ton dernier repas ?|Out of 10, what score would you give your week?|Out of 10, what score would you give your last meal?
+P|classique-094|Sur 10, à quel point aimes-tu les films d’horreur ?|Sur 10, à quel point aimes-tu les montagnes russes ?|Out of 10, how much do you like horror films?|Out of 10, how much do you like roller coasters?
+P|classique-096|Sur 10, à quel point aimes-tu faire les courses ?|Sur 10, à quel point aimes-tu faire le ménage ?|Out of 10, how much do you enjoy doing the food shopping?|Out of 10, how much do you enjoy cleaning?
+P|classique-097|Sur 10, à quel point es-tu bon perdant ?|Sur 10, à quel point es-tu compétitif ?|Out of 10, how good a loser are you?|Out of 10, how competitive are you?
+P|classique-101|À quelle heure sonne ton réveil en semaine ?|À quelle heure aimerais-tu te réveiller sans réveil ?|What time does your alarm go off on weekdays?|What time would you like to wake up without an alarm?
+P|classique-102|Combien de minutes restes-tu au lit après la sonnerie du réveil ?|Combien de minutes te faut-il pour être vraiment réveillé ?|How many minutes do you stay in bed after your alarm goes off?|How many minutes does it take you to be properly awake?
+P|classique-104|Quel objet branches-tu en rentrant chez toi ?|Quel objet laisses-tu toujours dans l’entrée ?|What object do you plug in when you get home?|What object do you always leave by the front door?
+P|classique-105|Combien de minutes mets-tu pour te préparer un jour de semaine ?|Combien de minutes mets-tu pour te préparer un jour de fête ?|How many minutes do you take to get ready on a weekday?|How many minutes do you take to get ready for a special occasion?
+P|classique-106|Que manges-tu le matin quand tu es pressé ?|Que manges-tu le matin quand tu as tout ton temps ?|What do you eat in the morning when you're in a rush?|What do you eat in the morning when you have plenty of time?
+P|classique-109|Combien de fois regardes-tu ton téléphone avant de sortir du lit ?|Combien de fois regardes-tu l’heure pendant que tu te prépares ?|How many times do you check your phone before getting out of bed?|How many times do you check the time while getting ready?
+P|classique-110|À quelle heure quittes-tu la maison le matin ?|À quelle heure arrives-tu à destination le matin ?|What time do you leave the house in the morning?|What time do you get where you're going in the morning?
+P|classique-114|Dans quelle pièce prends-tu ton petit-déjeuner ?|Dans quelle pièce passes-tu ton premier coup de fil de la journée ?|Which room do you eat breakfast in?|Which room do you make your first phone call of the day in?
+P|classique-115|À quelle heure te lèves-tu un jour de semaine ?|À quelle heure te lèves-tu pendant les vacances ?|What time do you get up on a weekday?|What time do you get up when you're on holiday?
+P|classique-116|Que fais-tu dans les transports le matin ?|Que fais-tu dans une salle d’attente ?|What do you do on your morning commute?|What do you do in a waiting room?
+P|classique-118|Quelle viennoiserie achètes-tu le dimanche matin ?|Quelle viennoiserie apporterais-tu à des collègues pour leur faire plaisir ?|Which pastry do you buy on Sunday mornings?|Which pastry would you bring your colleagues to make them happy?
+P|classique-119|Combien de fois as-tu été en retard ce mois-ci ?|Combien de fois as-tu raté ton bus ou ton train ce mois-ci ?|How many times have you been late this month?|How many times have you missed your bus or train this month?
+P|classique-122|Combien de minutes mets-tu à t’endormir ?|Combien de minutes passes-tu sur ton téléphone une fois au lit ?|How many minutes does it take you to fall asleep?|How many minutes do you spend on your phone once you're in bed?
+P|classique-123|Que manges-tu quand tu n’as pas envie de cuisiner le soir ?|Que manges-tu devant un bon film ?|What do you eat when you don't feel like cooking in the evening?|What do you eat while watching a good film?
+P|classique-126|Combien d’oreillers as-tu sur ton lit ?|Combien de coussins as-tu sur ton canapé ?|How many pillows do you have on your bed?|How many cushions do you have on your sofa?
+P|classique-129|Que dis-tu pour quitter une soirée sans vexer personne ?|Que dis-tu pour terminer un appel qui s’éternise ?|What do you say to leave a party without offending anyone?|What do you say to end a phone call that's dragging on?
+P|classique-132|Combien d’heures de sommeil te faut-il pour être en forme ?|Combien d’heures de sommeil as-tu eues cette nuit ?|How many hours of sleep do you need to feel good?|How many hours of sleep did you get last night?
+P|classique-133|Où dors-tu le mieux en dehors de ton lit ?|Où fais-tu tes meilleures siestes ?|Where do you sleep best, apart from your own bed?|Where do you take your best naps?
+P|classique-135|Quelle est la première chose que tu fais le samedi matin ?|Quelle est la première chose que tu fais en arrivant en vacances ?|What's the first thing you do on Saturday morning?|What's the first thing you do when you arrive on holiday?
+P|classique-140|Que manges-tu quand tu es seul à la maison le soir ?|Que manges-tu quand tu rentres tard et affamé ?|What do you eat when you're home alone in the evening?|What do you eat when you get home late and starving?
+P|classique-141|Combien de grasses matinées fais-tu par mois ?|Combien de fois par mois fais-tu un grand ménage ?|How many times a month do you sleep in?|How many times a month do you do a deep clean?
+P|classique-142|Combien de jours devrait durer un week-end idéal ?|Combien de jours de vacances te faut-il pour vraiment décrocher ?|How many days should the ideal weekend last?|How many days of holiday do you need to really switch off?
+P|classique-146|Quel mot résume ton week-end idéal ?|Quel mot résume ton dernier week-end ?|What word sums up your ideal weekend?|What word sums up your last weekend?
+P|classique-148|Combien d’heures peux-tu passer dans une brocante ?|Combien d’heures peux-tu passer dans un parc un jour de beau temps ?|How many hours can you spend at a flea market?|How many hours can you spend in a park on a sunny day?
+P|classique-150|Combien d’applications utilises-tu vraiment chaque jour ?|Combien d’applications pourrais-tu supprimer sans rien perdre ?|How many apps do you really use every day?|How many apps could you delete without missing anything?
+P|classique-151|À partir de quel pourcentage de batterie commences-tu à stresser ?|À partir de quel pourcentage de batterie branches-tu ton téléphone ?|At what battery percentage do you start to panic?|At what battery percentage do you plug your phone in?
+P|classique-153|Combien de minutes peux-tu attendre une réponse à un message avant de t’inquiéter ?|Combien de minutes mets-tu en général pour répondre à un message ?|How many minutes can you wait for a reply to a text before you start worrying?|How many minutes do you usually take to reply to a text?
+P|classique-154|Quel emoji envoies-tu le plus souvent ?|Quel emoji utilises-tu quand tu ne sais pas quoi répondre ?|Which emoji do you send most often?|Which emoji do you use when you don't know what to reply?
+P|classique-158|Combien d’heures peux-tu tenir sans regarder ton téléphone ?|Combien d’heures peux-tu tenir sans parler à personne ?|How many hours can you go without looking at your phone?|How many hours can you go without talking to anyone?
+P|classique-159|Combien de fois par jour consultes-tu la météo ?|Combien de fois par jour regardes-tu tes mails ?|How many times a day do you check the weather?|How many times a day do you check your email?
+P|classique-160|Quelle application garderais-tu si tu ne pouvais en garder qu’une ?|Quelle application te fait perdre le plus de temps ?|Which app would you keep if you could only keep one?|Which app wastes the most of your time?
+P|classique-165|Combien de magasins différents fais-tu pour tes courses de la semaine ?|Combien de boulangeries connais-tu autour de chez toi ?|How many different shops do you go to for your weekly food shop?|How many bakeries do you know near your place?
+P|classique-166|Quel produit achètes-tu à chaque fois que tu fais les courses ?|Quel produit oublies-tu toujours d’acheter ?|What do you buy every single time you go food shopping?|What do you always forget to buy?
+P|classique-167|Quel produit achètes-tu en grande quantité quand il est en promo ?|Quel produit as-tu toujours en réserve dans tes placards ?|What do you stock up on when it's on sale?|What do you always have in reserve in your cupboards?
+P|classique-168|Combien de minutes passes-tu au supermarché en général ?|Combien de minutes es-tu prêt à faire la queue à la caisse ?|How many minutes do you usually spend at the supermarket?|How many minutes are you willing to queue at the checkout?
+P|classique-169|Combien d’euros dépenses-tu pour les courses de la semaine ?|Combien d’euros dépenses-tu pour un plein d’essence ?|How much do you spend on your weekly food shop (in pounds)?|How much do you spend on a full tank of petrol (in pounds)?
+P|classique-170|Quel rayon du supermarché te donne envie de tout acheter ?|Quel rayon du supermarché traverses-tu sans t’arrêter ?|Which supermarket aisle makes you want to buy everything?|Which supermarket aisle do you walk through without stopping?
+P|classique-173|Quel supermarché fréquentes-tu le plus ?|Quel supermarché trouves-tu le moins cher ?|Which supermarket do you go to most?|Which supermarket do you think is the cheapest?
+P|classique-176|Quel jour de la semaine le supermarché est-il le plus bondé ?|Quel jour de la semaine les transports sont-ils les plus bondés ?|Which day of the week is the supermarket most crowded?|Which day of the week is public transport most crowded?
+P|classique-177|Quel aliment finit dans ton caddie quand tu fais les courses en ayant faim ?|Quel aliment cachais-tu au fond du caddie quand tu étais petit ?|What food ends up in your trolley when you shop hungry?|What food did you hide at the bottom of the trolley as a kid?
+P|classique-178|Combien coûte un paquet de pâtes selon toi (en euros) ?|Combien coûte une plaquette de beurre selon toi (en euros) ?|How much does a packet of pasta cost, in your opinion (in pounds)?|How much does a block of butter cost, in your opinion (in pounds)?
+P|classique-180|À partir de combien de degrés allumes-tu le chauffage ?|À partir de combien de degrés sors-tu le bonnet ?|At what temperature (in °C) do you turn the heating on?|At what temperature (in °C) do you get your woolly hat out?
+P|classique-181|Quelle température fait-il dans ton salon en hiver (en degrés) ?|Quelle température faut-il pour dîner en terrasse (en degrés) ?|What temperature is your living room in winter (in °C)?|What temperature does it need to be to eat dinner outside (in °C)?
+P|classique-182|Quel objet sors-tu dès les premiers rayons de soleil ?|Quel objet ranges-tu en premier à la fin de l’été ?|What object do you bring out as soon as the sun shows up?|What object do you put away first at the end of summer?
+P|classique-184|Que fais-tu un après-midi de grosse chaleur ?|Que fais-tu un après-midi de grosse averse ?|What do you do on a really hot afternoon?|What do you do on a really rainy afternoon?
+P|classique-186|Quel mois de l’année est le meilleur pour partir en vacances ?|Quel mois de l’année est le meilleur pour rester chez soi ?|Which month is the best for going on holiday?|Which month is the best for staying at home?
+P|classique-190|Quel objet regrettes-tu toujours d’avoir oublié sous une averse ?|Quel objet perds-tu le plus souvent dans les transports ?|What object do you always regret forgetting when it pours?|What object do you lose most often on public transport?
+P|classique-193|Combien de jours de pluie peux-tu supporter d’affilée ?|Combien de jours de canicule peux-tu supporter d’affilée ?|How many rainy days in a row can you handle?|How many scorching days in a row can you handle?
+P|classique-194|Que dis-tu quand tu sors et qu’il fait un froid glacial ?|Que dis-tu quand tu entres dans une pièce surchauffée ?|What do you say when you step outside and it's freezing?|What do you say when you walk into an overheated room?
+P|classique-196|Combien de minutes dure ton trajet le plus fréquent ?|Combien de minutes es-tu prêt à marcher pour éviter de prendre le bus ?|How many minutes is your most frequent journey?|How many minutes are you willing to walk to avoid taking the bus?
+P|classique-197|Où t’assois-tu dans le bus ?|Où t’assois-tu dans une salle de cinéma ?|Where do you sit on the bus?|Where do you sit in the cinema?
+P|classique-198|Quel moyen de transport te met le plus de mauvaise humeur ?|Quel moyen de transport te rend le plus zen ?|Which mode of transport puts you in the worst mood?|Which mode of transport makes you feel the most relaxed?
+P|classique-199|Combien de minutes d’avance prends-tu pour attraper un train ?|Combien de minutes de retard tolères-tu chez un ami ?|How many minutes early do you get there to catch a train?|How many minutes late will you put up with from a friend?
+P|classique-200|Que fais-tu quand ton train a du retard ?|Que fais-tu quand tu attends quelqu’un qui est en retard ?|What do you do when your train is delayed?|What do you do while waiting for someone who's late?
+P|classique-201|Que dis-tu quand quelqu’un te bouscule dans le métro ?|Que dis-tu quand quelqu’un te double dans une file d’attente ?|What do you say when someone bumps into you on the Tube?|What do you say when someone pushes in front of you in a queue?
+P|classique-204|À quelle heure part le dernier bus ou métro près de chez toi ?|À quelle heure rentres-tu au plus tard d’une sortie en semaine ?|What time does the last bus or train leave near your place?|What's the latest you get home from a night out on a weeknight?
+P|classique-205|Quel objet ne quitte jamais ta poche de manteau ?|Quel objet trouves-tu toujours au fond de ton sac ?|What object never leaves your coat pocket?|What object do you always find at the bottom of your bag?
+P|classique-206|Combien coûte un ticket de bus selon toi (en euros) ?|Combien coûte un magazine au kiosque selon toi (en euros) ?|How much does a bus ticket cost, in your opinion (in pounds)?|How much does a magazine cost at the newsagent's, in your opinion (in pounds)?
+P|classique-207|Combien de trajets en train as-tu faits cette année ?|Combien de week-ends as-tu passés hors de chez toi cette année ?|How many train journeys have you made this year?|How many weekends have you spent away from home this year?
+P|classique-208|Combien de minutes faut-il pour rejoindre ton arrêt de transport le plus proche ?|Combien de minutes faut-il pour aller à pied jusqu’au supermarché ?|How many minutes does it take to get to your nearest bus stop or station?|How many minutes does it take to walk to the supermarket?
+P|classique-210|Combien de fois as-tu pris un taxi cette année ?|Combien de fois as-tu loué un vélo ou une trottinette cette année ?|How many times have you taken a taxi this year?|How many times have you rented a bike or scooter this year?
+P|classique-211|Combien de porte-clés accroches-tu à tes clés ?|Combien de cartes de fidélité as-tu ?|How many keyrings have you got on your keys?|How many loyalty cards have you got?
+P|classique-215|Combien de miroirs y a-t-il chez toi ?|Combien d’horloges ou de pendules y a-t-il chez toi ?|How many mirrors are there in your home?|How many clocks are there in your home?
+P|classique-216|Combien de parapluies as-tu chez toi ?|Combien de bonnets as-tu chez toi ?|How many umbrellas do you have at home?|How many woolly hats do you have at home?
+P|classique-217|Quel appareil de la maison fait le plus de bruit ?|Quel appareil de la maison tombe toujours en panne au mauvais moment ?|Which appliance in your home makes the most noise?|Which appliance in your home always breaks down at the worst moment?
+P|classique-221|Combien de câbles de chargeur as-tu chez toi ?|Combien de paires de lunettes de soleil as-tu chez toi ?|How many charger cables do you have at home?|How many pairs of sunglasses do you have at home?
+P|classique-222|À quelle heure entends-tu le plus tes voisins ?|À quelle heure ta rue est-elle la plus bruyante ?|What time do you hear your neighbours the most?|What time is your street the noisiest?
+P|classique-223|Dans quelle pièce de ta maison fait-il le plus froid ?|Dans quelle pièce de ta maison y a-t-il le plus de bazar ?|Which room in your home is the coldest?|Which room in your home is the messiest?
+P|classique-239|Quel goûter te fait retomber en enfance ?|Quel dessert commandes-tu sans hésiter ?|What after-school snack takes you right back to childhood?|What dessert do you order without hesitating?
+P|classique-240|Quelle activité fais-tu pour te faire plaisir sans dépenser un euro ?|Quelle activité gratuite proposerais-tu à un ami qui s’ennuie ?|What do you do to treat yourself without spending a single penny?|What free activity would you suggest to a bored friend?
+P|classique-241|Combien de bougies as-tu chez toi ?|Combien de plaids as-tu chez toi ?|How many candles do you have at home?|How many throws do you have at home?
+P|classique-242|Quel objet cherches-tu partout alors qu’il est dans ta main ?|Quel objet retrouves-tu toujours dans la machine à laver ?|What object do you look for everywhere while it's in your hand?|What object do you always find in the washing machine?
+P|classique-243|Que dis-tu quand tu renverses ton café ?|Que dis-tu quand ton téléphone tombe par terre ?|What do you say when you spill your coffee?|What do you say when your phone falls on the floor?
+P|classique-244|Combien de fois t’es-tu retrouvé dehors sans tes clés ?|Combien de fois as-tu cassé l’écran de ton téléphone ?|How many times have you been locked out without your keys?|How many times have you cracked your phone screen?
+P|classique-245|Quel est le pire endroit pour tomber en panne de batterie ?|Quel est le pire endroit pour avoir un fou rire ?|What's the worst place for your phone battery to die?|What's the worst place to get the giggles?
+P|classique-246|Quel objet casses-tu le plus souvent ?|Quel objet rachètes-tu le plus souvent ?|What object do you break most often?|What object do you rebuy most often?
+P|classique-248|Combien de minutes peux-tu rester en attente avec un service client ?|Combien de minutes peux-tu attendre ton plat au restaurant sans râler ?|How many minutes can you stay on hold with customer service?|How many minutes can you wait for your food at a restaurant without complaining?
+P|classique-249|Quel est le pire moment pour recevoir un appel ?|Quel est le pire moment pour qu’on sonne à ta porte ?|What's the worst time to get a phone call?|What's the worst time for someone to ring your doorbell?
+P|classique-250|Quel vêtement taches-tu le plus souvent ?|Quel vêtement perds-tu le plus souvent ?|What item of clothing do you stain most often?|What item of clothing do you lose most often?
+P|classique-251|Combien de fois par mois cliques-tu sur « mot de passe oublié » ?|Combien de fois par mois cherches-tu tes lunettes ou tes clés ?|How many times a month do you click “forgot password”?|How many times a month do you hunt for your glasses or keys?
+P|classique-253|Que dis-tu à quelqu’un qui te marche sur le pied ?|Que dis-tu à quelqu’un qui te tient la porte ?|What do you say to someone who steps on your foot?|What do you say to someone who holds the door for you?
+P|classique-254|Combien coûte une réparation d’écran de téléphone selon toi (en euros) ?|Combien coûte une paire de baskets correcte selon toi (en euros) ?|How much does a phone screen repair cost, in your opinion (in pounds)?|How much does a decent pair of trainers cost, in your opinion (in pounds)?
+P|classique-255|Qui appelles-tu en premier pour annoncer une bonne nouvelle ?|Qui appelles-tu quand tu t’ennuies un dimanche ?|Who do you call first to share good news?|Who do you call when you're bored on a Sunday?
+P|classique-256|Combien d’amis pourraient t’aider à déménager demain ?|Combien d’amis connaissent ton plat préféré ?|How many friends could help you move house tomorrow?|How many friends know your favourite dish?
+P|classique-258|Où retrouves-tu tes amis le plus souvent ?|Où donnerais-tu rendez-vous à quelqu’un que tu ne connais pas encore ?|Where do you meet up with your friends most often?|Where would you arrange to meet someone you don't know yet?
+P|classique-259|Combien de personnes faut-il pour une bonne soirée jeux ?|Combien de personnes peux-tu inviter à dîner sans stresser ?|How many people do you need for a good games night?|How many people can you invite to dinner without stressing?
+P|classique-260|À quelle heure quittes-tu un dîner chez des amis ?|À quelle heure quittes-tu une fête d’anniversaire ?|What time do you leave a dinner at friends'?|What time do you leave a birthday party?
+P|classique-261|Quel petit nom donnes-tu à un bébé ?|Quel petit nom donnes-tu à un chiot ?|What pet name do you give a baby?|What pet name do you give a puppy?
+P|classique-262|Qu’apportes-tu quand tu es invité chez des amis ?|Que proposes-tu quand des amis passent à l’improviste ?|What do you bring when you're invited round to friends'?|What do you offer when friends drop round unannounced?
+P|classique-263|Qui appellerais-tu pour t’aider à monter un meuble ?|Qui appellerais-tu pour t’aider à choisir une tenue ?|Who would you call to help you assemble furniture?|Who would you call to help you pick an outfit?
+P|classique-265|Depuis combien d’années connais-tu ton meilleur ami ?|Depuis combien d’années habites-tu dans ta ville ?|How many years have you known your best friend?|How many years have you lived in your town?
+P|classique-266|Quel jour de la semaine est idéal pour voir des amis ?|Quel jour de la semaine est idéal pour ne rien faire ?|Which day of the week is ideal for seeing friends?|Which day of the week is ideal for doing nothing?
+P|classique-271|Quel objet touches-tu machinalement quand tu réfléchis ?|Quel objet mordilles-tu sans t’en rendre compte ?|What object do you fiddle with when you're thinking?|What object do you chew on without realising?
+P|classique-274|Que fais-tu de tes mains quand tu es au téléphone ?|Que fais-tu de tes mains quand tu attends quelqu’un ?|What do you do with your hands when you're on the phone?|What do you do with your hands when you're waiting for someone?
+P|classique-275|Combien de sucres mets-tu dans ton café ?|Combien de glaçons mets-tu dans ton verre ?|How many sugars do you put in your coffee?|How many ice cubes do you put in your glass?
+P|classique-278|Quel vêtement mets-tu quand tu ne sais pas quoi mettre ?|Quel vêtement portes-tu jusqu’à ce qu’il soit troué ?|What item of clothing do you wear when you don't know what to wear?|What item of clothing do you wear until it's full of holes?
+P|classique-283|Quelle ville d’Europe aimerais-tu découvrir en premier ?|Quelle ville d’Europe conseillerais-tu pour un week-end ?|Which European city would you like to discover first?|Which European city would you recommend for a weekend?
+P|classique-284|Quel métier trouves-tu le plus utile ?|Quel métier te faisait rêver à dix ans ?|Which job do you find the most useful?|Which job did you dream of at age ten?
+P|classique-286|À quel âge devient-on vraiment adulte selon toi ?|À quel âge as-tu fait tes premières courses tout seul ?|At what age do you really become an adult, in your opinion?|How old were you when you first went shopping on your own?
+P|classique-294|Combien de bocaux vides gardes-tu chez toi ?|Combien de boîtes en carton gardes-tu « au cas où » ?|How many empty jars do you keep at home?|How many cardboard boxes do you keep “just in case”?
+P|classique-295|Combien de voisins connais-tu par leur prénom ?|Combien de commerçants te reconnaissent dans ton quartier ?|How many neighbours do you know by their first name?|How many shopkeepers recognise you in your neighbourhood?
+P|classique-296|Combien de jeux de société as-tu chez toi ?|Combien de puzzles as-tu déjà terminés ?|How many board games do you have at home?|How many puzzles have you ever finished?
+P|classique-297|Combien d’anniversaires connais-tu par cœur ?|Combien de digicodes connais-tu par cœur ?|How many birthdays do you know by heart?|How many door codes do you know by heart?
+P|classique-298|Combien de minutes mets-tu à faire ton lit ?|Combien de minutes mets-tu à faire la vaisselle ?|How many minutes does it take you to make your bed?|How many minutes does it take you to do the washing-up?
+P|classique-299|Combien de téléphones as-tu eus dans ta vie ?|Combien d’ordinateurs as-tu eus dans ta vie ?|How many phones have you had in your life?|How many computers have you had in your life?
+P|classique-300|Combien coûte une place de cinéma selon toi (en euros) ?|Combien coûte un menu au fast-food selon toi (en euros) ?|How much does a cinema ticket cost, in your opinion (in pounds)?|How much does a fast-food meal cost, in your opinion (in pounds)?
+P|classique-301|Combien de bonnes résolutions prends-tu au Nouvel An ?|Combien de nouvelles habitudes as-tu réussi à garder cette année ?|How many New Year's resolutions do you make?|How many new habits have you managed to keep this year?
+P|classique-302|Combien de livres non lus attendent sur ton étagère ?|Combien de livres as-tu prêtés sans jamais les revoir ?|How many unread books are waiting on your shelf?|How many books have you lent and never seen again?
+P|classique-304|Combien de fois par semaine cuisines-tu un vrai repas ?|Combien de fois par semaine manges-tu dehors ?|How many times a week do you cook a proper meal?|How many times a week do you eat out?
+P|classique-305|Combien d’heures par semaine passes-tu dans les transports ?|Combien d’heures par semaine passes-tu à faire le ménage ?|How many hours a week do you spend commuting?|How many hours a week do you spend cleaning?
+P|classique-306|Combien de fenêtres donnent sur la rue chez toi ?|Combien de portes faut-il ouvrir pour aller de ton lit à la cuisine ?|How many windows in your home face the street?|How many doors do you have to open to get from your bed to the kitchen?
+P|classique-307|À quelle heure mets-tu ton réveil le lundi ?|À quelle heure mets-tu ton réveil le samedi ?|What time do you set your alarm for on Mondays?|What time do you set your alarm for on Saturdays?
+P|classique-309|Quel est le premier mot qui te vient quand ton réveil sonne ?|Quel est le premier mot qui te vient quand tu vois qu’il pleut ?|What's the first word that comes to mind when your alarm goes off?|What's the first word that comes to mind when you see it's raining?
+P|classique-310|Tu te lèves combien de minutes avant de partir ?|Tu arrives combien de minutes en avance à un rendez-vous ?|How many minutes before leaving do you get up?|How many minutes early do you arrive for an appointment?
+P|classique-312|Quel vêtement enfiles-tu en premier le matin ?|Quel vêtement retires-tu en premier en rentrant le soir ?|What item of clothing do you put on first in the morning?|What item of clothing do you take off first when you get home at night?
+P|classique-314|Combien de minutes mets-tu à sortir du lit le dimanche ?|Combien de minutes mets-tu à sortir de la douche en hiver ?|How many minutes does it take you to get out of bed on Sundays?|How many minutes does it take you to get out of the shower in winter?
+P|classique-317|Que fais-tu quand tu te réveilles cinq minutes avant ton réveil ?|Que fais-tu quand tu te réveilles au milieu de la nuit ?|What do you do when you wake up five minutes before your alarm?|What do you do when you wake up in the middle of the night?
+P|classique-323|Combien de cafés ou de thés bois-tu dans une journée ?|Combien de fois par jour remplis-tu ta bouteille d’eau ?|How many coffees or teas do you drink in a day?|How many times a day do you refill your water bottle?
+P|classique-325|Combien coûte un croissant dans ta boulangerie (en euros) ?|Combien coûte une baguette dans ta boulangerie (en euros) ?|How much does a croissant cost at your bakery (in pounds)?|How much does a loaf of bread cost at your bakery (in pounds)?
+P|classique-329|Vers quelle heure as-tu ton premier petit creux de la matinée ?|Vers quelle heure as-tu ton premier coup de fatigue de l’après-midi ?|Around what time do you get your first snack craving of the morning?|Around what time do you hit your first energy slump of the afternoon?
+P|classique-330|Quel objet mets-tu dans ta poche juste avant de sortir ?|Quel objet sors-tu de ta poche dès que tu rentres ?|What object do you put in your pocket right before going out?|What object do you take out of your pocket as soon as you get home?
+P|classique-333|À quelle heure commences-tu à bâiller le soir ?|À quelle heure commences-tu à avoir faim le soir ?|What time do you start yawning in the evening?|What time do you start getting hungry in the evening?
+P|classique-334|Qu’est-ce qu’il y a sous ton lit ?|Qu’est-ce qu’il y a au-dessus de ton armoire ?|What's under your bed?|What's on top of your wardrobe?
+P|classique-335|Que dis-tu à quelqu’un qui te réveille pour rien ?|Que dis-tu à quelqu’un qui ronfle à côté de toi ?|What do you say to someone who wakes you up for nothing?|What do you say to someone snoring next to you?
+P|classique-355|Que retrouves-tu dans tes poches en lançant une machine ?|Que retrouves-tu au fond d’un vieux manteau l’hiver suivant ?|What do you find in your pockets when you put a wash on?|What do you find at the bottom of an old coat the next winter?
+P|classique-358|Combien coûte un bon parapluie selon toi (en euros) ?|Combien coûte un bon sac à dos selon toi (en euros) ?|How much does a good umbrella cost, in your opinion (in pounds)?|How much does a good rucksack cost, in your opinion (in pounds)?
+P|classique-360|Combien de clés y a-t-il sur ton trousseau ?|Combien de stylos y a-t-il dans ton sac ou ta trousse ?|How many keys are on your keyring?|How many pens are in your bag or pencil case?
+P|classique-365|Combien de tickets de caisse traînent dans ton portefeuille ?|Combien de pièces de monnaie traînent dans ton portefeuille ?|How many receipts are lying around in your wallet?|How many coins are lying around in your wallet?
+P|classique-373|En combien de minutes te brosses-tu les dents ?|En combien de minutes te sèches-tu les cheveux ?|How many minutes do you spend brushing your teeth?|How many minutes do you spend drying your hair?
+P|classique-394|Tu sais cuisiner combien de plats sans recette ?|Tu connais combien de recettes de gâteau par cœur ?|How many dishes can you cook without a recipe?|How many cake recipes do you know by heart?
+P|classique-407|À combien estimes-tu le prix d’un pot de pâte à tartiner ?|À combien estimes-tu le prix d’un paquet de céréales ?|How much do you think a jar of chocolate spread costs?|How much do you think a box of cereal costs?
+P|classique-414|À partir de quelle réduction (en %) achètes-tu un truc inutile ?|À partir de quelle réduction (en %) parles-tu de bonne affaire ?|At what discount (in %) do you buy something useless?|At what discount (in %) do you call it a good deal?
+P|classique-416|Que dis-tu au vendeur qui te demande si tu cherches quelque chose ?|Que dis-tu quand on te demande si tu as la carte du magasin ?|What do you say to a shop assistant who asks if you're looking for anything?|What do you say when you're asked if you have the shop's loyalty card?
+P|classique-417|Quel prix maximum mettrais-tu dans un parapluie (en euros) ?|Quel prix maximum mettrais-tu dans une tasse (en euros) ?|What's the most you'd spend on an umbrella (in pounds)?|What's the most you'd spend on a mug (in pounds)?
+P|classique-419|Tu reçois combien de colis par mois ?|Tu reçois combien de lettres par mois ?|How many parcels do you get a month?|How many letters do you get a month?
+P|classique-422|Que fais-tu dans le train pendant un long trajet ?|Que fais-tu dans la voiture quand tu n’es pas au volant ?|What do you do on a train during a long journey?|What do you do in the car when you're not driving?
+P|classique-424|Tu habites à combien de kilomètres de la mer ?|Tu habites à combien de kilomètres de la montagne la plus proche ?|How many miles do you live from the sea?|How many miles do you live from the nearest mountains?
+P|classique-426|Que dis-tu quand le métro s’arrête entre deux stations ?|Que dis-tu quand ton GPS te fait faire demi-tour ?|What do you say when the Tube stops between two stations?|What do you say when your sat nav makes you turn round?
+P|classique-427|Tu peux faire combien d’heures de route sans pause ?|Tu peux faire combien d’heures de train sans t’ennuyer ?|How many hours can you drive without a break?|How many hours can you spend on a train without getting bored?
+P|classique-428|Tu as pris le train combien de fois l’an dernier ?|Tu as pris l’avion combien de fois l’an dernier ?|How many times did you take the train last year?|How many times did you take a plane last year?
+P|classique-435|Combien coûte un sandwich dans une gare (en euros) ?|Combien coûte un café dans une gare (en euros) ?|How much does a sandwich cost at a train station (in pounds)?|How much does a coffee cost at a train station (in pounds)?
+P|classique-445|Que fais-tu quand ton téléphone n’a plus de batterie ?|Que fais-tu quand tu oublies ton téléphone chez toi ?|What do you do when your phone battery dies?|What do you do when you forget your phone at home?
+P|classique-452|Tu dors avec combien d’oreillers ?|Tu dors avec combien de couvertures en hiver ?|How many pillows do you sleep with?|How many blankets do you sleep with in winter?
+P|classique-458|Une nuit de grasse matinée, tu dors combien d’heures ?|La veille d’un réveil très tôt, tu dors combien d’heures ?|When you have a lie-in, how many hours do you sleep?|The night before a very early alarm, how many hours do you sleep?
+P|classique-482|Combien coûte une entrée au musée selon toi (en euros) ?|Combien coûte une entrée à la piscine selon toi (en euros) ?|How much does a museum ticket cost, in your opinion (in pounds)?|How much does a swimming pool ticket cost, in your opinion (in pounds)?
+P|classique-493|Que dis-tu quand un invité arrive et que rien n’est rangé ?|Que dis-tu quand quelqu’un ouvre ton placard à bazar ?|What do you say when a guest arrives and nothing is tidy?|What do you say when someone opens your junk cupboard?
+P|classique-494|Un grand ménage chez toi prend combien d’heures ?|Monter un meuble en kit te prend combien d’heures ?|How many hours does a deep clean of your home take?|How many hours does it take you to assemble flat-pack furniture?
+P|classique-495|Quel appareil ménager utilises-tu le plus ?|Quel appareil ménager achèterais-tu en premier en emménageant ?|Which household appliance do you use the most?|Which household appliance would you buy first when moving in?
+P|classique-505|Combien de minutes passes-tu dans une cabine d’essayage ?|Combien de minutes passes-tu à repasser une chemise ?|How many minutes do you spend in a fitting room?|How many minutes do you spend ironing a shirt?
+P|classique-517|Quelle température faut-il pour que tu sortes en short (en degrés) ?|Quelle température faut-il pour te baigner dans la mer (en degrés) ?|What temperature does it have to be for you to go out in shorts (in degrees)?|What temperature does it have to be for you to swim in the sea (in degrees)?
+P|classique-520|Que dis-tu quand il se met à pleuvoir pile quand tu sors ?|Que dis-tu quand le soleil revient pile quand tu rentres ?|What do you say when it starts raining just as you head out?|What do you say when the sun comes back just as you get home?
+P|classique-534|Que dis-tu à un voisin que tu croises dans l’ascenseur ?|Que dis-tu au facteur quand tu le croises ?|What do you say to a neighbour you run into in the lift?|What do you say to the postman when you run into him?
+P|classique-539|Il y a combien d’étages dans ton immeuble ou ta maison ?|Il y a combien de boulangeries à moins de dix minutes de chez toi ?|How many floors are there in your building or house?|How many bakeries are there within ten minutes of your home?
+P|classique-548|Quelle série regardes-tu en ce moment ?|Quelle série recommandes-tu à tout le monde ?|What TV show are you watching right now?|What TV show do you recommend to everyone?
+P|classique-551|Quel film regardes-tu chaque année à la même période ?|Quel film connais-tu presque par cœur ?|What film do you watch every year at the same time?|What film do you know almost by heart?
+P|classique-556|Il y a combien d’écrans chez toi, téléphones compris ?|Il y a combien de télécommandes chez toi ?|How many screens are there in your home, phones included?|How many remote controls are there in your home?
+P|classique-569|Quel est ton chiffre porte-bonheur ?|Quel numéro choisirais-tu pour un maillot de sport ?|What's your lucky number?|What number would you pick for a sports shirt?
+P|classique-573|Combien serais-tu prêt à payer pour un bon croissant (en euros) ?|Combien serais-tu prêt à payer pour un bon café (en euros) ?|How much would you pay for a good croissant (in pounds)?|How much would you pay for a good coffee (in pounds)?
+P|classique-579|Tu as combien de mots de passe différents, à peu près ?|Tu as combien de comptes en ligne, à peu près ?|Roughly how many different passwords do you have?|Roughly how many online accounts do you have?
+P|classique-600|Comment salues-tu tes collègues le matin ?|Comment salues-tu tes amis en arrivant à une soirée ?|How do you greet your colleagues in the morning?|How do you greet your friends when arriving at a party?
+P|classique-606|À quelle heure commences-tu à avoir faim avant le déjeuner ?|À quelle heure commences-tu à regarder l’horloge au travail ?|What time do you start getting hungry before lunch?|What time do you start watching the clock at work?
+P|classique-607|Que fais-tu en premier en arrivant au travail ?|Que fais-tu en premier en arrivant chez des amis ?|What's the first thing you do when you get to work?|What's the first thing you do when you get to a friend's place?
+P|classique-617|Où irais-tu pour acheter un oreiller de qualité ?|Où irais-tu pour acheter une bonne poêle ?|Where would you go to buy a good-quality pillow?|Where would you go to buy a good frying pan?
+P|classique-618|À ton avis, combien coûte une montre simple ?|À ton avis, combien coûte un oreiller de qualité ?|How much do you reckon a basic watch costs?|How much do you reckon a good-quality pillow costs?
+P|classique-625|Que dirais-tu si tu croises un ancien camarade de collège perdu de vue depuis dix ans dans la rue ?|Que dirais-tu si tu reçois un cadeau qui ne te plaît pas ?|What would you say if you bumped into an old secondary school mate in the street that you'd lost touch with ten years ago?|What would you say if you got a present you didn't like?
+P|classique-627|Selon toi, quel est le prix d’une valise cabine rigide de 55 cm ?|Selon toi, quel est le prix d’un sac à dos solide ?|In your opinion, what's the price of a 55 cm hard-shell cabin suitcase?|In your opinion, what's the price of a sturdy backpack?
+P|classique-630|Jusqu’à combien paierais-tu pour un tapis de salon ?|Jusqu’à combien paierais-tu pour une parure de lit deux personnes en coton ?|What's the most you'd pay for a living room rug?|What's the most you'd pay for a cotton double bedding set?
+P|classique-632|Comment réagirais-tu si tu oublies ton chargeur pour la journée ?|Comment réagirais-tu si un restaurant n’a plus ton plat préféré ?|How would you react if you forgot your charger for the day?|How would you react if a restaurant had run out of your favourite dish?
+P|classique-641|Quel budget maximal prévoirais-tu pour une paire de chaussures confortables ?|Quel budget maximal prévoirais-tu pour une batterie externe ?|What's the most you'd budget for a pair of comfy shoes?|What's the most you'd budget for a power bank?
+P|classique-643|Quel serait ton premier réflexe si tu oublies un rendez-vous ?|Quel serait ton premier réflexe si un inconnu te demande ton chemin ?|What would be your first instinct if you forgot an appointment?|What would be your first instinct if a stranger asked you for directions?
+P|classique-644|Comment réagirais-tu si tu reçois un cadeau qui ne te plaît pas ?|Comment réagirais-tu si un voisin fait trop de bruit ?|How would you react if you got a present you didn't like?|How would you react if a neighbour was making too much noise?
+P|classique-645|Comment réagirais-tu si un ami annule au dernier moment ?|Comment réagirais-tu si quelqu’un oublie ton prénom ?|How would you react if a friend cancelled at the last minute?|How would you react if someone forgot your name?
+P|classique-654|Au-delà de quel prix hésiterais-tu à acheter un oreiller de qualité ?|Au-delà de quel prix hésiterais-tu à acheter une bonne poêle ?|Above what price would you think twice about buying a good-quality pillow?|Above what price would you think twice about buying a good frying pan?
+P|classique-657|Quelle phrase sortirait de ta bouche si un proche t’appelle pendant un film ?|Quelle phrase sortirait de ta bouche si tu oublies un rendez-vous ?|What would come out of your mouth if someone close to you rang you during a film?|What would come out of your mouth if you forgot an appointment?
+P|classique-677|Quel serait ton premier réflexe si quelqu’un oublie ton prénom ?|Quel serait ton premier réflexe si on te sert le mauvais plat ?|What would be your first instinct if someone forgot your name?|What would be your first instinct if you were served the wrong dish?
+P|classique-708|Quel serait ton premier réflexe si un restaurant n’a plus ton plat préféré ?|Quel serait ton premier réflexe si on te propose un plan qui ne te tente pas ?|What would be your first instinct if a restaurant had run out of your favourite dish?|What would be your first instinct if someone suggested plans you weren't up for?
+P|classique-721|Quelle serait ta première réaction si un ami te prête quelque chose de fragile ?|Quelle serait ta première réaction si tu reçois une invitation de dernière minute ?|What would your first reaction be if a friend lent you something fragile?|What would your first reaction be if you got a last-minute invitation?
+P|classique-746|Combien penses-tu que vaut une gourde de qualité ?|Combien penses-tu que vaut un réveil lumineux ?|How much do you think a good-quality water bottle is worth?|How much do you think a sunrise alarm clock is worth?
+R|classique-001|10 minutes;15 minutes;5 minutes|10 minutes;15 minutes;20 minutes
+R|classique-002|30 minutes;45 minutes;20 minutes|20 minutes;30 minutes;10 minutes
+R|classique-004|2 am;1 am;3 am|2 am;3 am;1:30 am
+R|classique-005|10 times;20 times;50 times|5 times;10 times;15 times
+R|classique-006|10;15;8|20;12;30
+R|classique-009|7 hours;8 hours;6 and a half hours|5 hours;8 hours;10 hours
+R|classique-010|20 minutes;30 minutes;15 minutes|10 minutes;15 minutes;5 minutes
+R|classique-011|20 minutes;15 minutes;30 minutes|5 minutes;10 minutes;3 minutes
+R|classique-012|8 pm;7:30 pm;9 pm|6 pm;5:30 pm;7 pm
+R|classique-013|3 hours;4 hours;2 hours|5 hours;7 hours;10 hours
+R|classique-014|3 times;2 times;4 times|2 times;3 times;once
+R|classique-016|5 glasses;6 glasses;3 glasses|8 times;10 times;5 times
+R|classique-017|my keys;my phone;my glasses|my keys;my wallet;my phone
+R|classique-018|a Swiss army knife;a book;a fishing rod|my phone;my notebook;my car
+R|classique-019|my phone;a book;a glass of water|my phone;my keys;a wallet
+R|classique-020|an old armchair;some knick-knacks;a toaster|the dishes;the old couch;the TV
+R|classique-021|a trip;a book;a massage voucher|a book;chocolates;a candle
+R|classique-022|the train;the plane;the car|the subway;my bike;the car
+R|classique-024|a bread maker;a yoga mat;a raclette grill|a pair of sneakers;a gadget;a video game
+R|classique-025|black;blue;white|gray;beige;black
+R|classique-027|black;red;blue|navy blue;black;beige
+R|classique-030|a kitten;a panda;a rabbit|a wolf;a wild boar;a bear
+R|classique-032|pasta;pizza;lasagna|an omelet;pasta;a gratin
+R|classique-033|apples;bananas;strawberries|strawberries;apples;mango
+R|classique-034|cereal;toast;a croissant|a chocolate bar;a yogurt;a piece of fruit
+R|classique-035|broccoli;spinach;Brussels sprouts|carrots;tomatoes;zucchini
+R|classique-036|vanilla;chocolate;strawberry|strawberry;lemon;cola
+R|classique-037|Italy;Japan;France|Portugal;Spain;Greece
+R|classique-038|France;Brazil;Argentina|Morocco;Senegal;Belgium
+R|classique-040|Instagram;WhatsApp;TikTok|Facebook;X;Snapchat
+R|classique-042|surfing;tennis;climbing|soccer;rugby;tennis
+R|classique-043|I rest;I watch a series;I go for a walk|I read;I watch a movie;I do a puzzle
+R|classique-046|I take off my shoes;I put my keys down;I get changed|I check my phone;I drink some water;I open the curtains
+R|classique-048|hopscotch;soccer;tag|marbles;hide-and-seek;jump rope
+R|classique-051|Squid Game;Stranger Things;Lupin|Friends;Game of Thrones;The Office
+R|classique-053|guitar;piano;drums|violin;saxophone;piano
+R|classique-057|firefighter;vet;astronaut|baker;gardener;pilot
+R|classique-058|surgeon;garbage collector;teacher|nurse;firefighter;farmer
+R|classique-061|summer;spring;fall|summer;winter;spring
+R|classique-062|Zara;Nike;Levi's|Adidas;Nike;Puma
+R|classique-063|Ferrari;Porsche;Tesla|Toyota;Ford;Volkswagen
+R|classique-064|Leo;Louis;Emma|Whiskers;Mittens;Felix
+R|classique-065|Harry Potter;Sherlock Holmes;Asterix|Bugs Bunny;Mulan;Gandalf
+R|classique-067|the living room;the kitchen;the bedroom|the living room;the kitchen;the office
+R|classique-070|ouch;ow;dang|oh no;dang;seriously?
+R|classique-071|12;14;16|8;10;18
+R|classique-073|30 euros;50 euros;40 euros|50 euros;80 euros;100 euros
+R|classique-074|5 euros;4 euros;6 euros|2 euros;1.50 euros;3 euros
+R|classique-075|20 euros;30 euros;50 euros|15 euros;12 euros;20 euros
+R|classique-076|10 countries;15 countries;5 countries|5 languages;3 languages;4 languages
+R|classique-077|20 people;10 people;30 people|10 people;15 people;20 people
+R|classique-079|10 books;5 books;20 books|5 times;10 times;3 times
+R|classique-080|2 days;3 days;a week|3 days;a week;1 day
+R|classique-081|10 groups;15 groups;20 groups|5 people;3 people;10 people
+R|classique-083|18 °C;19 °C;20 °C|20 °C;22 °C;25 °C
+R|classique-084|30 minutes;45 minutes;1 hour|30 minutes;45 minutes;1 hour
+R|classique-085|10 km;15 km;20 km|20 km;50 km;100 km
+R|classique-086|3 hours;4 hours;5 hours|2 hours;3 hours;1 hour
+R|classique-087|3 episodes;4 episodes;2 episodes|3 episodes;2 episodes;5 episodes
+R|classique-088|10 minutes;15 minutes;5 minutes|10 minutes;15 minutes;20 minutes
+R|classique-089|3 out of 10;5 out of 10;8 out of 10|5 out of 10;7 out of 10;9 out of 10
+R|classique-091|3 out of 10;5 out of 10;8 out of 10|4 out of 10;6 out of 10;8 out of 10
+R|classique-092|7 out of 10;6 out of 10;8 out of 10|8 out of 10;7 out of 10;9 out of 10
+R|classique-094|2 out of 10;5 out of 10;8 out of 10|3 out of 10;6 out of 10;9 out of 10
+R|classique-096|3 out of 10;5 out of 10;2 out of 10|2 out of 10;4 out of 10;1 out of 10
+R|classique-097|5 out of 10;7 out of 10;3 out of 10|6 out of 10;8 out of 10;4 out of 10
+R|classique-101|7 am;6:30 am;7:30 am|9 am;10 am;8:30 am
+R|classique-102|5 minutes;10 minutes;15 minutes|10 minutes;20 minutes;30 minutes
+R|classique-104|my phone;my laptop;my tablet|my keys;my coat;my shoes
+R|classique-105|30 minutes;45 minutes;20 minutes|1 hour;1 and a half hours;2 hours
+R|classique-106|a cookie;a banana;a coffee|pancakes;toast;eggs
+R|classique-109|3 times;5 times;10 times|5 times;10 times;15 times
+R|classique-110|8 am;7:30 am;8:30 am|8:30 am;9 am;9:15 am
+R|classique-114|the kitchen;the living room;the bedroom|the living room;the kitchen;the hallway
+R|classique-115|7 am;6:30 am;7:30 am|7 am;6 am;6:45 am
+R|classique-116|I listen to music;I scroll;I read|I scroll;I read a magazine;I look at my phone
+R|classique-118|a croissant;a pain au chocolat;a cinnamon roll|croissants;donuts;muffins
+R|classique-119|twice;3 times;once|once;twice;3 times
+R|classique-122|10 minutes;15 minutes;5 minutes|20 minutes;30 minutes;15 minutes
+R|classique-123|pasta;a pizza;a sandwich|popcorn;chips;chocolate
+R|classique-126|2 pillows;1 pillow;3 pillows|4 cushions;3 cushions;5 cushions
+R|classique-129|I have to go;I've got a long way home;I'm exhausted|I'll call you back;I've got something to do;talk soon
+R|classique-132|8 hours;7 hours;9 hours|6 hours;7 hours;5 hours
+R|classique-133|the couch;on a train;at friends' places|the couch;a hammock;the beach
+R|classique-135|I have a coffee;I sleep in;I go to the market|I unpack;I go to the beach;I drop my bags
+R|classique-140|pasta;an omelet;a pizza|pasta;a sandwich;eggs
+R|classique-141|2;4;1|1;2;3
+R|classique-142|3 days;2 days;4 days|2 weeks;10 days;3 weeks
+R|classique-146|rest;chill;sunshine|fast;tiring;busy
+R|classique-148|2 hours;3 hours;1 hour|3 hours;4 hours;5 hours
+R|classique-150|5;8;10|10;15;20
+R|classique-151|20 percent;10 percent;15 percent|30 percent;20 percent;50 percent
+R|classique-153|30 minutes;1 hour;15 minutes|5 minutes;10 minutes;20 minutes
+R|classique-154|😂;👍;😅|🤷;😅;👍
+R|classique-158|2 hours;4 hours;1 hour|3 hours;6 hours;8 hours
+R|classique-159|twice;3 times;once|5 times;10 times;3 times
+R|classique-160|WhatsApp;Google Maps;Instagram|TikTok;Instagram;YouTube
+R|classique-165|2;3;1|3;5;2
+R|classique-166|bread;milk;pasta|salt;butter;sugar
+R|classique-167|pasta;toilet paper;coffee|rice;pasta;canned food
+R|classique-168|30 minutes;45 minutes;20 minutes|5 minutes;10 minutes;15 minutes
+R|classique-169|80 euros;100 euros;60 euros|60 euros;70 euros;50 euros
+R|classique-170|the cookie aisle;the bakery section;the cheese counter|cleaning products;frozen food;the pet aisle
+R|classique-173|Tesco;Walmart;Lidl|Lidl;Aldi;Walmart
+R|classique-176|Saturday;Friday evening;Sunday|Monday;Friday;Tuesday
+R|classique-177|cookies;chocolate;chips|candy;cakes;cereal
+R|classique-178|1 euro;2 euros;1.50 euros|2 euros;2.50 euros;3 euros
+R|classique-180|18 °C;15 °C;19 °C|5 °C;10 °C;0 °C
+R|classique-181|19 °C;20 °C;21 °C|22 °C;25 °C;20 °C
+R|classique-182|sunglasses;a parasol;a cap|the fan;my swimsuit;sunscreen
+R|classique-184|I take a nap;I stay in the shade;I go to the pool|I watch a movie;I read;I stay home
+R|classique-186|July;August;June|December;November;January
+R|classique-190|my umbrella;my rain jacket;a hood|my umbrella;my keys;my earbuds
+R|classique-193|3 days;5 days;2 days|3 days;5 days;7 days
+R|classique-194|it's cold;brr;I'm freezing|it's hot;it's stifling;phew
+R|classique-196|20 minutes;30 minutes;15 minutes|15 minutes;20 minutes;10 minutes
+R|classique-197|by the window;at the back;near the door|in the middle;on the aisle;at the back
+R|classique-198|the subway;the bus;the commuter train|the train;my bike;walking
+R|classique-199|15 minutes;10 minutes;30 minutes|10 minutes;15 minutes;20 minutes
+R|classique-200|I listen to music;I read;I look at my phone|I look at my phone;I wait patiently;I call them
+R|classique-201|sorry;it's fine;excuse me|whoa;excuse me;I say nothing
+R|classique-204|midnight;11:30 pm;1 am|11 pm;midnight;10:30 pm
+R|classique-205|my gloves;my phone;my keys|chewing gum;a tissue;keys
+R|classique-206|2 euros;1.90 euros;1.50 euros|4 euros;3 euros;5 euros
+R|classique-207|5;3;10|10;5;15
+R|classique-208|5 minutes;10 minutes;3 minutes|10 minutes;15 minutes;5 minutes
+R|classique-210|twice;once;never|3 times;once;5 times
+R|classique-211|2;3;1|5;8;10
+R|classique-215|3;2;4|2;1;3
+R|classique-216|2;3;1|4;5;3
+R|classique-217|the washing machine;the vacuum;the fridge|the washing machine;the Wi-Fi router;the oven
+R|classique-221|5;4;8|2;3;1
+R|classique-222|in the evening;10 pm;in the morning|6 pm;8 am;noon
+R|classique-223|the bathroom;the bedroom;the hallway|the living room;the office;the bedroom
+R|classique-239|toast with Nutella;a chocolate croissant;cookies|a cake;a yogurt;a fruit compote
+R|classique-240|a walk;reading;a movie|a walk;a board game;a trip to the park
+R|classique-241|3;5;2|2;3;1
+R|classique-242|my glasses;my phone;my keys|tissues;socks;a pen
+R|classique-243|oh no;dang;seriously|oh no;dang;not again
+R|classique-244|twice;once;3 times|once;twice;3 times
+R|classique-245|on a train;while traveling;in the middle of the street|in a meeting;in class;during an exam
+R|classique-246|glasses;plates;my phone|earbuds;chargers;pens
+R|classique-248|10 minutes;15 minutes;20 minutes|30 minutes;45 minutes;20 minutes
+R|classique-249|during dinner;at night;in the shower|during a nap;Sunday morning;in the evening
+R|classique-250|T-shirts;shirts;white sweaters|socks;gloves;scarves
+R|classique-251|once;twice;5 times|10 times;5 times;3 times
+R|classique-253|ouch;sorry;it's fine|thanks;thank you so much;cheers
+R|classique-254|100 euros;150 euros;80 euros|60 euros;80 euros;100 euros
+R|classique-255|my mom;my best friend;my sister|my best friend;my mom;my sister
+R|classique-256|3;5;2|5;2;3
+R|classique-258|a café;my place;the local bar|a café;outside the station;the park
+R|classique-259|5;6;4|8;10;6
+R|classique-260|11 pm;midnight;10 pm|midnight;1 am;11 pm
+R|classique-261|sweetheart;my little angel;cutie|good boy;little buddy;cutie
+R|classique-262|flowers;chocolate;a dessert|chips;snacks;coffee
+R|classique-263|my brother;my dad;a friend|my sister;my best friend;my mom
+R|classique-265|10;15;20|20;10;5
+R|classique-266|Saturday;Friday;Sunday|Sunday;Monday;Thursday
+R|classique-271|my pen;my hair;my beard|my pen;my glasses;my lips
+R|classique-274|I doodle;I walk around;hands in my pockets|I cross my arms;I look at my phone;hands in my pockets
+R|classique-275|one;two;zero|3;4;2
+R|classique-278|jeans;a black T-shirt;a sweater|jeans;a sweater;a pair of socks
+R|classique-283|Rome;Lisbon;Prague|Barcelona;Amsterdam;Lisbon
+R|classique-284|nurse;baker;teacher|firefighter;vet;astronaut
+R|classique-286|18;25;30|10;12;15
+R|classique-294|3;5;10|2;4;5
+R|classique-295|5;3;10|3;5;2
+R|classique-296|10;5;15|3;5;10
+R|classique-297|5;10;3|4;6;8
+R|classique-298|2 minutes;5 minutes;1 minute|15 minutes;10 minutes;20 minutes
+R|classique-299|5;6;8|3;2;4
+R|classique-300|10 euros;12 euros;9 euros|10 euros;8 euros;12 euros
+R|classique-301|3;2;5|2;1;3
+R|classique-302|10;5;20|3;5;2
+R|classique-304|3 times;5 times;4 times|twice;3 times;4 times
+R|classique-305|5 hours;8 hours;10 hours|3 hours;2 hours;5 hours
+R|classique-306|3;2;4|2;3;4
+R|classique-307|6:30 am;7 am;6:45 am|8 am;9 am;no alarm
+R|classique-309|again;already;no|oh no;great;ugh
+R|classique-310|30 minutes;45 minutes;20 minutes|5 minutes;10 minutes;15 minutes
+R|classique-312|a T-shirt;a sweater;socks|my shoes;my jacket;my pants
+R|classique-314|10 minutes;30 minutes;1 hour|3 minutes;5 minutes;10 minutes
+R|classique-317|I go back to sleep;I check my phone;I stay in bed|I check the time;I roll over;I drink a glass of water
+R|classique-323|3;2;5|2;3;4
+R|classique-325|1.20 euros;1.10 euros;1 euro|1 euro;1.10 euros;90 cents
+R|classique-329|10 am;9:30 am;11 am|3 pm;2:30 pm;4 pm
+R|classique-330|my keys;my phone;my wallet|my keys;my phone;my transit pass
+R|classique-333|10 pm;9:30 pm;11 pm|7 pm;8 pm;7:30 pm
+R|classique-334|shoes;boxes;dust|suitcases;boxes;a bag
+R|classique-335|let me sleep;not funny;go to bed|roll over;stop snoring;turn on your side
+R|classique-355|tissues;receipts;coins|an old receipt;coins;a tissue
+R|classique-358|20 euros;15 euros;30 euros|50 euros;40 euros;60 euros
+R|classique-360|5;3;8|3;5;10
+R|classique-365|5;10;3|6;10;2
+R|classique-373|2 minutes;3 minutes;1 minute|5 minutes;10 minutes;15 minutes
+R|classique-394|5;10;3|3;5;1
+R|classique-407|3 euros;4 euros;5 euros|3 euros;2.50 euros;4 euros
+R|classique-414|50;30;70|30;40;50
+R|classique-416|no thanks;just looking;I'm good thanks|no thanks;not today;no I don't
+R|classique-417|20 euros;15 euros;30 euros|10 euros;15 euros;5 euros
+R|classique-419|2;3;1|0;1;4
+R|classique-422|I read;I watch a movie;I listen to music|I look out the window;I sleep;I listen to music
+R|classique-424|30 miles;100 miles;300 miles|10 miles;60 miles;200 miles
+R|classique-426|again;here we go again;you've got to be kidding|no way;really;it's wrong
+R|classique-427|3 hours;4 hours;2 hours|4 hours;5 hours;3 hours
+R|classique-428|5 times;twice;10 times|once;twice;never
+R|classique-435|7 euros;6 euros;8 euros|3 euros;2 euros;4 euros
+R|classique-445|I look for a charger;I get bored;I tidy up|I panic;I go back for it;I manage without
+R|classique-452|2;1;3|1;2;3
+R|classique-458|10 hours;9 hours;11 hours|4 hours;5 hours;6 hours
+R|classique-482|10 euros;8 euros;12 euros|5 euros;4 euros;6 euros
+R|classique-493|sorry about the mess;make yourself at home;don't look|don't touch anything;close the door;that's my mess
+R|classique-494|3 hours;4 hours;5 hours|2 hours;3 hours;1 hour
+R|classique-495|the washing machine;the microwave;the dishwasher|a washing machine;a fridge;a vacuum
+R|classique-505|10 minutes;15 minutes;20 minutes|5 minutes;10 minutes;15 minutes
+R|classique-517|20 degrees;25 degrees;22 degrees|22 degrees;25 degrees;20 degrees
+R|classique-520|just my luck;you've got to be kidding;always me|of course;how ironic;too late now
+R|classique-534|hi;have a nice day;how are you|hi;have a nice day;thanks
+R|classique-539|5;4;6|2;1;3
+R|classique-548|The Crown;Stranger Things;Lupin|Breaking Bad;Friends;Game of Thrones
+R|classique-551|Love Actually;Home Alone;Elf|Shrek;The Lion King;Mean Girls
+R|classique-556|5;7;6|2;3;4
+R|classique-569|7;3;13|10;7;23
+R|classique-573|1 euro;2 euros;1.50 euros|2 euros;3 euros;1.50 euros
+R|classique-579|5;10;15|20;30;50
+R|classique-600|good morning;hi;how's it going|hey;hi guys;hello
+R|classique-606|11:30 am;11 am;noon|4 pm;5 pm;3:30 pm
+R|classique-607|I grab a coffee;I read my emails;I say hello|I say hi;I put my stuff down;I look for a drink
+T|quotidien|everyday life
+T|objets|objects
+T|goûts|tastes
+T|chiffres|numbers
+T|sur 10|out of 10

@@ -1,0 +1,824 @@
+1|Keluar dari game
+2|Keluar dari game?
+3|Game akan dibatalkan: tanpa poin, tanpa statistik.
+4|Keluar
+5|Lanjut main
+6|{n} tersangka untuk dibongkar
+7|{n} tersangka untuk dibongkar
+8|Jumlah tersangka tidak diketahui, mungkin tidak ada
+9|Antara {min} dan {max} tersangka
+10|Kartu {i} dari {n}
+11|Ronde {round} · kartu {i} / {n}
+12|Kartu {i} / {n}
+13|Berikan ponsel ke
+14|Yang lain, palingkan pandangan.
+15|Aku {name}
+16|Lihat kartuku
+17|Ketuk untuk melihat kartumu.
+18|Paham
+19|Bunglon · {family}
+20|Pilih sendiri
+21|Gabung ke lawan
+22|Gabung ke mayoritas
+23|Pilihan final. Kamu hanya akan melihat satu pertanyaan.
+24|Pertanyaanmu
+25|Ronde {round} / {rounds} · kamu masih sehat: pertanyaanmu tidak berubah.
+26|Jawab dengan suara keras, tanpa membaca pertanyaanmu.
+27|KAMU TERINFEKSI!
+28|MASIH TERINFEKSI
+29|Pertanyaanmu beda dari yang lain… dan kamu tahu itu.
+30|Ronde {round} / {rounds}.
+31|Setelah ronde ini, saat semua orang menutup mata, kamu akan menulari satu pemain (sisa {n} penularan).
+32|Setelah ronde ini, saat semua orang menutup mata, kamu akan menulari satu pemain (sisa {n} penularan).
+33|Tidak ada penularan lagi: lindungi pemain yang terinfeksi sampai voting.
+34|Pasien nol memilihmu. Pertanyaanmu baru saja berubah.
+35|Sekarang kamu main untuk virus: jangan sampai ketahuan, dan ubah jawabanmu pelan-pelan.
+36|Ronde {round} / {rounds}. Pertanyaanmu tetap pertanyaan virus.
+37|Virus
+38|Tidak ada tersangka untuk dibongkar.
+39|tersangka untuk dibongkar.
+40|tersangka untuk dibongkar.
+41|Termasuk penyusup, peran lawan, dan Bunglon yang pindah ke pihak penyusup.
+42|Kamu sudah gabung ke <strong>pihak lawan</strong>: kamu tersangka yang harus dibongkar.
+43|Kamu sudah gabung ke <strong>mayoritas</strong>.
+44|Tiga kemungkinan jawaban untuk pertanyaan mayoritas
+45|Tebak topiknya dan karang jawaban yang meyakinkan. Kamu boleh jawab duluan.
+46|Jawaban wajibmu
+47|Ucapkan persis sama saat giliranmu, lalu bela dirimu. Kalau tidak ada yang menuduhmu, kamu menang.
+48|Urutan giliran
+49|Buta
+50|Ronde {round} / {rounds}
+51|Jawaban {i} / {n}
+52|Dengan suara keras. Jangan sebut pertanyaanmu.
+53|Jawaban (opsional)
+54|Mis. 12 menit
+55|Jawaban terakhir
+56|Jawaban diberikan
+57|Waktu habis untuk {name}.
+58|Tes · ronde {round}
+59|Siapa pasien nol?
+60|Diskusikan sebentar, lalu pilih satu tersangka bersama-sama.
+61|Kalau dia pasien nol, wabah berhenti: tidak ada penularan lagi, tinggal cari pemain yang terinfeksi.
+62|Kalau dia pasien nol, wabah berhenti: tidak ada penularan lagi, tinggal cari {n} pemain yang terinfeksi.
+63|Kalau dia pasien nol, berarti belum ada yang terinfeksi: kalian langsung menang.
+64|Kalau kalian salah, dia dapat 1 poin.
+65|Pasien nol?
+66|Sisa {n} penularan kalau kalian tidak menemukannya.
+67|Sisa {n} penularan kalau kalian tidak menemukannya.
+68|Lewati
+69|Tes {name}
+70|Pilih satu tersangka
+71|Tes positif
+72|{name} ternyata pasien nol!
+73|Wabah berhenti: tidak ada penularan lagi.
+74|Masih ada satu pemain terinfeksi yang harus dibongkar saat voting.
+75|Masih ada {n} pemain terinfeksi yang harus dibongkar saat voting.
+76|Tidak ada yang terinfeksi: game dimenangkan.
+77|Tes negatif
+78|Bukan {name}
+79|Pasien nol masih berkeliaran… dan dapat 1 poin. Hati-hati: {name} tetap mungkin sudah terinfeksi.
+80|Lanjut ke penularan
+81|Debat terakhir
+82|Lihat hasil
+83|Penularan {i} / {n}
+84|Semua tutup mata
+85|Hanya pasien nol yang membuka mata, mengambil ponsel, dan menekan tombolnya.
+86|Jangan berisik: tetap tutup mata sampai ada tanda.
+87|Aku pasien nol
+88|Pasien nol
+89|Siapa yang mau kamu tulari?
+90|Pilihanmu mendapat pertanyaanmu dan masuk ke timmu. Dia baru tahu saat melihat kartunya lagi.
+91|sudah terinfeksi
+92|Tanpa suara, tanpa getar: tidak ada yang akan mendengar pilihanmu.
+93|Taruh ponsel dan tutup matamu
+94|Beberapa detik lagi, semua orang boleh membuka mata.
+95|Semua lihat kartunya lagi
+96|Semua buka mata
+97|Semua akan melihat kartunya lagi: mungkin ada pertanyaan yang berubah…
+98|Debat
+99|Pertanyaan mayoritas
+100|Kalau bukan pertanyaanmu… berarti kamu melenceng dari topik.
+101|Mode Buta
+102|Pertanyaan rahasia
+103|Tidak ada yang akan melihat pertanyaannya sebelum voting.
+104|Pertanyaannya tetap tersembunyi sampai voting selesai.
+105|Andalkan saja jawaban dan diskusi. Bahkan penyusup tidak tahu kalau mereka penyusup.
+106|Balas dendam aktif: tersangka yang terbongkar boleh menebaknya.
+107|Jeda
+108|Tuduh, bela diri, jelaskan jawabanmu. Voting kalau sudah siap.
+109|Waktu habis: lanjut ke voting.
+110|Lanjut ke voting
+111|Lanjutkan
+112|Lihat pertanyaanku lagi
+113|Siapa yang mau lihat pertanyaannya lagi?
+114|Dia melihatnya sendirian, yang lain palingkan pandangan.
+115|Batal
+116|Lihat pertanyaanmu lagi
+117|Lihat kartuku lagi
+118|Ketuk untuk melihat kartumu lagi.
+119|Oke, sembunyikan
+120|kamu
+121|Tersangka
+122|Tidak ada penyusup
+123|Maksimal {n} tersangka.
+124|Konfirmasi: tidak ada penyusup
+125|Tuduh
+126|Voting grup
+127|Siapa yang melenceng dari topik?
+128|Voting {i} / {n}
+129|Voting rahasia · berikan ponsel ke
+130|Tidak ada yang akan melihat votingmu.
+131|Voting tersimpan
+132|Kembalikan ponselnya.
+133|Pilih tersangkamu
+134|Pilih tersangkamu
+135|Satu suara dihitung dua kali: suara Wali Kota.
+136|Aku abstain
+137|Konfirmasi votingku
+138|Balas dendam {i} / {n}
+139|Balas dendam
+140|Terbongkar
+141|Kesempatan terakhir
+142|{name}, apa pertanyaan yang didapat yang lain?
+143|Cara menjawab
+144|Dengan suara keras
+145|Tertulis
+146|Tebakanmu
+147|Menurutku itu…
+148|Ucapkan tebakanmu dengan suara keras. Grup akan menilai setelah kunci jawaban dibuka.
+149|Tebakan sudah dibuat
+150|Putusan balas dendam
+151|Pertanyaan mayoritas adalah
+152|Grup memutuskan: apakah tebakannya cukup dekat?
+153|Jawaban lisan
+154|Meleset
+155|Benar
+156|Pemain {n}
+157|Pilih minimal satu paket terbuka yang berisi pertanyaan.
+158|Aturan
+159|Siapa yang main?
+160|Pemain
+161|{min} sampai {max}
+162|Jumlah pemain
+163|Ganti avatar {name}
+164|Nama depan pemain {n}
+165|Avatar acak
+166|Nama dan avatar tersimpan di ponsel ini untuk lain kali.
+167|Lanjut
+168|Pilih avatarmu
+169|Avatar {n} (sudah dipakai, akan ditukar)
+170|Avatar {n}
+171|Avatar yang sudah dipakai akan ditukar dengan pemain lain.
+172|Tutup
+173|Normal
+174|Game dasar.
+175|Jumlah penyusup diumumkan. Simpel dan cepat.
+176|Chaos
+177|Berapa penyusup? Misterius.
+178|Mungkin tidak ada, mungkin banyak. “Tidak ada penyusup” jadi jawaban yang sah.
+179|Blitz
+180|Semuanya serba cepat.
+181|5 detik untuk menjawab, 20 untuk debat. Bisa diatur.
+182|Bertahan Hidup
+183|Masing-masing 3 nyawa.
+184|Sesi beberapa game berturut-turut. Penyintas terakhir menang.
+185|Menuduh tanpa pegangan.
+186|Pertanyaan mayoritas tidak pernah ditampilkan sebelum voting. Yang berlaku hanya jawaban dan diskusi.
+187|Penyusupnya menular.
+188|Hanya satu penyusup di awal. Di antara ronde, dia diam-diam menularkan pertanyaannya. Mulai 5 pemain.
+189|Mode apa?
+190|Mode game
+191|Penyusup berperan
+192|Mereka tahu kalau mereka penyusup.
+193|Penyelidik
+194|Mereka membantu mayoritas.
+195|Solo
+196|Mereka main untuk diri sendiri.
+197|Memilih pihak secara diam-diam.
+198|penyusup: 0 sampai {max}, diundi acak
+199|{n} penyusup
+200|{count} penyusup
+201|penyusup berperan: {list}
+202|peran solo: {list}
+203|peran solo: {list}
+204|penyelidik: {list}
+205|penyelidik: {list}
+206|{n} Bunglon
+207|{n} Bunglon
+208|Mayoritas, tanpa peran
+209|{name} (penyelidik, mayoritas)
+210|Mayoritas atau penyusup (diundi rahasia)
+211|Penyusup
+212|{name} (penyusup berperan)
+213|{name} (peran solo)
+214|{name} (pilih pihak)
+215|<strong>{n}</strong> mayoritas
+216|termasuk {list}
+217|0 sampai {max}
+218|<strong>{range}</strong> penyusup
+219|<strong>{n}</strong> penyusup
+220|<strong>{count}</strong> penyusup
+221|tidak tahu kalau dirinya penyusup
+222|tidak tahu kalau mereka penyusup
+223|<strong>{n}</strong> penyusup berperan
+224|<strong>{count}</strong> penyusup berperan
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Bunglon
+227|<strong>{n}</strong> Bunglon
+228|pilih pihak
+229|Siapa yang ikut
+230|{n} pemain
+231|Satu bulatan = satu pemain. Siapa dapat apa diundi acak saat game dimulai.
+232|Seimbangkan otomatis
+233|Tidak ada penyesuaian sederhana yang cukup: coba kombinasi peran lain atau mode lain.
+234|{n} dari 10
+235|Seimbangkan game
+236|Mayoritas akan menang sekitar <strong>{before}</strong> game. Dengan perubahan ini: <strong>{after}</strong>.
+237|Mayoritas akan menang sekitar <strong>{before}</strong> game. Dengan perubahan ini: <strong>{after}</strong>.
+238|Pemain, paket, dan mode tidak berubah.
+239|Pertahankan setelanku
+240|Terapkan
+241|Setelan sudah diseimbangkan.
+242|Akan terinfeksi di tengah game
+243|Mayoritas
+244|Virusnya
+245|Susunan
+246|1 pasien nol dan {n} penularan
+247|1 pasien nol dan {n} penularan
+248|<strong>1</strong> pasien nol <span class="muted">punya pertanyaan penyusup dan tahu itu</span>
+249|<strong>{n}</strong> penularan <span class="muted">satu di antara tiap ronde</span>
+250|<strong>{n}</strong> penularan <span class="muted">satu di antara tiap ronde</span>
+251|<strong>{n}</strong> akan tetap sehat
+252|<strong>{count}</strong> akan tetap sehat
+253|Alur main
+254|<strong>Pembagian.</strong> Pasien nol dapat pertanyaan penyusup, semua yang lain dapat pertanyaan mayoritas.
+255|<strong>{n} ronde jawaban.</strong> Tiap ronde, semua memberi jawaban baru.
+256|<strong>Penularan.</strong> Di antara dua ronde, semua menutup mata; pasien nol mengambil ponsel dan menulari satu pemain. Lalu semua melihat kartunya lagi: yang tertular menemukan pertanyaan barunya.
+257|<strong>Voting.</strong> Kalian harus membongkar {n} orang yang terinfeksi. Jawaban yang tiba-tiba berubah arah antar ronde itu petunjuk!
+258|1 penularan sampai 6 pemain, 2 sampai 10 pemain, 3 kalau lebih. Tidak ada peran khusus di mode ini.
+259|Tujuannya:
+260|Contoh
+261|Kekuatan
+262|Kemenangan
+263|Perlu diketahui
+264|Hapus
+265|Tambah
+266|Wali Kota butuh voting rahasia: suaranya dihitung dua kali tanpa ada yang tahu.
+267|Pindah ke voting rahasia
+268|Voting rahasia aktif.
+269|Peramal tahu jumlah penyusup: baru berguna kalau jumlahnya dirahasiakan (mode Chaos atau ada Bunglon).
+270|Peramal juga dihapus: tanpa Bunglon, jumlah penyusup sudah diketahui.
+271|Maksimal {n} peran untuk {players} pemain: hapus satu dulu.
+272|Maksimal {n} peran untuk {players} pemain: hapus satu dulu.
+273|Peran tidak bisa diundi dengan setelan ini: tambah pemain atau ubah jumlah penyusup.
+274|tidak ada
+275|Berapa penyusup?
+276|Diundi acak tiap game, antara 0 dan {max}. Tidak ada yang tahu jumlahnya.
+277|Jumlah penyusup di mode Chaos
+278|Batang menunjukkan peluang untuk 0, 1, 2… penyusup.
+279|Mereka dapat pertanyaan lain… tanpa sadar.
+280|Jumlah penyusup
+281|{n} penyusup (disarankan)
+282|{count} penyusup (disarankan)
+283|disarankan
+284|Bagaimana cara main {name}?
+285|Kurangi satu
+286|Tambah satu
+287|Ketuk peran untuk menambahnya, <strong>?</strong> untuk melihat cara mainnya.
+288|Peran diundi acak
+289|Diseimbangkan untuk {n} pemain. Ketuk peran untuk melihat cara mainnya.
+290|Undi lagi
+291|Seimbangkan
+292|Siapa lawan siapa?
+293|Cara main
+294|Simpel
+295|Ada penyusup, tanpa kekuatan.
+296|Dengan peran
+297|Kamu yang pilih.
+298|Kejutan
+299|Peran acak.
+300|Semua
+301|Mudah
+302|Sedang
+303|Ahli
+304|Tidak pernah
+305|Kadang-kadang
+306|Sering
+307|{title}: {value}. {hint}
+308|Tanpa batas
+309|Bebas
+310|{n} pasang aktif
+311|{n} pasang aktif
+312|{n} pasang
+313|Terkunci
+314|Pertanyaan dan setelan
+315|Pertanyaan
+316|Hanya pakai Klasik
+317|Centang semua
+318|Ketuk paket untuk mencentangnya. Pertanyaan diambil dari paket yang dicentang.
+319|Paket lainnya
+320|{n} bisa dibuka
+321|Esensial
+322|Bertema
+323|Koleksi musiman
+324|Pribadi
+325|Waktu debat
+326|Durasi debat
+327|Setelan lanjutan
+328|{n} diubah
+329|{n} diubah
+330|Opsional
+331|Ketuk kotak untuk mengubahnya.
+332|Voting
+333|Bersama
+334|Rahasia
+335|Dengan suara keras, serentak
+336|Satu per satu, diam-diam
+337|Abstain
+338|Boleh
+339|Dilarang
+340|Pilih “tidak ada”
+341|Pilih diri sendiri
+342|Boleh
+343|Dilarang
+344|Menunjuk diri sendiri
+345|Ya
+346|Tidak
+347|Setelah terbongkar, penyusup menebak pertanyaannya: +1
+348|Pertanyaan tersembunyi sampai voting
+349|Waktu menjawab
+350|Satu timer per pemain
+351|Catat jawaban
+352|Simpan catatan tertulis
+353|Tingkat kesulitan
+354|Pertanyaan yang lebih mirip atau kurang mirip
+355|Ronde cermin
+356|Hanya satu kata yang berubah di antara pertanyaan
+357|Penyeimbangan
+358|Otomatis
+359|Mati
+360|Menyesuaikan dengan grupmu
+361|Lihat ringkasan
+362|Cara voting?
+363|Semua menunjuk dalam waktu bersamaan. Cepat, dengan suara keras.
+364|Ponsel berpindah dari tangan ke tangan, tiap orang voting sendirian. Wajib untuk Wali Kota.
+365|Wali Kota dihapus: dia butuh voting rahasia.
+366|{n} detik per orang, lalu giliran berikutnya.
+367|Tanpa timer: santai saja.
+368|Kesulitan pertanyaan
+369|Campuran semuanya (disarankan).
+370|Kedua pertanyaannya cukup beda: penyusup cepat ketahuan.
+371|Pertanyaan yang berdekatan.
+372|Pertanyaan yang sangat mirip: semuanya ditentukan detail.
+373|Selalu dua pertanyaan yang jelas berbeda.
+374|Sesekali, hanya satu kata yang berubah (“hari kerja” / “akhir pekan”).
+375|Lebih banyak ronde dengan satu kata yang berubah. Untuk para ahli.
+376|Paket terkunci
+377|Koleksi gratis {window}. Di waktu lain sepanjang tahun, koleksi ini termasuk dalam “Buka semua”.
+378|Paket ini dibuka lewat toko.
+379|Nanti
+380|Lihat toko
+381|Tambahkan dulu beberapa pasang di “Pertanyaanku”.
+382|Ubah
+383|Siap?
+384|Fesyen
+385|3 nyawa
+386|Yang main
+387|1 pasien nol · {n} penularan
+388|1 pasien nol · {n} penularan
+389|{n} tersangka diumumkan
+390|{n} tersangka diumumkan
+391|Tersangka: tidak diketahui ({min} sampai {max})
+392|Pertanyaan
+393|Setelan
+394|Debat {n} dtk
+395|Debat tanpa batas
+396|voting bersama
+397|voting rahasia
+398|balas dendam
+399|{n} dtk untuk menjawab
+400|tanpa penyeimbangan
+401|Kenapa?
+402|Mulai sesi
+403|Mulai game
+404|{title}: koleksi gratis saat ini. Yang lain termasuk dalam “Buka semua”.
+405|Setiap koleksi gratis selama musimnya (berikutnya: {title}, {n} hari lagi), dan termasuk dalam “Buka semua” sepanjang tahun.
+406|Setiap koleksi gratis selama musimnya (berikutnya: {title}, {n} hari lagi), dan termasuk dalam “Buka semua” sepanjang tahun.
+407|Setiap koleksi gratis selama musimnya, dan termasuk dalam “Buka semua” sepanjang tahun.
+408|cenderung mudah
+409|cenderung halus
+410|berkesulitan sedang
+411|Grup baru: mulai dengan pertanyaan {level}. Tingkatnya akan menyesuaikan setelah tiap game.
+412|Pertanyaan {level} diutamakan.
+413|Kesulitan diatur manual: penyesuaian pertanyaan dijeda.
+414|{n} game sudah dimainkan grup ini. {diff}
+415|{n} game sudah dimainkan grup ini. {diff}
+416| dan 
+417|Netral
+418|Melenceng
+419|Sesuai topik
+420|Buka semua
+421|Putusannya…
+422|Pengungkapan
+423|Grup menuduh
+424|Dituduh
+425|Tak seorang pun
+426|Grup menyatakan: tidak ada penyusup.
+427|Tidak ada pemain yang mendapat cukup suara.
+428|Ungkap peran
+429|Siapa jadi apa
+430|ronde {n}
+431|pihak lawan
+432|pihak mayoritas
+433|“{said}”
+434|Ungkap pertanyaan
+435|Ronde cermin
+436|Mayoritas
+437|Pertanyaan alternatif (tidak ada yang mendapatkannya)
+438|{names} tidak mendapat pertanyaan.
+439|{names} tidak mendapat pertanyaan.
+440|{names} mendapat pertanyaan mayoritas… sambil main untuk pihak penyusup.
+441|{names} mendapat pertanyaan mayoritas… sambil main untuk pihak penyusup.
+442|Lihat putusan
+443|Mayoritas menang
+444|Menang sebagian
+445|Mayoritas kalah
+446|Hasil
+447|Bagikan hasil
+448|{name} sukses memainkan aksi Badut!
+449|{name} berhasil membalas dendam (+1).
+450|{name} gagal membalas dendam.
+451|{name}, si Pengkhianat, berhasil menebar keraguan (+{n}).
+452|{name}, si Pengkhianat, lolos dari jaring (+{n}).
+453|{name}, si Boneka, mengucapkan jawaban wajibnya tanpa dituduh (+3).
+454|Pasien nol: <strong>{name}</strong>
+455|terinfeksi setelah ronde {n}: <strong>{name}</strong>
+456|ronde {n} → {name} (ketemu!)
+457|ronde {n} → {name} (meleset)
+458|Tes: {list}.
+459|{name} adalah Wali Kota: suaranya dihitung dua kali.
+460|−1 nyawa
+461|Tersingkir
+462|Cara voting dihitung
+463|Rangkuman malam ini
+464|Lihat pemenang
+465|Game berikutnya
+466|Main lagi
+467|Akhiri sesi
+468|Ubah aturan
+469|Beranda
+470|Akhiri sesi?
+471|Peringkat akan dihitung dari nyawa saat ini.
+472|Akhiri
+473|Hitungan suara
+474|Gambar tidak bisa dibuat di perangkat ini.
+475|Bagikan malam ini
+476|Tampilkan nama
+477|Hanya kalau semua setuju.
+478|Gambar bagikan format vertikal
+479|Tekan lama gambarnya untuk menyimpan atau mengirim. Tidak ada foto atau suara yang direkam.
+480|Rangkuman malam ini
+481|Bagikan
+482|Belum ada game malam ini
+483|Rangkuman terisi seiring game yang selesai.
+484|game
+485|tuduhan tepat (voting rahasia)
+486|tuduhan tepat
+487|Trofi
+488|Gelar
+489|Peringkat
+490|{n} game
+491|{n} game
+492|{n} poin
+493|Malam dimulai pukul {time}. Malam baru dimulai setelah 8 jam tanpa game.
+494|Mulai malam baru
+495|Malam baru?
+496|Rangkuman mulai dari nol. Statistik keseluruhan tetap tersimpan.
+497|Mulai ulang
+498|Sesi Bertahan Hidup
+499|{n} game dimainkan. Setiap game tetap ronde yang terpisah.
+500|{n} game dimainkan. Setiap game tetap ronde yang terpisah.
+501|Penonton
+502|Penonton mendengarkan dan berkomentar, tapi tidak lagi dapat kartu dan tidak ikut voting.
+503|Sesi selesai
+504|Kemenangan bersama
+505|Penyintas terakhir
+506|Penentu seri: sisa nyawa, lalu paling jarang dituduh, lalu poin.
+507|Paspor
+508|Buat dan perbarui paspor
+509|Satu paspor per nama, diperbarui di akhir tiap game. Tanpa akun: tersimpan di ponsel ini.
+510|Nonaktif: tidak ada paspor baru, dan yang sudah ada tidak berubah lagi. Statistik keseluruhan dan riwayat tetap jalan.
+511|Belum ada paspor
+512|Selesaikan satu game: tiap pemain dapat paspornya sendiri.
+513|Aktifkan paspor untuk membuatnya di game berikutnya.
+514|{n} kemenangan
+515|{n} kemenangan
+516|Hapus paspor {name}
+517|Hapus semua paspor
+518|Menghapus paspor akan menghapus statistik nama itu di ponsel ini. Riwayat game tetap disimpan. Paspor yang dihapus dibuat lagi kalau nama itu main lagi (kecuali paspor dinonaktifkan).
+519|Mode privat aktif
+520|Game baru tidak memperbarui paspor.
+521|Hapus paspor {name}?
+522|Statistiknya akan dihapus dari ponsel ini. Riwayat game tetap disimpan.
+523|Hapus
+524|Paspor dihapus.
+525|Hapus semua paspor?
+526|{n} paspor akan dihapus dari ponsel ini. Riwayat game tetap disimpan.
+527|{n} paspor akan dihapus dari ponsel ini. Riwayat game tetap disimpan.
+528|Hapus semua
+529|Semua paspor sudah dihapus.
+530|Paspor
+531|Paspor HORS SUJET
+532|Pertama main: {date}
+533|Ganti avatar
+534|game
+535|kemenangan · {pct}%
+536|kemenangan · {pct}%
+537|poin
+538|rekor beruntun
+539|jadi tersangka tapi tidak ketahuan
+540|voting rahasia yang tepat
+541|Gelar
+542|Peran favorit
+543|Belum pernah main peran khusus.
+544|Koleksi peran · {got}/{total}
+545|Game terakhir: {date}.
+546|Aksi Badut sukses {n} kali.
+547|Balas dendam berhasil: {n}.
+548|Hapus paspor ini
+549|Avatar {name}
+550|Statistiknya akan dihapus dari perangkat ini. Riwayat game tetap disimpan.
+551|Bahasa ini belum bisa dimuat saat ini.
+552|Semua pertanyaan sudah diterjemahkan: {total} paket dari {total}.
+553|{n} pasang
+554|Terbuka
+555|Buka
+556|Toko
+557|Versi uji coba
+558|Pembelian dalam aplikasi (App Store, Google Play) tidak terhubung di versi web ini. “Buka” membuka konten di perangkat ini, gratis, untuk dicoba. Harga yang tampil hanya harga acuan.
+559|Selalu gratis
+560|Buka semua
+561|Paket esensial
+562|Paket bertema
+563|Gratis selama musimnya, termasuk dalam “Buka semua” sepanjang tahun. Tidak dijual terpisah.
+564|{n} pasang · gratis {window}
+565|{n} pasang · gratis {window}
+566|Gratis
+567|Terbuka
+568|Di luar musim
+569|Opsi
+570|“Tanpa iklan”: versi ini sama sekali tidak ada iklan. Produk ini disiapkan untuk aplikasi seluler.
+571|Pulihkan pembelian
+572|Buka “{title}”?
+573|Versi uji coba: tanpa pembayaran. Konten hanya dibuka di perangkat ini.
+574|Buka gratis
+575|{title} terbuka.
+576|{n} konten dibuka di perangkat ini.
+577|{n} konten dibuka di perangkat ini.
+578|Tidak ada pembelian untuk dipulihkan di perangkat ini.
+579|Pertanyaanku
+580|Pasanganmu sendiri
+581|Tulis pertanyaanmu sendiri, lengkap dengan candaan dan referensimu. Semuanya dicampur dengan paket resmi.
+582|Konten “Pertanyaanku” perlu dibuka di toko.
+583|{n} aktif
+584|{n} aktif
+585|Terbaru
+586|Urutkan
+587|Belum ada pasang
+588|Contoh: “Butuh berapa lama kamu bersiap-siap?” / “Butuh berapa lama untuk sampai ke kantor?”
+589|level {n}
+590|Aktif
+591|Nonaktif
+592|Untuk memainkannya, centang paket “Pertanyaanku” di opsi game.
+593|Tambah pasang
+594|Hapus pasang ini?
+595|Pasang ini akan dihapus permanen dari perangkat ini.
+596|Ubah pasang
+597|Pasang baru
+598|Pertanyaan A
+599|Negara mana yang ingin kamu kunjungi?
+600|Pertanyaan B, hampir sama
+601|Di negara mana kamu ingin tinggal?
+602|Jenis jawaban
+603|Level
+604|Tips: kedua pertanyaan sebaiknya meminta jenis jawaban yang sama (dua durasi, dua negara…).
+605|Simpan
+606|Statistik
+607|Game baru tidak dicatat.
+608|game selesai
+609|pemain
+610|Ringkasan malam ini
+611|Belum ada yang ditampilkan
+612|Selesaikan satu game: statistik tersimpan di ponsel ini, tanpa akun.
+613|Per pemain
+614|Pemain
+615|Game
+616|Menang
+617|Poin
+618|Bluff
+619|Voting tepat
+620|Badut
+621|Balas dendam
+622|Riwayat
+623|melenceng
+624|Hapus statistik
+625|Hapus statistik?
+626|Game, gelar, dan riwayat akan dihapus dari perangkat ini.
+627|Hapus
+628|Pengaturan
+629|Suara
+630|Efek suara
+631|Getaran
+632|Di ponsel yang mendukung.
+633|Tidak ada musik latar di versi ini.
+634|Aksesibilitas
+635|Kurangi animasi
+636|Kartu tanpa efek balik 3D, tanpa konfeti.
+637|Ukuran teks
+638|Normal
+639|Besar
+640|Sangat besar
+641|Kontras tinggi
+642|Suasana musiman
+643|Dekorasi beranda dan koleksi musim ini (Halloween, Natal, musim panas, masuk sekolah, liburan).
+644|Game bawaan
+645|Bersama
+646|Voting bawaan
+647|Balas dendam penyusup
+648|Jawaban
+649|Durasi jawaban
+650|Mode Chaos
+651|Distribusi mode Chaos
+652|Tutorial sebelum game pertama
+653|Setelan ini berlaku untuk konfigurasi baru. Konfigurasi terakhirmu tetap diingat.
+654|Lupakan konfigurasi terakhir
+655|Data dan privasi
+656|Mode privat
+657|Game tidak dimasukkan ke statistik maupun riwayat.
+658|Paspor pemain
+659|Satu profil per nama depan (statistik, peran favorit). Nonaktif: tidak ada lagi pembuatan atau pembaruan.
+660|Semuanya tersimpan di perangkat ini: nama, statistik, pertanyaan, setelan. Tanpa akun, tanpa pengiriman data, tanpa iklan, dan tanpa analitik di versi ini.
+661|Perhatian: penyimpanan lokal diblokir oleh browser, tidak ada yang akan tersimpan setelah ditutup.
+662|Reset rotasi pertanyaan
+663|Reset penyeimbangan grup
+664|Lupakan nama yang tersimpan
+665|Hapus semua data
+666|Tentang
+667|Bahasa: Indonesia. Antarmuka siap menerima bahasa lain.
+668|versi {v} (web, uji coba) · {pairs} pasang resmi dalam {packs} paket · 3 sampai 16 pemain.
+669|Aturan lengkap
+670|Tidak ada paspor untuk dihapus.
+671|Konfigurasi terakhir dilupakan.
+672|Lupakan nama-nama?
+673|Daftar pemain yang tersimpan akan dikosongkan.
+674|Lupakan
+675|Nama-nama dilupakan.
+676|Reset penyeimbangan?
+677|Level grup dan pembagian peran mulai lagi dari nol.
+678|Reset
+679|Penyeimbangan direset.
+680|Reset rotasi?
+681|Pasang yang sudah dimainkan bisa muncul lagi mulai game berikutnya.
+682|Rotasi direset.
+683|Hapus semua data?
+684|Nama, statistik, pertanyaan pribadi, konten yang dibuka di mode uji coba, dan setelan akan dihapus dari perangkat ini.
+685|Hapus semuanya
+686|Semua data sudah dihapus.
+687|Penyeimbangan grupmu
+688|pertanyaan yang cenderung mudah
+689|pertanyaan yang cenderung halus
+690|pertanyaan berkesulitan sedang
+691|Mayoritas berhasil sekitar <strong>{pct}%</strong> · {level}
+692|Tinggal {n} game lagi sebelum level disesuaikan · {level}
+693|Tinggal {n} game lagi sebelum level disesuaikan · {level}
+694|Game terakhir
+695|menang
+696|sebagian
+697|kalah
+698|MODE CHAOS
+699|MODE BLITZ
+700|MODE BERTAHAN HIDUP
+701|MODE BUTA
+702|GAME
+703|MAYORITAS
+704|TIDAK ADA YANG DAPAT
+705|Malam yang sama. Pertanyaan beda.
+706|RANGKUMAN MALAM INI
+707|{n}% tuduhan tepat
+708|Versi uji coba: dibuka lokal, tanpa pembayaran
+709|Produk tidak dikenal.
+710|Game sedang berlangsung
+711|{n} pemain
+712|Menyerah
+713|Sesi Bertahan Hidup sedang berlangsung
+714|{n} penyintas
+715|{n} penyintas
+716|Selesai
+717|Penyimpanan diperbaiki
+718|Sebagian data lokal tidak terbaca dan sudah direset.
+719|Koleksi musiman
+720|Gratis {dates}.
+721|Main
+722|Grup sama, aturan sama
+723|Menu
+724|Batalkan game?
+725|Game ini tidak dihitung di skor maupun statistik.
+726|Akhiri sesi Bertahan Hidup?
+727|Nyawa yang berjalan akan dihapus. Game yang sudah dimainkan tetap ada di statistik.
+728|pembagian kartu
+729|jawaban
+730|debat
+731|voting
+732|hasil
+733|Hanya satu ponsel
+734|Ponselnya berpindah dari tangan ke tangan. Tiap orang melihat kartunya diam-diam, lalu menyembunyikannya.
+735|Pertanyaan yang hampir sama
+736|Hampir semua orang mendapat pertanyaan yang sama. Satu pemain atau lebih mendapat pertanyaan lain yang sangat mirip. Mereka tidak tahu.
+737|Jawab dengan suara keras
+738|Tiap orang memberi jawabannya tanpa pernah membacakan pertanyaannya. Jawaban aneh bisa saja tidak bersalah.
+739|Debat, lalu voting
+740|Cari tahu siapa yang melenceng dari topik. Lalu semuanya diungkap: peran, pertanyaan, poin. Satu game = satu ronde.
+741|Slide {i} dari {n}
+742|Kembali
+743|Ayo mulai
+744|Selesai
+745|Lanjut
+746|Tujuan
+747|Konsepnya
+748|Mayoritas diam-diam mendapat sebuah pertanyaan. Satu <strong>penyusup</strong> atau lebih mendapat pertanyaan yang berbeda tapi sangat mirip, tanpa mereka sadari. Semua menjawab dengan suara keras tanpa menyebut pertanyaannya. Grup berdebat, lalu voting untuk membongkar mereka yang melenceng dari topik.
+749|<strong>3 sampai 16 pemain, hanya satu ponsel. Satu game = satu ronde saja.</strong> Setelah itu: main lagi, ubah aturan, atau keluar.
+750|Lupa pertanyaanmu? Saat jawaban dan debat berlangsung, “Lihat pertanyaanku lagi” memungkinkan pemain melihat kartunya sendirian, seperti saat pembagian kartu. Timer debat berhenti selama dia melihatnya.
+751|Mode
+752|Jumlah penyusup diumumkan.
+753|Mode bawaan. Penyusup biasa tidak tahu kalau mereka penyusup.
+754|Nol, satu, atau beberapa penyusup. Tidak ada yang tahu.
+755|Jumlah penyusup diundi acak dan tidak pernah diumumkan. Saat voting, “Tidak ada penyusup” adalah jawaban yang sah: mayoritas menang kalau tebakannya benar.
+756|5 detik untuk menjawab, 20 untuk debat.
+757|Tiap pemain punya timer untuk menjawab; saat waktu habis, giliran pemain berikutnya. Durasinya diatur sebelum game.
+758|3 nyawa, beberapa game, satu penyintas.
+759|Sesi Bertahan Hidup merangkai game-game yang berdiri sendiri. Semua mulai dengan 3 nyawa.
+760|Tersangka terbongkar: −1 nyawa.
+761|Orang tak bersalah dituduh salah: −1 nyawa.
+762|Badut yang dituduh tidak rugi apa-apa: memang itu tujuannya.
+763|Di 0 nyawa, kamu jadi penonton: mendengarkan, tapi tidak ikut voting.
+764|Sesi berakhir saat pemain tersisa kurang dari 3. Yang nyawanya terbanyak menang; kalau seri, yang paling jarang dituduh, lalu yang poinnya terbanyak. Seri sempurna: kemenangan bersama.
+765|Tidak ada pertanyaan yang ditampilkan sebelum voting.
+766|Seperti mode Normal, tapi pertanyaan mayoritas tidak pernah diungkap sebelum voting. Jadi penyusup tidak tahu kalau mereka penyusup: semua orang hanya bisa mengandalkan jawaban dan diskusi. Menuduh jadi jauh lebih sulit.
+767|Tidak perlu balas dendam supaya ini jalan. Kalau balas dendam aktif, ia ditambahkan: tersangka yang terbongkar tetap mencoba menebak pertanyaannya.
+768|Varian Buta juga bisa diaktifkan di setelan lanjutan mode lain (Chaos, Blitz, Bertahan Hidup).
+769|Penyusupnya menulari yang lain.
+770|Mulai 5 pemain. Di awal, hanya satu pemain yang punya pertanyaan penyusup: <strong>pasien nol</strong>, dan dia tahu itu.
+771|Game ini punya beberapa ronde jawaban: tiap ronde, semua memberi jawaban baru.
+772|Di antara dua ronde, semua menutup mata; pasien nol mengambil ponsel dan menulari satu pemain. Lalu semua melihat kartunya lagi: yang tertular menemukan pertanyaan barunya dan mulai sekarang main untuk virus.
+773|Di akhir tiap ronde (kecuali yang terakhir), ada <strong>tes</strong>: grup boleh menunjuk siapa yang dikira pasien nol, atau melewatinya. Ketemu: wabah berhenti, tidak ada penularan lagi, tinggal membongkar yang terinfeksi. Meleset: pasien nol dapat +1.
+774|Tidak ada yang bisa tertular dua kali: pasien nol selalu memilih pemain yang masih sehat.
+775|1 penularan sampai 6 pemain, 2 sampai 10 pemain, 3 kalau lebih. Jumlah yang terinfeksi dan harus dibongkar diumumkan.
+776|Poin: sama seperti penyusup (+2 per pemain terinfeksi yang tidak terbongkar), dan +{pts} untuk pasien nol tiap pemain terinfeksi yang tidak pernah terbongkar.
+777|Petunjuk berharga: jawaban yang tiba-tiba berubah arah dari satu ronde ke ronde berikutnya.
+778|Peran (opsional)
+779|Nonaktif secara bawaan. Sepuluh peran dalam tiga keluarga, masing-masing dengan warnanya sendiri. Bunglon memilih keluarganya saat pembagian kartu, dan kartunya berubah ke warna pihak yang dipilih.
+780|{max} untuk {n}
+781|Jumlah peran dibatasi sesuai ukuran grup supaya game tetap mudah diikuti: {list} pemain. Tombol “Susun peran seimbang” mengundi satu set acak dalam batas ini yang tetap berada di zona seimbang.
+782|Voting
+783|<strong>Bersama</strong> (bawaan): grup sepakat dan memilih tersangka di ponsel.
+784|<strong>Rahasia</strong>: ponsel berpindah dari tangan ke tangan.
+785|Jumlah tersangka diumumkan (K): K pemain dengan suara terbanyak dituduh. Seri di batas: yang seri diuntungkan oleh keraguan.
+786|Jumlah tidak diketahui: pemain mana pun yang ditunjuk lebih dari separuh pemilih yang memberi suara akan dituduh.
+787|Abstain tidak dihitung. Memilih diri sendiri dilarang secara bawaan.
+788|Ada Wali Kota: suaranya dihitung dua kali, otomatis tanpa mengungkap siapa dia.
+789|Balas dendam
+790|Opsional. Pertanyaan mayoritas lalu tetap tersembunyi sampai voting selesai. Tiap tersangka yang terbongkar (termasuk Penipu dan Bunglon) mencoba menebaknya; grup menilai apakah sudah cukup dekat. Berhasil: +{pts} poin.
+791|Tanpa balas dendam, pertanyaan mayoritas ditampilkan selama debat.
+792|Poin
+793|Tiap tersangka yang terbongkar: +{pts} untuk setiap anggota mayoritas (di voting rahasia: +1 per tersangka yang kamu tunjuk).
+794|Game tanpa penyusup yang ditebak dengan benar: +{pts} untuk mayoritas.
+795|Tersangka tidak terbongkar: +{pts}.
+796|Balas dendam berhasil: +{pts}.
+797|Badut yang dituduh: +{bouffon}. Boneka yang tidak dituduh: +{pantin}.
+798|Pengkhianat: +{pts} kalau tidak dituduh, +{per} per orang tak bersalah yang dituduh salah (maksimal {max}). Tanpa balas dendam: dia sudah tahu pertanyaannya.
+799|Tuduhan salah: 0. Game dibatalkan: tanpa poin.
+800|Penyeimbangan pintar
+801|Aktif secara bawaan, bisa dimatikan di setelan lanjutan. Tidak pernah mengubah aturan dan tidak mengungkap apa pun.
+802|<strong>Setelan yang disarankan</strong> sesuai jumlah pemain: 1 penyusup sampai 6, 2 sampai 11, 3 kalau lebih (disesuaikan dengan level grup).
+803|<strong>Pengukur keseimbangan</strong>: perkiraan peluang mayoritas dengan konfigurasi yang dipilih, plus tips untuk menyeimbangkan. Zona sasaran: mayoritas menang di 45 sampai 70% game.
+804|<strong>Penyeimbangan otomatis</strong>: di luar zona, sebuah tombol menyarankan perubahan terkecil (satu sampai tiga setelan: penyusup, peran, kesulitan, varian…) yang mengembalikan game ke dalam zona. Tidak ada yang diterapkan tanpa persetujuanmu; pemain, paket, dan mode tidak berubah.
+805|<strong>Kesulitan adaptif</strong>: kalau grupmu hampir selalu berhasil membongkar penyusup, pasangan yang lebih halus lebih sering muncul; kalau sering tertipu, yang lebih mudah.
+806|<strong>Pembagian adil</strong>: pemain yang baru saja jadi penyusup atau punya peran punya peluang lebih kecil untuk mendapatkannya lagi dalam waktu dekat. Undiannya tetap acak.
+807|Koleksi musiman
+808|Halloween, Natal, musim panas, masuk sekolah, serta libur akhir tahun dan pertengahan tahun masing-masing punya koleksi pertanyaan sendiri, gratis selama musimnya (menurut tanggal perangkat) dan termasuk dalam “Buka semua” sepanjang tahun. Beranda berganti dekorasi selama musimnya; suasananya bisa dimatikan di Pengaturan.
+809|Ronde cermin
+810|Beberapa pasang hanya berbeda satu detail (“hari kerja” / “akhir pekan”). Baru ditandai saat pengungkapan. Seberapa sering muncul diatur di setelan lanjutan.
+811|Terjadi kesalahan.
+812|Ups, layar tidak tersedia
+813|Kesalahan tidak dikenal
+814|Datamu tidak hilang. Kembali ke beranda untuk melanjutkan.
+815|Kembali ke beranda
+816|Kembali
+817|Langkah {i} dari {n}
+818|Kurang
+819|Lebih
+820|{n} nyawa
+821|{n} nyawa
+822|Perkiraan keseimbangan
+823|Mayoritas akan menang sekitar {pct}% game
+824|Keunggulan penyusup

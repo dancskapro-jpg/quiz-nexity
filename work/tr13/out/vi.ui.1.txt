@@ -1,0 +1,824 @@
+1|Thoát ván chơi
+2|Thoát ván chơi?
+3|Ván này sẽ bị hủy: không tính điểm, không có thống kê.
+4|Thoát
+5|Chơi tiếp
+6|{n} nghi phạm cần vạch mặt
+7|{n} nghi phạm cần vạch mặt
+8|Không biết có bao nhiêu nghi phạm, có thể không có ai
+9|Từ {min} đến {max} nghi phạm
+10|Thẻ {i} trên {n}
+11|Vòng {round} · thẻ {i} / {n}
+12|Thẻ {i} / {n}
+13|Chuyền điện thoại cho
+14|Những người khác, quay mặt đi nhé.
+15|Mình là {name}
+16|Xem thẻ của mình
+17|Chạm để xem thẻ của bạn.
+18|Hiểu rồi
+19|Tắc kè · {family}
+20|Tùy bạn chọn
+21|Theo phe đối lập
+22|Theo số đông
+23|Chọn là không đổi được. Bạn chỉ thấy một câu hỏi duy nhất.
+24|Câu hỏi của bạn
+25|Vòng {round} / {rounds} · bạn vẫn khỏe mạnh: câu hỏi của bạn không đổi.
+26|Trả lời thành tiếng, đừng đọc câu hỏi của bạn.
+27|BẠN BỊ NHIỄM RỒI!
+28|VẪN BỊ NHIỄM
+29|Câu hỏi của bạn không giống của những người khác… và bạn biết điều đó.
+30|Vòng {round} / {rounds}.
+31|Sau vòng này, khi mọi người nhắm mắt, bạn sẽ lây nhiễm cho một người chơi (còn {n} lượt lây nhiễm).
+32|Sau vòng này, khi mọi người nhắm mắt, bạn sẽ lây nhiễm cho một người chơi (còn {n} lượt lây nhiễm).
+33|Hết lượt lây nhiễm: giờ bạn phải bảo vệ những người bị nhiễm cho đến lúc bỏ phiếu.
+34|Bệnh nhân số 0 đã chọn bạn. Câu hỏi của bạn vừa thay đổi.
+35|Giờ bạn chơi cho phe virus: đừng để bị lộ, và đổi câu trả lời cho thật khéo.
+36|Vòng {round} / {rounds}. Câu hỏi của bạn vẫn là câu hỏi của virus.
+37|Virus
+38|Không có nghi phạm nào cần vạch mặt.
+39|nghi phạm cần vạch mặt.
+40|nghi phạm cần vạch mặt.
+41|Gồm kẻ lạc đề, các vai phe đối lập và Tắc kè đã theo phe lạc đề.
+42|Bạn đã theo <strong>phe đối lập</strong>: bạn là nghi phạm cần bị vạch mặt.
+43|Bạn đã theo <strong>số đông</strong>.
+44|Ba câu trả lời có thể cho câu hỏi của số đông
+45|Đoán chủ đề rồi bịa một câu trả lời thật thuyết phục. Bạn có thể trả lời trước.
+46|Câu trả lời bắt buộc của bạn
+47|Đến lượt thì nói y nguyên như vậy, rồi tự bào chữa. Nếu không ai tố cáo bạn, bạn thắng.
+48|Thứ tự lượt nói
+49|Mù
+50|Vòng {round} / {rounds}
+51|Câu trả lời {i} / {n}
+52|Nói thành tiếng. Đừng nói câu hỏi của bạn.
+53|Câu trả lời (tùy chọn)
+54|VD: 12 phút
+55|Câu trả lời gần nhất
+56|Câu trả lời đã đưa ra
+57|Hết giờ của {name}.
+58|Xét nghiệm · vòng {round}
+59|Ai là bệnh nhân số 0?
+60|Bàn bạc một chút rồi cùng chọn ra một nghi phạm.
+61|Nếu đúng là bệnh nhân số 0, dịch dừng lại: không còn lây nhiễm nữa, chỉ còn phải tìm ra người bị nhiễm.
+62|Nếu đúng là bệnh nhân số 0, dịch dừng lại: không còn lây nhiễm nữa, chỉ còn phải tìm ra {n} người bị nhiễm.
+63|Nếu đúng là bệnh nhân số 0, thì chưa ai bị nhiễm: các bạn thắng ngay.
+64|Nếu đoán sai, họ được 1 điểm.
+65|Bệnh nhân số 0?
+66|Nếu không tìm ra họ, còn {n} lượt lây nhiễm.
+67|Nếu không tìm ra họ, còn {n} lượt lây nhiễm.
+68|Bỏ qua
+69|Xét nghiệm {name}
+70|Chọn một nghi phạm
+71|Xét nghiệm dương tính
+72|{name} chính là bệnh nhân số 0!
+73|Dịch dừng lại: không còn lây nhiễm nữa.
+74|Còn một người bị nhiễm cần vạch mặt khi bỏ phiếu.
+75|Còn {n} người bị nhiễm cần vạch mặt khi bỏ phiếu.
+76|Chưa ai bị nhiễm: ván này thắng rồi.
+77|Xét nghiệm âm tính
+78|Không phải {name}
+79|Bệnh nhân số 0 vẫn đang nhởn nhơ… và được 1 điểm. Cẩn thận: {name} vẫn có thể đã bị nhiễm.
+80|Sang bước lây nhiễm
+81|Tranh luận cuối
+82|Xem kết quả
+83|Lây nhiễm {i} / {n}
+84|Mọi người nhắm mắt lại
+85|Chỉ bệnh nhân số 0 mở mắt, cầm điện thoại và bấm nút.
+86|Đừng gây tiếng động: giữ mắt nhắm cho đến khi có tín hiệu.
+87|Mình là bệnh nhân số 0
+88|Bệnh nhân số 0
+89|Bạn lây cho ai?
+90|Người bạn chọn sẽ nhận câu hỏi của bạn và về phe bạn. Họ sẽ biết khi xem lại thẻ của mình.
+91|đã bị nhiễm
+92|Không âm thanh, không rung: sẽ không ai nghe thấy lựa chọn của bạn.
+93|Đặt điện thoại xuống và nhắm mắt lại
+94|Vài giây nữa, mọi người có thể mở mắt.
+95|Ai cũng xem lại thẻ của mình
+96|Mọi người mở mắt ra
+97|Ai cũng sẽ xem lại thẻ của mình: có thể có câu hỏi đã thay đổi…
+98|Tranh luận
+99|Câu hỏi của số đông
+100|Nếu không phải câu hỏi của bạn… thì bạn đã lạc đề.
+101|Chế độ Mù
+102|Câu hỏi bí mật
+103|Không ai được thấy câu hỏi trước khi bỏ phiếu.
+104|Câu hỏi được giấu cho đến sau khi bỏ phiếu.
+105|Chỉ dựa vào các câu trả lời và cuộc thảo luận. Ngay cả kẻ lạc đề cũng không biết mình là kẻ lạc đề.
+106|Gỡ gạc đang bật: nghi phạm bị vạch mặt có thể thử đoán câu hỏi này.
+107|Tạm dừng
+108|Tố cáo, tự bào chữa, giải thích câu trả lời của mình. Sẵn sàng thì bỏ phiếu.
+109|Hết giờ: sang phần bỏ phiếu.
+110|Sang bỏ phiếu
+111|Tiếp tục
+112|Xem lại câu hỏi của mình
+113|Ai muốn xem lại câu hỏi của mình?
+114|Họ xem một mình, những người khác quay mặt đi.
+115|Hủy
+116|Xem lại câu hỏi của bạn
+117|Xem lại thẻ của mình
+118|Chạm để xem lại thẻ của bạn.
+119|Xong rồi, giấu đi
+120|bạn
+121|Nghi phạm
+122|Không ai là kẻ lạc đề
+123|Tối đa {n} nghi phạm.
+124|Xác nhận: không có kẻ lạc đề
+125|Tố cáo
+126|Bỏ phiếu nhóm
+127|Ai đã lạc đề?
+128|Phiếu {i} / {n}
+129|Bỏ phiếu kín · chuyền điện thoại cho
+130|Không ai thấy phiếu của bạn.
+131|Đã lưu phiếu
+132|Đưa lại điện thoại nhé.
+133|Chọn nghi phạm của bạn
+134|Chọn nghi phạm của bạn
+135|Có một phiếu được tính gấp đôi: phiếu của Thị trưởng.
+136|Mình bỏ phiếu trắng
+137|Xác nhận phiếu của mình
+138|Gỡ gạc {i} / {n}
+139|Gỡ gạc
+140|Bị vạch mặt
+141|Cơ hội cuối
+142|{name}, câu hỏi của những người khác là gì?
+143|Cách trả lời
+144|Nói thành tiếng
+145|Viết ra
+146|Đáp án của bạn
+147|Mình nghĩ là…
+148|Nói đáp án của bạn thành tiếng. Cả nhóm sẽ đánh giá sau khi công bố.
+149|Đã đưa ra đáp án
+150|Kết quả gỡ gạc
+151|Câu hỏi của số đông là
+152|Cả nhóm quyết định: đáp án có đủ gần không?
+153|Trả lời miệng
+154|Trượt
+155|Đúng
+156|Người chơi {n}
+157|Hãy chọn ít nhất một gói đã mở khóa có chứa câu hỏi.
+158|Luật chơi
+159|Ai chơi?
+160|Người chơi
+161|từ {min} đến {max}
+162|Số người chơi
+163|Đổi avatar của {name}
+164|Tên của người chơi {n}
+165|Avatar ngẫu nhiên
+166|Tên và avatar được lưu trên điện thoại này cho lần sau.
+167|Tiếp tục
+168|Chọn avatar của bạn
+169|Avatar {n} (đã có người chọn, sẽ được đổi)
+170|Avatar {n}
+171|Avatar đã có người chọn sẽ được đổi với người chơi kia.
+172|Đóng
+173|Thường
+174|Chế độ cơ bản.
+175|Biết trước số kẻ lạc đề. Đơn giản và nhanh gọn.
+176|Hỗn loạn
+177|Có bao nhiêu kẻ lạc đề? Bí ẩn.
+178|Có thể không có ai, có thể có nhiều người. “Không có kẻ lạc đề” cũng là một đáp án.
+179|Blitz
+180|Mọi thứ diễn ra rất nhanh.
+181|5 giây để trả lời, 20 giây để tranh luận. Có thể chỉnh.
+182|Sinh tồn
+183|Mỗi người 3 mạng.
+184|Một loạt ván chơi liên tiếp. Người sống sót cuối cùng thắng.
+185|Tố cáo không có lưới an toàn.
+186|Câu hỏi của số đông không bao giờ hiện ra trước khi bỏ phiếu. Chỉ có câu trả lời và cuộc thảo luận là quan trọng.
+187|Kẻ lạc đề lây lan.
+188|Ban đầu chỉ có một kẻ lạc đề. Giữa các vòng, họ bí mật truyền câu hỏi của mình đi. Từ 5 người chơi.
+189|Chế độ nào?
+190|Chế độ chơi
+191|Kẻ lạc đề có vai
+192|Họ biết mình là kẻ lạc đề.
+193|Thám tử
+194|Họ giúp số đông.
+195|Đơn độc
+196|Họ chơi cho riêng mình.
+197|Bí mật chọn phe.
+198|kẻ lạc đề: từ 0 đến {max}, bốc thăm ngẫu nhiên
+199|{n} kẻ lạc đề
+200|{count} kẻ lạc đề
+201|kẻ lạc đề có vai: {list}
+202|vai đơn độc: {list}
+203|các vai đơn độc: {list}
+204|thám tử: {list}
+205|các thám tử: {list}
+206|{n} Tắc kè
+207|{n} Tắc kè
+208|Số đông, không có vai
+209|{name} (thám tử, số đông)
+210|Số đông hoặc kẻ lạc đề (bốc thăm bí mật)
+211|Kẻ lạc đề
+212|{name} (kẻ lạc đề có vai)
+213|{name} (vai đơn độc)
+214|{name} (tự chọn phe)
+215|<strong>{n}</strong> số đông
+216|trong đó có {list}
+217|0 đến {max}
+218|<strong>{range}</strong> kẻ lạc đề
+219|<strong>{n}</strong> kẻ lạc đề
+220|<strong>{count}</strong> kẻ lạc đề
+221|không biết mình là kẻ lạc đề
+222|không biết mình là kẻ lạc đề
+223|<strong>{n}</strong> kẻ lạc đề có vai
+224|<strong>{count}</strong> kẻ lạc đề có vai
+225|<strong>{n}</strong> đơn độc
+226|<strong>{n}</strong> Tắc kè
+227|<strong>{n}</strong> Tắc kè
+228|tự chọn phe
+229|Ai tham gia
+230|{n} người chơi
+231|Một chấm tròn = một người chơi. Ai nhận vai gì sẽ được bốc thăm ngẫu nhiên khi bắt đầu.
+232|Tự động cân bằng lại
+233|Không có chỉnh sửa đơn giản nào đủ: hãy thử tổ hợp vai khác hoặc chế độ khác.
+234|{n} trên 10
+235|Cân bằng lại ván chơi
+236|Số đông sẽ thắng khoảng <strong>{before}</strong> ván. Với thay đổi này: <strong>{after}</strong>.
+237|Số đông sẽ thắng khoảng <strong>{before}</strong> ván. Với những thay đổi này: <strong>{after}</strong>.
+238|Người chơi, gói câu hỏi và chế độ giữ nguyên.
+239|Giữ nguyên cấu hình của mình
+240|Áp dụng
+241|Đã cân bằng lại cấu hình.
+242|Sẽ bị nhiễm trong lúc chơi
+243|Số đông
+244|Virus
+245|Đội hình
+246|1 bệnh nhân số 0 và {n} lượt lây nhiễm
+247|1 bệnh nhân số 0 và {n} lượt lây nhiễm
+248|<strong>1</strong> bệnh nhân số 0 <span class="muted">có câu hỏi của kẻ lạc đề và biết điều đó</span>
+249|<strong>{n}</strong> lượt lây nhiễm <span class="muted">một lượt giữa mỗi vòng</span>
+250|<strong>{n}</strong> lượt lây nhiễm <span class="muted">một lượt giữa mỗi vòng</span>
+251|<strong>{n}</strong> người sẽ vẫn khỏe mạnh
+252|<strong>{count}</strong> người sẽ vẫn khỏe mạnh
+253|Diễn biến
+254|<strong>Chia thẻ.</strong> Bệnh nhân số 0 nhận câu hỏi của kẻ lạc đề, tất cả những người còn lại nhận câu hỏi của số đông.
+255|<strong>{n} vòng trả lời.</strong> Mỗi vòng, ai cũng đưa ra một câu trả lời mới.
+256|<strong>Lây nhiễm.</strong> Giữa hai vòng, mọi người nhắm mắt; bệnh nhân số 0 cầm điện thoại và lây nhiễm cho một người chơi. Sau đó ai cũng xem lại thẻ của mình: người bị nhiễm sẽ biết câu hỏi mới của mình.
+257|<strong>Bỏ phiếu.</strong> Phải vạch mặt {n} người bị nhiễm. Câu trả lời đổi hướng giữa hai vòng chính là manh mối!
+258|1 lượt lây nhiễm đến 6 người chơi, 2 lượt đến 10 người, 3 lượt nếu nhiều hơn. Chế độ này không có vai đặc biệt.
+259|Mục tiêu:
+260|Ví dụ
+261|Năng lực
+262|Chiến thắng
+263|Cần biết
+264|Bỏ
+265|Thêm
+266|Thị trưởng cần bỏ phiếu kín: phiếu của họ được tính gấp đôi mà không ai biết.
+267|Chuyển sang bỏ phiếu kín
+268|Đã bật bỏ phiếu kín.
+269|Thầy bói biết số kẻ lạc đề: chỉ có ích khi con số đó là bí mật (chế độ Hỗn loạn hoặc có Tắc kè trong ván).
+270|Thầy bói cũng bị bỏ: không có Tắc kè thì số kẻ lạc đề đã được biết trước.
+271|Tối đa {n} vai với {players} người chơi: hãy bỏ bớt một vai trước.
+272|Tối đa {n} vai với {players} người chơi: hãy bỏ bớt một vai trước.
+273|Không thể bốc thăm vai với thiết lập này: hãy thêm người chơi hoặc đổi số kẻ lạc đề.
+274|không có
+275|Có bao nhiêu kẻ lạc đề?
+276|Bốc thăm ngẫu nhiên mỗi ván, từ 0 đến {max}. Không ai biết có bao nhiêu.
+277|Số kẻ lạc đề trong chế độ Hỗn loạn
+278|Các thanh cho thấy khả năng có 0, 1, 2… kẻ lạc đề.
+279|Họ nhận một câu hỏi khác… mà không hề biết.
+280|Số kẻ lạc đề
+281|{n} kẻ lạc đề (nên chọn)
+282|{count} kẻ lạc đề (nên chọn)
+283|nên chọn
+284|{name} chơi thế nào?
+285|Bớt một
+286|Thêm một
+287|Chạm vào một vai để thêm, chạm <strong>?</strong> để xem cách chơi.
+288|Vai được bốc thăm
+289|Cân bằng cho {n} người chơi. Chạm vào một vai để xem cách chơi.
+290|Bốc lại
+291|Cân bằng lại
+292|Ai đấu với ai?
+293|Cách chơi
+294|Đơn giản
+295|Có kẻ lạc đề, không có năng lực.
+296|Có vai
+297|Bạn tự chọn.
+298|Bất ngờ
+299|Vai ngẫu nhiên.
+300|Tất cả
+301|Dễ
+302|Vừa
+303|Cao thủ
+304|Không bao giờ
+305|Thỉnh thoảng
+306|Thường xuyên
+307|{title}: {value}. {hint}
+308|Không giới hạn
+309|Tự do
+310|{n} cặp đang bật
+311|{n} cặp đang bật
+312|{n} cặp
+313|Đã khóa
+314|Câu hỏi và cài đặt
+315|Các câu hỏi
+316|Chỉ giữ gói Cổ điển
+317|Chọn tất cả
+318|Chạm vào một gói để chọn. Câu hỏi được rút từ các gói đã chọn.
+319|Các gói khác
+320|{n} gói cần mở khóa
+321|Cơ bản
+322|Theo chủ đề
+323|Bộ sưu tập theo mùa
+324|Cá nhân
+325|Thời gian tranh luận
+326|Độ dài tranh luận
+327|Cài đặt nâng cao
+328|{n} mục đã đổi
+329|{n} mục đã đổi
+330|Tùy chọn
+331|Chạm vào một ô để đổi.
+332|Bỏ phiếu
+333|Cùng lúc
+334|Kín
+335|Nói thành tiếng, cùng một lúc
+336|Lần lượt từng người, bí mật
+337|Bỏ phiếu trắng
+338|Được phép
+339|Không được phép
+340|Bỏ phiếu “không ai”
+341|Bỏ phiếu cho chính mình
+342|Được phép
+343|Không được phép
+344|Tự chỉ vào mình
+345|Có
+346|Không
+347|Bị vạch mặt, kẻ lạc đề được đoán câu hỏi: +1
+348|Giấu câu hỏi cho đến khi bỏ phiếu
+349|Thời gian trả lời
+350|Một đồng hồ cho mỗi người chơi
+351|Ghi lại câu trả lời
+352|Lưu lại bằng chữ viết
+353|Độ khó
+354|Các câu hỏi giống nhau nhiều hay ít
+355|Vòng gương
+356|Chỉ đổi một từ giữa hai câu hỏi
+357|Cân bằng
+358|Tự động
+359|Tắt
+360|Tự điều chỉnh theo nhóm của bạn
+361|Xem tóm tắt
+362|Bỏ phiếu thế nào?
+363|Mọi người cùng chỉ tay một lúc. Nhanh, nói thành tiếng.
+364|Điện thoại chuyền tay nhau, ai cũng bỏ phiếu một mình. Cần có cho Thị trưởng.
+365|Thị trưởng bị bỏ: họ cần bỏ phiếu kín.
+366|Mỗi người {n} giây, rồi đến người tiếp theo.
+367|Không đồng hồ: cứ thong thả.
+368|Độ khó của câu hỏi
+369|Một chút của mọi loại (nên chọn).
+370|Hai câu hỏi khá khác nhau: kẻ lạc đề dễ bị phát hiện.
+371|Các câu hỏi gần giống nhau.
+372|Các câu hỏi rất giống nhau: thắng thua nằm ở từng chi tiết.
+373|Luôn là hai câu hỏi khác nhau rõ rệt.
+374|Thỉnh thoảng chỉ đổi một từ (“ngày thường” / “cuối tuần”).
+375|Nhiều vòng chỉ đổi một từ hơn. Dành cho cao thủ.
+376|Gói đã khóa
+377|Bộ sưu tập miễn phí {window}. Phần còn lại của năm, bộ này nằm trong “Mở khóa tất cả”.
+378|Gói này được mở khóa trong cửa hàng.
+379|Để sau
+380|Xem cửa hàng
+381|Hãy thêm các cặp câu hỏi trong “Câu hỏi của mình” trước.
+382|Sửa
+383|Sẵn sàng chưa?
+384|Chế độ
+385|3 mạng
+386|Ai chơi
+387|1 bệnh nhân số 0 · {n} lượt lây nhiễm
+388|1 bệnh nhân số 0 · {n} lượt lây nhiễm
+389|{n} nghi phạm được báo trước
+390|{n} nghi phạm được báo trước
+391|Nghi phạm: chưa biết ({min} đến {max})
+392|Câu hỏi
+393|Cài đặt
+394|Tranh luận {n} giây
+395|Tranh luận không giới hạn
+396|bỏ phiếu cùng lúc
+397|bỏ phiếu kín
+398|gỡ gạc
+399|{n} giây để trả lời
+400|không cân bằng
+401|Tại sao?
+402|Bắt đầu phiên chơi
+403|Bắt đầu ván chơi
+404|{title}: đang miễn phí lúc này. Các bộ khác nằm trong “Mở khóa tất cả”.
+405|Mỗi bộ sưu tập miễn phí trong mùa của nó (sắp tới: {title}, sau {n} ngày nữa), và có sẵn cả năm trong “Mở khóa tất cả”.
+406|Mỗi bộ sưu tập miễn phí trong mùa của nó (sắp tới: {title}, sau {n} ngày nữa), và có sẵn cả năm trong “Mở khóa tất cả”.
+407|Mỗi bộ sưu tập miễn phí trong mùa của nó, và có sẵn cả năm trong “Mở khóa tất cả”.
+408|khá dễ
+409|khá tinh tế
+410|độ khó vừa
+411|Nhóm mới: bắt đầu với các câu hỏi {level}. Mức độ sẽ tự điều chỉnh sau mỗi ván.
+412|Ưu tiên các câu hỏi {level}.
+413|Độ khó được chỉnh tay: việc tự điều chỉnh câu hỏi đang tạm dừng.
+414|Nhóm này đã chơi {n} ván. {diff}
+415|Nhóm này đã chơi {n} ván. {diff}
+416| và 
+417|Trung lập
+418|Lạc đề
+419|Đúng chủ đề
+420|Lật tất cả
+421|Phán quyết…
+422|Công bố
+423|Cả nhóm đã tố cáo
+424|Bị tố cáo
+425|Không ai
+426|Cả nhóm tuyên bố: không có kẻ lạc đề.
+427|Không người chơi nào đủ số phiếu.
+428|Lật các vai
+429|Ai là ai
+430|vòng {n}
+431|phe đối lập
+432|phe số đông
+433|“{said}”
+434|Lật các câu hỏi
+435|Vòng gương
+436|Số đông
+437|Câu hỏi thay thế (không ai có câu này)
+438|{names} không có câu hỏi nào.
+439|{names} không có câu hỏi nào.
+440|{names} có câu hỏi của số đông… nhưng lại chơi cho phe lạc đề.
+441|{names} có câu hỏi của số đông… nhưng lại chơi cho phe lạc đề.
+442|Xem phán quyết
+443|Số đông thắng
+444|Thắng một phần
+445|Số đông thua
+446|Kết quả
+447|Chia sẻ kết quả
+448|{name} đã diễn thành công vai Chú hề!
+449|{name} gỡ gạc thành công (+1).
+450|{name} gỡ gạc hụt.
+451|{name}, Kẻ phản bội, đã gieo nghi ngờ (+{n}).
+452|{name}, Kẻ phản bội, đã lọt lưới (+{n}).
+453|{name}, Con rối, đã nói câu trả lời bắt buộc mà không bị tố cáo (+3).
+454|Bệnh nhân số 0: <strong>{name}</strong>
+455|bị nhiễm sau vòng {n}: <strong>{name}</strong>
+456|vòng {n} → {name} (trúng!)
+457|vòng {n} → {name} (hụt)
+458|Xét nghiệm: {list}.
+459|{name} là Thị trưởng: phiếu của họ được tính gấp đôi.
+460|−1 mạng
+461|Bị loại
+462|Cách tính phiếu
+463|Tổng kết buổi tối
+464|Xem người chiến thắng
+465|Ván tiếp theo
+466|Chơi lại
+467|Kết thúc phiên chơi
+468|Đổi luật
+469|Trang chủ
+470|Kết thúc phiên chơi?
+471|Bảng xếp hạng sẽ dựa trên số mạng hiện tại.
+472|Kết thúc
+473|Kiểm phiếu
+474|Không thể tạo ảnh trên thiết bị này.
+475|Chia sẻ buổi tối
+476|Hiện tên
+477|Chỉ khi mọi người đều đồng ý.
+478|Ảnh chia sẻ dạng dọc
+479|Nhấn giữ vào ảnh để lưu hoặc gửi. Không có ảnh hay âm thanh nào được ghi lại.
+480|Tổng kết buổi tối
+481|Chia sẻ
+482|Tối nay chưa có ván nào
+483|Bản tóm tắt sẽ đầy dần theo các ván đã kết thúc.
+484|ván
+485|lần tố cáo đúng (bỏ phiếu kín)
+486|lần tố cáo đúng
+487|Cúp
+488|Danh hiệu
+489|Xếp hạng
+490|{n} ván
+491|{n} ván
+492|{n} điểm
+493|Buổi tối bắt đầu lúc {time}. Một buổi tối mới sẽ bắt đầu sau 8 giờ không có ván nào.
+494|Bắt đầu buổi tối mới
+495|Buổi tối mới?
+496|Bản tóm tắt sẽ bắt đầu lại từ đầu. Thống kê chung vẫn được giữ.
+497|Bắt đầu lại
+498|Phiên Sinh tồn
+499|Đã chơi {n} ván. Mỗi ván vẫn là một vòng độc lập.
+500|Đã chơi {n} ván. Mỗi ván vẫn là một vòng độc lập.
+501|Khán giả
+502|Khán giả được nghe và bình luận, nhưng không nhận thẻ và không bỏ phiếu nữa.
+503|Kết thúc phiên chơi
+504|Cùng chiến thắng
+505|Người sống sót cuối cùng
+506|Phân định: số mạng còn lại, rồi ít lần bị tố cáo hơn, rồi đến điểm.
+507|Hộ chiếu
+508|Tạo và cập nhật hộ chiếu
+509|Mỗi tên một hộ chiếu, được cập nhật sau mỗi ván. Không cần tài khoản: dữ liệu nằm trên điện thoại này.
+510|Đã tắt: không tạo hộ chiếu mới, và các hộ chiếu cũ không thay đổi nữa. Thống kê chung và lịch sử vẫn tiếp tục.
+511|Chưa có hộ chiếu
+512|Chơi xong một ván: mỗi người chơi sẽ nhận hộ chiếu của mình.
+513|Hãy bật hộ chiếu để tạo ở ván sau.
+514|{n} lần thắng
+515|{n} lần thắng
+516|Xóa hộ chiếu của {name}
+517|Xóa tất cả hộ chiếu
+518|Xóa hộ chiếu sẽ xóa thống kê của tên đó trên điện thoại này. Lịch sử ván chơi vẫn được giữ. Hộ chiếu đã xóa sẽ được tạo lại nếu tên đó chơi tiếp (trừ khi đã tắt hộ chiếu).
+519|Đã bật chế độ riêng tư
+520|Các ván mới không cập nhật hộ chiếu.
+521|Xóa hộ chiếu của {name}?
+522|Thống kê của họ sẽ bị xóa khỏi điện thoại này. Lịch sử ván chơi vẫn được giữ.
+523|Xóa
+524|Đã xóa hộ chiếu.
+525|Xóa tất cả hộ chiếu?
+526|{n} hộ chiếu sẽ bị xóa khỏi điện thoại này. Lịch sử ván chơi vẫn được giữ.
+527|{n} hộ chiếu sẽ bị xóa khỏi điện thoại này. Lịch sử ván chơi vẫn được giữ.
+528|Xóa tất cả
+529|Đã xóa tất cả hộ chiếu.
+530|Hộ chiếu
+531|Hộ chiếu HORS SUJET
+532|Lần chơi đầu: {date}
+533|Đổi avatar
+534|ván
+535|thắng · {pct}%
+536|thắng · {pct}%
+537|điểm
+538|chuỗi thắng dài nhất
+539|là nghi phạm mà không bị bắt
+540|phiếu kín đúng
+541|Danh hiệu
+542|Vai yêu thích
+543|Chưa chơi vai đặc biệt nào.
+544|Bộ sưu tập vai · {got}/{total}
+545|Ván gần nhất: {date}.
+546|Đã diễn thành công vai Chú hề {n} lần.
+547|Gỡ gạc thành công: {n} lần.
+548|Xóa hộ chiếu này
+549|Avatar của {name}
+550|Thống kê của họ sẽ bị xóa khỏi thiết bị này. Lịch sử ván chơi vẫn được giữ.
+551|Hiện chưa tải được ngôn ngữ này.
+552|Tất cả câu hỏi đã được dịch: {total} gói trên {total}.
+553|{n} cặp
+554|Đã mở khóa
+555|Mở khóa
+556|Cửa hàng
+557|Bản dùng thử
+558|Giao dịch mua trong ứng dụng (App Store, Google Play) chưa được kết nối trong bản web này. “Mở khóa” sẽ mở nội dung trên thiết bị này, miễn phí, để bạn dùng thử. Giá hiển thị chỉ là giá tham khảo.
+559|Luôn miễn phí
+560|Mở khóa tất cả
+561|Gói cơ bản
+562|Gói theo chủ đề
+563|Miễn phí trong mùa của chúng, có sẵn cả năm trong “Mở khóa tất cả”. Không bán lẻ.
+564|{n} cặp · miễn phí {window}
+565|{n} cặp · miễn phí {window}
+566|Miễn phí
+567|Đã mở khóa
+568|Hết mùa
+569|Tùy chọn
+570|“Không quảng cáo”: bản này hoàn toàn không có quảng cáo. Sản phẩm này dành cho ứng dụng di động.
+571|Khôi phục giao dịch mua
+572|Mở khóa “{title}”?
+573|Bản dùng thử: không thanh toán. Nội dung chỉ được mở khóa trên thiết bị này.
+574|Mở khóa miễn phí
+575|Đã mở khóa {title}.
+576|Đã mở khóa {n} nội dung trên thiết bị này.
+577|Đã mở khóa {n} nội dung trên thiết bị này.
+578|Không có giao dịch nào để khôi phục trên thiết bị này.
+579|Câu hỏi của mình
+580|Các cặp câu hỏi của riêng bạn
+581|Hãy viết câu hỏi của riêng bạn, với những câu đùa và chuyện chỉ nhóm bạn hiểu. Chúng sẽ được trộn vào các gói chính thức.
+582|Nội dung “Câu hỏi của mình” cần mở khóa trong cửa hàng.
+583|{n} đang bật
+584|{n} đang bật
+585|Gần đây
+586|Sắp xếp
+587|Chưa có cặp nào
+588|Ví dụ: “Bạn mất bao lâu để chuẩn bị?” / “Bạn mất bao lâu để đi làm?”
+589|cấp {n}
+590|Bật
+591|Tắt
+592|Để chơi với chúng, hãy tick gói “Câu hỏi của mình” trong tùy chọn ván chơi.
+593|Thêm một cặp
+594|Xóa cặp này?
+595|Cặp này sẽ bị xóa vĩnh viễn khỏi thiết bị này.
+596|Sửa cặp câu hỏi
+597|Cặp mới
+598|Câu hỏi A
+599|Bạn muốn đến thăm nước nào?
+600|Câu hỏi B, gần giống
+601|Bạn muốn sống ở nước nào?
+602|Kiểu câu trả lời
+603|Cấp độ
+604|Mẹo: hai câu hỏi nên cần cùng một kiểu câu trả lời (hai khoảng thời gian, hai quốc gia…).
+605|Lưu
+606|Thống kê
+607|Các ván mới không được ghi lại.
+608|ván đã kết thúc
+609|người chơi
+610|Tóm tắt buổi tối
+611|Chưa có gì để hiển thị
+612|Chơi xong một ván: thống kê được lưu trên điện thoại này, không cần tài khoản.
+613|Theo người chơi
+614|Người chơi
+615|Ván
+616|Thắng
+617|Điểm
+618|Lừa
+619|Phiếu đúng
+620|Chú hề
+621|Gỡ gạc
+622|Lịch sử
+623|kẻ lạc đề
+624|Xóa thống kê
+625|Xóa thống kê?
+626|Các ván, danh hiệu và lịch sử sẽ bị xóa khỏi thiết bị này.
+627|Xóa
+628|Cài đặt
+629|Âm thanh
+630|Hiệu ứng âm thanh
+631|Rung
+632|Trên các điện thoại hỗ trợ.
+633|Bản này không có nhạc nền.
+634|Trợ năng
+635|Giảm hiệu ứng chuyển động
+636|Thẻ không lật 3D, không có pháo giấy.
+637|Cỡ chữ
+638|Bình thường
+639|Lớn
+640|Rất lớn
+641|Tương phản cao
+642|Giao diện theo mùa
+643|Trang trí màn hình chính và bộ sưu tập của mùa (Halloween, Giáng sinh, mùa hè, tựu trường, kỳ nghỉ).
+644|Ván mặc định
+645|Cùng nhau
+646|Cách bỏ phiếu mặc định
+647|Gỡ gạc của kẻ lạc đề
+648|Câu trả lời
+649|Thời gian trả lời
+650|Chế độ Hỗn loạn
+651|Phân bố của chế độ Hỗn loạn
+652|Hướng dẫn trước ván đầu tiên
+653|Các cài đặt này áp dụng cho thiết lập mới. Thiết lập gần nhất của bạn vẫn được nhớ.
+654|Quên thiết lập gần nhất
+655|Dữ liệu và quyền riêng tư
+656|Chế độ riêng tư
+657|Các ván chơi không được thêm vào thống kê hay lịch sử.
+658|Hộ chiếu người chơi
+659|Mỗi tên một hồ sơ (thống kê, vai yêu thích). Khi tắt: không tạo hay cập nhật nữa.
+660|Mọi thứ nằm trên thiết bị này: tên, thống kê, câu hỏi, cài đặt. Không tài khoản, không gửi dữ liệu, không quảng cáo và không đo lượng người dùng trong bản này.
+661|Chú ý: trình duyệt đang chặn bộ nhớ cục bộ, sẽ không có gì được giữ lại sau khi đóng.
+662|Đặt lại vòng xoay câu hỏi
+663|Đặt lại cân bằng của các nhóm
+664|Quên các tên đã lưu
+665|Xóa toàn bộ dữ liệu
+666|Giới thiệu
+667|Ngôn ngữ: tiếng Việt. Giao diện sẵn sàng đón thêm các ngôn ngữ khác.
+668|phiên bản {v} (web, thử nghiệm) · {pairs} cặp chính thức trong {packs} gói · 3 đến 16 người chơi.
+669|Luật chơi đầy đủ
+670|Không có hộ chiếu nào để xóa.
+671|Đã quên thiết lập gần nhất.
+672|Quên các tên?
+673|Danh sách người chơi đã lưu sẽ bị xóa sạch.
+674|Quên
+675|Đã quên các tên.
+676|Đặt lại cân bằng?
+677|Cấp độ của các nhóm và cách chia vai sẽ bắt đầu lại từ đầu.
+678|Đặt lại
+679|Đã đặt lại cân bằng.
+680|Đặt lại vòng xoay?
+681|Các cặp đã chơi có thể xuất hiện lại từ ván sau.
+682|Đã đặt lại vòng xoay.
+683|Xóa toàn bộ dữ liệu?
+684|Tên, thống kê, câu hỏi cá nhân, nội dung đã mở khóa thử và cài đặt sẽ bị xóa khỏi thiết bị này.
+685|Xóa hết
+686|Đã xóa toàn bộ dữ liệu.
+687|Cân bằng của các nhóm bạn
+688|câu hỏi khá dễ
+689|câu hỏi khá tinh tế
+690|câu hỏi độ khó vừa
+691|Số đông thắng khoảng <strong>{pct}%</strong> · {level}
+692|Còn {n} ván nữa trước khi chỉnh cấp độ · {level}
+693|Còn {n} ván nữa trước khi chỉnh cấp độ · {level}
+694|Các ván gần đây
+695|thắng
+696|một phần
+697|thua
+698|CHẾ ĐỘ HỖN LOẠN
+699|CHẾ ĐỘ BLITZ
+700|CHẾ ĐỘ SINH TỒN
+701|CHẾ ĐỘ MÙ
+702|VÁN
+703|SỐ ĐÔNG
+704|KHÔNG AI CÓ CÂU NÀY
+705|Cùng một buổi tối. Không cùng một câu hỏi.
+706|TỔNG KẾT BUỔI TỐI
+707|{n}% tố cáo đúng
+708|Bản dùng thử: mở khóa trên máy, không thanh toán
+709|Sản phẩm không xác định.
+710|Ván đang chơi
+711|{n} người chơi
+712|Bỏ cuộc
+713|Phiên Sinh tồn đang diễn ra
+714|{n} người sống sót
+715|{n} người sống sót
+716|Kết thúc
+717|Đã sửa bản lưu
+718|Một phần dữ liệu cục bộ không đọc được và đã bị đặt lại.
+719|Bộ sưu tập theo mùa
+720|Miễn phí {dates}.
+721|Chơi
+722|Cùng nhóm, cùng luật
+723|Menu
+724|Bỏ ván này?
+725|Ván này sẽ không được tính vào điểm số hay thống kê.
+726|Kết thúc phiên Sinh tồn?
+727|Số mạng hiện tại sẽ bị xóa. Các ván đã chơi vẫn nằm trong thống kê.
+728|chia thẻ
+729|trả lời
+730|tranh luận
+731|bỏ phiếu
+732|kết quả
+733|Chỉ một chiếc điện thoại
+734|Điện thoại chuyền tay nhau. Ai cũng xem thẻ của mình trong bí mật, rồi giấu đi.
+735|Gần như cùng một câu hỏi
+736|Gần như ai cũng nhận cùng một câu hỏi. Một hoặc vài người nhận câu hỏi khác, rất gần giống. Họ không biết điều đó.
+737|Trả lời thành tiếng
+738|Ai cũng nói câu trả lời của mình mà không bao giờ đọc câu hỏi. Một câu trả lời kỳ cục chưa chắc là có tội.
+739|Tranh luận, bỏ phiếu
+740|Tìm xem ai đã lạc đề. Sau đó mọi thứ được công bố: vai, câu hỏi, điểm. Một ván = một vòng.
+741|Trang {i} trên {n}
+742|Quay lại
+743|Bắt đầu thôi
+744|Xong
+745|Tiếp
+746|Mục tiêu
+747|Ý tưởng
+748|Số đông bí mật nhận một câu hỏi. Một hoặc vài <strong>kẻ lạc đề</strong> nhận một câu hỏi khác nhưng rất gần giống, mà không biết. Ai cũng trả lời thành tiếng, không nói ra câu hỏi của mình. Cả nhóm tranh luận, rồi bỏ phiếu để vạch mặt những người đã lạc đề.
+749|<strong>3 đến 16 người chơi, chỉ một chiếc điện thoại. Một ván = một vòng duy nhất.</strong> Sau đó: chơi lại, đổi luật hoặc thoát.
+750|Quên câu hỏi rồi? Trong lúc trả lời và tranh luận, “Xem lại câu hỏi của mình” cho phép một người xem lại thẻ một mình, như lúc chia thẻ. Đồng hồ tranh luận sẽ dừng trong lúc họ xem.
+751|Các chế độ
+752|Biết trước số kẻ lạc đề.
+753|Chế độ mặc định. Kẻ lạc đề thông thường không biết mình là kẻ lạc đề.
+754|Không, một hoặc nhiều kẻ lạc đề. Không ai biết.
+755|Số kẻ lạc đề được bốc thăm ngẫu nhiên và không bao giờ được báo trước. Khi bỏ phiếu, “Không có kẻ lạc đề” là một đáp án hợp lệ: số đông thắng nếu đoán đúng.
+756|5 giây để trả lời, 20 giây để tranh luận.
+757|Mỗi người chơi có một đồng hồ để trả lời; hết giờ thì đến người tiếp theo. Thời lượng được chỉnh trước ván chơi.
+758|3 mạng, nhiều ván, một người sống sót.
+759|Một phiên Sinh tồn nối liền các ván độc lập. Ai cũng bắt đầu với 3 mạng.
+760|Nghi phạm bị vạch mặt: −1 mạng.
+761|Người vô tội bị tố cáo oan: −1 mạng.
+762|Chú hề bị tố cáo không mất gì: đó chính là mục tiêu của họ.
+763|Hết mạng thì thành khán giả: được nghe nhưng không bỏ phiếu nữa.
+764|Phiên chơi dừng khi còn dưới 3 người chơi. Ai nhiều mạng nhất thắng; nếu hòa thì ai ít bị tố cáo nhất, rồi đến ai nhiều điểm nhất. Hòa hoàn toàn: cùng chiến thắng.
+765|Không hiện câu hỏi nào trước khi bỏ phiếu.
+766|Giống chế độ Thường, nhưng câu hỏi của số đông không bao giờ được tiết lộ trước khi bỏ phiếu. Vì vậy kẻ lạc đề không biết mình là kẻ lạc đề: ai cũng chỉ có thể dựa vào các câu trả lời và cuộc thảo luận. Việc tố cáo khó hơn nhiều.
+767|Không cần gỡ gạc thì chế độ này vẫn chạy. Nếu bật gỡ gạc thì nó được cộng thêm: nghi phạm bị vạch mặt vẫn thử đoán câu hỏi.
+768|Biến thể Mù cũng có thể được bật trong cài đặt nâng cao của các chế độ khác (Hỗn loạn, Blitz, Sinh tồn).
+769|Kẻ lạc đề lây sang người khác.
+770|Từ 5 người chơi. Lúc đầu, chỉ một người chơi có câu hỏi của kẻ lạc đề: <strong>bệnh nhân số 0</strong>, và họ biết điều đó.
+771|Ván chơi có nhiều vòng trả lời: mỗi vòng, ai cũng đưa ra một câu trả lời mới.
+772|Giữa hai vòng, mọi người nhắm mắt; bệnh nhân số 0 cầm điện thoại và lây nhiễm cho một người chơi. Sau đó ai cũng xem lại thẻ của mình: người bị nhiễm biết câu hỏi mới của mình và từ giờ chơi cho phe virus.
+773|Cuối mỗi vòng (trừ vòng cuối), có bước <strong>xét nghiệm</strong>: cả nhóm có thể chỉ ra người mà họ nghĩ là bệnh nhân số 0, hoặc bỏ qua. Tìm ra: dịch dừng lại, không lây nhiễm nữa, chỉ còn phải vạch mặt những người bị nhiễm. Hụt: bệnh nhân số 0 được +1.
+774|Không ai bị nhiễm hai lần: bệnh nhân số 0 luôn chọn một người còn khỏe mạnh.
+775|1 lượt lây nhiễm đến 6 người chơi, 2 lượt đến 10, 3 lượt nếu nhiều hơn. Số người bị nhiễm cần vạch mặt được báo trước.
+776|Điểm: như với kẻ lạc đề (+2 cho mỗi người bị nhiễm không bị vạch mặt), và +{pts} cho bệnh nhân số 0 với mỗi người bị nhiễm chưa từng bị vạch mặt.
+777|Manh mối quý giá: một câu trả lời đổi hướng từ vòng này sang vòng khác.
+778|Các vai (tùy chọn)
+779|Mặc định là tắt. Mười vai chia thành ba nhóm, mỗi nhóm một màu. Tắc kè chọn nhóm của mình lúc chia thẻ, và thẻ của họ lấy màu của phe đã chọn.
+780|{max} cho {n}
+781|Số vai bị giới hạn theo quy mô nhóm để ván chơi vẫn dễ theo dõi: {list} người chơi. Nút “Tạo vai cân bằng” bốc ngẫu nhiên một bộ vai trong giới hạn này, luôn nằm trong vùng cân bằng.
+782|Bỏ phiếu
+783|<strong>Cùng nhau</strong> (mặc định): cả nhóm thống nhất và chọn các nghi phạm trên điện thoại.
+784|<strong>Kín</strong>: điện thoại chuyền tay nhau.
+785|Có báo trước số nghi phạm (K): K người có nhiều phiếu nhất bị tố cáo. Hòa ở ngưỡng cuối: những người hòa được hưởng lợi từ sự nghi ngờ.
+786|Không biết số lượng: bất kỳ người chơi nào bị hơn một nửa số người đã bỏ phiếu chỉ tên đều bị tố cáo.
+787|Phiếu trắng không được tính. Bỏ phiếu cho chính mình mặc định là không được phép.
+788|Có Thị trưởng trong ván: phiếu của họ được tính gấp đôi, tự động áp dụng mà không lộ họ là ai.
+789|Gỡ gạc
+790|Tùy chọn. Khi đó câu hỏi của số đông được giấu cho đến sau khi bỏ phiếu. Mỗi nghi phạm bị vạch mặt (kể cả Kẻ mạo danh và Tắc kè) thử đoán câu hỏi đó; cả nhóm đánh giá xem có đủ gần không. Thành công: +{pts} điểm.
+791|Không gỡ gạc thì câu hỏi của số đông được hiển thị trong lúc tranh luận.
+792|Điểm số
+793|Mỗi nghi phạm bị vạch mặt: +{pts} cho mỗi thành viên số đông (bỏ phiếu kín: +1 cho mỗi nghi phạm bạn đã chỉ đúng).
+794|Ván không có kẻ lạc đề mà đoán đúng: +{pts} cho số đông.
+795|Nghi phạm không bị vạch mặt: +{pts}.
+796|Gỡ gạc thành công: +{pts}.
+797|Chú hề bị tố cáo: +{bouffon}. Con rối không bị tố cáo: +{pantin}.
+798|Kẻ phản bội: +{pts} nếu không bị tố cáo, +{per} cho mỗi người vô tội bị tố cáo oan (tối đa {max}). Không có gỡ gạc: họ đã biết câu hỏi rồi.
+799|Tố cáo sai: 0. Ván bị bỏ giữa chừng: không có điểm.
+800|Cân bằng thông minh
+801|Mặc định là bật, có thể tắt trong cài đặt nâng cao. Nó không bao giờ đổi luật và không tiết lộ gì.
+802|<strong>Thiết lập khuyên dùng</strong> theo số người chơi: 1 kẻ lạc đề đến 6 người, 2 đến 11, 3 nếu nhiều hơn (điều chỉnh theo trình độ của nhóm).
+803|<strong>Thước đo cân bằng</strong>: ước tính cơ hội thắng của số đông với thiết lập đã chọn, kèm gợi ý để cân bằng lại. Vùng nhắm tới: số đông thắng từ 45 đến 70% số ván.
+804|<strong>Tự động cân bằng lại</strong>: khi ngoài vùng, một nút đề xuất thay đổi nhỏ nhất (từ một đến ba cài đặt: kẻ lạc đề, vai, độ khó, biến thể…) để đưa ván chơi về lại vùng. Không có gì được áp dụng nếu bạn chưa đồng ý; người chơi, gói câu hỏi và chế độ không đổi.
+805|<strong>Độ khó thích ứng</strong>: nếu nhóm bạn hầu như lúc nào cũng vạch mặt được kẻ lạc đề, các cặp tinh tế hơn sẽ xuất hiện nhiều hơn; nếu hay bị lừa, các cặp đơn giản hơn sẽ xuất hiện.
+806|<strong>Chia đều</strong>: người vừa làm kẻ lạc đề hoặc vừa có vai sẽ ít có khả năng bị trúng lại ngay. Việc bốc thăm vẫn ngẫu nhiên.
+807|Các bộ sưu tập theo mùa
+808|Halloween, Giáng sinh, mùa hè, tựu trường và kỳ nghỉ đông, xuân đều có bộ câu hỏi riêng, miễn phí trong mùa của chúng (theo ngày của thiết bị) và có sẵn cả năm trong “Mở khóa tất cả”. Màn hình chính đổi giao diện trong mùa; có thể tắt giao diện này trong Cài đặt.
+809|Vòng gương
+810|Một số cặp chỉ khác nhau một chi tiết (“ngày thường” / “cuối tuần”). Chúng chỉ được đánh dấu khi công bố. Tần suất xuất hiện được chỉnh trong cài đặt nâng cao.
+811|Đã có lỗi xảy ra.
+812|Ối, màn hình không dùng được
+813|Lỗi không xác định
+814|Dữ liệu của bạn không mất. Hãy quay về trang chủ để tiếp tục.
+815|Về trang chủ
+816|Quay lại
+817|Bước {i} trên {n}
+818|Ít hơn
+819|Nhiều hơn
+820|{n} mạng
+821|{n} mạng
+822|Mức cân bằng ước tính
+823|Số đông sẽ thắng khoảng {pct}% số ván
+824|Lợi thế kẻ lạc đề

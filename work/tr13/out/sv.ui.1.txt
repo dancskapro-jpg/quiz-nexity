@@ -1,0 +1,824 @@
+1|Lämna spelet
+2|Lämna spelet?
+3|Spelet avbryts: inga poäng, ingen statistik.
+4|Lämna
+5|Fortsätt spela
+6|{n} misstänkt att avslöja
+7|{n} misstänkta att avslöja
+8|Okänt antal misstänkta, kanske inga alls
+9|Mellan {min} och {max} misstänkta
+10|Kort {i} av {n}
+11|Runda {round} · kort {i} / {n}
+12|Kort {i} / {n}
+13|Ge telefonen till
+14|Alla andra tittar bort.
+15|Jag är {name}
+16|Visa mitt kort
+17|Tryck för att visa ditt kort.
+18|Uppfattat
+19|Kameleont · {family}
+20|Du väljer
+21|Gå med motståndarna
+22|Gå med majoriteten
+23|Slutgiltigt val. Du får bara se en fråga.
+24|Din fråga
+25|Runda {round} / {rounds} · du är fortfarande frisk: din fråga ändras inte.
+26|Svara högt, utan att läsa upp din fråga.
+27|DU ÄR SMITTAD!
+28|FORTFARANDE SMITTAD
+29|Din fråga är inte de andras… och det vet du.
+30|Runda {round} / {rounds}.
+31|Efter den här rundan, medan alla blundar, smittar du en spelare ({n} smitta kvar).
+32|Efter den här rundan, medan alla blundar, smittar du en spelare ({n} smittor kvar).
+33|Inga fler smittor: nu gäller det att skydda dina smittade fram till omröstningen.
+34|Patient noll valde dig. Din fråga har just ändrats.
+35|Nu spelar du för viruset: se till att inte bli avslöjad och byt svar mjukt.
+36|Runda {round} / {rounds}. Din fråga är fortfarande virusets.
+37|Virus
+38|Inga misstänkta att avslöja.
+39|misstänkt att avslöja.
+40|misstänkta att avslöja.
+41|Inklusive inkräktare, motståndarroller och Kameleonter som gått över till inkräktarna.
+42|Du gick med <strong>motståndarna</strong>: du är en misstänkt att avslöja.
+43|Du gick med <strong>majoriteten</strong>.
+44|Tre möjliga svar på majoritetens fråga
+45|Gissa ämnet och hitta på ett trovärdigt svar. Du får svara först.
+46|Ditt påtvingade svar
+47|Säg det exakt som det står när det är din tur och försvara dig sedan. Om ingen anklagar dig vinner du.
+48|Turordning
+49|Blind
+50|Runda {round} / {rounds}
+51|Svar {i} / {n}
+52|Högt. Säg inte din fråga.
+53|Svar (valfritt)
+54|T.ex. 12 minuter
+55|Senast givna svar
+56|Givet svar
+57|Tiden är ute för {name}.
+58|Testning · runda {round}
+59|Vem är patient noll?
+60|Prata ihop er en stund och peka sedan ut en misstänkt tillsammans.
+61|Om det är patient noll stoppas epidemin: inga fler smittor, då återstår bara att hitta den smittade.
+62|Om det är patient noll stoppas epidemin: inga fler smittor, då återstår bara att hitta de {n} smittade.
+63|Om det är patient noll har ingen smittats än: ni vinner direkt.
+64|Om ni har fel får hen 1 poäng.
+65|Patient noll?
+66|Det finns {n} smitta kvar om ni inte hittar hen.
+67|Det finns {n} smittor kvar om ni inte hittar hen.
+68|Hoppa över
+69|Testa {name}
+70|Välj en misstänkt
+71|Positivt test
+72|{name} var patient noll!
+73|Epidemin stoppas: inga fler smittor.
+74|En smittad kvar att avslöja i omröstningen.
+75|{n} smittade kvar att avslöja i omröstningen.
+76|Ingen har smittats: spelet är vunnet.
+77|Negativt test
+78|Det är inte {name}
+79|Patient noll går fortfarande lös… och får 1 poäng. Se upp: {name} kan ändå ha blivit smittad.
+80|Gå till smittning
+81|Slutdebatt
+82|Se resultatet
+83|Smitta {i} / {n}
+84|Alla blundar
+85|Patient noll, och bara hen, öppnar ögonen, tar telefonen och trycker på knappen.
+86|Inget ljud: håll ögonen stängda tills signalen.
+87|Jag är patient noll
+88|Patient noll
+89|Vem smittar du?
+90|Ditt val får din fråga och går med i ditt lag. Hen får veta det när hen tittar på sitt kort igen.
+91|redan smittad
+92|Inget ljud, ingen vibration: ingen hör ditt val.
+93|Lägg ner telefonen och blunda
+94|Om några sekunder kan alla öppna ögonen igen.
+95|Alla tittar på sitt kort igen
+96|Alla öppnar ögonen
+97|Alla ska titta på sitt kort igen: en fråga kan ha ändrats…
+98|Debatt
+99|Majoritetens fråga
+100|Om det inte var din… var du off topic.
+101|Blindläge
+102|Hemlig fråga
+103|Ingen får se frågan före omröstningen.
+104|Den förblir dold tills omröstningen är över.
+105|Lita bara på svaren och diskussionen. Inte ens inkräktarna vet att de är det.
+106|Revansch på: avslöjade misstänkta kan försöka gissa den.
+107|Paus
+108|Anklaga, försvara er, motivera era svar. Rösta när ni är redo.
+109|Tiden är ute: dags att rösta.
+110|Gå till omröstningen
+111|Fortsätt
+112|Se min fråga igen
+113|Vem vill se sin fråga igen?
+114|Hen tittar själv, alla andra tittar bort.
+115|Avbryt
+116|Se din fråga igen
+117|Se mitt kort igen
+118|Tryck för att se ditt kort igen.
+119|Klart, dölj
+120|du
+121|Misstänkt
+122|Ingen är inkräktare
+123|Högst {n} misstänkta.
+124|Bekräfta: ingen inkräktare
+125|Anklaga
+126|Gruppens omröstning
+127|Vem var off topic?
+128|Röst {i} / {n}
+129|Hemlig röst · ge telefonen till
+130|Ingen får se din röst.
+131|Rösten är sparad
+132|Ge tillbaka telefonen.
+133|Välj din eller dina misstänkta
+134|Välj din misstänkta
+135|En röst räknas dubbelt: Borgmästarens.
+136|Jag lägger ner min röst
+137|Bekräfta min röst
+138|Revansch {i} / {n}
+139|Revansch
+140|Avslöjad
+141|Sista chansen
+142|{name}, vilken fråga hade de andra?
+143|Så svarar du
+144|Högt
+145|Skriftligt
+146|Din gissning
+147|Jag tror att det var…
+148|Säg din gissning högt. Gruppen bedömer efter avslöjandet.
+149|Gissning gjord
+150|Revanschens dom
+151|Majoritetens fråga var
+152|Gruppen avgör: är gissningen tillräckligt nära?
+153|Muntligt svar
+154|Bom
+155|Godkänd
+156|Spelare {n}
+157|Välj minst ett upplåst paket som innehåller frågor.
+158|Regler
+159|Vem spelar?
+160|Spelare
+161|{min} till {max}
+162|Antal spelare
+163|Byt {name}s avatar
+164|Spelare {n}s förnamn
+165|Slumpmässiga avatarer
+166|Namn och avatarer sparas på den här telefonen till nästa gång.
+167|Fortsätt
+168|Välj din avatar
+169|Avatar {n} (redan tagen, byts)
+170|Avatar {n}
+171|En avatar som redan är tagen byter plats med den andra spelaren.
+172|Stäng
+173|Normal
+174|Grundspelet.
+175|Antalet inkräktare tillkännages. Enkelt och snabbt.
+176|Kaos
+177|Hur många inkräktare? Ett mysterium.
+178|Kanske ingen, kanske flera. ”Ingen inkräktare” blir ett möjligt svar.
+179|Blitz
+180|Allt går jättefort.
+181|5 sekunder att svara, 20 att debattera. Kan justeras.
+182|Överlevnad
+183|3 liv var.
+184|En serie spel i rad. Sista överlevaren vinner.
+185|Anklaga utan skyddsnät.
+186|Majoritetens fråga visas aldrig före omröstningen. Bara svaren och diskussionen räknas.
+187|Inkräktaren smittar.
+188|Bara en inkräktare från början. Mellan rundorna för hen i hemlighet vidare sin fråga. Från 5 spelare.
+189|Vilket läge?
+190|Spelläge
+191|Inkräktare med roll
+192|De vet att de är inkräktare.
+193|Utredare
+194|De hjälper majoriteten.
+195|Solo
+196|De spelar bara för sig själva.
+197|Väljer sida i hemlighet.
+198|inkräktare: 0 till {max}, lottas
+199|{n} inkräktare
+200|{count} inkräktare
+201|inkräktare med roll: {list}
+202|soloroll: {list}
+203|soloroller: {list}
+204|utredare: {list}
+205|utredare: {list}
+206|{n} Kameleont
+207|{n} Kameleonter
+208|Majoritet, utan roll
+209|{name} (utredare, majoritet)
+210|Majoritet eller inkräktare (hemlig lottning)
+211|Inkräktare
+212|{name} (inkräktare med roll)
+213|{name} (soloroll)
+214|{name} (väljer sida)
+215|<strong>{n}</strong> i majoriteten
+216|bland dem {list}
+217|0 till {max}
+218|<strong>{range}</strong> inkräktare
+219|<strong>{n}</strong> inkräktare
+220|<strong>{count}</strong> inkräktare
+221|vet inte om det
+222|vet inte om det
+223|<strong>{n}</strong> inkräktare med roll
+224|<strong>{count}</strong> inkräktare med roll
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kameleont
+227|<strong>{n}</strong> Kameleonter
+228|väljer sida
+229|Vilka är med
+230|{n} spelare
+231|En prick = en spelare. Vem som får vad lottas när spelet startar.
+232|Balansera om automatiskt
+233|Ingen enkel justering räcker: prova en annan rollkombination eller ett annat läge.
+234|{n} av 10
+235|Balansera om spelet
+236|Majoriteten skulle vinna ungefär <strong>{before}</strong> spel. Med den här ändringen: <strong>{after}</strong>.
+237|Majoriteten skulle vinna ungefär <strong>{before}</strong> spel. Med de här ändringarna: <strong>{after}</strong>.
+238|Spelare, paket och läge ändras inte.
+239|Behåll min inställning
+240|Använd
+241|Inställningen är ombalanserad.
+242|Blir smittad under spelets gång
+243|Majoritet
+244|Viruset
+245|Uppställning
+246|1 patient noll och {n} smitta
+247|1 patient noll och {n} smittor
+248|<strong>1</strong> patient noll <span class="muted">har inkräktarnas fråga och vet om det</span>
+249|<strong>{n}</strong> smitta <span class="muted">en mellan varje runda</span>
+250|<strong>{n}</strong> smittor <span class="muted">en mellan varje runda</span>
+251|<strong>{n}</strong> förblir friska
+252|<strong>{count}</strong> förblir friska
+253|Så går det till
+254|<strong>Utdelning.</strong> Patient noll får inkräktarnas fråga, alla andra får majoritetens fråga.
+255|<strong>{n} svarsrundor.</strong> Varje runda ger alla ett nytt svar.
+256|<strong>Smitta.</strong> Mellan två rundor blundar alla; patient noll tar telefonen och smittar en spelare. Sedan tittar alla på sitt kort igen: den smittade upptäcker sin nya fråga.
+257|<strong>Omröstning.</strong> Ni måste avslöja de {n} smittade. Ett svar som byter riktning mellan två rundor är en ledtråd!
+258|1 smitta upp till 6 spelare, 2 upp till 10, 3 därutöver. Inga specialroller i det här läget.
+259|Mål:
+260|Exempel
+261|Kraft
+262|Seger
+263|Bra att veta
+264|Ta bort
+265|Lägg till
+266|Borgmästaren behöver hemlig omröstning: rösten räknas dubbelt utan att någon vet om det.
+267|Byt till hemlig omröstning
+268|Hemlig omröstning på.
+269|Siaren känner till antalet inkräktare: det är bara användbart om antalet är hemligt (Kaosläge eller en Kameleont i spel).
+270|Siaren tas bort också: utan Kameleont är antalet inkräktare känt.
+271|Högst {n} roll med {players} spelare: ta bort en först.
+272|Högst {n} roller med {players} spelare: ta bort en först.
+273|Det går inte att lotta roller med den här inställningen: lägg till spelare eller ändra antalet inkräktare.
+274|ingen
+275|Hur många inkräktare?
+276|Lottas varje spel, mellan 0 och {max}. Ingen vet hur många.
+277|Antal inkräktare i Kaos
+278|Staplarna visar oddsen för 0, 1, 2… inkräktare.
+279|De får en annan fråga… utan att veta om det.
+280|Antal inkräktare
+281|{n} inkräktare (rekommenderas)
+282|{count} inkräktare (rekommenderas)
+283|rekommenderas
+284|Hur spelar {name}?
+285|En färre
+286|En till
+287|Tryck på en roll för att lägga till den, på <strong>?</strong> för att se hur den spelas.
+288|Lottade roller
+289|Balanserat för {n} spelare. Tryck på en roll för att se hur den spelas.
+290|Lotta igen
+291|Balansera om
+292|Vem spelar mot vem?
+293|Så spelar du
+294|Enkelt
+295|Inkräktare, inga krafter.
+296|Med roller
+297|Ni väljer.
+298|Överraskning
+299|Slumpade roller.
+300|Alla
+301|Lätt
+302|Medel
+303|Expert
+304|Aldrig
+305|Ibland
+306|Ofta
+307|{title}: {value}. {hint}
+308|Ingen gräns
+309|Fri
+310|{n} aktivt par
+311|{n} aktiva par
+312|{n} par
+313|Låst
+314|Frågor och inställningar
+315|Frågorna
+316|Behåll bara Klassiskt
+317|Markera alla
+318|Tryck på ett paket för att markera det. Frågorna lottas från de markerade paketen.
+319|Andra paket
+320|{n} att låsa upp
+321|Grunder
+322|Teman
+323|Säsongskollektioner
+324|Personligt
+325|Debatttid
+326|Debattens längd
+327|Avancerade inställningar
+328|{n} ändrad
+329|{n} ändrade
+330|Valfritt
+331|Tryck på en ruta för att ändra den.
+332|Omröstning
+333|Tillsammans
+334|Hemligt
+335|Högt, allihop på en gång
+336|En i taget, i hemlighet
+337|Att lägga ner sin röst
+338|Tillåtet
+339|Förbjudet
+340|Rösta på ”ingen”
+341|Rösta på sig själv
+342|Tillåtet
+343|Förbjudet
+344|Peka ut sig själv
+345|Ja
+346|Nej
+347|Avslöjad gissar inkräktaren frågan: +1
+348|Frågan är dold till omröstningen
+349|Tid att svara
+350|En timer per spelare
+351|Skriva ner svaren
+352|Spara en skriftlig logg
+353|Svårighet
+354|Frågor som liknar varandra mer eller mindre
+355|Spegelrundor
+356|Bara ett ord skiljer frågorna åt
+357|Balansering
+358|Auto
+359|Av
+360|Anpassar sig efter er grupp
+361|Se sammanfattningen
+362|Hur röstar ni?
+363|Alla pekar ut någon samtidigt. Snabbt, högt.
+364|Telefonen går från hand till hand och alla röstar ensamma. Krävs för Borgmästaren.
+365|Borgmästaren tas bort: hen behöver hemlig omröstning.
+366|{n} sekunder var, sedan nästa spelare.
+367|Ingen timer: ta den tid du behöver.
+368|Frågornas svårighet
+369|Lite av varje (rekommenderas).
+370|De två frågorna är ganska olika: inkräktaren upptäcks snabbt.
+371|Frågor som ligger nära varandra.
+372|Mycket lika frågor: allt hänger på detaljerna.
+373|Alltid två tydligt olika frågor.
+374|Då och då byts bara ett ord (”på vardagar” / ”på helgen”).
+375|Fler rundor där bara ett ord byts. För experter.
+376|Låst paket
+377|Gratis kollektion {window}. Resten av året ingår den i ”Lås upp allt”.
+378|Det här paketet låses upp i butiken.
+379|Senare
+380|Se butiken
+381|Lägg först till par i ”Mina frågor”.
+382|Redigera
+383|Redo?
+384|Läge
+385|3 liv
+386|Vilka spelar
+387|1 patient noll · {n} smitta
+388|1 patient noll · {n} smittor
+389|{n} misstänkt tillkännagiven
+390|{n} misstänkta tillkännagivna
+391|Misstänkta: okänt ({min} till {max})
+392|Frågor
+393|Inställningar
+394|Debatt {n} s
+395|Debatt utan gräns
+396|rösta tillsammans
+397|hemlig omröstning
+398|revansch
+399|{n} s att svara
+400|ingen balansering
+401|Varför?
+402|Starta sessionen
+403|Starta spelet
+404|{title}: gratis kollektion just nu. De andra ingår i ”Lås upp allt”.
+405|Varje kollektion är gratis under sin säsong (nästa: {title}, om {n} dag) och ingår hela året i ”Lås upp allt”.
+406|Varje kollektion är gratis under sin säsong (nästa: {title}, om {n} dagar) och ingår hela året i ”Lås upp allt”.
+407|Varje kollektion är gratis under sin säsong och ingår hela året i ”Lås upp allt”.
+408|ganska lätta
+409|ganska subtila
+410|medelsvåra
+411|Ny grupp: {level} frågor till att börja med. Nivån justeras efter varje spel.
+412|{level} frågor prioriteras.
+413|Svårigheten är inställd manuellt: justeringen av frågor är pausad.
+414|{n} spel spelat av den här gruppen. {diff}
+415|{n} spel spelade av den här gruppen. {diff}
+416| och 
+417|Neutral
+418|Off topic
+419|On topic
+420|Avslöja allt
+421|Domen…
+422|Avslöjande
+423|Gruppen anklagade
+424|Anklagad
+425|Ingen
+426|Gruppen deklarerade: ingen inkräktare.
+427|Ingen spelare fick tillräckligt många röster.
+428|Avslöja rollerna
+429|Vem var vem
+430|runda {n}
+431|motståndarnas sida
+432|majoritetens sida
+433|”{said}”
+434|Avslöja frågorna
+435|Spegelrunda
+436|Majoriteten
+437|Alternativ fråga (ingen hade den)
+438|{names} hade ingen fråga.
+439|{names} hade ingen fråga.
+440|{names} hade majoritetens fråga… men spelade för inkräktarna.
+441|{names} hade majoritetens fråga… men spelade för inkräktarna.
+442|Se domen
+443|Majoriteten vinner
+444|Delvis seger
+445|Majoriteten förlorar
+446|Resultat
+447|Dela resultatet
+448|{name} lyckades med Gycklar-numret!
+449|{name} vinner sin revansch (+1).
+450|{name} missar sin revansch.
+451|{name}, Förrädaren, sådde tvivel (+{n}).
+452|{name}, Förrädaren, slank igenom (+{n}).
+453|{name}, Marionetten, sa sitt påtvingade svar utan att bli anklagad (+3).
+454|Patient noll: <strong>{name}</strong>
+455|smittad efter runda {n}: <strong>{name}</strong>
+456|runda {n} → {name} (hittad!)
+457|runda {n} → {name} (bom)
+458|Tester: {list}.
+459|{name} var Borgmästaren: rösten räknades dubbelt.
+460|−1 liv
+461|Utslagen
+462|Så räknades rösterna
+463|Kvällens sammanfattning
+464|Se vinnaren
+465|Nästa spel
+466|Spela igen
+467|Avsluta sessionen
+468|Ändra reglerna
+469|Hem
+470|Avsluta sessionen?
+471|Rankingen baseras på de liv som finns kvar.
+472|Avsluta
+473|Rösträkning
+474|Det går inte att skapa bilden på den här enheten.
+475|Dela kvällen
+476|Visa namn
+477|Bara om alla går med på det.
+478|Delningsbild i stående format
+479|Tryck länge på bilden för att spara eller skicka den. Inga foton och inget ljud spelas in.
+480|Kvällens sammanfattning
+481|Dela
+482|Inga spel ännu ikväll
+483|Sammanfattningen fylls på allteftersom spelen avslutas.
+484|spel
+485|rätta anklagelser (hemlig omröstning)
+486|rätta anklagelser
+487|Troféer
+488|Titlar
+489|Ranking
+490|{n} spel
+491|{n} spel
+492|{n} p
+493|Kvällen började {time}. En ny kväll startar efter 8 timmar utan spel.
+494|Starta en ny kväll
+495|Ny kväll?
+496|Sammanfattningen börjar om från noll. Den allmänna statistiken sparas.
+497|Börja om
+498|Överlevnadssession
+499|{n} spel spelat. Varje spel är fortfarande en egen runda.
+500|{n} spel spelade. Varje spel är fortfarande en egen runda.
+501|Åskådare
+502|Åskådare lyssnar och kommenterar, men får inget kort och röstar inte längre.
+503|Sessionen är slut
+504|Delad seger
+505|Sista överlevaren
+506|Särskiljning: liv kvar, sedan minst antal gånger anklagad, sedan poäng.
+507|Pass
+508|Skapa och uppdatera pass
+509|Ett pass per namn, uppdateras efter varje spel. Inget konto: det stannar på den här telefonen.
+510|Avstängt: inga nya pass, och befintliga ändras inte längre. Allmän statistik och historik fortsätter.
+511|Inga pass
+512|Spela klart ett spel: varje spelare får sitt eget.
+513|Slå på pass för att skapa dem i nästa spel.
+514|{n} seger
+515|{n} segrar
+516|Ta bort {name}s pass
+517|Ta bort alla pass
+518|Om du tar bort ett pass raderas statistiken för det namnet på den här telefonen. Spelhistoriken sparas. Ett borttaget pass skapas på nytt om namnet spelar igen (om inte pass är avstängda).
+519|Privat läge på
+520|Nya spel uppdaterar inte passen.
+521|Ta bort {name}s pass?
+522|Statistiken raderas från den här telefonen. Spelhistoriken sparas.
+523|Ta bort
+524|Passet är borttaget.
+525|Ta bort alla pass?
+526|{n} pass raderas från den här telefonen. Spelhistoriken sparas.
+527|{n} pass raderas från den här telefonen. Spelhistoriken sparas.
+528|Ta bort allt
+529|Alla pass har tagits bort.
+530|Pass
+531|HORS SUJET-pass
+532|Första gången: {date}
+533|Byt avatar
+534|spel
+535|seger · {pct} %
+536|segrar · {pct} %
+537|poäng
+538|bästa svit
+539|misstänkt utan att åka dit
+540|rätta hemliga röster
+541|Titlar
+542|Favoritroller
+543|Ingen specialroll spelad ännu.
+544|Rollsamling · {got}/{total}
+545|Senaste spelet: {date}.
+546|Gycklaren lyckades {n} gånger.
+547|Vunna revanscher: {n}.
+548|Ta bort det här passet
+549|{name}s avatar
+550|Statistiken raderas från den här enheten. Spelhistoriken sparas.
+551|Det går inte att ladda det här språket just nu.
+552|Alla frågor är översatta: {total} paket av {total}.
+553|{n} par
+554|Upplåst
+555|Lås upp
+556|Butik
+557|Testversion
+558|Köp i appen (App Store, Google Play) är inte kopplade i den här webbversionen. ”Lås upp” öppnar innehållet på den här enheten, gratis, så att du kan testa. Priserna som visas är riktpriser.
+559|Alltid gratis
+560|Lås upp allt
+561|Grundpaket
+562|Temapaket
+563|Gratis under sin säsong, ingår hela året i ”Lås upp allt”. Inget separat köp.
+564|{n} par · gratis {window}
+565|{n} par · gratis {window}
+566|Gratis
+567|Upplåst
+568|Utanför säsong
+569|Alternativ
+570|”Utan reklam”: den här versionen innehåller ingen reklam alls. Produkten är planerad för mobilappen.
+571|Återställ köp
+572|Låsa upp ”{title}”?
+573|Testversion: ingen betalning. Innehållet låses bara upp på den här enheten.
+574|Lås upp gratis
+575|{title} upplåst.
+576|{n} innehåll upplåst på den här enheten.
+577|{n} innehåll upplåsta på den här enheten.
+578|Inga köp att återställa på den här enheten.
+579|Mina frågor
+580|Dina egna par
+581|Skriv dina egna frågor, med dina skämt och referenser. De blandas med de officiella paketen.
+582|Innehållet ”Mina frågor” kan låsas upp i butiken.
+583|{n} aktiv
+584|{n} aktiva
+585|Senaste
+586|Sortera
+587|Inga par ännu
+588|Exempel: ”Hur lång tid tar det för dig att göra dig i ordning?” / ”Hur lång tid tar det att ta sig till jobbet?”
+589|nivå {n}
+590|Aktiv
+591|Inaktiv
+592|För att spela med dem, markera paketet ”Mina frågor” i spelalternativen.
+593|Lägg till ett par
+594|Ta bort det här paret?
+595|Det tas bort permanent från den här enheten.
+596|Redigera paret
+597|Nytt par
+598|Fråga A
+599|Vilket land skulle du vilja besöka?
+600|Fråga B, nästan likadan
+601|I vilket land skulle du vilja bo?
+602|Svarstyp
+603|Nivå
+604|Tips: båda frågorna bör ge samma sorts svar (två tidsangivelser, två länder…).
+605|Spara
+606|Statistik
+607|Nya spel sparas inte.
+608|avslutade spel
+609|spelare
+610|Kvällens sammanfattning
+611|Inget att visa ännu
+612|Spela klart ett spel: statistiken stannar på den här telefonen, inget konto behövs.
+613|Per spelare
+614|Spelare
+615|Spel
+616|Segrar
+617|Poäng
+618|Bluffar
+619|Rätta röster
+620|Gycklare
+621|Revanscher
+622|Historik
+623|inkräktare
+624|Rensa statistiken
+625|Rensa statistiken?
+626|Spel, titlar och historik raderas från den här enheten.
+627|Rensa
+628|Inställningar
+629|Ljud
+630|Ljudeffekter
+631|Vibrationer
+632|På telefoner som stöder det.
+633|Ingen bakgrundsmusik i den här versionen.
+634|Tillgänglighet
+635|Minska animationer
+636|Kort utan 3D-vändning, inget konfetti.
+637|Textstorlek
+638|Normal
+639|Stor
+640|Extra stor
+641|Högre kontrast
+642|Säsongsstämning
+643|Dekor på startsidan och säsongens kollektion (Halloween, Jul, sommar, skolstart, lov).
+644|Standardspel
+645|Tillsammans
+646|Standardomröstning
+647|Inkräktarens revansch
+648|Svar
+649|Svarstid
+650|Kaosläge
+651|Fördelning i Kaosläge
+652|Handledning före första spelet
+653|De här inställningarna gäller nya upplägg. Ditt senaste upplägg finns kvar.
+654|Glöm senaste upplägget
+655|Data och integritet
+656|Privat läge
+657|Spel läggs varken till i statistiken eller i historiken.
+658|Spelarpass
+659|En profil per förnamn (statistik, favoritroller). Avstängt: ingen mer skapning eller uppdatering.
+660|Allt stannar på den här enheten: namn, statistik, frågor, inställningar. Inget konto, ingen data skickas, ingen reklam och ingen webbstatistik i den här versionen.
+661|Obs: lokal lagring är blockerad av webbläsaren, ingenting sparas när du stänger.
+662|Återställ frågerotationen
+663|Återställ gruppbalanseringen
+664|Glöm sparade namn
+665|Radera all data
+666|Om
+667|Språk: svenska. Gränssnittet är redo för fler språk.
+668|version {v} (webb, test) · {pairs} officiella par i {packs} paket · 3 till 16 spelare.
+669|Fullständiga regler
+670|Inga pass att ta bort.
+671|Senaste upplägget är bortglömt.
+672|Glömma namnen?
+673|Den sparade spelarlistan töms.
+674|Glöm
+675|Namnen är bortglömda.
+676|Återställa balanseringen?
+677|Gruppernas nivå och rollfördelningen börjar om från noll.
+678|Återställ
+679|Balanseringen är återställd.
+680|Återställa rotationen?
+681|Par som redan spelats kan komma tillbaka från nästa spel.
+682|Rotationen är återställd.
+683|Radera all data?
+684|Namn, statistik, egna frågor, innehåll som låsts upp i testläge och inställningar raderas från den här enheten.
+685|Radera allt
+686|All data har raderats.
+687|Dina gruppers balansering
+688|ganska lätta frågor
+689|ganska subtila frågor
+690|medelsvåra frågor
+691|Majoriteten lyckas ungefär <strong>{pct} %</strong> · {level}
+692|Ännu {n} spel innan nivån justeras · {level}
+693|Ännu {n} spel innan nivån justeras · {level}
+694|Senaste spelen
+695|seger
+696|delvis
+697|förlust
+698|KAOSLÄGE
+699|BLITZLÄGE
+700|ÖVERLEVNADSLÄGE
+701|BLINDLÄGE
+702|SPEL
+703|MAJORITETEN
+704|INGEN HADE DEN
+705|Samma kväll. Inte samma fråga.
+706|KVÄLLENS SAMMANFATTNING
+707|{n} % rätta anklagelser
+708|Testversion: lokal upplåsning, ingen betalning
+709|Okänd produkt.
+710|Spel pågår
+711|{n} spelare
+712|Ge upp
+713|Överlevnadssession pågår
+714|{n} överlevare
+715|{n} överlevare
+716|Avsluta
+717|Sparningen är reparerad
+718|En del av den lokala datan gick inte att läsa och har återställts.
+719|Säsongskollektion
+720|Gratis {dates}.
+721|Spela
+722|Samma grupp, samma regler
+723|Meny
+724|Avbryta spelet?
+725|Det räknas varken i poängen eller i statistiken.
+726|Avsluta Överlevnadssessionen?
+727|Liven som finns kvar raderas. Spel som redan spelats finns kvar i statistiken.
+728|utdelning av kort
+729|svar
+730|debatt
+731|omröstning
+732|resultat
+733|Bara en telefon
+734|Den går från hand till hand. Alla tittar på sitt kort i hemlighet och döljer det sedan.
+735|Nästan samma fråga
+736|Nästan alla får samma fråga. En eller flera spelare får en annan, mycket lik fråga. De vet inte om det.
+737|Svara högt
+738|Alla ger sitt svar utan att någonsin läsa upp sin fråga. Ett konstigt svar kan vara oskyldigt.
+739|Debattera, rösta
+740|Hitta vem som var off topic. Sedan avslöjas allt: roller, frågor, poäng. Ett spel = en runda.
+741|Bild {i} av {n}
+742|Tillbaka
+743|Kör
+744|Klart
+745|Nästa
+746|Mål
+747|Idén
+748|Majoriteten får i hemlighet en fråga. En eller flera <strong>inkräktare</strong> får en annan men mycket lik fråga, utan att veta om det. Alla svarar högt utan att säga sin fråga. Gruppen debatterar och röstar sedan för att avslöja dem som var off topic.
+749|<strong>3 till 16 spelare, bara en telefon. Ett spel = en enda runda.</strong> Sedan: spela igen, ändra reglerna eller sluta.
+750|Glömt din fråga? Under svaren och debatten kan en spelare titta på sitt kort själv med ”Se min fråga igen”, precis som vid utdelningen. Debattens timer pausas medan hen tittar.
+751|Lägen
+752|Antalet inkräktare tillkännages.
+753|Standardläge. Vanliga inkräktare vet inte att de är inkräktare.
+754|Noll, en eller flera inkräktare. Ingen vet.
+755|Antalet inkräktare lottas och tillkännages aldrig. Vid omröstningen är ”Ingen inkräktare” ett möjligt svar: majoriteten vinner om den gissar rätt.
+756|5 sekunder att svara, 20 att debattera.
+757|Varje spelare har en timer för att svara; när tiden är slut är det nästa spelares tur. Tiderna ställs in före spelet.
+758|3 liv, flera spel, en överlevare.
+759|En Överlevnadssession kopplar ihop fristående spel. Alla börjar med 3 liv.
+760|Misstänkt avslöjad: −1 liv.
+761|Oskyldig felaktigt anklagad: −1 liv.
+762|En anklagad Gycklare förlorar ingenting: det var målet.
+763|Vid 0 liv blir du åskådare: du lyssnar men röstar inte längre.
+764|Sessionen tar slut när färre än 3 spelare återstår. Den med flest liv vinner; vid lika vinner den som anklagats minst, sedan den med flest poäng. Helt lika: delad seger.
+765|Ingen fråga visas före omröstningen.
+766|Som Normalläget, men majoritetens fråga avslöjas aldrig före omröstningen. Inkräktarna får alltså aldrig veta att de är inkräktare: alla kan bara lita på svaren och diskussionen. Anklagelserna blir mycket svårare.
+767|Ingen revansch behövs för att det ska fungera. Om revansch är på läggs den till: avslöjade misstänkta försöker ändå gissa frågan.
+768|Blindvarianten kan också slås på i de avancerade inställningarna för de andra lägena (Kaos, Blitz, Överlevnad).
+769|Inkräktaren smittar de andra.
+770|Från 5 spelare. I början har bara en spelare inkräktarnas fråga: <strong>patient noll</strong>, som vet om det.
+771|Spelet har flera svarsrundor: varje runda ger alla ett nytt svar.
+772|Mellan två rundor blundar alla; patient noll tar telefonen och smittar en spelare. Sedan tittar alla på sitt kort igen: den smittade upptäcker sin nya fråga och spelar från och med nu för viruset.
+773|I slutet av varje runda (utom den sista) görs en <strong>testning</strong>: gruppen kan peka ut vem den tror är patient noll, eller hoppa över. Hittad: epidemin stoppas, inga fler smittor, det återstår bara att avslöja de smittade. Bom: patient noll får +1.
+774|Ingen kan smittas två gånger: patient noll väljer alltid en frisk spelare.
+775|1 smitta upp till 6 spelare, 2 upp till 10, 3 därutöver. Antalet smittade att avslöja tillkännages.
+776|Poäng: som för inkräktare (+2 per smittad som inte avslöjas), och +{pts} till patient noll för varje smittad som aldrig avslöjas.
+777|Värdefull ledtråd: ett svar som byter riktning från en runda till nästa.
+778|Rollerna (valfria)
+779|Avstängda som standard. Tio roller i tre familjer, var och en med sin egen färg. Kameleonten väljer familj under utdelningen, och hens kort tar färgen från den valda sidan.
+780|{max} vid {n}
+781|Antalet roller begränsas efter gruppens storlek så att spelet förblir överskådligt: {list} spelare. Knappen ”Skapa balanserade roller” lottar en uppsättning inom den gränsen som håller sig i den balanserade zonen.
+782|Omröstningen
+783|<strong>Tillsammans</strong> (standard): gruppen kommer överens och pekar ut de misstänkta på telefonen.
+784|<strong>Hemligt</strong>: telefonen går från hand till hand.
+785|Antal misstänkta tillkännagivet (K): de K spelare med flest röster anklagas. Lika vid gränsen: tvivel kommer de delade till godo.
+786|Okänt antal: varje spelare som pekas ut av mer än hälften av dem som röstar anklagas.
+787|Nedlagda röster räknas inte. Att rösta på sig själv är förbjudet som standard.
+788|Borgmästaren i spel: rösten räknas dubbelt, automatiskt och utan att avslöja vem det är.
+789|Revanschen
+790|Valfritt. Majoritetens fråga förblir då dold till efter omröstningen. Varje avslöjad misstänkt (Bedragaren och Kameleonten inräknade) försöker gissa den; gruppen bedömer om det är tillräckligt nära. Lyckas det: +{pts} poäng.
+791|Utan revansch visas majoritetens fråga under debatten.
+792|Poängen
+793|Varje avslöjad misstänkt: +{pts} till varje medlem i majoriteten (hemlig omröstning: +1 per misstänkt du pekat ut).
+794|Spel utan inkräktare, rätt gissat: +{pts} till majoriteten.
+795|Misstänkt som inte avslöjas: +{pts}.
+796|Lyckad revansch: +{pts}.
+797|Gycklare som blir anklagad: +{bouffon}. Marionett som inte blir anklagad: +{pantin}.
+798|Förrädare: +{pts} om hen inte anklagas, +{per} per oskyldig som felaktigt anklagas (högst {max}). Ingen revansch: hen kände redan till frågan.
+799|Felaktig anklagelse: 0. Avbrutet spel: inga poäng.
+800|Smart balansering
+801|På som standard, kan stängas av i de avancerade inställningarna. Den ändrar aldrig reglerna och avslöjar ingenting.
+802|<strong>Rekommenderad inställning</strong> efter antal spelare: 1 inkräktare upp till 6, 2 upp till 11, 3 därutöver (justeras efter gruppens nivå).
+803|<strong>Balansmätare</strong>: en uppskattning av majoritetens chanser med den valda inställningen, plus tips för att balansera om. Målzon: majoriteten vinner 45 till 70 % av spelen.
+804|<strong>Automatisk ombalansering</strong>: utanför zonen föreslår en knapp den minsta ändringen (en till tre inställningar: inkräktare, roll, svårighet, variant…) som för spelet tillbaka in i zonen. Inget tillämpas utan ditt godkännande; spelare, paket och läge ändras inte.
+805|<strong>Adaptiv svårighet</strong>: om din grupp nästan alltid avslöjar inkräktarna dyker mer subtila par upp oftare; om den ofta blir lurad, de enklare.
+806|<strong>Rättvis fördelning</strong>: en spelare som nyss varit inkräktare eller haft en roll har mindre chans att få det igen direkt. Lottningen förblir slumpmässig.
+807|Säsongskollektionerna
+808|Halloween, Jul, sommaren, skolstarten och sport- och påsklovet har var sin frågekollektion, gratis under sin säsong (enhetens datum) och inkluderad hela året i ”Lås upp allt”. Startsidan byter dekor under säsongen; stämningen kan stängas av i Inställningar.
+809|Spegelrundorna
+810|Vissa par skiljer sig bara i en detalj (”på vardagar” / ”på helgen”). De markeras först vid avslöjandet. Hur ofta de dyker upp ställs in i de avancerade inställningarna.
+811|Något gick fel.
+812|Hoppsan, skärmen är inte tillgänglig
+813|Okänt fel
+814|Dina data är inte förlorade. Gå tillbaka till startsidan för att fortsätta.
+815|Tillbaka till startsidan
+816|Tillbaka
+817|Steg {i} av {n}
+818|Mindre
+819|Mer
+820|{n} liv
+821|{n} liv
+822|Beräknad balans
+823|Majoriteten skulle vinna ungefär {pct} % av spelen
+824|Fördel inkräktare

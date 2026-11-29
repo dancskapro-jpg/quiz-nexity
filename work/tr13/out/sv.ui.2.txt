@@ -1,0 +1,823 @@
+825|Balanserat
+826|Majoritetens fördel
+827|Majoriteten skulle vinna ungefär <strong>{n} partier av 10</strong>
+828|{n} misstänkt i snitt
+829|{n} misstänkta i snitt
+830|För att balansera:
+831|Uppskattning från speldesignen, finjusterad av din grupps resultat.
+832|Utreder och får ledtrådar.
+833|Motståndare
+834|Bluffar, gömmer sig och leder bort anklagelser.
+835|Neutrala
+836|Spelar för sig själva.
+837|Väljer sin familj medan korten delas ut.
+838|Ingen roll
+839|Svara. Lyssna. Misstänk.
+840|Du får ”Hur många minuter duschar du?” och svarar ”10 minuter”. Om någon säger ”45 minuter” hade hen kanske en annan fråga.
+841|Hitta dem som inte svarar på samma fråga som du.
+842|Inga.
+843|Ditt lag avslöjar de misstänkta.
+844|Siaren
+845|Vet hur många. Inte vilka.
+846|Kortet säger: 2 misstänkta. Har gruppen hittat en? Siaren envisas: ”Det finns en till, leta vidare!”
+847|Hjälpa majoriteten utan att avslöja sig.
+848|Känner till exakt antal misstänkta (inkräktare, Bedragare, Förrädare, Illusionister, Orakel och Kameleonter som gått över till inkräktarna).
+849|Majoritetens vinst, utan extra bonus.
+850|Bara tillgänglig när antalet misstänkta är okänt (Chaos-läge, eller en Kameleont i spel).
+851|DU ÄR SIAREN
+852|Du känner till en hemlighet som ingen annan vet.
+853|Borgmästaren
+854|Hens röst väger dubbelt.
+855|Dan är borgmästare och röstar mot Hugo. Hugo får 4 röster i stället för 3 och blir anklagad, utan att någon vet vems röst som räknades dubbelt.
+856|Övertyga de andra… och inte ta fel.
+857|Vid hemlig omröstning räknas hens röst dubbelt. Appen tillämpar det utan att avslöja vem det är.
+858|Kräver hemlig omröstning: vid gemensam omröstning kan kraften inte användas.
+859|En borgmästare som är övertygad om fel person kan fälla hela partiet.
+860|DU ÄR BORGMÄSTAREN
+861|Vid omröstningen räknas din röst dubbelt.
+862|Ingen kommer att få veta det.
+863|Spåmannen
+864|Hen ser skymten av den andra frågan.
+865|Ledtråden: ”Tema: badrum. Väntat svar: en tidslängd.” När Emma svarar ”20 minuter” med generad min misstänker hen henne.
+866|Använda ledtråden för att styra debatten.
+867|Får en ledtråd om inkräktarnas fråga: temat och vilken sorts svar som väntas. Vet inte hur många inkräktare det finns.
+868|Ledtråden är värdefull, men räcker inte för att hitta inkräktarna direkt.
+869|DU ÄR SPÅMANNEN
+870|Du skymtar inkräktarnas fråga.
+871|Alkemisten
+872|Ett ord. Bara ett ord.
+873|Nyckelordet: ”vänta”. När Lucas svarar ”20 minuter, det irriterar mig” förstår hen att Lucas pratade om att vänta.
+874|Utnyttja nyckelordet utan att själv verka vara en inkräktare.
+875|Får ett nyckelord taget från inkräktarnas fråga, valt för att inte avslöja den direkt.
+876|Överdriver hen blir det hen som misstänks.
+877|DU ÄR ALKEMISTEN
+878|Ett ord från den andra frågan har ramlat ner i din kittel.
+879|Bedragaren
+880|Ingen fråga. Bara självsäkerhet.
+881|Hen har ingen fråga. De andra säger ”10 min”, ”en kvart”… Hen svarar ”12 minuter” utan att ha en aning om vad det gäller.
+882|Inte bli avslöjad.
+883|Vet från början att hen är misstänkt.
+884|Vinner om hen inte anklagas (+2). Avslöjad kan hen försöka med revansch.
+885|Svarar aldrig först.
+886|Räknas som en misstänkt att avslöja.
+887|DU ÄR BEDRAGAREN
+888|Du har ingen fråga.
+889|Lyssna på de andra.
+890|Hitta på ett trovärdigt svar.
+891|Låt dig inte avslöjas.
+892|Förrädaren
+893|Rätt fråga. Fel lag.
+894|Hen har samma fråga som majoriteten och svarar ärligt. I debatten anklagar hen oskyldiga Sara för att skydda den riktiga inkräktaren.
+895|Skydda inkräktarna och leda bort anklagelserna mot oskyldiga.
+896|Får majoritetens fråga, så svaren är helt trovärdiga. Vet inte vilka de andra inkräktarna är.
+897|Inte avslöjad: +2. Varje oskyldig som anklagas felaktigt: +1 (högst 2).
+898|Ingen revansch: hen känner redan till majoritetens fråga.
+899|DU ÄR FÖRRÄDAREN
+900|Du har samma fråga som majoriteten…
+901|… men du spelar för inkräktarna. Du vet inte vilka de är.
+902|Skydda dem: rikta misstankarna mot oskyldiga.
+903|Illusionisten
+904|Smälter in i mängden.
+905|Hen har inkräktarnas fråga, men vet att majoriteten svarar med en tidslängd: hen säger ”15 minuter” i stället för ”i köket”.
+906|Får inkräktarnas fråga och en begränsad ledtråd om majoritetens: vilken sorts svar som väntas.
+907|Som en inkräktare: +2 om hen inte anklagas. Avslöjad kan hen försöka med revansch.
+908|Ledtråden hjälper hen att smälta in, men ger inget fullt skydd.
+909|DU ÄR ILLUSIONISTEN
+910|Du är inkräktare, och du vet om det.
+911|Oraklet
+912|Ingen fråga. Tre ledtrådar.
+913|Tre ledtrådar: ”07.00”, ”08.30”, ”09.00”. Hen gissar att det handlar om att vakna och öppnar självsäkert med ”08.00”.
+914|Smälta in bland de oskyldiga utan att bli identifierad.
+915|Får ingen fråga, men ser tre möjliga svar på majoritetens fråga. Det är upp till hen att gissa ämnet och hitta på ett trovärdigt svar.
+916|Till skillnad från Bedragaren kan hen svara först.
+917|Ingen kraft efter sitt svar.
+918|Kräver frågor med exempelsvar (Klassiskt paket).
+919|DU ÄR ORAKLET
+920|Du känner inte till frågan.
+921|Men du har tre ledtrådar.
+922|Narren
+923|Var misstänkt. Med stil.
+924|Hen svarar ”3 timmar” på en fråga om duschen, tvekar, säger emot sig själv… Om gruppen anklagar hen, vinner hen.
+925|Bli anklagad.
+926|Har majoritetens fråga och spelar bara för sig själv.
+927|Gemensam omröstning: bli utpekad. Hemlig omröstning: få mer än hälften av de avgivna rösterna. Lyckas hen: +3.
+928|Räknas inte som misstänkt: att anklaga hen är ett misstag för majoriteten.
+929|DU ÄR NARREN
+930|Ditt mål är inte att hitta inkräktaren.
+931|Ditt mål är att få de andra att tro att det är du.
+932|Spelaren (borttagen)
+933|Hen satsar på vinnaren.
+934|Rollen är borttagen ur spelet.
+935|Gissa vilket lag som vinner.
+936|Före omröstningen satsar hen i hemlighet på att majoriteten eller inkräktarna vinner.
+937|Rätt gissning: +3. Delvis majoritetsvinst: +1 oavsett satsning. Fel gissning: 0.
+938|För att hålla det hemligt tippar alla: bara Spelarens tips räknas.
+939|Räknas inte som misstänkt.
+940|DU ÄR SPELAREN
+941|Du har majoritetens fråga, men du spelar för dig själv.
+942|Före omröstningen satsar du i hemlighet på det vinnande laget.
+943|Marionetten
+944|Ett påtvingat svar. Noll misstankar.
+945|Appen tvingar på hen ”ett paraply”. Hen säger det rakt av och förklarar sedan: ”Jo, jag har alltid ett med mig, för säkerhets skull!” Inte anklagad? Då vinner hen.
+946|Säga det påtvingade svaret… utan att bli anklagad.
+947|Får majoritetens fråga och ett svar som appen tvingar på hen, valt för att låta fel i sammanhanget. Hen måste säga det ordagrant och sedan övertyga alla om att hen inte är en inkräktare.
+948|Inte anklagad: +3. Anklagad: 0, och majoriteten har slösat en anklagelse på en oskyldig.
+949|Måste säga det påtvingade svaret exakt.
+950|DU ÄR MARIONETTEN
+951|Appen drar i trådarna.
+952|När det är din tur: säg exakt det här svaret… och se sedan till att du inte blir anklagad.
+953|Kameleonten
+954|Välj lag. I hemlighet.
+955|Innan hen ser sin fråga väljer hen ”inkräktare”: hen får inkräktarnas fråga och vinner med dem om hen inte avslöjas.
+956|Vinna med laget hen valde.
+957|Väljer i hemlighet att gå med inkräktarna eller majoriteten och får sedan frågan från det valda laget.
+958|Det valda lagets vinst. På inkräktarnas sida är hen en misstänkt att avslöja.
+959|Valet är slutgiltigt.
+960|Hen ser aldrig båda frågorna.
+961|DU ÄR KAMELEONTEN
+962|Välj lag. Ingen får veta vilket.
+963|Patient noll
+964|Allt börjar hos hen.
+965|Hen har ”Hur många minuter kan du vänta på en buss?”. Mellan två rundor, med slutna ögon, smittar hen Lea, som får samma fråga.
+966|Smitta spelare utan att bli upptäckt.
+967|Mellan två svarsrundor, medan alla blundar, smittar hen en spelare, som får hens fråga och går över till hens lag.
+968|+2 om hen inte anklagas, +1 för varje smittad som inte avslöjas.
+969|Bara i Virus-läge.
+970|DU ÄR PATIENT NOLL
+971|Mellan rundorna smittar du andra spelare.
+972|Smittad
+973|Har gått över till andra sidan.
+974|Lea svarade ”10 minuter” på duschfrågan. Nu när hon är smittad får hon bussfrågan: nästa runda måste hon glida mot ”15 minuter” utan att avslöja sig.
+975|Får patient nolls fråga mitt i partiet och spelar nu för viruset.
+976|Som en inkräktare: +2 om hen inte anklagas.
+977|DU ÄR SMITTAD
+978|Din fråga har just ändrats.
+979|Du spelar nu för viruset.
+980|en plats
+981|ett tal
+982|en tidslängd eller en tidpunkt
+983|något man äter eller dricker
+984|ett föremål
+985|en aktivitet
+986|ett djur
+987|en färg
+988|ett varumärke eller en app
+989|ett namn
+990|en film-, serie- eller speltitel
+991|något som har med musik att göra (låt, artist, instrument…)
+992|ett yrke
+993|ett ord eller en kort fras
+994|ett kort svar
+995|Oftast 1 till 2 inkräktare (fler i stora grupper), ibland inga.
+996|Kryddat
+997|Fler partier med flera inkräktare.
+998|Oförutsägbart
+999|Alla antal har samma chans.
+1000|Det krävs minst {n} spelare.
+1001|Högst {n} spelare.
+1002|Spelare {n} har inget namn.
+1003|”{name}…” är längre än {n} tecken.
+1004|Två spelare heter ”{name}”. Lägg till en initial för att skilja dem åt.
+1005|Virus-läget spelas från {n} spelare: det måste finnas tillräckligt många att smitta.
+1006|Ogiltigt antal för {role}.
+1007|{role}: högst {n}.
+1008|Fler specialroller än spelare.
+1009|Med {players} spelare går det att ha högst {n} specialroll för att partiet ska vara lättöverskådligt ({chosen} valda).
+1010|Med {players} spelare går det att ha högst {n} specialroller för att partiet ska vara lättöverskådligt ({chosen} valda).
+1011|Borgmästaren behöver hemlig omröstning: hens röst räknas dubbelt utan att någon vet om det. Aktivera hemlig omröstning i alternativen, eller ta bort Borgmästaren.
+1012|Siaren känner till antalet misstänkta: hen är bara användbar när antalet är okänt. Byt till Chaos-läge eller lägg till en Kameleont.
+1013|Ogiltigt antal inkräktare.
+1014|Det krävs minst en inkräktare eller en Bedragare: Kameleonten skulle kunna gå med i majoriteten och lämna partiet utan misstänkta. Om du vill kunna spela utan inkräktare, välj Chaos-läge.
+1015|Förrädaren har majoritetens fråga: det krävs också minst en inkräktare, en Bedragare eller en Illusionist.
+1016|Det krävs minst en inkräktare (eller en Bedragare). Om du vill kunna spela utan inkräktare, välj Chaos-läge.
+1017|Med {players} spelare får det vara högst {n} misstänkt (inkräktare, motståndarroller och Kameleonter inräknade) så att en majoritet går att urskilja. Nuvarande inställning: upp till {current}.
+1018|Med {players} spelare får det vara högst {n} misstänkta (inkräktare, motståndarroller och Kameleonter inräknade) så att en majoritet går att urskilja. Nuvarande inställning: upp till {current}.
+1019|Med de här rollerna kan bara en person hamna på majoritetens sida. Ta bort en neutral roll (Narr, Spelare) eller en misstänkt, eller lägg till spelare.
+1020|Fördelningen i Chaos-läge tillåter ingen dragning.
+1021|Blitz-läget behöver en svarstimer och en debattimer.
+1022|Välj minst ett frågepaket.
+1023|{role} tas bort: antalet misstänkta är nu känt.
+1024|{role} tas bort: rollen behöver hemlig omröstning.
+1025|En inkräktare färre för att behålla en majoritet.
+1026|{role} tas bort för att hålla partiet balanserat.
+1027|info till majoriteten
+1028|dubbel röst
+1029|ledtråd om den andra frågan
+1030|nyckelord från den andra frågan
+1031|ingen fråga, hen improviserar
+1032|rätt fråga, fel lag
+1033|bättre kamouflerad inkräktare
+1034|ingen fråga, men tre ledtrådar
+1035|falskt spår
+1036|påtvingat falskt spår
+1037|osäkert lag
+1038|Många misstänkta för gruppen
+1039|Få misstänkta för gruppen
+1040|Lagom många misstänkta
+1041|Stor grupp: mer brus i svaren
+1042|Liten grupp: varje svar räknas
+1043|Enkla frågor
+1044|Expertfrågor
+1045|Täta spegelrundor
+1046|Inga spegelrundor
+1047|Blind-läge: frågan är dold till omröstningen
+1048|Revansch: frågan är dold till omröstningen
+1049|Hemlig omröstning: mindre samordning
+1050|Mycket kort debatt
+1051|Okänt antal inkräktare
+1052|Virus: de smittade byter svar mitt i partiet
+1053|{role}: {reason}
+1054|Din grupp avslöjar ofta inkräktarna
+1055|Din grupp blir ofta lurad
+1056|På {n} parti lyckas den här gruppens majoritet ungefär {pct} % av gångerna.
+1057|På {n} partier lyckas den här gruppens majoritet ungefär {pct} % av gångerna.
+1058|Balanserat parti
+1059|Fördel majoriteten
+1060|Fördel inkräktarna
+1061|Välj expertfrågor.
+1062|Aktivera Blind-varianten.
+1063|Välj enkla frågor.
+1064|Stäng av Blind-varianten.
+1065|Lägg till en inkräktare.
+1066|Testa Blind-läget: frågan är dold till omröstningen.
+1067|Ställ in spegelrundorna på ”Ofta”.
+1068|Ta bort en ledtrådsroll (Siare, Orakel, Alkemist).
+1069|Lägg till en Förrädare: hen skyddar inkräktarna.
+1070|Lägg till en Narr för att sudda ut spåren.
+1071|Aktivera rollerna: en Narr suddar ut spåren.
+1072|Ta bort en inkräktare.
+1073|Ta bort Förrädaren.
+1074|Gå tillbaka till Normal-läge: frågan visas under debatten.
+1075|Ta bort Narren.
+1076|Lägg till ett Orakel eller en Alkemist: de får en ledtråd.
+1077|Lägg till en Siare: hen känner till antalet misstänkta.
+1078|Förläng debatten.
+1079|Inkräktare: {n} för {players} spelare.
+1080|Din grupp vinner ofta: en inkräktare till och klurigare frågor.
+1081|Din grupp blir ofta lurad: en inkräktare färre och enklare frågor.
+1082|Debatt på {n} s: alla hinner prata.
+1083|Gemensam omröstning rekommenderas: en hemlig omröstning skulle ta lång tid att dela runt.
+1084|Bedragare
+1085|Kameleont och Siare
+1086|En inkräktare till
+1087|En inkräktare färre
+1088|Chaos ”{preset}”
+1089|Frågor på alla nivåer
+1090|Medelsvåra frågor
+1091|Spegelrundor: aldrig
+1092|Spegelrundor: normalt
+1093|Spegelrundor: ofta
+1094|Utan Blind-varianten
+1095|Blind-variant
+1096|Utan revansch
+1097|Med revansch
+1098|Längre debatt
+1099|Ta bort {role}
+1100|Lägg till {role}
+1101|Sessionen är slut.
+1102|Inget frågepar finns med de här filtren.
+1103|Peka ut {n} misstänkt.
+1104|Peka ut {n} misstänkta.
+1105|Peka ut {n} misstänkt, eller säg ”Ingen inkräktare”.
+1106|Peka ut {n} misstänkta, eller säg ”Ingen inkräktare”.
+1107|Peka ut mellan {min} och {max} misstänkta, eller säg ”Ingen inkräktare”.
+1108|Peka ut mellan {min} och {max} misstänkta.
+1109|Alla väljer upp till {n} misstänkt. Spelaren med flest röster anklagas. Lika vid gränsen: tvivel kommer de anklagade till godo.
+1110|Alla väljer upp till {n} misstänkta. De {n} spelarna med flest röster anklagas. Lika vid gränsen: tvivel kommer de anklagade till godo.
+1111|Alla väljer sina misstänkta (upp till {max}) eller ”Ingen inkräktare”. Varje spelare som pekas ut av mer än hälften av dem som röstar anklagas.
+1112|Alla väljer sina misstänkta (upp till {max}). Varje spelare som pekas ut av mer än hälften av dem som röstar anklagas.
+1113|”Ingen inkräktare” går inte i det här partiet.
+1114|Välj misstänkta ELLER ”Ingen inkräktare”, inte båda.
+1115|En spelare är vald två gånger.
+1116|Okänd spelare.
+1117|Du måste peka ut exakt {n} misstänkt.
+1118|Du måste peka ut exakt {n} misstänkta.
+1119|Peka ut minst {n} misstänkt.
+1120|Peka ut minst {n} misstänkta.
+1121|Högst {n} misstänkt.
+1122|Att lägga ner sin röst är avstängt.
+1123|Nedlagd röst: ingen ska vara vald.
+1124|Välj misstänkta ELLER ”Ingen inkräktare”.
+1125|Välj minst en misstänkt.
+1126|Du kan inte rösta mot dig själv.
+1127|{n} avgiven röstsedel
+1128|{n} avgivna röstsedlar
+1129|{n} nedlagd röst
+1130|{n} nedlagda röster
+1131|Borgmästarens röst räknas dubbelt: {n} röster totalt.
+1132|Lika vid gränsen med {n} röster: tvivel kommer de som står lika till godo.
+1133|Ingen röstade: ingen anklagelse.
+1134|De {n} spelare som fått flest röster anklagas.
+1135|De {n} spelare som fått flest röster anklagas.
+1136|Tröskel för anklagelse: {threshold} röster (mer än hälften av {expressed}).
+1137|Minimum inte nått och lika i toppen: ingen extra anklagelse.
+1138|Det angivna minimiantalet misstänkta nåddes inte: den återstående spelaren med flest röster anklagas.
+1139|”Ingen inkräktare”: {n} röster.
+1140|Gruppen förklarar: ingen inkräktare.
+1141|Gruppens gemensamma beslut.
+1142|40 par runt bordet.
+1143|30 par om jobb och studier.
+1144|40 par för att resa långt bort.
+1145|40 festpar.
+1146|20 par som får en att tveka.
+1147|20 par helt åt skogen.
+1148|30 nästan identiska par.
+1149|30 par från arenan och omklädningsrummet.
+1150|30 par för filmfantaster och serieslukare.
+1151|30 par med rytm.
+1152|30 par med minnen från skolgården.
+1153|30 par hemifrån.
+1154|30 uppkopplade par.
+1155|30 par under bar himmel.
+1156|30 enkla par att spela med barn.
+1157|30 par från jul till sommar.
+1158|30 par med handkontrollen i handen.
+1159|30 par om tunnelbana och kvarter.
+1160|30 par om fantasi.
+1161|30 par om film, serier, kändisar och internet.
+1162|30 par som doftar fikastund i barndomen.
+1163|40 blixtuppgifter, perfekta i Blitz.
+1164|Skapa dina egna par.
+1165|Reklamfri
+1166|Tar bort reklamen i slutet av partiet.
+1167|Alla premiumpaket, nuvarande och framtida, säsongskollektionerna året runt och Mina frågor. Inkluderar inte ”Reklamfri”.
+1168|Otillåten övergång: {from} → {to}
+1169|Åtgärden är inte möjlig i fasen {phase} (väntat: {expected}).
+1170|Omöjligt: alla spelare är Bedragare.
+1171|En Kameleont har inte valt lag än.
+1172|Det är inte den här spelarens tur.
+1173|Det går inte att se sitt kort igen i fasen {phase}.
+1174|Ledtråd om inkräktarnas fråga
+1175|Nyckelord från inkräktarnas fråga
+1176|Ledtråd om de andras fråga
+1177|Det går inte att välja lag.
+1178|Kameleonten måste välja först.
+1179|Transkription utanför svarsfasen.
+1180|Patient noll avslöjades vid testet i runda {round}, innan någon hunnit smittas.
+1181|Inget virus i det här partiet.
+1182|Den här spelaren kan inte smittas.
+1183|Partiet använder hemlig omröstning.
+1184|Omröstningen är redan stängd.
+1185|Partiet använder gemensam omröstning.
+1186|Det är inte den här väljarens tur.
+1187|Patient noll, avslöjad vid testet i runda {round}, räknas bland de anklagade.
+1188|klarade sig 1 gång som misstänkt
+1189|klarade sig {n} gånger som misstänkt
+1190|anklagad 1 gång
+1191|anklagad {n} gånger
+1192|DETEKTIVEN
+1193|{n} rätt röst
+1194|{n} rätta röster
+1195|BLUFFKUNGEN
+1196|DEN MEST MISSTÄNKTA
+1197|SPÖKET
+1198|{n} parti utan att bli anklagad
+1199|{n} partier utan att bli anklagad
+1200|DEN PERFEKTA NARREN
+1201|{n} lyckat uppdrag som Narr
+1202|{n} lyckade uppdrag som Narr
+1203|DEN FELAKTIGT ANKLAGADE
+1204|felaktigt anklagad 1 gång
+1205|felaktigt anklagad {n} gånger
+1206|CHAOSMÄSTAREN
+1207|1 parti i Chaos-läge
+1208|{n} partier i Chaos-läge
+1209|Kvällens stjärna
+1210|{n} poäng
+1211|{n} poäng
+1212|Bästa inkräktare
+1213|Bästa utredare
+1214|{n} poäng vunnen i majoriteten
+1215|{n} poäng vunna i majoriteten
+1216|Mest anklagad
+1217|Bästa Narr
+1218|{n} lyckat
+1219|{n} lyckade
+1220|Mest diskret
+1221|Resultat begärt utan omröstning.
+1222|+1: ingen var ur sitt sammanhang, bra sett
+1223|+{n}: misstänkt avslöjad
+1224|+{n}: misstänkta avslöjade
+1225|+1: du såg att det inte fanns någon inkräktare
+1226|+{n}: rätt röst
+1227|+{n}: rätta röster
+1228|+2: inte avslöjad
+1229|+{n}: oskyldig felaktigt anklagad
+1230|+{n}: oskyldiga felaktigt anklagade
+1231|+1: lyckad revansch
+1232|+3: Marionetten sa sitt påtvingade svar utan att bli anklagad
+1233|+3: Narren lyckades få sig anklagad
+1234|+{n}: test missat av gruppen
+1235|+{n}: test missade av gruppen
+1236|+{n}: smittad spelare aldrig avslöjad
+1237|+{n}: smittade spelare aldrig avslöjade
+1238|0 poäng
+1239|Ingen var ur sitt sammanhang… och ni såg det!
+1240|Det fanns ingen inkräktare. Ni anklagade oskyldiga!
+1241|Alla misstänkta är avslöjade!
+1242|Den misstänkte är avslöjad!
+1243|{n} av {total} misstänkta avslöjad, men oskyldiga fick sota.
+1244|{n} av {total} misstänkta avslöjade, men oskyldiga fick sota.
+1245|{n} av {total} misstänkta avslöjad.
+1246|{n} av {total} misstänkta avslöjade.
+1247|De misstänkta kommer undan!
+1248|Den misstänkte kommer undan!
+1249|Skillnaden ligger i ett pytteliten ord. Lyssna efter nyanserna.
+1250|Ett ord som börjar på ”{letter}”, {n} bokstäver långt.
+1251|”{word}”
+1252|Tema: {theme}. Väntat svar: {kind}.
+1253|Väntat svar: {kind}.
+1254|Majoriteten svarar med {kind}. Skillnaden mot din fråga är mycket subtil.
+1255|Majoriteten svarar med {kind}. Ett ord i deras fråga börjar på ”{letter}”.
+1256|tre och en halv
+1257|2 minuter
+1258|95 minuter
+1259|en sekund
+1260|3 timmar
+1261|04.00 på natten
+1262|15.47
+1263|klockan tolv på dagen
+1264|halv ett på natten
+1265|Island
+1266|Mongoliet
+1267|Peru
+1268|Finland
+1269|Reykjavik
+1270|Timbuktu
+1271|Hässleholm
+1272|Ulan Bator
+1273|i en fyr
+1274|högst upp på en kran
+1275|i en koja
+1276|på en båt
+1277|en pall
+1278|ett durkslag
+1279|ett paraply
+1280|en kompass
+1281|sardiner
+1282|en kronärtskocka
+1283|kall soppa
+1284|en rädisa
+1285|curling
+1286|keramik
+1287|joddling
+1288|bågskytte
+1289|en lama
+1290|en igelkott
+1291|en manet
+1292|en sengångare
+1293|beige
+1294|äppelgrön
+1295|ljuslila
+1296|musgrå
+1297|en poncho
+1298|träskor
+1299|en mössa med tofs
+1300|en kappa
+1301|delfintränare
+1302|fyrvaktare
+1303|glasblåsare
+1304|astronaut
+1305|3 år
+1306|67 år
+1307|12 år
+1308|45 år
+1309|2 kronor
+1310|500 kronor
+1311|30 öre
+1312|99 kronor
+1313|miniräknaren
+1314|kompassen
+1315|väderappen
+1316|ficklampan
+1317|ett märke ingen känner till
+1318|butikens egna märke
+1319|ett svenskt märke
+1320|grannfrun
+1321|en brandman
+1322|brevbäraren
+1323|en trollkarl
+1324|Gunnar
+1325|Gertrud
+1326|Kiwi
+1327|Mjukis
+1328|en dokumentär om pingviner
+1329|en gammal västern
+1330|en stumfilm
+1331|dragspelsmusik
+1332|valsång
+1333|joddling
+1334|en blåsorkester
+1335|i gryningen
+1336|mitt i natten
+1337|på tisdagar
+1338|i november
+1339|”Hoppsan!”
+1340|”Nej men!”
+1341|”Otur!”
+1342|”Attans!”
+1343|vet inte riktigt
+1344|beror på dagen
+1345|ingen aning
+1346|Klassisk
+1347|Allas vardag. Perfekt att börja med.
+1348|Mat
+1349|Handlar om matlagning, småätande och familjemiddagar.
+1350|Jobb
+1351|Möten, mejl och fikapauser.
+1352|Resor
+1353|Resväskor, flygplatser och drömresmål.
+1354|Kväll med kompisar
+1355|After work, karaoke och sena hemfärder.
+1356|Dilemman
+1357|Hellre det ena eller det andra? Sammanhanget ändrar allt.
+1358|Absurt
+1359|Frågor som är helt åt skogen.
+1360|Spegel / Expert
+1361|Bara en detalj skiljer. Lycka till.
+1362|Sport
+1363|Arenor, gympaskor och träningspass man skjuter upp.
+1364|Film & Serier
+1365|Repliker, sagor och soffkvällar.
+1366|Musik
+1367|Refränger, konserter och pinsamma favoritlåtar.
+1368|Barndom & Skola
+1369|Skolmat, rast och ryggsäckar.
+1370|Hem & Inredning
+1371|Soffor, rotlådor och pyssel.
+1372|Teknik & Sociala medier
+1373|Batteri, notiser och emojis.
+1374|Natur & Djur
+1375|Skogar, hav och märkliga djur.
+1376|Familj (alla åldrar)
+1377|Enkla frågor att spela med barn.
+1378|Högtider & Årstider
+1379|Jul, semlor, fyrverkerier och lov.
+1380|Tv-spel
+1381|Konsoler, bossar och förlorade partier.
+1382|Stad & Transport
+1383|Tunnelbana, kvarter och parkeringsplatser.
+1384|Tänk om…?
+1385|Superkrafter, andar och tidsresor.
+1386|Popkultur
+1387|Filmer, serier, spel, musik, kändisar och internet.
+1388|Nostalgi
+1389|Tecknade serier, mellanmål och gamla telefoner.
+1390|Reflex
+1391|Blixtsnabba uppgifter: perfekt i Blitz.
+1392|Tal
+1393|Minuter
+1394|Tid / tidslängd
+1395|Land
+1396|Stad
+1397|Föremål
+1398|Aktivitet
+1399|Matvara
+1400|App
+1401|Varumärke
+1402|Djur
+1403|Färg
+1404|Namn
+1405|Uttryck
+1406|Plats
+1407|Ålder
+1408|Pris
+1409|Film / serie
+1410|Klädesplagg
+1411|Yrke
+1412|Tillfälle
+1413|Halloween
+1414|Rysningar, pumpor och godis.
+1415|Jul
+1416|Granar, julklappar och måltider som aldrig tar slut.
+1417|Sommar
+1418|Glass, stränder och sena kvällar.
+1419|Skolstart
+1420|Nya almanackor och goda föresatser.
+1421|Sport- & Påsklov
+1422|Skidor, choklad och långa sovmorgnar.
+1423|från {from} till {to}
+1424|{a} och {b}
+1425|Dina egna par.
+1426|Oraklet behöver frågor med exempelsvar: lägg till Klassiskt paket (gratis).
+1427|Inga frågor finns med de här paketen och den här nivån. Lägg till ett paket eller ändra svårighetsgraden.
+1428|Ingen överlevnadssession pågår.
+1429|Varje fråga måste vara minst 8 tecken lång.
+1430|Högst 140 tecken per fråga.
+1431|Avsluta varje fråga med ett frågetecken.
+1432|De två frågorna är identiska: ändra minst en detalj.
+1433|Det här paret finns redan.
+1434|Frågor kommer snart på det här språket
+1435|Den här webbläsaren har ingen talsyntes, så rösten förblir tyst.
+1436|Ingen röst för det här språket är installerad på telefonen, så rösten förblir tyst. Du kan lägga till en i telefonens inställningar (talsyntes).
+1437|Använder telefonens inbyggda röst, utan internet.
+1438|Språk
+1439|Översatta frågor: {done} av {total} paket. De andra kommer snart på det här språket.
+1440|Programledarens röst
+1441|Läs upp instruktionerna högt
+1442|”Ge telefonen till Lea”, ”Alla blundar”, ”Debatten är slut”… Aldrig innehållet på ett kort eller i en röst.
+1443|Hastighet
+1444|Långsam
+1445|Snabb
+1446|Rösthastighet
+1447|Testa rösten
+1448|Lea
+1449|Ge telefonen till {name}.
+1450|Talsyntes finns inte på den här enheten.
+1451|Programledarens röst: telefonen kan läsa upp instruktionerna högt (”Ge telefonen till Lea”, ”Alla blundar”…). Aldrig innehållet på ett kort eller i en röst. Ställs in under Inställningar.
+1452|Kumpaner bland inkräktarna
+1453|Från 7 spelare, med minst två inkräktare med roll.
+1454|Inkräktare med roll (Bedragare, Förrädare, Illusionist, Orakel) känner varandra redan från utdelningen: deras kort visar kumpanernas namn. De kan täcka för varandra under debatten utan att bli upptäckta.
+1455|Om ingen kumpan avslöjas får var och en +1 utöver sina vanliga poäng.
+1456|Din kumpan
+1457|Dina kumpaner
+1458|Samma lag som du. Täck för varandra utan att bli upptäckta: om ingen av er avslöjas får ni +1 var.
+1459|Dags för svar. {name}, din tur.
+1460|{name}, din tur.
+1461|Rundan är slut. Vem är patient noll?
+1462|Alla blundar. Patient noll, öppna ögonen och ta telefonen.
+1463|Patient noll, lägg ner telefonen och blunda.
+1464|Alla öppnar ögonen igen. Var och en ska titta på sitt kort på nytt.
+1465|Tiden är ute. Dags att rösta.
+1466|Bara tio sekunder kvar.
+1467|Debatt! Hitta vem som var ur sitt sammanhang.
+1468|Dags att rösta: vem var ur sitt sammanhang?
+1469|Ge telefonen till {name} för att rösta.
+1470|Gruppen anklagade {names}.
+1471|Ingen är anklagad.
+1472|Kumpanerna {names} avslöjades aldrig (+1 var).
+1473|Kumpanerna {names} blev upptäckta.
+1474|kumpaner
+1475|Från {n} spelare.
+1476|Inaktivt: lägg till minst två inkräktare med roll så att de känner varandra.
+1477|Inkräktare med roll känner varandra från början och kan täcka för varandra, som varulvarna.
+1478|Kommer snart på det här språket
+1479|{n} till
+1480|Det här paketet är inte översatt till det här språket än. Det kommer snart.
+1481|Kumpaner bland inkräktarna: de känner varandra och täcker för varandra
+1482|+1: ingen kumpan avslöjad
+1483|Byt fråga
+1484|Byta fråga?
+1485|Alla får en ny fråga. Samma spelare, samma regler: telefonen skickas bara runt igen.
+1486|Ny fråga
+1487|Ny fråga! Skicka runt telefonen igen.
+1488|Svar
+1489|Byt språk
+1490|Spicy (18+)
+1491|Crush, dejter och förtroenden. Bara för vuxna.
+1492|Pengar & Shopping
+1493|Rea, budgetar och impulsköp.
+1494|Vänskap & Förtroenden
+1495|Kompisarna, hemligheterna och tjänsterna.
+1496|Lyx & Drömliv
+1497|Palats, privatjet och storhetsdrömmar.
+1498|Strul & Improvisation
+1499|Haverier, överraskningar och plan B.
+1500|Psykologi & Personlighet
+1501|Vanor, gränser och små egenheter.
+1502|Kärlek & Relationer
+1503|Livet som par, dess ritualer och bråk.
+1504|Skönhet & Utseende
+1505|Frisör, stil och badrum.
+1506|Lögner & Ursäkter
+1507|Små lögner och stora ursäkter.
+1508|Husdjur & Sällskap
+1509|Hundar, katter och andra lurviga hyresgäster.
+1510|Presenter & Överraskningar
+1511|Presentidéer, inslagning och överraskningar.
+1512|Skola & Studier
+1513|Lektioner, prov och studentliv.
+1514|Grannar & Samhällsliv
+1515|Grannar, trapphuset och goda seder.
+1516|Bröllop & Stora Tillfällen
+1517|Bröllop, dop och stora fester.
+1518|Restauranger & Kundservice
+1519|Servitörer, bokningar och kundservice.
+1520|Vuxenliv & Administration
+1521|Papper, räkningar och möten.
+1522|Transport & Förflyttning
+1523|Tåg, bilar och förseningar.
+1524|Rädslor & Mod
+1525|Små skrämselhickor och stora utmaningar.
+1526|Fest & Vänskap
+1527|Fester, kompisar och förtroenden.
+1528|Mat & Restauranger
+1529|Matlagning, småätande, restauranger och servitörer.
+1530|Skärmar & Musik
+1531|Filmer, serier, popkultur och spellistor.
+1532|Spel & Teknik
+1533|Konsoler, appar, batteri och notiser.
+1534|Resor & Transport
+1535|Resväskor, tåg, tunnelbana och storstäder.
+1536|Natur & Djur
+1537|Frisk luft, trädgårdar och husdjur.
+1538|Familj & Minnen
+1539|Familjemiddagar, barndomsminnen och nostalgi.
+1540|Vuxenliv
+1541|Papper, ärenden och vardagsstrul.
+1542|Pengar & Lyx
+1543|Rea, budgetar, palats och drömliv.
+1544|Livet som par, dejter och bröllop.
+1545|Psykologi & Personlighet
+1546|Egenheter, rädslor och karaktärsdrag.
+1547|Fester & Presenter
+1548|Födelsedagar, fester och överraskningar.
+1549|Rast, lektioner, prov och studentliv.
+1550|Tänk om… & Dilemman
+1551|Superkrafter, drömliv och omöjliga val.
+1552|Paket Med familjen
+1553|Alla paket att spela med familjen, tonåringar inkluderade, och kommande teman.
+1554|Paket Med vänner
+1555|Alla paket för kvällar med vänner, och kommande teman.
+1556|Paket Vuxna (18+)
+1557|De 4 paketen bara för vuxna: jobb, vuxenliv, relationer och Spicy.
+1558|Med familjen
+1559|Med vänner
+1560|Vuxna (18+)
+1561|Paket per målgrupp
+1562|Alla paket för en och samma målgrupp, billigare än att köpa dem ett och ett.
+1563|Spelar någon under 18?
+1564|Vuxenpaket och vuxenfrågor är dolda.
+1565|Alla frågor är tillgängliga.
+1566|Bara för vuxna
+1567|Fotboll
+1568|Matcher, klubbar, tröjor och fotbollskvällar.
+1569|Basket
+1570|Korgar, NBA, sneakers och basketplaner.
+1571|Tennis
+1572|Racketar, turneringar och oändliga bollväxlingar.
+1573|Formel 1
+1574|Grand Prix, stall och depåstopp.
+1575|Styrketräning
+1576|Gymmet, träningspass, protein och personbästa.
+1577|Teknologi
+1578|Innovationer, prylar och apparater.
+1579|Artificiell Intelligens
+1580|Robotar, AI och ny teknik.
+1581|Lyx
+1582|Prestigefyllda märken och föremål.
+1583|Miljonär
+1584|Rikedom, absurda utgifter och drömliv.
+1585|Kläder och trender.
+1586|Kultur & Kunskap
+1587|Historia, vetenskap och rymden.
+1588|Historia
+1589|Epoker och händelser.
+1590|Vetenskap
+1591|Upptäckter och fenomen.
+1592|Rymden
+1593|Planeter, raketer och astronauter.
+1594|Generationer
+1595|Från 80-talet till Gen Z.
+1596|80-talet
+1597|Nostalgi från 80-talet.
+1598|90-talet
+1599|Kulturen på 90-talet.
+1600|2000-talet
+1601|Barndom och referenser från 2000-talet.
+1602|2010-talet
+1603|Musik och trender från 2010-talet.
+1604|Gen Z
+1605|Generationsreferenser.
+1606|Barndom
+1607|Lekar, mellanmål och barndomsminnen.
+1608|Artighet & Sociala Koder
+1609|Hälsningar, dricks, att komma sent och goda seder.
+1610|Manga & Anime
+1611|Animerade serier, manga och konvent.
+1612|Business
+1613|Entreprenörskap och företag.
+1614|Regler & Små Överträdelser
+1615|Rött ljus, böter och små misstag.
+1616|Socialt Oacceptabelt
+1617|Konstigt, pinsamt eller illa sett beteende.
+1618|För Vilket Pris?
+1619|Frågor som besvaras med en summa pengar.
+1620|Socialt Cancelad
+1621|Svar som startar ändlösa debatter.
+1622|Hem & Vardag
+1623|Inredning, städning, saker, vanor och grannskap.
+1624|Varumärken & Konsumtion
+1625|Produkter, butiker, reklam och inköp.
+1626|Utgång & Nöje
+1627|Nöjesparker, shower, festivaler och aktiviteter.
+1628|Vem i Rummet?
+1629|Svaren är spelarna runt bordet.
+1630|Bara Fel Svar
+1631|Förbjudet att svara rätt: man svarar medvetet fel.
+1632|Ur Sitt Sammanhang
+1633|Vanliga meningar som blir hysteriskt roliga någon annanstans.
+1634|Upplevelser
+1635|Omdömen, kommentarer och misslyckade upplevelser.
+1636|Samhälle & Åsikter
+1637|Debatter, kontroverser, beteenden och värderingar.
+1638|Shopping & Handel
+1639|Butiker, erbjudanden, impulsköp, säljare och kunder.
+1640|Möten & Interaktioner
+1641|Främlingar, samtal och första intryck.
+1642|Frågor kommer snart
+1643|Frågorna i det här temat kommer snart.
+1644|Ingår i paketet {p}
+1645|Kommande teman
+1646|Snart
+1647|Alla 6 lägen (Normal, Chaos, Blitz, Överlevnad, Blind, Virus), upp till 16 spelare, alla 11 roller, balansering och ombalansering, hemlig omröstning, revansch, pass, kvällens sammanfattning, de 244 paren i Klassiskt paket och säsongens aktuella kollektion.

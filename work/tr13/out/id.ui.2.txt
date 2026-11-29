@@ -1,0 +1,823 @@
+825|Seimbang
+826|Keunggulan mayoritas
+827|Mayoritas diperkirakan menang sekitar <strong>{n} dari 10 game</strong>
+828|Rata-rata {n} tersangka
+829|Rata-rata {n} tersangka
+830|Untuk menyeimbangkan:
+831|Perkiraan desain game, disempurnakan oleh hasil grup kalian.
+832|Menyelidiki dan mendapat petunjuk.
+833|Lawan
+834|Berbohong, bersembunyi, mengalihkan tuduhan.
+835|Netral
+836|Main untuk diri sendiri.
+837|Memilih keluarganya saat kartu dibagikan.
+838|Tanpa peran
+839|Jawab. Dengarkan. Curigai.
+840|Kamu dapat « Berapa menit kamu mandi? » dan menjawab « 10 menit ». Kalau ada yang bilang « 45 menit », mungkin dia punya pertanyaan lain.
+841|Kenali orang yang tidak menjawab pertanyaan yang sama denganmu.
+842|Tidak ada.
+843|Timmu membongkar para tersangka.
+844|Si Peramal
+845|Tahu jumlahnya. Bukan siapanya.
+846|Kartunya bilang: 2 tersangka. Grup sudah nemu satu? Dia ngotot: « Masih ada satu lagi, cari terus! »
+847|Membantu mayoritas tanpa ketahuan.
+848|Tahu jumlah pasti tersangka (penyusup, Penipu, Pengkhianat, Ilusionis, Orakel, dan Bunglon yang berpihak ke penyusup).
+849|Kemenangan mayoritas, tanpa bonus tambahan.
+850|Hanya tersedia kalau jumlah tersangka tidak diketahui (mode Chaos, atau ada Bunglon dalam permainan).
+851|KAMU ADALAH SI PERAMAL
+852|Kamu tahu rahasia yang tidak dimiliki orang lain.
+853|Si Wali Kota
+854|Suaranya bernilai dua kali lipat.
+855|Dan adalah Wali Kota dan memilih Hugo. Hugo dapat 4 suara, bukan 3, lalu dituduh, tanpa ada yang tahu suara siapa yang dilipatgandakan.
+856|Yakinkan yang lain… dan jangan sampai salah.
+857|Di pemungutan suara rahasia, suaranya bernilai dua. Aplikasi menerapkannya tanpa membuka siapa dia.
+858|Butuh pemungutan suara rahasia: kalau voting bersama, kekuatannya tidak bisa dipakai.
+859|Wali Kota yang yakin pada orang yang salah bisa membalikkan jalannya game.
+860|KAMU ADALAH SI WALI KOTA
+861|Saat voting, suaramu akan bernilai dua.
+862|Tidak ada yang akan tahu.
+863|Si Dukun
+864|Mengintip pertanyaan yang lain.
+865|Petunjuknya: « Tema: kamar mandi. Jawaban yang diharapkan: durasi. » Waktu Emma menjawab « 20 menit » dengan nada canggung, dia mencurigainya.
+866|Pakai petunjuknya untuk mengarahkan debat.
+867|Menerima petunjuk soal pertanyaan para penyusup: temanya dan jenis jawaban yang diharapkan. Tidak tahu ada berapa penyusup.
+868|Petunjuknya berharga, tapi belum cukup untuk langsung menemukan para penyusup.
+869|KAMU ADALAH SI DUKUN
+870|Kamu mengintip pertanyaan para penyusup.
+871|Si Alkemis
+872|Satu kata. Hanya satu kata.
+873|Kata kuncinya: « menunggu ». Waktu Lucas menjawab « 20 menit, bikin kesal », dia sadar Lucas sedang bicara soal menunggu.
+874|Pakai kata kuncinya tanpa dirinya sendiri terlihat seperti penyusup.
+875|Menerima kata kunci dari pertanyaan para penyusup, dipilih supaya tidak membocorkannya secara langsung.
+876|Kalau berlebihan, dialah yang bakal dicurigai.
+877|KAMU ADALAH SI ALKEMIS
+878|Satu kata dari pertanyaan lain jatuh ke kuali-mu.
+879|Si Penipu
+880|Tanpa pertanyaan. Modal nyali saja.
+881|Dia tidak punya pertanyaan. Yang lain bilang « 10 menit », « seperempat jam »… Dia menjawab « 12 menit » tanpa tahu apa yang dibahas.
+882|Jangan sampai ketahuan.
+883|Tahu sejak awal bahwa dia tersangka.
+884|Menang kalau tidak dituduh (+2). Kalau terbongkar, bisa mencoba Balas Dendam.
+885|Tidak pernah menjawab duluan.
+886|Dihitung sebagai tersangka yang harus dibongkar.
+887|KAMU ADALAH SI PENIPU
+888|Kamu tidak punya pertanyaan.
+889|Dengarkan yang lain.
+890|Karang jawaban yang meyakinkan.
+891|Jangan sampai ketahuan.
+892|Si Pengkhianat
+893|Pertanyaan yang benar. Tim yang salah.
+894|Dia punya pertanyaan yang sama dengan mayoritas dan menjawab dengan benar. Saat debat, dia menuduh Sarah yang tidak bersalah untuk melindungi penyusup sungguhan.
+895|Melindungi para penyusup dan mengalihkan tuduhan ke orang yang tidak bersalah.
+896|Menerima pertanyaan mayoritas, jadi jawabannya sangat meyakinkan. Dia tidak tahu siapa penyusup lainnya.
+897|Tidak terbongkar: +2. Tiap orang tidak bersalah yang salah dituduh: +1 (maksimal 2).
+898|Tanpa Balas Dendam: dia sudah tahu pertanyaan mayoritas.
+899|KAMU ADALAH SI PENGKHIANAT
+900|Kamu punya pertanyaan yang sama dengan mayoritas…
+901|… tapi kamu main untuk para penyusup. Kamu tidak tahu siapa mereka.
+902|Lindungi mereka: arahkan kecurigaan ke orang yang tidak bersalah.
+903|Si Ilusionis
+904|Berbaur dengan lingkungan.
+905|Dia punya pertanyaan para penyusup, tapi tahu mayoritas menjawab dengan durasi, jadi dia bilang « 15 menit » alih-alih « di dapur ».
+906|Menerima pertanyaan para penyusup dan petunjuk terbatas soal pertanyaan mayoritas: jenis jawaban yang diharapkan.
+907|Seperti penyusup: +2 kalau tidak dituduh. Kalau terbongkar, bisa mencoba Balas Dendam.
+908|Petunjuknya membantu berbaur, tapi tidak melindungi sepenuhnya.
+909|KAMU ADALAH SI ILUSIONIS
+910|Kamu penyusup, dan kamu tahu itu.
+911|Si Orakel
+912|Tanpa pertanyaan. Tiga petunjuk.
+913|Tiga petunjuknya: « 07.00 », « 08.30 », « 09.00 ». Dia menebak ini soal bangun tidur dan membuka dengan « 08.00 » dengan percaya diri.
+914|Berbaur di antara orang tak bersalah tanpa ketahuan.
+915|Tidak menerima pertanyaan, tapi melihat tiga kemungkinan jawaban untuk pertanyaan mayoritas. Tugasnya menebak topiknya dan mengarang jawaban yang meyakinkan.
+916|Berbeda dari Penipu, dia boleh menjawab duluan.
+917|Tidak ada kekuatan setelah menjawab.
+918|Butuh pertanyaan dengan contoh jawaban (pack Klasik).
+919|KAMU ADALAH SI ORAKEL
+920|Kamu tidak tahu pertanyaannya.
+921|Tapi kamu punya tiga petunjuk.
+922|Si Badut
+923|Jadilah mencurigakan. Dengan gaya.
+924|Dia menjawab « 3 jam » untuk pertanyaan soal mandi, ragu-ragu, plin-plan… Kalau grup menuduhnya, dialah yang menang.
+925|Dituduh.
+926|Dia punya pertanyaan mayoritas dan main untuk dirinya sendiri.
+927|Voting bersama: terpilih. Pemungutan suara rahasia: dapat lebih dari separuh suara yang masuk. Berhasil: +3.
+928|Tidak dihitung sebagai tersangka: menuduhnya adalah kesalahan bagi mayoritas.
+929|KAMU ADALAH SI BADUT
+930|Tujuanmu bukan menemukan penyusup.
+931|Tujuanmu adalah bikin orang percaya itu kamu.
+932|Si Penjudi (dihapus)
+933|Bertaruh pada sang pemenang.
+934|Peran ini dihapus dari game.
+935|Menebak tim mana yang akan menang.
+936|Sebelum voting, dia diam-diam bertaruh mayoritas atau para penyusup yang menang.
+937|Taruhan benar: +3. Kemenangan sebagian mayoritas: +1 apa pun taruhannya. Taruhan salah: 0.
+938|Supaya rahasia terjaga, semua orang membuat tebakan: hanya tebakan si Penjudi yang dihitung.
+939|Tidak dihitung sebagai tersangka.
+940|KAMU ADALAH SI PENJUDI
+941|Kamu punya pertanyaan mayoritas, tapi main untuk diri sendiri.
+942|Sebelum voting, kamu akan diam-diam bertaruh pada tim pemenang.
+943|Si Boneka
+944|Jawaban yang dipaksakan. Nol kecurigaan.
+945|Aplikasi memaksanya bilang « sebuah payung ». Dia mengucapkannya apa adanya, lalu menjelaskan: « Ya iyalah, aku selalu bawa, buat jaga-jaga! » Tidak dituduh? Dia menang.
+946|Mengucapkan jawaban yang dipaksakan… tanpa dituduh.
+947|Menerima pertanyaan mayoritas dan jawaban yang dipaksakan aplikasi, dipilih agar terdengar tidak nyambung. Dia harus mengucapkannya persis, lalu meyakinkan semua orang bahwa dia bukan penyusup.
+948|Tidak dituduh: +3. Dituduh: 0, dan mayoritas membuang satu tuduhan pada orang tak bersalah.
+949|Harus mengucapkan jawaban yang dipaksakan persis.
+950|KAMU ADALAH SI BONEKA
+951|Aplikasi yang menarik benangnya.
+952|Saat giliranmu, ucapkan persis jawaban ini… lalu cari cara supaya tidak dituduh.
+953|Si Bunglon
+954|Pilih timmu. Diam-diam.
+955|Sebelum melihat pertanyaannya, dia memilih « penyusup »: dia menerima pertanyaan para penyusup dan menang bersama mereka kalau tidak terbongkar.
+956|Menang bersama tim yang dia pilih.
+957|Diam-diam memilih bergabung dengan para penyusup atau mayoritas, lalu menerima pertanyaan tim pilihannya.
+958|Kemenangan tim pilihannya. Di sisi penyusup, dia tersangka yang harus dibongkar.
+959|Pilihannya tidak bisa diubah.
+960|Dia tidak pernah melihat kedua pertanyaan.
+961|KAMU ADALAH SI BUNGLON
+962|Pilih timmu. Tidak ada yang akan tahu yang mana.
+963|Pasien nol
+964|Semuanya bermula darinya.
+965|Dia dapat « Berapa menit kamu sanggup menunggu bus? ». Di sela dua ronde, dengan mata semua orang terpejam, dia menulari Léa, yang menerima pertanyaan yang sama.
+966|Menulari pemain tanpa ketahuan.
+967|Di sela dua ronde jawaban, saat semua orang memejamkan mata, dia menulari seorang pemain, yang lalu menerima pertanyaannya dan bergabung ke timnya.
+968|+2 kalau tidak dituduh, +1 untuk tiap orang tertular yang tidak terbongkar.
+969|Hanya mode Virus.
+970|KAMU ADALAH PASIEN NOL
+971|Di sela ronde, kamu akan menulari pemain lain.
+972|Tertular
+973|Sudah pindah ke sisi lain.
+974|Léa tadinya menjawab « 10 menit » untuk pertanyaan mandi. Setelah tertular, dia menerima pertanyaan bus: di ronde berikutnya, dia harus bergeser ke « 15 menit » tanpa membongkar dirinya.
+975|Menerima pertanyaan pasien nol di tengah game dan sekarang main untuk virus.
+976|Seperti penyusup: +2 kalau tidak dituduh.
+977|KAMU TERTULAR
+978|Pertanyaanmu baru saja berubah.
+979|Sekarang kamu main untuk virus.
+980|sebuah tempat
+981|sebuah angka
+982|durasi atau waktu
+983|sesuatu yang dimakan atau diminum
+984|sebuah benda
+985|sebuah aktivitas
+986|seekor hewan
+987|sebuah warna
+988|sebuah merek atau aplikasi
+989|sebuah nama
+990|judul film, serial, atau game
+991|sesuatu yang berkaitan dengan musik (lagu, artis, alat musik…)
+992|sebuah pekerjaan
+993|satu kata atau frasa pendek
+994|jawaban singkat
+995|Biasanya 1 sampai 2 penyusup (lebih banyak di grup besar), kadang tidak ada.
+996|Pedas
+997|Lebih banyak game dengan beberapa penyusup.
+998|Tak terduga
+999|Setiap jumlah punya peluang yang sama.
+1000|Minimal harus ada {n} pemain.
+1001|Maksimal {n} pemain.
+1002|Pemain {n} belum punya nama.
+1003|« {name}… » lebih dari {n} karakter.
+1004|Ada dua pemain bernama « {name} ». Tambahkan inisial supaya bisa dibedakan.
+1005|Mode Virus butuh minimal {n} pemain: harus ada cukup orang untuk ditulari.
+1006|Jumlah tidak valid untuk {role}.
+1007|{role}: maksimal {n}.
+1008|Peran spesial lebih banyak daripada pemain.
+1009|Dengan {players} pemain, maksimal {n} peran spesial supaya game tetap mudah diikuti ({chosen} dipilih).
+1010|Dengan {players} pemain, maksimal {n} peran spesial supaya game tetap mudah diikuti ({chosen} dipilih).
+1011|Si Wali Kota butuh pemungutan suara rahasia: suaranya bernilai dua tanpa ada yang tahu. Aktifkan pemungutan suara rahasia di opsi, atau hapus Wali Kota.
+1012|Si Peramal tahu jumlah tersangka: dia hanya berguna kalau jumlah itu tidak diketahui. Ganti ke mode Chaos atau tambahkan Bunglon.
+1013|Jumlah penyusup tidak valid.
+1014|Harus ada minimal satu penyusup atau Penipu: Bunglon bisa bergabung ke mayoritas dan membuat game tanpa tersangka. Untuk main dengan kemungkinan nol penyusup, pilih mode Chaos.
+1015|Si Pengkhianat punya pertanyaan mayoritas: harus ada juga minimal satu penyusup, Penipu, atau Ilusionis.
+1016|Harus ada minimal satu penyusup (atau Penipu). Untuk main dengan kemungkinan nol penyusup, pilih mode Chaos.
+1017|Dengan {players} pemain, tersangka maksimal {n} (termasuk penyusup, peran lawan, dan Bunglon) supaya mayoritas tetap bisa dikenali. Pengaturan saat ini: sampai {current}.
+1018|Dengan {players} pemain, tersangka maksimal {n} (termasuk penyusup, peran lawan, dan Bunglon) supaya mayoritas tetap bisa dikenali. Pengaturan saat ini: sampai {current}.
+1019|Dengan peran-peran ini, hanya satu orang yang bisa berada di pihak mayoritas. Hapus peran netral (Badut, Penjudi) atau satu tersangka, atau tambah pemain.
+1020|Pembagian mode Chaos tidak memungkinkan pengacakan apa pun.
+1021|Mode Blitz butuh timer jawaban dan timer debat.
+1022|Pilih minimal satu pack pertanyaan.
+1023|{role} dihapus: jumlah tersangka sekarang sudah diketahui.
+1024|{role} dihapus: butuh pemungutan suara rahasia.
+1025|Penyusup dikurangi satu supaya mayoritas tetap ada.
+1026|{role} dihapus supaya game tetap seimbang.
+1027|info untuk mayoritas
+1028|suara ganda saat voting
+1029|petunjuk soal pertanyaan lain
+1030|kata kunci dari pertanyaan lain
+1031|tanpa pertanyaan, dia berimprovisasi
+1032|pertanyaan yang benar, tim yang salah
+1033|penyusup yang lebih tersamar
+1034|tanpa pertanyaan, tapi dengan tiga petunjuk
+1035|jejak palsu
+1036|jejak palsu yang dipaksakan
+1037|tim belum pasti
+1038|Banyak tersangka untuk grup ini
+1039|Sedikit tersangka untuk grup ini
+1040|Jumlah tersangka pas
+1041|Grup besar: jawaban lebih ramai
+1042|Grup kecil: setiap jawaban berarti
+1043|Pertanyaan mudah
+1044|Pertanyaan level ahli
+1045|Ronde cermin sering muncul
+1046|Tanpa ronde cermin
+1047|Mode Buta: pertanyaan disembunyikan sampai voting
+1048|Balas Dendam: pertanyaan disembunyikan sampai voting
+1049|Pemungutan suara rahasia: lebih sulit berkoordinasi
+1050|Debat sangat singkat
+1051|Jumlah penyusup tidak diketahui
+1052|Virus: yang tertular mengganti jawaban di tengah game
+1053|{role}: {reason}
+1054|Grupmu sering berhasil membongkar penyusup
+1055|Grupmu sering kena jebakan
+1056|Dari {n} game, mayoritas grup ini berhasil sekitar {pct}% dari waktu.
+1057|Dari {n} game, mayoritas grup ini berhasil sekitar {pct}% dari waktu.
+1058|Game seimbang
+1059|Keunggulan di mayoritas
+1060|Keunggulan di penyusup
+1061|Pilih pertanyaan level ahli.
+1062|Aktifkan varian Buta.
+1063|Pilih pertanyaan mudah.
+1064|Matikan varian Buta.
+1065|Tambahkan satu penyusup.
+1066|Coba mode Buta: pertanyaan tetap tersembunyi sampai voting.
+1067|Atur ronde cermin ke « Sering ».
+1068|Hapus satu peran petunjuk (Peramal, Orakel, Alkemis).
+1069|Tambahkan Pengkhianat: dia melindungi para penyusup.
+1070|Tambahkan Badut untuk mengacaukan jejak.
+1071|Aktifkan peran: Badut mengacaukan jejak.
+1072|Kurangi satu penyusup.
+1073|Hapus Pengkhianat.
+1074|Kembali ke mode Normal: pertanyaan akan ditampilkan saat debat.
+1075|Hapus Badut.
+1076|Tambahkan Orakel atau Alkemis: mereka mendapat petunjuk.
+1077|Tambahkan Peramal: dia tahu jumlah tersangka.
+1078|Perpanjang debatnya.
+1079|Penyusup: {n} untuk {players} pemain.
+1080|Grupmu sering menang: tambah satu penyusup dan pakai pertanyaan yang lebih halus.
+1081|Grupmu sering kena jebakan: kurangi satu penyusup dan pakai pertanyaan yang lebih simpel.
+1082|Debat {n} dtk: semua punya waktu untuk bicara.
+1083|Disarankan voting bersama: pemungutan suara rahasia butuh waktu lama kalau HP-nya dioper-oper.
+1084|Penipu
+1085|Bunglon dan Peramal
+1086|Tambah satu penyusup
+1087|Kurangi satu penyusup
+1088|Chaos « {preset} »
+1089|Pertanyaan semua level
+1090|Pertanyaan level menengah
+1091|Ronde cermin: tidak pernah
+1092|Ronde cermin: normal
+1093|Ronde cermin: sering
+1094|Tanpa varian Buta
+1095|Varian Buta
+1096|Tanpa Balas Dendam
+1097|Dengan Balas Dendam
+1098|Debat lebih panjang
+1099|Hapus {role}
+1100|Tambah {role}
+1101|Sesi berakhir.
+1102|Tidak ada pasangan pertanyaan yang tersedia dengan filter ini.
+1103|Tunjuk {n} tersangka.
+1104|Tunjuk {n} tersangka.
+1105|Tunjuk {n} tersangka, atau nyatakan « Tidak ada penyusup ».
+1106|Tunjuk {n} tersangka, atau nyatakan « Tidak ada penyusup ».
+1107|Tunjuk antara {min} dan {max} tersangka, atau nyatakan « Tidak ada penyusup ».
+1108|Tunjuk antara {min} dan {max} tersangka.
+1109|Setiap orang memilih maksimal {n} tersangka. Pemain dengan suara terbanyak dituduh. Kalau seri di batas, keraguan menguntungkan yang dituduh.
+1110|Setiap orang memilih maksimal {n} tersangka. {n} pemain dengan suara terbanyak dituduh. Kalau seri di batas, keraguan menguntungkan yang dituduh.
+1111|Setiap orang memilih tersangkanya (maksimal {max}) atau « Tidak ada penyusup ». Pemain yang ditunjuk lebih dari separuh pemilih yang bersuara akan dituduh.
+1112|Setiap orang memilih tersangkanya (maksimal {max}). Pemain yang ditunjuk lebih dari separuh pemilih yang bersuara akan dituduh.
+1113|« Tidak ada penyusup » tidak mungkin di game ini.
+1114|Pilih tersangka ATAU « Tidak ada penyusup », jangan keduanya.
+1115|Satu pemain dipilih dua kali.
+1116|Pemain tidak dikenal.
+1117|Harus menunjuk tepat {n} tersangka.
+1118|Harus menunjuk tepat {n} tersangka.
+1119|Tunjuk minimal {n} tersangka.
+1120|Tunjuk minimal {n} tersangka.
+1121|Maksimal {n} tersangka.
+1122|Abstain dinonaktifkan.
+1123|Abstain: jangan pilih apa pun.
+1124|Pilih tersangka ATAU « Tidak ada penyusup ».
+1125|Pilih minimal satu tersangka.
+1126|Kamu tidak bisa memilih dirimu sendiri.
+1127|{n} suara masuk
+1128|{n} suara masuk
+1129|{n} abstain
+1130|{n} abstain
+1131|Suara Wali Kota bernilai dua: total {n} suara.
+1132|Seri di {n} suara di batas: keraguan menguntungkan para pemain yang seri.
+1133|Tidak ada yang bersuara: tidak ada tuduhan.
+1134|{n} pemain dengan suara terbanyak dituduh.
+1135|{n} pemain dengan suara terbanyak dituduh.
+1136|Batas tuduhan: {threshold} suara (lebih dari separuh {expressed}).
+1137|Minimum belum tercapai dan seri di posisi teratas: tidak ada tuduhan tambahan.
+1138|Minimum tersangka yang diumumkan belum tercapai: pemain dengan suara terbanyak berikutnya dituduh.
+1139|« Tidak ada penyusup »: {n} suara.
+1140|Grup menyatakan: tidak ada penyusup.
+1141|Keputusan bersama grup.
+1142|40 pasang di sekitar meja.
+1143|30 pasang seputar kerja dan kuliah.
+1144|40 pasang untuk pergi jauh.
+1145|40 pasang untuk pesta.
+1146|20 pasang yang bikin ragu.
+1147|20 pasang yang melenceng jauh.
+1148|30 pasang yang nyaris kembar.
+1149|30 pasang dari stadion dan ruang ganti.
+1150|30 pasang untuk pencinta film dan maraton serial.
+1151|30 pasang yang berirama.
+1152|30 pasang kenangan masa sekolah.
+1153|30 pasang dari rumah.
+1154|30 pasang serba online.
+1155|30 pasang di alam terbuka.
+1156|30 pasang yang gampang dimainkan bareng anak-anak.
+1157|30 pasang dari Natal sampai musim panas.
+1158|30 pasang sambil pegang stik game.
+1159|30 pasang seputar transportasi umum dan lingkungan.
+1160|30 pasang penuh imajinasi.
+1161|30 pasang soal film, serial, selebriti, dan internet.
+1162|30 pasang yang terasa seperti jajanan masa kecil.
+1163|40 perintah kilat, pas untuk Blitz.
+1164|Buat pasanganmu sendiri.
+1165|Tanpa iklan
+1166|Menghapus iklan di akhir game.
+1167|Semua pack premium, yang sekarang dan nanti, koleksi musiman sepanjang tahun, dan Pertanyaanku. Tidak termasuk « Tanpa iklan ».
+1168|Transisi dilarang: {from} → {to}
+1169|Aksi tidak bisa dilakukan di fase {phase} (seharusnya: {expected}).
+1170|Tidak mungkin: semua pemain adalah Penipu.
+1171|Seorang Bunglon belum memilih timnya.
+1172|Bukan giliran pemain ini.
+1173|Tidak bisa melihat kartumu lagi di fase {phase}.
+1174|Petunjuk soal pertanyaan para penyusup
+1175|Kata kunci dari pertanyaan para penyusup
+1176|Petunjuk soal pertanyaan yang lain
+1177|Tidak bisa memilih tim.
+1178|Si Bunglon harus memilih dulu.
+1179|Transkrip di luar fase jawaban.
+1180|Pasien nol terbongkar saat pemeriksaan ronde {round}, sebelum menulari siapa pun.
+1181|Tidak ada virus di game ini.
+1182|Pemain ini tidak bisa ditulari.
+1183|Game ini memakai pemungutan suara rahasia.
+1184|Voting sudah ditutup.
+1185|Game ini memakai voting bersama.
+1186|Bukan giliran pemilih ini.
+1187|Pasien nol, yang terbongkar saat pemeriksaan ronde {round}, termasuk di antara yang dituduh.
+1188|lolos 1 kali sebagai tersangka
+1189|lolos {n} kali sebagai tersangka
+1190|dituduh 1 kali
+1191|dituduh {n} kali
+1192|SANG DETEKTIF
+1193|{n} suara tepat
+1194|{n} suara tepat
+1195|RAJA BLUFF
+1196|PALING MENCURIGAKAN
+1197|SI HANTU
+1198|{n} game tanpa dituduh
+1199|{n} game tanpa dituduh
+1200|BADUT SEMPURNA
+1201|{n} keberhasilan sebagai Badut
+1202|{n} keberhasilan sebagai Badut
+1203|SI KORBAN TUDUHAN
+1204|dituduh salah 1 kali
+1205|dituduh salah {n} kali
+1206|PENGUASA CHAOS
+1207|1 game di mode Chaos
+1208|{n} game di mode Chaos
+1209|Bintang malam ini
+1210|{n} poin
+1211|{n} poin
+1212|Penyusup terbaik
+1213|Penyelidik terbaik
+1214|{n} poin diraih di pihak mayoritas
+1215|{n} poin diraih di pihak mayoritas
+1216|Paling sering dituduh
+1217|Badut terbaik
+1218|{n} keberhasilan
+1219|{n} keberhasilan
+1220|Paling kalem
+1221|Hasil diminta tanpa voting.
+1222|+1: tidak ada yang melenceng, jeli juga
+1223|+{n}: tersangka terbongkar
+1224|+{n}: tersangka terbongkar
+1225|+1: kamu sadar tidak ada penyusup
+1226|+{n}: suara tepat
+1227|+{n}: suara tepat
+1228|+2: tidak terbongkar
+1229|+{n}: orang tak bersalah dituduh salah
+1230|+{n}: orang tak bersalah dituduh salah
+1231|+1: Balas Dendam berhasil
+1232|+3: Si Boneka mengucapkan jawaban yang dipaksakan tanpa dituduh
+1233|+3: Si Badut berhasil membuat dirinya dituduh
+1234|+{n}: pemeriksaan lolos dari grup
+1235|+{n}: pemeriksaan lolos dari grup
+1236|+{n}: orang tertular yang tidak pernah terbongkar
+1237|+{n}: orang tertular yang tidak pernah terbongkar
+1238|0 poin
+1239|Tidak ada yang melenceng… dan kalian menyadarinya!
+1240|Tidak ada penyusup. Kalian menuduh orang yang tidak bersalah!
+1241|Semua tersangka terbongkar!
+1242|Tersangkanya terbongkar!
+1243|{n} dari {total} tersangka terbongkar, tapi orang tak bersalah jadi korban.
+1244|{n} dari {total} tersangka terbongkar, tapi orang tak bersalah jadi korban.
+1245|{n} dari {total} tersangka terbongkar.
+1246|{n} dari {total} tersangka terbongkar.
+1247|Para tersangka lolos!
+1248|Tersangkanya lolos!
+1249|Bedanya cuma satu kata kecil. Dengarkan nuansanya.
+1250|Kata yang diawali « {letter} », {n} huruf.
+1251|« {word} »
+1252|Tema: {theme}. Jawaban yang diharapkan: {kind}.
+1253|Jawaban yang diharapkan: {kind}.
+1254|Mayoritas menjawab dengan {kind}. Bedanya dengan pertanyaanmu sangat halus.
+1255|Mayoritas menjawab dengan {kind}. Satu kata di pertanyaan mereka diawali « {letter} ».
+1256|tiga setengah
+1257|2 menit
+1258|95 menit
+1259|satu detik
+1260|3 jam
+1261|jam 4 pagi
+1262|15.47
+1263|tepat tengah hari
+1264|setengah satu malam
+1265|Islandia
+1266|Mongolia
+1267|Peru
+1268|Finlandia
+1269|Reykjavik
+1270|Timbuktu
+1271|Cikarang
+1272|Ulaanbaatar
+1273|di dalam mercusuar
+1274|di puncak crane
+1275|di gubuk
+1276|di atas kapal
+1277|sebuah bangku kecil
+1278|sebuah saringan
+1279|sebuah payung
+1280|sebuah kompas
+1281|sarden
+1282|artichoke
+1283|sup dingin
+1284|lobak
+1285|curling
+1286|membuat gerabah
+1287|yodel
+1288|panahan
+1289|seekor llama
+1290|seekor landak
+1291|seekor ubur-ubur
+1292|seekor kungkang
+1293|krem
+1294|hijau apel
+1295|ungu muda
+1296|abu-abu tikus
+1297|poncho
+1298|bakiak
+1299|kupluk berpom-pom
+1300|jubah
+1301|pelatih lumba-lumba
+1302|penjaga mercusuar
+1303|peniup kaca
+1304|astronaut
+1305|3 tahun
+1306|67 tahun
+1307|12 tahun
+1308|45 tahun
+1309|Rp2.000
+1310|Rp500.000
+1311|Rp500
+1312|Rp99.000
+1313|kalkulator
+1314|kompas
+1315|aplikasi cuaca
+1316|senter
+1317|merek yang tidak dikenal siapa pun
+1318|merek bawaan supermarket
+1319|merek Swedia
+1320|tetangga sebelah
+1321|petugas pemadam kebakaran
+1322|tukang pos
+1323|pesulap
+1324|Bejo
+1325|Tuti
+1326|Kiwi
+1327|Gembul
+1328|dokumenter tentang pinguin
+1329|film koboi jadul
+1330|film bisu
+1331|musik akordeon
+1332|nyanyian paus
+1333|yodel
+1334|drum band
+1335|saat fajar
+1336|tengah malam buta
+1337|hari Selasa
+1338|bulan November
+1339|« Astaga! »
+1340|« Wah, masa sih! »
+1341|« Sial banget! »
+1342|« Waduh! »
+1343|nggak terlalu yakin
+1344|tergantung harinya
+1345|nggak tahu
+1346|Klasik
+1347|Keseharian semua orang. Pas untuk mulai.
+1348|Makanan
+1349|Soal masak, ngemil, dan masakan keluarga.
+1350|Kerja
+1351|Rapat, email, dan jeda ngopi.
+1352|Perjalanan
+1353|Koper, bandara, dan destinasi impian.
+1354|Malam bareng teman
+1355|Nongkrong, karaoke, dan pulang larut.
+1356|Dilema
+1357|Pilih ini atau itu? Konteks mengubah segalanya.
+1358|Absurd
+1359|Pertanyaan yang benar-benar melenceng.
+1360|Cermin / Ahli
+1361|Hanya satu detail yang berubah. Semoga beruntung.
+1362|Olahraga
+1363|Stadion, sepatu, dan latihan yang selalu ditunda.
+1364|Film & serial
+1365|Dialog ikonik, saga, dan malam santai di sofa.
+1366|Musik
+1367|Refrain, konser, dan lagu yang bikin malu.
+1368|Masa kecil & sekolah
+1369|Kantin, jam istirahat, dan tas sekolah.
+1370|Rumah & dekorasi
+1371|Sofa, laci serba ada, dan kerajinan DIY.
+1372|Teknologi & medsos
+1373|Baterai, notifikasi, dan emoji.
+1374|Alam & hewan
+1375|Hutan, lautan, dan makhluk unik.
+1376|Keluarga (semua usia)
+1377|Pertanyaan simpel untuk dimainkan bareng anak-anak.
+1378|Hari raya & musim
+1379|Natal, kembang api, dan liburan.
+1380|Game
+1381|Konsol, bos, dan game yang kalah.
+1382|Kota & transportasi
+1383|Kereta, lingkungan sekitar, dan tempat parkir.
+1384|Andai…?
+1385|Kekuatan super, jin, dan perjalanan waktu.
+1386|Budaya pop
+1387|Film, serial, game, musik, selebriti, dan internet.
+1388|Nostalgia
+1389|Kartun, jajanan, dan ponsel jadul.
+1390|Refleks
+1391|Perintah kilat: pas untuk Blitz.
+1392|Angka
+1393|Menit
+1394|Waktu / durasi
+1395|Negara
+1396|Kota
+1397|Benda
+1398|Aktivitas
+1399|Makanan
+1400|Aplikasi
+1401|Merek
+1402|Hewan
+1403|Warna
+1404|Nama
+1405|Ungkapan
+1406|Tempat
+1407|Usia
+1408|Harga
+1409|Film / serial
+1410|Pakaian
+1411|Pekerjaan
+1412|Momen
+1413|Halloween
+1414|Merinding, labu, dan permen.
+1415|Natal
+1416|Pohon, kado, dan makan yang tak kunjung selesai.
+1417|Musim Panas
+1418|Es krim, pantai, dan malam yang selesai larut.
+1419|Masuk Sekolah
+1420|Agenda baru dan resolusi baik.
+1421|Libur Akhir Tahun & Pertengahan Tahun
+1422|Ski, cokelat, dan bangun siang.
+1423|dari {from} sampai {to}
+1424|{a} dan {b}
+1425|Pasangan pertanyaanmu sendiri.
+1426|Orakel butuh pertanyaan dengan contoh jawaban: tambahkan pack Klasik (gratis).
+1427|Tidak ada pertanyaan dengan pack dan level ini. Tambahkan pack atau ganti tingkat kesulitan.
+1428|Tidak ada sesi Survival yang sedang berjalan.
+1429|Setiap pertanyaan minimal 8 karakter.
+1430|Maksimal 140 karakter per pertanyaan.
+1431|Akhiri setiap pertanyaan dengan tanda tanya.
+1432|Kedua pertanyaannya sama persis: ubah setidaknya satu detail.
+1433|Pasangan ini sudah ada.
+1434|Pertanyaan segera hadir dalam bahasa ini
+1435|Browser ini tidak punya fitur teks-ke-suara, jadi suaranya tetap diam.
+1436|Belum ada suara untuk bahasa ini di ponsel ini, jadi suaranya tetap diam. Kamu bisa menambahkannya di pengaturan ponsel (teks-ke-suara).
+1437|Pakai suara bawaan ponsel, tanpa internet.
+1438|Bahasa
+1439|Pertanyaan yang sudah diterjemahkan: {done} dari {total} pack. Sisanya segera hadir dalam bahasa ini.
+1440|Suara pemandu
+1441|Bacakan petunjuk dengan lantang
+1442|« Oper ponselnya ke Lea », « Semua pejamkan mata », « Debat selesai »… Tidak pernah membacakan isi kartu atau hasil voting.
+1443|Kecepatan
+1444|Lambat
+1445|Cepat
+1446|Kecepatan suara
+1447|Coba suaranya
+1448|Lea
+1449|Oper ponselnya ke {name}.
+1450|Teks-ke-suara tidak tersedia di perangkat ini.
+1451|Suara pemandu: ponsel bisa membacakan petunjuk dengan lantang (« Oper ponselnya ke Lea », « Semua pejamkan mata »…). Tidak pernah membacakan isi kartu atau hasil voting. Atur di Pengaturan.
+1452|Penyusup Sekutu
+1453|Mulai 7 pemain, dengan minimal dua penyusup berperan.
+1454|Penyusup berperan (Penipu, Pengkhianat, Ilusionis, Orakel) saling kenal sejak kartu dibagikan: kartu mereka menampilkan nama sekutunya. Mereka bisa saling melindungi saat debat tanpa ketahuan.
+1455|Kalau tidak ada sekutu yang terbongkar, masing-masing dapat +1 di atas poin biasanya.
+1456|Sekutumu
+1457|Sekutu-sekutumu
+1458|Satu tim denganmu. Saling lindungi tanpa ketahuan: kalau tidak ada yang terbongkar, masing-masing +1.
+1459|Saatnya jawaban. {name}, giliranmu.
+1460|{name}, giliranmu.
+1461|Ronde selesai. Siapa pasien nol?
+1462|Semua pejamkan mata. Pasien nol, buka matamu dan ambil ponselnya.
+1463|Pasien nol, taruh ponselnya dan pejamkan matamu.
+1464|Semua buka mata lagi. Kalian masing-masing akan melihat kartu lagi.
+1465|Waktu habis. Lanjut voting.
+1466|Tinggal sepuluh detik lagi.
+1467|Debat! Cari tahu siapa yang tidak nyambung.
+1468|Saatnya voting: siapa yang tidak nyambung?
+1469|Oper ponselnya ke {name} untuk voting.
+1470|Grup menuduh {names}.
+1471|Tidak ada yang dituduh.
+1472|Sekutu {names} tidak terbongkar (+1 masing-masing).
+1473|Sekutu {names} ketahuan.
+1474|sekutu
+1475|Mulai {n} pemain.
+1476|Tidak aktif: tambahkan minimal dua penyusup berperan supaya mereka saling kenal.
+1477|Penyusup berperan saling kenal sejak awal dan bisa saling melindungi, seperti di permainan werewolf.
+1478|Segera hadir dalam bahasa ini
+1479|{n} lagi
+1480|Pack ini belum diterjemahkan ke bahasa ini. Segera hadir.
+1481|Penyusup Sekutu: saling kenal dan saling melindungi
+1482|+1: tidak ada sekutu yang terbongkar
+1483|Ganti pertanyaan
+1484|Ganti pertanyaan?
+1485|Semua dapat pertanyaan baru. Pemain sama, aturan sama: tinggal oper ponselnya lagi.
+1486|Pertanyaan baru
+1487|Pertanyaan baru! Oper ponselnya lagi.
+1488|Jawaban
+1489|Ganti bahasa
+1490|Spicy (18+)
+1491|Gebetan, kencan, dan curhat. Khusus dewasa.
+1492|Uang & Belanja
+1493|Diskon, anggaran, dan belanja impulsif.
+1494|Persahabatan & Curhat
+1495|Teman, rahasia, dan bantuan yang dibalas.
+1496|Kemewahan & Hidup Impian
+1497|Hotel mewah, jet pribadi, dan mimpi besar.
+1498|Apes & Akal-akalan
+1499|Mogok, kejadian tak terduga, dan rencana cadangan.
+1500|Psikologi & Kepribadian
+1501|Kebiasaan, batas, dan tingkah kecil.
+1502|Cinta & Pasangan
+1503|Hidup berdua, ritualnya, dan perdebatannya.
+1504|Kecantikan & Penampilan
+1505|Tukang cukur, gaya, dan kamar mandi.
+1506|Bohong & Alasan
+1507|Bohong kecil dan alasan besar.
+1508|Hewan & Teman Berbulu
+1509|Anjing, kucing, dan teman serumah berbulu lainnya.
+1510|Hadiah & Kejutan
+1511|Ide hadiah, bungkus kado, dan kejutan.
+1512|Sekolah & Kuliah
+1513|Pelajaran, ujian, dan kehidupan mahasiswa.
+1514|Tetangga & Hidup Bermasyarakat
+1515|Tetangga, gedung, dan sopan santun.
+1516|Pernikahan & Acara Besar
+1517|Pernikahan, pembaptisan, dan pesta besar.
+1518|Restoran & Layanan Pelanggan
+1519|Pelayan, reservasi, dan layanan pelanggan.
+1520|Hidup Dewasa & Administrasi
+1521|Dokumen, tagihan, dan janji temu.
+1522|Transportasi & Perjalanan
+1523|Kereta, mobil, dan keterlambatan.
+1524|Takut & Berani
+1525|Kaget kecil dan tantangan besar.
+1526|Pesta & Persahabatan
+1527|Pesta, teman, dan curhat.
+1528|Makanan & Restoran
+1529|Masak, ngemil, restoran, dan pelayan.
+1530|Layar & Musik
+1531|Film, serial, budaya pop, dan playlist.
+1532|Game & Teknologi
+1533|Konsol, aplikasi, baterai, dan notifikasi.
+1534|Perjalanan & Transportasi
+1535|Koper, kereta, metro, dan kota besar.
+1536|Alam & Hewan
+1537|Udara segar, kebun, dan hewan peliharaan.
+1538|Keluarga & Kenangan
+1539|Makan bersama keluarga, kenangan masa kecil, dan nostalgia.
+1540|Kehidupan Dewasa
+1541|Dokumen, urusan, dan repotnya keseharian.
+1542|Uang & Kemewahan
+1543|Diskon, anggaran, hotel mewah, dan hidup impian.
+1544|Hidup berdua, kencan, dan pernikahan.
+1545|Psikologi & Kepribadian
+1546|Kebiasaan aneh, ketakutan, dan sifat karakter.
+1547|Pesta & Hadiah
+1548|Ulang tahun, pesta, dan kejutan.
+1549|Istirahat, pelajaran, ujian, dan kehidupan mahasiswa.
+1550|Andai… & Dilema
+1551|Kekuatan super, hidup impian, dan pilihan mustahil.
+1552|Paket Bersama keluarga
+1553|Semua pack untuk dimainkan bersama keluarga, termasuk remaja, plus tema-tema yang akan datang.
+1554|Paket Bareng teman
+1555|Semua pack untuk malam bareng teman, plus tema-tema yang akan datang.
+1556|Paket Dewasa (18+)
+1557|4 pack khusus dewasa: kerja, kehidupan dewasa, pasangan, dan Spicy.
+1558|Bersama keluarga
+1559|Bareng teman
+1560|Dewasa (18+)
+1561|Paket per kelompok
+1562|Semua pack untuk satu kelompok, lebih hemat daripada beli satuan.
+1563|Ada yang di bawah 18 tahun main?
+1564|Pack dan pertanyaan dewasa disembunyikan.
+1565|Semua pertanyaan tersedia.
+1566|Khusus dewasa
+1567|Sepak Bola
+1568|Pertandingan, klub, jersey, dan malam nonton bola.
+1569|Basket
+1570|Keranjang, NBA, sneakers, dan lapangan basket.
+1571|Tenis
+1572|Raket, turnamen, dan reli tanpa akhir.
+1573|Formula 1
+1574|Grand Prix, tim, dan pit stop.
+1575|Fitnes
+1576|Gym, latihan, protein, dan rekor pribadi.
+1577|Teknologi
+1578|Inovasi, gadget, dan perangkat.
+1579|Kecerdasan Buatan
+1580|Robot, AI, dan teknologi baru.
+1581|Kemewahan
+1582|Merek dan barang bergengsi.
+1583|Miliarder
+1584|Kekayaan, pengeluaran absurd, dan hidup impian.
+1585|Pakaian dan tren.
+1586|Budaya & Wawasan
+1587|Sejarah, sains, dan luar angkasa.
+1588|Sejarah
+1589|Era dan peristiwa.
+1590|Sains
+1591|Penemuan dan fenomena.
+1592|Luar Angkasa
+1593|Planet, roket, dan astronot.
+1594|Generasi
+1595|Dari era 80-an sampai Gen Z.
+1596|Era 80-an
+1597|Nostalgia era 80-an.
+1598|Era 90-an
+1599|Budaya era 90-an.
+1600|Era 2000-an
+1601|Masa kecil dan referensi era 2000-an.
+1602|Era 2010-an
+1603|Musik dan tren era 2010-an.
+1604|Gen Z
+1605|Referensi generasi.
+1606|Masa Kecil
+1607|Permainan, jajan sore, dan kenangan masa kecil.
+1608|Sopan Santun & Etika
+1609|Cipika-cipiki, tip, telat, dan tata krama.
+1610|Manga & Anime
+1611|Serial anime, manga, dan konvensi.
+1612|Bisnis
+1613|Kewirausahaan dan perusahaan.
+1614|Aturan & Pelanggaran Kecil
+1615|Lampu merah, denda, dan khilaf kecil.
+1616|Tidak Bisa Diterima Sosial
+1617|Perilaku aneh, memalukan, atau dipandang buruk.
+1618|Berapa Harganya?
+1619|Pertanyaan yang dijawab dengan sejumlah uang.
+1620|Dibatalkan Sosial
+1621|Jawaban yang memicu debat tanpa akhir.
+1622|Rumah & Keseharian
+1623|Dekorasi, bersih-bersih, barang, kebiasaan, dan lingkungan sekitar.
+1624|Merek & Konsumsi
+1625|Produk, toko, iklan, dan belanja.
+1626|Hiburan & Jalan-jalan
+1627|Taman hiburan, pertunjukan, festival, dan aktivitas.
+1628|Siapa di Ruangan Ini?
+1629|Jawabannya adalah para pemain di sekeliling meja.
+1630|Jawaban Salah Saja
+1631|Dilarang menjawab benar: jawab ngawur dengan sengaja.
+1632|Di Luar Konteks
+1633|Kalimat biasa yang jadi kocak banget di tempat lain.
+1634|Pengalaman
+1635|Ulasan, komentar, dan pengalaman yang gagal.
+1636|Masyarakat & Opini
+1637|Debat, kontroversi, perilaku, dan nilai.
+1638|Belanja & Ritel
+1639|Toko, promo, belanja kalap, penjual, dan pembeli.
+1640|Pertemuan & Interaksi
+1641|Orang asing, obrolan, dan kesan pertama.
+1642|Pertanyaan segera hadir
+1643|Pertanyaan untuk tema ini segera hadir.
+1644|Termasuk dalam pack {p}
+1645|Tema yang akan datang
+1646|Segera
+1647|6 mode (Normal, Chaos, Blitz, Survival, Buta, Virus), hingga 16 pemain, 11 peran, penyeimbangan dan penyeimbangan ulang, voting rahasia, Balas Dendam, paspor, rekap malam, 244 pasangan di pack Klasik, dan koleksi musim berjalan.

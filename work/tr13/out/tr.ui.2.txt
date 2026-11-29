@@ -1,0 +1,823 @@
+825|Dengeli
+826|Çoğunluk avantajlı
+827|Çoğunluk oyunların yaklaşık <strong>10'da {n}'ini</strong> kazanır
+828|Ortalama {n} şüpheli
+829|Ortalama {n} şüpheli
+830|Dengelemek için:
+831|Oyun tasarımı tahmini, grubunuzun sonuçlarına göre iyileştirilir.
+832|Araştırır ve ipuçları alır.
+833|Karşı roller
+834|Blöf yapar, saklanır, suçlamaları başka yöne çeker.
+835|Tarafsızlar
+836|Sadece kendileri için oynar.
+837|Kartlar dağıtılırken kendi ailesini seçer.
+838|Rolsüz
+839|Cevapla. Dinle. Şüphelen.
+840|Sana "Duşta kaç dakika geçiriyorsun?" sorusu geldi ve "10 dakika" diye cevap verdin. Biri "45 dakika" derse, belki başka bir sorusu vardı.
+841|Seninle aynı soruyu cevaplamayanları bul.
+842|Yok.
+843|Senin tarafın şüphelilerin maskesini düşürür.
+844|Görücü
+845|Kaç kişi olduğunu bilir. Kim olduğunu bilmez.
+846|Kartında 2 şüpheli yazıyor. Grup birini buldu mu? Israr eder: "Bir tane daha var, aramaya devam edin!"
+847|Kendini ele vermeden çoğunluğa yardım et.
+848|Şüphelilerin tam sayısını bilir (davetsizler, Sahtekârlar, Hainler, İllüzyonistler, Kâhinler ve davetsizlerin tarafına geçen Bukalemunlar).
+849|Çoğunluğunkiyle aynı, ek bonus yok.
+850|Sadece şüpheli sayısı bilinmiyorsa seçilebilir (Kaos modu ya da oyunda bir Bukalemun varsa).
+851|SEN GÖRÜCÜSÜN
+852|Başka kimsenin bilmediği bir sırrı biliyorsun.
+853|Belediye Başkanı
+854|Oyu iki sayılır.
+855|Dan Belediye Başkanı ve Hugo'ya karşı oy veriyor. Hugo 3 yerine 4 oy alıyor ve suçlanıyor; kimse kimin oyunun iki sayıldığını bilmiyor.
+856|Diğerlerini ikna et… ve yanılma.
+857|Gizli oylamada oyu iki sayılır. Uygulama bunu kim olduğunu belli etmeden uygular.
+858|Gizli oylama gerekir: toplu oylamada gücü işleyemez.
+859|Yanlış kişiye ikna olmuş bir Belediye Başkanı oyunu alt üst edebilir.
+860|SEN BELEDİYE BAŞKANISIN
+861|Oylamada senin oyun iki sayılacak.
+862|Kimse bilmeyecek.
+863|Falcı
+864|Öbür soruyu bulanık görür.
+865|İpucu: "Konu: banyo. Beklenen cevap: bir süre." Emma sıkılgan bir sesle "20 dakika" deyince ondan şüphelenir.
+866|İpucunu tartışmayı yönlendirmek için kullan.
+867|Davetsizlerin sorusu hakkında bir ipucu alır: konusu ve beklenen cevap türü. Kaç davetsiz olduğunu bilmez.
+868|İpucu çok değerli ama davetsizleri hemen bulmaya yetmez.
+869|SEN FALCISIN
+870|Davetsizlerin sorusunu bulanık görüyorsun.
+871|Simyacı
+872|Bir kelime. Sadece bir kelime.
+873|Anahtar kelimesi: "beklemek". Lucas "20 dakika, sinirimi bozuyor" deyince Lucas'ın beklemekten bahsettiğini anlar.
+874|Kendisi davetsiz gibi görünmeden anahtar kelimesinden faydalan.
+875|Davetsizlerin sorusundan alınmış bir anahtar kelime alır; soruyu doğrudan belli etmeyecek şekilde seçilmiştir.
+876|Abartırsa şüphelenilen o olur.
+877|SEN SİMYACISIN
+878|Öbür sorudan bir kelime kazanına düştü.
+879|Sahtekâr
+880|Soru yok. Sadece özgüven.
+881|Hiç sorusu yok. Diğerleri "10 dk", "çeyrek saat" diyor… O da neyden bahsedildiğini bilmeden "12 dakika" diyor.
+882|Maskesi düşmesin.
+883|Baştan şüpheli olduğunu bilir.
+884|Suçlanmazsa kazanır (+2). Maskesi düşerse rövanşı deneyebilir.
+885|Asla ilk cevap vermez.
+886|Maskesi düşürülecek bir şüpheli sayılır.
+887|SEN SAHTEKÂRSIN
+888|Hiç sorun yok.
+889|Diğerlerini dinle.
+890|İnandırıcı bir cevap uydur.
+891|Maskeni düşürtme.
+892|Hain
+893|Doğru soru. Yanlış taraf.
+894|Çoğunlukla aynı soruyu alır ve doğru cevap verir. Tartışmada gerçek davetsizi korumak için masum Sarah'yı suçlar.
+895|Davetsizleri koru ve suçlamaları masumlara yönlendir.
+896|Çoğunluğun sorusunu alır, yani cevapları tamamen inandırıcıdır. Diğer davetsizlerin kim olduğunu bilmez.
+897|Maskesi düşmezse +2. Haksız yere suçlanan her masum için +1 (en fazla 2).
+898|Rövanş yok: çoğunluğun sorusunu zaten biliyor.
+899|SEN HAİNSİN
+900|Çoğunlukla aynı soruyu aldın…
+901|… ama davetsizler için oynuyorsun. Onların kim olduğunu bilmiyorsun.
+902|Onları koru: şüpheleri masumlara yönlendir.
+903|İllüzyonist
+904|Ortama karışır gider.
+905|Davetsizlerin sorusunu alır ama çoğunluğun bir süre cevabı verdiğini bilir: "mutfakta" yerine "15 dakika" der.
+906|Davetsizlerin sorusunu ve çoğunluğunkine dair sınırlı bir ipucu alır: beklenen cevabın türü.
+907|Davetsiz gibi: suçlanmazsa +2. Maskesi düşerse rövanşı deneyebilir.
+908|İpucu ortama karışmasına yardım eder ama tam koruma sağlamaz.
+909|SEN İLLÜZYONİSTSİN
+910|Sen davetsizsin ve bunu biliyorsun.
+911|Kâhin
+912|Soru yok. Üç ipucu.
+913|Üç ipucu: "07:00", "08:30", "09:00". Uyanmaktan bahsedildiğini tahmin eder ve kendinden emin bir şekilde ilk olarak "08:00" der.
+914|Fark edilmeden masumların arasına karış.
+915|Soru almaz ama çoğunluğun sorusuna üç olası cevap görür. Konuyu tahmin etmek ve inandırıcı bir cevap uydurmak ona kalmış.
+916|Sahtekâr'ın aksine ilk cevap verebilir.
+917|Cevap verdikten sonra gücü kalmaz.
+918|Örnek cevaplı sorulara ihtiyaç duyar (Klasik paket).
+919|SEN KÂHİNSİN
+920|Soruyu bilmiyorsun.
+921|Ama elinde üç ipucu var.
+922|Soytarı
+923|Şüpheli ol. Hem de şık bir şekilde.
+924|Duş sorusuna "3 saat" der, duraksar, çelişir… Grup onu suçlarsa kazanan o olur.
+925|Suçlanmak.
+926|Çoğunluğun sorusu onda ve sadece kendisi için oynar.
+927|Toplu oylama: seçilmek. Gizli oylama: kullanılan oyların yarısından fazlasını almak. Başarı: +3.
+928|Şüpheli sayılmaz: onu suçlamak çoğunluk için bir hatadır.
+929|SEN SOYTARISIN
+930|Amacın davetsizi bulmak değil.
+931|Amacın herkesi davetsiz olduğuna inandırmak.
+932|Kumarbaz (kaldırıldı)
+933|Kazanana bahis oynar.
+934|Rol oyundan kaldırıldı.
+935|Hangi tarafın kazanacağını tahmin et.
+936|Oylamadan önce çoğunluğun mu davetsizlerin mi kazanacağına gizlice bahis oynar.
+937|Doğru bahis: +3. Çoğunluğun kısmi zaferi: bahsi ne olursa olsun +1. Yanlış bahis: 0.
+938|Gizliliği korumak için herkes bir tahmin yapar: sadece Kumarbaz'ınki sayılır.
+939|Şüpheli sayılmaz.
+940|SEN KUMARBAZSIN
+941|Çoğunluğun sorusu sende ama kendin için oynuyorsun.
+942|Oylamadan önce kazanan tarafa gizlice bahis oynayacaksın.
+943|Kukla
+944|Dayatılan bir cevap. Sıfır şüphe.
+945|Uygulama ona "bir şemsiye" dayatır. Aynen söyler, sonra açıklar: "Evet ya, hep yanımda taşırım, ne olur ne olmaz!" Suçlanmadı mı? Kazanır.
+946|Dayatılan cevabı söyle… ve suçlanma.
+947|Çoğunluğun sorusunu ve uygulamanın dayattığı bir cevap alır; cevap konudan kopuk duracak şekilde seçilmiştir. Aynen söylemeli, sonra davetsiz olmadığına herkesi ikna etmeli.
+948|Suçlanmazsa +3. Suçlanırsa 0 ve çoğunluk bir masuma suçlama hakkını boşa harcamış olur.
+949|Dayatılan cevabı tam olarak söylemeli.
+950|SEN KUKLASIN
+951|İpleri uygulama çekiyor.
+952|Sıra sana gelince bu cevabı aynen söyle… sonra suçlanmamanın yolunu bul.
+953|Bukalemun
+954|Tarafını seç. Gizlice.
+955|Sorusunu görmeden önce "davetsiz"i seçer: davetsizlerin sorusunu alır ve maskesi düşmezse onlarla kazanır.
+956|Seçtiği tarafla kazanmak.
+957|Gizlice davetsizlere ya da çoğunluğa katılmayı seçer, sonra seçtiği tarafın sorusunu alır.
+958|Seçtiği tarafınkiyle aynı. Davetsiz tarafındaysa maskesi düşürülecek bir şüphelidir.
+959|Seçim kesindir.
+960|İki soruyu da asla görmez.
+961|SEN BUKALEMUNSUN
+962|Tarafını seç. Hangisi olduğunu kimse bilmeyecek.
+963|Sıfır hasta
+964|Her şey ondan başlar.
+965|Sorusu "Otobüsü kaç dakika bekleyebilirsin?". İki tur arasında, herkes gözleri kapalıyken, aynı soruyu alan Léa'ya bulaştırır.
+966|Fark edilmeden oyunculara virüs bulaştır.
+967|İki cevap turu arasında, herkes gözlerini kapatırken bir oyuncuya virüs bulaştırır: o oyuncu onun sorusunu alır ve onun tarafına geçer.
+968|Suçlanmazsa +2, maskesi düşmeyen her bulaşık için +1.
+969|Sadece Virüs modunda.
+970|SEN SIFIR HASTASIN
+971|Turlar arasında başka oyunculara virüs bulaştıracaksın.
+972|Bulaşık
+973|Öbür tarafa geçti.
+974|Léa duş sorusuna "10 dakika" diye cevap veriyordu. Bulaşınca otobüs sorusunu alır: bir sonraki turda kendini ele vermeden yavaş yavaş "15 dakika"ya kaymalı.
+975|Oyun sırasında sıfır hastanın sorusunu alır ve artık virüs için oynar.
+976|Davetsiz gibi: suçlanmazsa +2.
+977|SEN BULAŞIKSIN
+978|Sorun az önce değişti.
+979|Artık virüs için oynuyorsun.
+980|bir yer
+981|bir sayı
+982|bir süre ya da zaman
+983|yenilen ya da içilen bir şey
+984|bir nesne
+985|bir aktivite
+986|bir hayvan
+987|bir renk
+988|bir marka ya da uygulama
+989|bir isim
+990|bir film, dizi ya da oyun adı
+991|müzikle ilgili bir şey (şarkı, sanatçı, enstrüman…)
+992|bir meslek
+993|bir kelime ya da kısa bir cümle
+994|kısa bir cevap
+995|Çoğunlukla 1-2 davetsiz (büyük gruplarda daha fazla), bazen hiç.
+996|Baharatlı
+997|Birden fazla davetsizli oyunlar daha sık.
+998|Öngörülemez
+999|Bütün sayıların şansı eşit.
+1000|En az {n} oyuncu gerekli.
+1001|En fazla {n} oyuncu.
+1002|{n}. oyuncunun adı yok.
+1003|"{name}…" {n} karakteri aşıyor.
+1004|İki oyuncunun adı "{name}". Ayırt etmek için bir baş harf ekleyin.
+1005|Virüs modu {n} oyuncudan itibaren oynanır: bulaştırmak için yeterince kişi gerekir.
+1006|{role} için geçersiz sayı.
+1007|{role}: en fazla {n}.
+1008|Oyunculardan fazla özel rol var.
+1009|{players} oyuncuyla, oyun anlaşılır kalsın diye en fazla {n} özel rol olabilir ({chosen} seçildi).
+1010|{players} oyuncuyla, oyun anlaşılır kalsın diye en fazla {n} özel rol olabilir ({chosen} seçildi).
+1011|Belediye Başkanı'nın gizli oylamaya ihtiyacı var: oyu kimse bilmeden iki sayılır. Ayarlardan gizli oylamayı açın ya da Belediye Başkanı'nı çıkarın.
+1012|Görücü şüpheli sayısını bilir: sadece bu sayı bilinmiyorsa işe yarar. Kaos moduna geçin ya da bir Bukalemun ekleyin.
+1013|Geçersiz davetsiz sayısı.
+1014|En az bir davetsiz ya da Sahtekâr gerekli: Bukalemun çoğunluğa katılıp oyunu şüphelisiz bırakabilir. Hiç davetsiz olmama ihtimaliyle oynamak için Kaos modunu seçin.
+1015|Hain çoğunluğun sorusunu alır: ayrıca en az bir davetsiz, Sahtekâr ya da İllüzyonist de gerekli.
+1016|En az bir davetsiz (ya da Sahtekâr) gerekli. Hiç davetsiz olmama ihtimaliyle oynamak için Kaos modunu seçin.
+1017|{players} oyuncuyla, bir çoğunluk belli olsun diye en fazla {n} şüpheli olabilir (davetsizler, karşı roller ve Bukalemunlar dahil). Şu anki ayar: en fazla {current}.
+1018|{players} oyuncuyla, bir çoğunluk belli olsun diye en fazla {n} şüpheli olabilir (davetsizler, karşı roller ve Bukalemunlar dahil). Şu anki ayar: en fazla {current}.
+1019|Bu rollerle çoğunluk tarafında tek kişi kalabilir. Bir tarafsız rolü (Soytarı, Kumarbaz) ya da bir şüpheliyi çıkarın, ya da oyuncu ekleyin.
+1020|Kaos modunun dağılımı hiçbir çekilişe izin vermiyor.
+1021|Blitz modu için bir cevap süresi ve bir tartışma süresi gerekli.
+1022|En az bir soru paketi seçin.
+1023|{role} çıkarıldı: şüpheli sayısı artık biliniyor.
+1024|{role} çıkarıldı: gizli oylamaya ihtiyacı var.
+1025|Çoğunluk kalsın diye bir davetsiz eksildi.
+1026|{role}, oyun dengeli kalsın diye çıkarıldı.
+1027|çoğunluk için bilgi
+1028|oylamada çift oy
+1029|öbür soru hakkında ipucu
+1030|öbür sorudan anahtar kelime
+1031|sorusuz, doğaçlama yapar
+1032|doğru soru, yanlış taraf
+1033|daha iyi gizlenmiş davetsiz
+1034|sorusuz ama üç ipucuyla
+1035|yanlış iz
+1036|dayatılan yanlış iz
+1037|belirsiz taraf
+1038|Grup için çok şüpheli var
+1039|Grup için az şüpheli var
+1040|Uygun şüpheli sayısı
+1041|Büyük grup: cevaplarda daha çok karmaşa
+1042|Küçük grup: her cevap önemli
+1043|Kolay sorular
+1044|Uzman soruları
+1045|Sık ayna turları
+1046|Ayna turu yok
+1047|Kör mod: soru oylamaya kadar gizli
+1048|Rövanş: soru oylamaya kadar gizli
+1049|Gizli oylama: daha az koordinasyon
+1050|Çok kısa tartışma
+1051|Davetsiz sayısı bilinmiyor
+1052|Virüs: bulaşıklar oyun sırasında cevap değiştirir
+1053|{role}: {reason}
+1054|Grubunuz davetsizleri sık sık buluyor
+1055|Grubunuz sık sık tuzağa düşüyor
+1056|{n} oyunda bu grubun çoğunluğu zamanın yaklaşık %{pct}'inde başarılı oluyor.
+1057|{n} oyunda bu grubun çoğunluğu zamanın yaklaşık %{pct}'inde başarılı oluyor.
+1058|Dengeli oyun
+1059|Çoğunluk avantajlı
+1060|Davetsizler avantajlı
+1061|Uzman soruları seçin.
+1062|Kör varyantı açın.
+1063|Kolay soruları seçin.
+1064|Kör varyantı kapatın.
+1065|Bir davetsiz ekleyin.
+1066|Kör modu deneyin: soru oylamaya kadar gizli kalır.
+1067|Ayna turlarını "Sık" olarak ayarlayın.
+1068|Bir ipucu rolünü çıkarın (Görücü, Kâhin, Simyacı).
+1069|Bir Hain ekleyin: davetsizleri korur.
+1070|İzleri karıştırmak için bir Soytarı ekleyin.
+1071|Rolleri açın: bir Soytarı izleri karıştırır.
+1072|Bir davetsiz çıkarın.
+1073|Hain'i çıkarın.
+1074|Normal moda dönün: soru tartışmada gösterilecek.
+1075|Soytarı'yı çıkarın.
+1076|Bir Kâhin ya da Simyacı ekleyin: ipucu alırlar.
+1077|Bir Görücü ekleyin: şüpheli sayısını bilir.
+1078|Tartışmayı uzatın.
+1079|{players} oyuncu için {n} davetsiz.
+1080|Grubunuz sık sık kazanıyor: bir davetsiz daha ve daha ince sorular.
+1081|Grubunuz sık sık tuzağa düşüyor: bir davetsiz az ve daha basit sorular.
+1082|{n} sn tartışma: herkesin konuşmaya vakti var.
+1083|Toplu oylama önerilir: gizli oylamanın dönmesi uzun sürer.
+1084|Sahtekâr
+1085|Bukalemun ve Görücü
+1086|Bir davetsiz daha
+1087|Bir davetsiz az
+1088|Kaos "{preset}"
+1089|Her seviyeden sorular
+1090|Orta seviye sorular
+1091|Ayna turları: hiç
+1092|Ayna turları: normal
+1093|Ayna turları: sık
+1094|Kör varyant olmadan
+1095|Kör varyant
+1096|Rövanşsız
+1097|Rövanşlı
+1098|Daha uzun tartışma
+1099|{role} çıkar
+1100|{role} ekle
+1101|Oturum bitti.
+1102|Bu filtrelerle uygun soru çifti yok.
+1103|{n} şüpheli seçin.
+1104|{n} şüpheli seçin.
+1105|{n} şüpheli seçin ya da "Davetsiz yok" deyin.
+1106|{n} şüpheli seçin ya da "Davetsiz yok" deyin.
+1107|{min} ile {max} arasında şüpheli seçin ya da "Davetsiz yok" deyin.
+1108|{min} ile {max} arasında şüpheli seçin.
+1109|Herkes en fazla {n} şüpheli seçer. En çok oy alan oyuncu suçlanır. Sınırda eşitlik olursa şüphenin yararı suçlananlara.
+1110|Herkes en fazla {n} şüpheli seçer. En çok oy alan {n} oyuncu suçlanır. Sınırda eşitlik olursa şüphenin yararı suçlananlara.
+1111|Herkes şüphelilerini (en fazla {max}) ya da "Davetsiz yok"u seçer. Oy kullananların yarısından fazlası tarafından seçilen her oyuncu suçlanır.
+1112|Herkes şüphelilerini seçer (en fazla {max}). Oy kullananların yarısından fazlası tarafından seçilen her oyuncu suçlanır.
+1113|Bu oyunda "Davetsiz yok" seçeneği mümkün değil.
+1114|Şüphelileri YA DA "Davetsiz yok"u seçin, ikisini birden değil.
+1115|Bir oyuncu iki kez seçildi.
+1116|Bilinmeyen oyuncu.
+1117|Tam olarak {n} şüpheli seçmelisiniz.
+1118|Tam olarak {n} şüpheli seçmelisiniz.
+1119|En az {n} şüpheli seçin.
+1120|En az {n} şüpheli seçin.
+1121|En fazla {n} şüpheli.
+1122|Çekimser kalma kapalı.
+1123|Çekimser: hiçbir seçim işaretlenmemeli.
+1124|Şüphelileri YA DA "Davetsiz yok"u seçin.
+1125|En az bir şüpheli seçin.
+1126|Kendi aleyhine oy veremezsin.
+1127|{n} oy kullanıldı
+1128|{n} oy kullanıldı
+1129|{n} çekimser
+1130|{n} çekimser
+1131|Belediye Başkanı'nın oyu iki sayılır: toplam {n} oy.
+1132|Sınırda {n} oyla eşitlik: şüphenin yararı berabere kalanlara.
+1133|Kimse oy kullanmadı: suçlama yok.
+1134|En çok oy alan {n} oyuncu suçlanır.
+1135|En çok oy alan {n} oyuncu suçlanır.
+1136|Suçlama eşiği: {threshold} oy ({expressed} oyun yarısından fazlası).
+1137|Asgari sayıya ulaşılmadı ve birincilikte eşitlik var: ek suçlama yok.
+1138|Bildirilen asgari şüpheli sayısına ulaşılmadı: kalan en çok oy alan oyuncu suçlanır.
+1139|"Davetsiz yok": {n} oy.
+1140|Grup şunu bildiriyor: davetsiz yok.
+1141|Grubun ortak kararı.
+1142|Masanın etrafında 40 çift.
+1143|İş ve eğitim üzerine 30 çift.
+1144|Uzaklara gitmek için 40 çift.
+1145|40 parti çifti.
+1146|Kararsız bırakan 20 çift.
+1147|Tamamen alakasız 20 çift.
+1148|Neredeyse aynı 30 çift.
+1149|Stadyum ve soyunma odası için 30 çift.
+1150|Sinemaseverler ve dizi bağımlıları için 30 çift.
+1151|Ritmi olan 30 çift.
+1152|Teneffüs anılarından 30 çift.
+1153|Evden 30 çift.
+1154|Bağlantıda 30 çift.
+1155|Açık havada 30 çift.
+1156|Çocuklarla oynamak için 30 basit çift.
+1157|Yılbaşından yaza 30 çift.
+1158|Elde kumandayla 30 çift.
+1159|Metro ve mahalle için 30 çift.
+1160|Hayal gücüyle 30 çift.
+1161|Film, dizi, ünlü ve internet üzerine 30 çift.
+1162|Eski zaman ikindi atıştırmalığı kokan 30 çift.
+1163|Blitz için mükemmel 40 çabuk talimat.
+1164|Kendi çiftlerinizi oluşturun.
+1165|Reklamsız
+1166|Oyun sonu reklamlarını kaldırır.
+1167|Mevcut ve gelecek tüm premium paketler, tüm yıl boyunca mevsimlik koleksiyonlar ve Sorularım. "Reklamsız"ı içermez.
+1168|İzin verilmeyen geçiş: {from} → {to}
+1169|{phase} aşamasında bu işlem yapılamaz (beklenen: {expected}).
+1170|Olanaksız: tüm oyuncular Sahtekâr.
+1171|Bir Bukalemun henüz tarafını seçmedi.
+1172|Sıra bu oyuncuda değil.
+1173|{phase} aşamasında kart tekrar görülemez.
+1174|Davetsizlerin sorusu hakkında ipucu
+1175|Davetsizlerin sorusundan anahtar kelime
+1176|Diğerlerinin sorusu hakkında ipucu
+1177|Taraf seçimi yapılamaz.
+1178|Bukalemun önce seçim yapmalı.
+1179|Cevap aşaması dışında yazıya dökme.
+1180|Sıfır hasta, {round}. turun taramasında, hiçbir bulaştırma olmadan maskesi düşürüldü.
+1181|Bu oyunda virüs yok.
+1182|Bu oyuncuya virüs bulaştırılamaz.
+1183|Oyun gizli oylamada.
+1184|Oylama zaten kapandı.
+1185|Oyun toplu oylamada.
+1186|Sıra bu oy kullanıcısında değil.
+1187|{round}. turun taramasında maskesi düşürülen sıfır hasta suçlananlar arasında.
+1188|1 kez maskesi düşmeden şüpheli oldu
+1189|{n} kez maskesi düşmeden şüpheli oldu
+1190|1 kez suçlandı
+1191|{n} kez suçlandı
+1192|DEDEKTİF
+1193|{n} doğru oy
+1194|{n} doğru oy
+1195|BLÖF KRALI
+1196|EN ŞÜPHELİ
+1197|HAYALET
+1198|{n} oyun suçlanmadan
+1199|{n} oyun suçlanmadan
+1200|MÜKEMMEL SOYTARI
+1201|Soytarı olarak {n} başarı
+1202|Soytarı olarak {n} başarı
+1203|HAKSIZ YERE SUÇLANAN MASUM
+1204|1 kez haksız yere suçlandı
+1205|{n} kez haksız yere suçlandı
+1206|KAOS USTASI
+1207|Kaos modunda 1 oyun
+1208|Kaos modunda {n} oyun
+1209|Gecenin yıldızı
+1210|{n} puan
+1211|{n} puan
+1212|En iyi davetsiz
+1213|En iyi dedektif
+1214|Çoğunlukta kazanılan {n} puan
+1215|Çoğunlukta kazanılan {n} puan
+1216|En çok suçlanan
+1217|En iyi Soytarı
+1218|{n} başarı
+1219|{n} başarı
+1220|En sessiz
+1221|Oylamasız sonuç istendi.
+1222|+1: kimse konu dışı değildi, aferin
+1223|+{n}: maskesi düşen şüpheli
+1224|+{n}: maskesi düşen şüpheliler
+1225|+1: hiç davetsiz olmadığını gördün
+1226|+{n}: doğru oy
+1227|+{n}: doğru oylar
+1228|+2: maskesi düşmedi
+1229|+{n}: haksız yere suçlanan masum
+1230|+{n}: haksız yere suçlanan masumlar
+1231|+1: rövanş başarılı
+1232|+3: Kukla dayatılan cevabını suçlanmadan söyledi
+1233|+3: Soytarı kendini suçlatmayı başardı
+1234|+{n}: grubun kaçırdığı tarama
+1235|+{n}: grubun kaçırdığı taramalar
+1236|+{n}: maskesi hiç düşmeyen bulaşık
+1237|+{n}: maskesi hiç düşmeyen bulaşıklar
+1238|0 puan
+1239|Kimse konu dışı değildi… ve bunu gördünüz!
+1240|Hiç davetsiz yoktu. Masumları suçladınız!
+1241|Tüm şüphelilerin maskesi düştü!
+1242|Şüphelinin maskesi düştü!
+1243|{total} şüpheliden {n} tanesinin maskesi düştü ama masumlar bedel ödüyor.
+1244|{total} şüpheliden {n} tanesinin maskesi düştü ama masumlar bedel ödüyor.
+1245|{total} şüpheliden {n} tanesinin maskesi düştü.
+1246|{total} şüpheliden {n} tanesinin maskesi düştü.
+1247|Şüpheliler paçayı kurtardı!
+1248|Şüpheli paçayı kurtardı!
+1249|Fark çok küçük bir kelimede. Nüanslara kulak ver.
+1250|"{letter}" ile başlayan, {n} harfli bir kelime.
+1251|"{word}"
+1252|Konu: {theme}. Beklenen cevap: {kind}.
+1253|Beklenen cevap: {kind}.
+1254|Çoğunluk {kind} diye cevap veriyor. Senin sorunla farkı çok ince.
+1255|Çoğunluk {kind} diye cevap veriyor. Sorusundaki bir kelime "{letter}" ile başlıyor.
+1256|3,5
+1257|2 dakika
+1258|95 dakika
+1259|bir saniye
+1260|3 saat
+1261|sabah 4
+1262|15:47
+1263|tam öğlen
+1264|gece yarısını yarım geçe
+1265|İzlanda
+1266|Moğolistan
+1267|Peru
+1268|Finlandiya
+1269|Reykjavik
+1270|Timbuktu
+1271|Bayburt
+1272|Ulan Batur
+1273|bir deniz fenerinde
+1274|bir vincin tepesinde
+1275|bir kulübede
+1276|bir teknede
+1277|bir tabure
+1278|bir süzgeç
+1279|bir şemsiye
+1280|bir pusula
+1281|sardalya
+1282|enginar
+1283|soğuk çorba
+1284|bir turp
+1285|curling
+1286|çömlekçilik
+1287|yodel
+1288|okçuluk
+1289|bir lama
+1290|bir kirpi
+1291|bir denizanası
+1292|bir tembel hayvan
+1293|bej
+1294|elma yeşili
+1295|mor
+1296|fare grisi
+1297|bir panço
+1298|takunya
+1299|ponponlu bir bere
+1300|bir pelerin
+1301|yunus eğitmeni
+1302|deniz feneri bekçisi
+1303|cam ustası
+1304|astronot
+1305|3 yaş
+1306|67 yaş
+1307|12 yaş
+1308|45 yaş
+1309|2 lira
+1310|500 lira
+1311|30 kuruş
+1312|99 lira
+1313|hesap makinesi
+1314|pusula
+1315|hava durumu
+1316|el feneri
+1317|bilinmeyen bir marka
+1318|marketin kendi markası
+1319|bir İsveç markası
+1320|komşum
+1321|bir itfaiyeci
+1322|postacı
+1323|bir sihirbaz
+1324|Cemil
+1325|Nazmiye
+1326|Kivi
+1327|Pofuduk
+1328|penguenler hakkında bir belgesel
+1329|eski bir kovboy filmi
+1330|bir sessiz film
+1331|akordeon
+1332|bir balina şarkısı
+1333|yodel
+1334|bir bando
+1335|şafakta
+1336|gecenin bir yarısı
+1337|salı günü
+1338|kasımda
+1339|"Eyvah!"
+1340|"Vay be!"
+1341|"Şansa bak!"
+1342|"Hay Allah!"
+1343|pek bilmiyorum
+1344|güne göre değişir
+1345|hiç fikrim yok
+1346|Klasik
+1347|Herkesin günlük hayatı. Başlamak için ideal.
+1348|Yemek
+1349|Mutfak, atıştırmalıklar ve aile yemekleri.
+1350|İş
+1351|Toplantılar, e-postalar ve kahve molaları.
+1352|Seyahat
+1353|Valizler, havalimanları ve hayalini kurduğun yerler.
+1354|Arkadaşlarla gece
+1355|Muhabbetler, karaoke ve geç saatte eve dönüşler.
+1356|İkilemler
+1357|Şunu mu, bunu mu? Bağlam her şeyi değiştirir.
+1358|Saçma
+1359|Tamamen alakasız sorular.
+1360|Ayna / Uzman
+1361|Sadece tek bir detay değişiyor. Bol şans.
+1362|Spor
+1363|Stadyumlar, spor ayakkabılar ve sürekli ertelenen antrenmanlar.
+1364|Film & Dizi
+1365|Replikler, seriler ve kanepede geçen akşamlar.
+1366|Müzik
+1367|Nakaratlar, konserler ve utanç verici şarkılar.
+1368|Çocukluk & Okul
+1369|Yemekhane, teneffüs ve okul çantaları.
+1370|Ev & Dekor
+1371|Koltuklar, karışık çekmeceler ve kendin yap işleri.
+1372|Teknoloji & Sosyal Medya
+1373|Pil, bildirimler ve emojiler.
+1374|Doğa & Hayvanlar
+1375|Ormanlar, okyanuslar ve ilginç yaratıklar.
+1376|Aile (her yaştan)
+1377|Çocuklarla oynamak için basit sorular.
+1378|Bayramlar & Mevsimler
+1379|Yılbaşı, havai fişekler ve tatiller.
+1380|Video Oyunları
+1381|Konsollar, bosslar ve kaybedilen oyunlar.
+1382|Şehir & Ulaşım
+1383|Metro, mahalleler ve park yerleri.
+1384|Ya Olsaydı… ?
+1385|Süper güçler, cinler ve zamanda yolculuk.
+1386|Pop Kültür
+1387|Filmler, diziler, oyunlar, müzik, ünlüler ve internet.
+1388|Nostalji
+1389|Çizgi filmler, ikindi atıştırmalıkları ve eski telefonlar.
+1390|Refleks
+1391|Çakmak hızında görevler: Blitz için ideal.
+1392|Sayı
+1393|Dakika
+1394|Saat / süre
+1395|Ülke
+1396|Şehir
+1397|Nesne
+1398|Aktivite
+1399|Yiyecek
+1400|Uygulama
+1401|Marka
+1402|Hayvan
+1403|Renk
+1404|İsim
+1405|İfade
+1406|Yer
+1407|Yaş
+1408|Fiyat
+1409|Film / dizi
+1410|Giysi
+1411|Meslek
+1412|An
+1413|Cadılar Bayramı
+1414|Ürperti, balkabakları ve şekerler.
+1415|Yılbaşı
+1416|Çam ağaçları, hediyeler ve bitmeyen sofralar.
+1417|Yaz
+1418|Dondurmalar, plajlar ve geç biten geceler.
+1419|Okula Dönüş
+1420|Yeni ajandalar ve verilen sözler.
+1421|Kış ve Bahar Tatili
+1422|Kayak, çikolata ve geç saate kadar uyku.
+1423|{from} - {to} arası
+1424|{a} ve {b}
+1425|Kendi çiftlerin.
+1426|Kâhin'in örnek cevaplı sorulara ihtiyacı var: Klasik paketi ekleyin (ücretsiz).
+1427|Bu paketler ve bu seviyeyle uygun soru yok. Bir paket ekleyin ya da zorluğu değiştirin.
+1428|Devam eden Hayatta Kalma oturumu yok.
+1429|Her soru en az 8 karakter olmalı.
+1430|Soru başına en fazla 140 karakter.
+1431|Her soruyu bir soru işaretiyle bitirin.
+1432|İki soru birbirinin aynı: en az bir detayı değiştirin.
+1433|Bu çift zaten var.
+1434|Sorular yakında bu dilde
+1435|Bu tarayıcıda sesli okuma yok, o yüzden ses sessiz kalır.
+1436|Bu telefonda bu dil için yüklü bir ses yok, o yüzden ses sessiz kalır. Telefon ayarlarından (sesli okuma) bir tane ekleyebilirsiniz.
+1437|Telefonun yerleşik sesini kullanır, internet gerekmez.
+1438|Dil
+1439|Çevrilen sorular: {total} paketin {done} tanesi. Diğerleri yakında bu dilde.
+1440|Sunucunun sesi
+1441|Talimatları sesli oku
+1442|"Telefonu Léa'ya ver", "Herkes gözlerini kapatsın", "Tartışma bitti"… Bir kartın ya da oyun içeriğini asla okumaz.
+1443|Hız
+1444|Yavaş
+1445|Hızlı
+1446|Ses hızı
+1447|Sesi dene
+1448|Léa
+1449|Telefonu {name} adlı oyuncuya ver.
+1450|Sesli okuma bu cihazda kullanılamıyor.
+1451|Sunucunun sesi: telefon talimatları sesli okuyabilir ("Telefonu Léa'ya ver", "Herkes gözlerini kapatsın"…). Bir kartın ya da oyun içeriğini asla okumaz. Ayarlardan açabilirsiniz.
+1452|Suç ortağı davetsizler
+1453|7 oyuncudan itibaren, en az iki rollü davetsizle.
+1454|Rollü davetsizler (Sahtekâr, Hain, İllüzyonist, Kâhin) dağıtımdan itibaren birbirini tanır: kartlarında suç ortaklarının adı yazar. Tartışma sırasında fark edilmeden birbirlerini kollayabilirler.
+1455|Hiçbir suç ortağının maskesi düşmezse, herkes olağan puanlarına ek olarak +1 alır.
+1456|Suç ortağın
+1457|Suç ortakların
+1458|Seninle aynı taraftalar. Fark edilmeden birbirinizi kollayın: hiçbiriniz maskesi düşmezse herkese +1.
+1459|Cevap zamanı. {name}, sıra sende.
+1460|{name}, sıra sende.
+1461|Tur bitti. Sıfır hasta kim?
+1462|Herkes gözlerini kapatsın. Sıfır hasta, gözlerini aç ve telefonu al.
+1463|Sıfır hasta, telefonu bırak ve gözlerini kapat.
+1464|Herkes gözlerini açsın. Herkes kartına bir daha bakacak.
+1465|Süre doldu. Oylamaya geçin.
+1466|Sadece on saniye kaldı.
+1467|Tartışma! Kimin konu dışı olduğunu bulun.
+1468|Oy verme sırası sizde: kim konu dışıydı?
+1469|Oy vermek için telefonu {name} adlı oyuncuya ver.
+1470|Grup şunları suçladı: {names}.
+1471|Kimse suçlanmadı.
+1472|{names} adlı suç ortaklarının maskesi düşmedi (herkese +1).
+1473|{names} adlı suç ortakları yakalandı.
+1474|suç ortakları
+1475|{n} oyuncudan itibaren.
+1476|Devre dışı: birbirini tanımaları için en az iki rollü davetsiz ekleyin.
+1477|Rollü davetsizler baştan birbirini tanır ve kurt adamlardaki gibi birbirini kollayabilir.
+1478|Yakında bu dilde
+1479|{n} tane daha
+1480|Bu paket henüz bu dile çevrilmedi. Yakında geliyor.
+1481|Suç ortağı davetsizler: birbirlerini tanır ve kollar
+1482|+1: hiçbir suç ortağının maskesi düşmedi
+1483|Soruyu değiştir
+1484|Soru değişsin mi?
+1485|Herkes yeni bir soru alır. Aynı oyuncular, aynı kurallar: telefon yeniden elden ele dolaşır.
+1486|Yeni soru
+1487|Yeni soru! Telefonu yeniden dolaştırın.
+1488|Cevap
+1489|Dili değiştir
+1490|Spicy (18+)
+1491|Aşk, buluşmalar ve itiraflar. Sadece yetişkinlere.
+1492|Para & Alışveriş
+1493|İndirimler, bütçeler ve plansız alışverişler.
+1494|Arkadaşlık & İtiraflar
+1495|Dostlar, sırlar ve yapılan iyilikler.
+1496|Lüks & Hayalinin Hayatı
+1497|Saraylar, özel jetler ve büyük hayaller.
+1498|Başına Gelenler & Çözüm Bulma
+1499|Arızalar, sürprizler ve B planları.
+1500|Psikoloji & Kişilik
+1501|Alışkanlıklar, sınırlar ve küçük tuhaflıklar.
+1502|Aşk & İlişki
+1503|İkili hayat, ritüelleri ve tartışmaları.
+1504|Güzellik & Görünüm
+1505|Kuaför, tarz ve banyo.
+1506|Yalanlar & Bahaneler
+1507|Küçük yalanlar ve büyük bahaneler.
+1508|Hayvanlar & Dostlar
+1509|Köpekler, kediler ve tüylü ev arkadaşları.
+1510|Hediyeler & Sürprizler
+1511|Hediye fikirleri, paketler ve sürprizler.
+1512|Okul & Eğitim
+1513|Dersler, sınavlar ve öğrenci hayatı.
+1514|Komşular & Toplum Hayatı
+1515|Komşular, apartman ve görgü kuralları.
+1516|Düğünler & Büyük Günler
+1517|Düğünler, sünnetler ve büyük kutlamalar.
+1518|Restoranlar & Müşteri Hizmetleri
+1519|Garsonlar, rezervasyonlar ve müşteri hizmetleri.
+1520|Yetişkin Hayatı & Bürokrasi
+1521|Evraklar, faturalar ve randevular.
+1522|Ulaşım & Yolculuklar
+1523|Trenler, arabalar ve gecikmeler.
+1524|Korkular & Cesaret
+1525|Küçük korkular ve büyük meydan okumalar.
+1526|Parti & Arkadaşlık
+1527|Partiler, arkadaşlar ve itiraflar.
+1528|Yemek & Restoranlar
+1529|Mutfak, atıştırmalıklar, restoranlar ve garsonlar.
+1530|Ekranlar & Müzik
+1531|Filmler, diziler, pop kültür ve çalma listeleri.
+1532|Video Oyunları & Teknoloji
+1533|Konsollar, uygulamalar, pil ve bildirimler.
+1534|Seyahat & Ulaşım
+1535|Valizler, trenler, metro ve büyük şehirler.
+1536|Doğa & Hayvanlar
+1537|Açık hava, bahçeler ve evcil hayvanlar.
+1538|Aile & Anılar
+1539|Aile yemekleri, çocukluk anıları ve nostalji.
+1540|Yetişkin Hayatı
+1541|Evraklar, işlemler ve günlük dertler.
+1542|Para & Lüks
+1543|İndirimler, bütçeler, saraylar ve hayalinin hayatı.
+1544|İkili hayat, buluşmalar ve düğünler.
+1545|Psikoloji & Kişilik
+1546|Tuhaflıklar, korkular ve karakter özellikleri.
+1547|Kutlamalar & Hediyeler
+1548|Doğum günleri, kutlamalar ve sürprizler.
+1549|Teneffüs, dersler, sınavlar ve öğrenci hayatı.
+1550|Ya Olsaydı… & İkilemler
+1551|Süper güçler, hayalindeki hayatlar ve imkânsız seçimler.
+1552|Aileyle Seti
+1553|Aileyle oynanacak tüm paketler, gençler dahil, ve gelecek temalar.
+1554|Arkadaşlarla Seti
+1555|Arkadaşlarla geçirilen akşamlar için tüm paketler ve gelecek temalar.
+1556|Yetişkinler Seti (18+)
+1557|Sadece yetişkinlere özel 4 paket: iş, yetişkin hayatı, ilişki ve Spicy.
+1558|Aileyle
+1559|Arkadaşlarla
+1560|Yetişkinler (18+)
+1561|Kitleye göre setler
+1562|Aynı kitleye ait tüm paketler, tek tek almaktan daha ucuz.
+1563|18 yaşından küçük oyuncu var mı?
+1564|Yetişkin paketleri ve soruları gizlendi.
+1565|Tüm sorular kullanılabilir.
+1566|Sadece yetişkinlere özel
+1567|Futbol
+1568|Maçlar, kulüpler, formalar ve futbol geceleri.
+1569|Basketbol
+1570|Smaçlar, NBA, spor ayakkabılar ve sokak sahaları.
+1571|Tenis
+1572|Raketler, turnuvalar ve bitmeyen ralliler.
+1573|Formula 1
+1574|Büyük Ödüller, takımlar ve pit stoplar.
+1575|Fitness
+1576|Spor salonu, antrenmanlar, protein ve kişisel rekorlar.
+1577|Teknoloji
+1578|Yenilikler, gadget'lar ve cihazlar.
+1579|Yapay Zekâ
+1580|Robotlar, yapay zekâ ve yeni teknolojiler.
+1581|Lüks
+1582|Prestijli markalar ve nesneler.
+1583|Milyoner
+1584|Zenginlik, saçma harcamalar ve hayalinin hayatı.
+1585|Giysiler ve trendler.
+1586|Kültür & Bilgi
+1587|Tarih, bilim ve uzay.
+1588|Tarih
+1589|Dönemler ve olaylar.
+1590|Bilim
+1591|Keşifler ve olgular.
+1592|Uzay
+1593|Gezegenler, roketler ve astronotlar.
+1594|Kuşaklar
+1595|80'lerden Z Kuşağı'na.
+1596|80'ler
+1597|80'lerin nostaljisi.
+1598|90'lar
+1599|90'ların kültürü.
+1600|2000'ler
+1601|2000'lerin çocukluğu ve göndermeleri.
+1602|2010'lar
+1603|2010'ların müziği ve trendleri.
+1604|Z Kuşağı
+1605|Kuşağa özgü göndermeler.
+1606|Çocukluk
+1607|Oyunlar, ikindi atıştırmalıkları ve çocukluk anıları.
+1608|Nezaket & Sosyal Kurallar
+1609|Yanaktan öpüşme, bahşiş, geç kalma ve görgü kuralları.
+1610|Manga & Anime
+1611|Animasyon dizileri, mangalar ve fuarlar.
+1612|İş Dünyası
+1613|Girişimcilik ve şirketler.
+1614|Kurallar & Küçük İhlaller
+1615|Kırmızı ışıklar, cezalar ve küçük kaçamaklar.
+1616|Sosyal Olarak Kabul Edilemez
+1617|Garip, utandırıcı ya da ayıplanan davranışlar.
+1618|Kaça Olur?
+1619|Para tutarıyla cevaplanan sorular.
+1620|Sosyal İptal
+1621|Bitmeyen tartışmalar başlatan cevaplar.
+1622|Ev & Günlük Hayat
+1623|Dekor, temizlik, eşyalar, alışkanlıklar ve komşuluk.
+1624|Markalar & Tüketim
+1625|Ürünler, mağazalar, reklamlar ve alışverişler.
+1626|Gezme & Eğlence
+1627|Lunaparklar, gösteriler, festivaller ve aktiviteler.
+1628|Odadaki Kim?
+1629|Cevaplar masadaki oyuncular.
+1630|Sadece Yanlış Cevap
+1631|Doğru cevap vermek yasak: bilerek alakasız cevap verilir.
+1632|Bağlam Dışı
+1633|Normal cümleler başka yerde çok komik olur.
+1634|Deneyimler
+1635|Yorumlar, değerlendirmeler ve berbat geçen deneyimler.
+1636|Toplum & Görüşler
+1637|Tartışmalar, polemikler, davranışlar ve değerler.
+1638|Ticaret & Alışveriş
+1639|Mağazalar, indirimler, plansız alışverişler, satıcılar ve müşteriler.
+1640|Tanışmalar & Etkileşimler
+1641|Yabancılar, sohbetler ve ilk izlenimler.
+1642|Sorular yakında
+1643|Bu temanın soruları yakında geliyor.
+1644|{p} paketine dahil
+1645|Gelecek temalar
+1646|Yakında
+1647|6 modun tamamı (Normal, Kaos, Blitz, Hayatta Kalma, Kör, Virüs), 16 oyuncuya kadar, 11 rolün hepsi, dengeleme ve yeniden dengeleme, gizli oylama, rövanş, pasaportlar, gece özeti, Klasik paketin 244 çifti ve güncel sezon koleksiyonu.

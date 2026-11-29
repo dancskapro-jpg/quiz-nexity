@@ -1,0 +1,477 @@
+P|classique-001|Duşta kaç dakika geçirirsin?|Otobüsü sinirlenmeden kaç dakika bekleyebilirsin?
+P|classique-002|Sabah hazırlanman kaç dakika sürüyor?|Akşam ne izleyeceğini seçmek için kaç dakika harcıyorsun?
+P|classique-004|Cumartesi akşamı saat kaçta yatarsın?|Sence güzel bir parti saat kaçta biter?
+P|classique-005|Günde kaç kez saate bakarsın?|Günde kaç kez buzdolabını açarsın?
+P|classique-006|Kaç çift ayakkabın var?|Evinde kaç tane fincan ve kupa var?
+P|classique-009|Normal bir gecede kaç saat uyursun?|Uçakta delirmeden kaç saat geçirebilirsin?
+P|classique-010|İdeal şekerlemen kaç dakika sürer?|Bekleme salonunda telefonsuz kaç dakika durabilirsin?
+P|classique-011|Öğle yemeğini kaç dakikada yersin?|Evinden fırına yürümek kaç dakika sürer?
+P|classique-012|Genelde akşam yemeğini saat kaçta yersin?|Genelde saat kaçta çalışmayı bırakırsın?
+P|classique-013|Günde kaç saatini telefonda geçiriyorsun?|Haftada kaç saatini yemek yaparak geçiriyorsun?
+P|classique-014|Haftada kaç kez makarna yersin?|Haftada kaç kez spor yaparsın?
+P|classique-016|Günde kaç bardak su içersin?|Günde kaç kez ellerini yıkarsın?
+P|classique-017|En sık hangi eşyayı kaybedersin?|Evden çıkmadan önce hangi eşyayı mutlaka kontrol edersin?
+P|classique-018|Issız bir adaya hangi eşyayı götürürsün?|Hangi eşyanı asla ödünç vermezsin?
+P|classique-019|Komodininde hep hangi eşya durur?|Çantanda her zaman hangi eşya vardır?
+P|classique-020|Evindeki hangi eşyayı hiç üzülmeden atabilirsin?|Taşınırken ilk hangi eşyayı paketlersin?
+P|classique-021|Hangi hediyeyi almak isterdin?|En sık hangi hediyeyi alırsın?
+P|classique-022|En sevdiğin ulaşım aracı hangisi?|En çok hangi ulaşım aracını kullanıyorsun?
+P|classique-024|Alıp hiç kullanmadığın şey ne?|Anlık bir kararla aldığın şey ne?
+P|classique-025|Gardırobunda hangi renk baskın?|Odanı yeniden boyatsan hangi rengi seçerdin?
+P|classique-027|Hayalindeki arabanın rengi ne olurdu?|Bir düğüne hangi renkle giderdin?
+P|classique-030|Sence en sevimli hayvan hangisi?|Ormanda hangi hayvanla karşılaşmaktan korkardın?
+P|classique-032|En sevdiğin yemek hangisi?|Tarif olmadan hangi yemeği yapabilirsin?
+P|classique-033|En sık hangi meyveyi yersin?|Mükemmel bir meyve salatasına hangi meyveyi koyardın?
+P|classique-034|Kahvaltıda ne yersin?|Saat 16.00'da canın bir şeyler çektiğinde ne yersin?
+P|classique-035|Çocukken hangi sebzeden nefret ederdin?|Bugünlerde en çok hangi sebzeyi yiyorsun?
+P|classique-036|Hep hangi dondurma aromasını seçersin?|En sevdiğin şeker aroması hangisi?
+P|classique-037|Sence en iyi mutfak hangi ülkede?|Emekliliğini hangi ülkede geçirmek isterdin?
+P|classique-038|Hangi ülkenin Dünya Kupası'nı kazanmasını isterdin?|Sence en iyi sporcular hangi ülkede?
+P|classique-040|En sık hangi uygulamayı açarsın?|Hangi uygulamayı hiç üzülmeden silebilirsin?
+P|classique-042|Hangi sporu denemek isterdin?|Televizyonda hangi sporu seve seve izlersin?
+P|classique-043|Pazar öğleden sonraları ne yaparsın?|Bütün gün yağmur yağdığında ne yaparsın?
+P|classique-046|Eve girince ilk ne yaparsın?|Uyanınca ilk ne yaparsın?
+P|classique-048|Okul bahçesinde en çok hangi oyunu oynardın?|Çocukluğundan hangi oyunu yeniden oynamak isterdin?
+P|classique-051|Hangi diziyi en hızlı bitirdin?|Hangi diziyi baştan tekrar izleyebilirsin?
+P|classique-053|Hangi enstrümanı çalabilmek isterdin?|Sence en sinir bozucu enstrüman hangisi?
+P|classique-057|Çocukken hangi mesleği yapmayı hayal ederdin?|Sırf denemek için bir yıl boyunca hangi mesleği yapabilirsin?
+P|classique-058|Sence en zor meslek hangisi?|En çok hangi mesleğe hayranlık duyuyorsun?
+P|classique-061|En sevdiğin mevsim hangisi?|Sence en hızlı geçen mevsim hangisi?
+P|classique-062|En çok hangi giyim markasını giyiyorsun?|Hangi ayakkabı markasına göz koyuyorsun?
+P|classique-063|Hangi araba markası seni hayallere sürüklüyor?|Sokağında en çok hangi araba markasını görüyorsun?
+P|classique-064|Hangi ismi taşımak isterdin?|Bir kediye hangi ismi verirdin?
+P|classique-065|Hangi kurgusal karakterle tanışmak isterdin?|Hangi kurgusal karakter sana en çok benziyor?
+P|classique-067|Evin en sevdiğin odası hangisi?|Evin hangi odasında en çok vakit geçiriyorsun?
+P|classique-070|Serçe parmağını çarptığında ne dersin?|Otobüsü kıl payı kaçırdığında ne dersin?
+P|classique-071|İlk telefonuna kaç yaşında sahip oldun?|İlk kez kaç yaşında uçağa bindin?
+P|classique-073|Sence restoranda iyi bir yemek kaç TL tutar?|İyi bir konser için kaç TL ödemeye razı olursun?
+P|classique-074|Bir kahve kaç TL'den sonra pahalı olur?|Bir ekmek kaç TL'den sonra pahalı olur?
+P|classique-075|Doğum günü hediyesine kaç TL harcarsın?|Paket servis yemeğe kaç TL harcarsın?
+P|classique-076|Kaç ülke gezdin?|Kaç dil konuşabilmek isterdin?
+P|classique-077|İdeal doğum günü partine kaç kişi davet ederdin?|Oturma odana kaç kişi sığar?
+P|classique-079|Yılda kaç kitap okursun?|Yılda kaç kez sinemaya gidersin?
+P|classique-080|Şekersiz kaç gün dayanabilirsin?|Sosyal medyasız kaç gün dayanabilirsin?
+P|classique-081|Telefonunda kaç tane grup sohbeti var?|Her ay gerçekten kaç kişiyi arıyorsun?
+P|classique-083|İyi uyumak için yatak odası kaç derece olmalı?|Tişörtle dışarı çıkmak için hava kaç derece olmalı?
+P|classique-084|Küvette kaç dakika kalabilirsin?|İyi bir restoran için kaç dakika sıra beklersin?
+P|classique-085|Durmadan kaç kilometre yürüyebilirsin?|İyi bir restoran için kaç kilometre yol gitmeye razısın?
+P|classique-086|Arka arkaya kaç saat dizi izleyebilirsin?|Müzede kaç saat geçirebilirsin?
+P|classique-087|Hafta sonu akşamı üst üste kaç bölüm izlersin?|Bir diziyi bırakmadan önce ona kaç bölüm şans verirsin?
+P|classique-088|Bir filmin seni içine çekmesi kaç dakika sürer?|Film başlamadan önce kaç dakika reklama katlanabilirsin?
+P|classique-089|10 üzerinden, ne kadar sabah insanısın?|10 üzerinden, sürprizlerden ne kadar hoşlanırsın?
+P|classique-091|10 üzerinden, soğuğu ne kadar seversin?|10 üzerinden, acılı yemeği ne kadar seversin?
+P|classique-092|10 üzerinden, haftana kaç puan verirsin?|10 üzerinden, son yemeğine kaç puan verirsin?
+P|classique-094|10 üzerinden, korku filmlerini ne kadar seversin?|10 üzerinden, hız trenini ne kadar seversin?
+P|classique-096|10 üzerinden, market alışverişi yapmayı ne kadar seversin?|10 üzerinden, ev temizliği yapmayı ne kadar seversin?
+P|classique-097|10 üzerinden, ne kadar iyi kaybedensin?|10 üzerinden, ne kadar rekabetçisin?
+P|classique-101|Hafta içi alarmın saat kaçta çalar?|Alarm olmadan saat kaçta uyanmak isterdin?
+P|classique-102|Alarm çaldıktan sonra kaç dakika yatakta kalırsın?|Gerçekten uyanman kaç dakika sürer?
+P|classique-104|Eve gelince hangi eşyayı prize takarsın?|Hangi eşyanı hep girişte bırakırsın?
+P|classique-105|Hafta içi hazırlanman kaç dakika sürer?|Özel bir günde hazırlanman kaç dakika sürer?
+P|classique-106|Aceleyle sabah ne yersin?|Sabah vaktin bol olduğunda ne yersin?
+P|classique-109|Yataktan kalkmadan önce telefonuna kaç kez bakarsın?|Hazırlanırken kaç kez saate bakarsın?
+P|classique-110|Sabah evden saat kaçta çıkarsın?|Sabah gideceğin yere saat kaçta varırsın?
+P|classique-114|Kahvaltını hangi odada yaparsın?|Günün ilk telefon görüşmesini hangi odada yaparsın?
+P|classique-115|Hafta içi saat kaçta kalkarsın?|Tatilde saat kaçta kalkarsın?
+P|classique-116|Sabah yolculuğunda ne yaparsın?|Bekleme salonunda ne yaparsın?
+P|classique-118|Pazar sabahı hangi hamur işini alırsın?|İş arkadaşlarını sevindirmek için onlara hangi hamur işini götürürdün?
+P|classique-119|Bu ay kaç kez geç kaldın?|Bu ay kaç kez otobüsü ya da treni kaçırdın?
+P|classique-122|Uykuya dalman kaç dakika sürer?|Yatağa girdikten sonra telefonda kaç dakika geçirirsin?
+P|classique-123|Akşam yemek yapmak istemediğinde ne yersin?|İyi bir film izlerken ne yersin?
+P|classique-126|Yatağında kaç tane yastık var?|Koltuğunda kaç tane kırlent var?
+P|classique-129|Kimseyi kırmadan bir partiden ayrılmak için ne dersin?|Uzayıp giden bir telefon görüşmesini bitirmek için ne dersin?
+P|classique-132|Zinde olmak için kaç saat uykuya ihtiyacın var?|Dün gece kaç saat uyudun?
+P|classique-133|Kendi yatağın dışında en iyi nerede uyursun?|En güzel şekerlemelerini nerede yaparsın?
+P|classique-135|Cumartesi sabahı yaptığın ilk şey ne?|Tatile varınca yaptığın ilk şey ne?
+P|classique-140|Akşamları evde tek başınayken ne yersin?|Eve geç ve aç geldiğinde ne yersin?
+P|classique-141|Ayda kaç kez geç saate kadar yatarsın?|Ayda kaç kez büyük temizlik yaparsın?
+P|classique-142|İdeal bir hafta sonu kaç gün sürmeli?|Gerçekten kafa dinlemek için kaç gün tatile ihtiyacın var?
+P|classique-146|İdeal hafta sonunu hangi kelime özetler?|Geçen hafta sonunu hangi kelime özetler?
+P|classique-148|Bit pazarında kaç saat geçirebilirsin?|Güneşli bir günde parkta kaç saat geçirebilirsin?
+P|classique-150|Her gün gerçekten kaç uygulama kullanıyorsun?|Hiçbir şey kaybetmeden kaç uygulamayı silebilirsin?
+P|classique-151|Pilin yüzde kaçında stres yapmaya başlarsın?|Pilin yüzde kaçında telefonunu şarja takarsın?
+P|classique-153|Endişelenmeden önce bir mesajın cevabını kaç dakika bekleyebilirsin?|Bir mesaja genelde kaç dakikada cevap verirsin?
+P|classique-154|En sık hangi emojiyi gönderirsin?|Ne cevap vereceğini bilmediğinde hangi emojiyi kullanırsın?
+P|classique-158|Telefonuna bakmadan kaç saat dayanabilirsin?|Kimseyle konuşmadan kaç saat dayanabilirsin?
+P|classique-159|Günde kaç kez hava durumuna bakarsın?|Günde kaç kez e-postalarına bakarsın?
+P|classique-160|Sadece bir uygulama tutabilseydin hangisini tutardın?|Hangi uygulama sana en çok zaman kaybettiriyor?
+P|classique-165|Haftalık market alışverişin için kaç farklı mağazaya gidersin?|Evinin çevresinde kaç fırın biliyorsun?
+P|classique-166|Alışverişe çıktığında her seferinde hangi ürünü alırsın?|Hangi ürünü almayı hep unutursun?
+P|classique-167|İndirimdeyken hangi ürünü bolca stoklarsın?|Dolaplarında hep hangi ürün yedekte durur?
+P|classique-168|Markette genelde kaç dakika geçirirsin?|Kasada kaç dakika sıra beklemeye razısın?
+P|classique-169|Haftalık market alışverişine kaç TL harcarsın?|Depoyu doldurmak için benzine kaç TL harcarsın?
+P|classique-170|Marketin hangi reyonu her şeyi almak istetiyor?|Marketin hangi reyonundan durmadan geçersin?
+P|classique-173|En çok hangi markete gidersin?|Sence en ucuz market hangisi?
+P|classique-176|Haftanın hangi günü market en kalabalık?|Haftanın hangi günü toplu taşıma en kalabalık?
+P|classique-177|Aç karnına alışveriş yaparken sepetine hangi yiyecek giriyor?|Küçükken sepetin en dibine hangi yiyeceği saklardın?
+P|classique-178|Sence bir paket makarna kaç TL?|Sence bir paket tereyağı kaç TL?
+P|classique-180|Kaç derecede kaloriferi açarsın?|Kaç derecede bereni çıkarırsın?
+P|classique-181|Kışın oturma odan kaç derece?|Dışarıda akşam yemeği yemek için hava kaç derece olmalı?
+P|classique-182|İlk güneş ışıklarıyla birlikte hangi eşyayı çıkarırsın?|Yazın sonunda ilk hangi eşyayı kaldırırsın?
+P|classique-184|Çok sıcak bir öğleden sonra ne yaparsın?|Bardaktan boşanırcasına yağmur yağan bir öğleden sonra ne yaparsın?
+P|classique-186|Yılın hangi ayı tatile çıkmak için en iyisi?|Yılın hangi ayı evde kalmak için en iyisi?
+P|classique-190|Sağanakta hangi eşyayı unuttuğuna hep pişman olursun?|Toplu taşımada en sık hangi eşyanı kaybedersin?
+P|classique-193|Arka arkaya kaç yağmurlu güne katlanabilirsin?|Arka arkaya kaç kavurucu sıcak güne katlanabilirsin?
+P|classique-194|Dışarı çıkıp hava buz gibiyken ne dersin?|Aşırı ısıtılmış bir odaya girince ne dersin?
+P|classique-196|En sık yaptığın yolculuk kaç dakika sürer?|Otobüse binmemek için kaç dakika yürümeye razısın?
+P|classique-197|Otobüste nereye oturursun?|Sinema salonunda nereye oturursun?
+P|classique-198|Hangi ulaşım aracı seni en çok huysuzlaştırır?|Hangi ulaşım aracı seni en çok sakinleştirir?
+P|classique-199|Trene yetişmek için kaç dakika erken gidersin?|Bir arkadaşının kaç dakika gecikmesine tahammül edersin?
+P|classique-200|Trenin rötar yaptığında ne yaparsın?|Geç kalan birini beklerken ne yaparsın?
+P|classique-201|Metroda biri sana çarptığında ne dersin?|Sırada biri öne geçtiğinde ne dersin?
+P|classique-204|Evinin yakınındaki son otobüs ya da metro saat kaçta kalkar?|Hafta içi bir çıkıştan en geç saat kaçta dönersin?
+P|classique-205|Hangi eşya palto cebinden hiç çıkmaz?|Çantanın dibinde hep hangi eşyayı bulursun?
+P|classique-206|Sence bir otobüs bileti kaç TL?|Sence gazete bayisinde bir dergi kaç TL?
+P|classique-207|Bu yıl kaç tren yolculuğu yaptın?|Bu yıl kaç hafta sonunu evinin dışında geçirdin?
+P|classique-208|En yakın durağa ya da istasyona varmak kaç dakika sürer?|Markete yürüyerek gitmek kaç dakika sürer?
+P|classique-210|Bu yıl kaç kez taksiye bindin?|Bu yıl kaç kez bisiklet ya da scooter kiraladın?
+P|classique-211|Anahtarına kaç tane anahtarlık takıyorsun?|Kaç tane sadakat kartın var?
+P|classique-215|Evinde kaç tane ayna var?|Evinde kaç tane saat var?
+P|classique-216|Evinde kaç tane şemsiyen var?|Evinde kaç tane beren var?
+P|classique-217|Evindeki hangi cihaz en çok gürültü yapar?|Evindeki hangi cihaz hep en kötü anda bozulur?
+P|classique-221|Evinde kaç tane şarj kablosu var?|Evinde kaç tane güneş gözlüğün var?
+P|classique-222|Komşularını en çok saat kaçta duyarsın?|Sokağın saat kaçta en gürültülü olur?
+P|classique-223|Evinin hangi odası en soğuk?|Evinin hangi odası en dağınık?
+P|classique-239|Hangi ara öğün seni çocukluğuna götürür?|Hangi tatlıyı hiç düşünmeden sipariş edersin?
+P|classique-240|Tek kuruş harcamadan kendini şımartmak için ne yaparsın?|Canı sıkılan bir arkadaşa hangi bedava aktiviteyi önerirdin?
+P|classique-241|Evinde kaç tane mumun var?|Evinde kaç tane battaniyen var?
+P|classique-242|Elinde olduğu halde her yerde aradığın eşya ne?|Çamaşır makinesinde hep hangi eşyayı bulursun?
+P|classique-243|Kahveni döktüğünde ne dersin?|Telefonun yere düştüğünde ne dersin?
+P|classique-244|Kaç kez anahtarsız dışarıda kaldın?|Telefonunun ekranını kaç kez çatlattın?
+P|classique-245|Telefonun şarjının bitmesi için en kötü yer neresi?|Kahkaha krizine girmek için en kötü yer neresi?
+P|classique-246|En sık hangi eşyayı kırarsın?|En sık hangi eşyayı yeniden alırsın?
+P|classique-248|Müşteri hizmetlerinde kaç dakika bekleyebilirsin?|Restoranda yemeğini şikâyet etmeden kaç dakika bekleyebilirsin?
+P|classique-249|Telefon almak için en kötü an hangisi?|Kapının çalınması için en kötü an hangisi?
+P|classique-250|En sık hangi kıyafetini lekelersin?|En sık hangi kıyafetini kaybedersin?
+P|classique-251|Ayda kaç kez «şifremi unuttum»a tıklarsın?|Ayda kaç kez gözlüğünü ya da anahtarlarını ararsın?
+P|classique-253|Ayağına basan birine ne dersin?|Senin için kapıyı tutan birine ne dersin?
+P|classique-254|Sence bir telefon ekranı tamiri kaç TL tutar?|Sence düzgün bir spor ayakkabısı kaç TL tutar?
+P|classique-255|Güzel bir haberi vermek için ilk kimi ararsın?|Pazar günü canın sıkıldığında kimi ararsın?
+P|classique-256|Yarın taşınmana kaç arkadaşın yardım edebilir?|Kaç arkadaşın en sevdiğin yemeği biliyor?
+P|classique-258|Arkadaşlarınla en sık nerede buluşursun?|Henüz tanımadığın biriyle nerede buluşurdun?
+P|classique-259|İyi bir oyun gecesi için kaç kişi gerekir?|Stres yapmadan yemeğe kaç kişiyi davet edebilirsin?
+P|classique-260|Arkadaşlarda yemekten saat kaçta ayrılırsın?|Bir doğum günü partisinden saat kaçta ayrılırsın?
+P|classique-261|Bir bebeğe hangi sevgi sözcüğünü söylersin?|Bir yavru köpeğe hangi sevgi sözcüğünü söylersin?
+P|classique-262|Arkadaşlarına davetli gittiğinde ne götürürsün?|Arkadaşların habersiz uğradığında ne ikram edersin?
+P|classique-263|Mobilya kurmana yardım etsin diye kimi ararsın?|Bir kıyafet seçmene yardım etsin diye kimi ararsın?
+P|classique-265|En iyi arkadaşını kaç yıldır tanıyorsun?|Kaç yıldır şehrinde yaşıyorsun?
+P|classique-266|Haftanın hangi günü arkadaşlarla buluşmak için ideal?|Haftanın hangi günü hiçbir şey yapmamak için ideal?
+P|classique-271|Düşünürken refleksle hangi eşyaya dokunursun?|Farkında olmadan hangi eşyayı çiğnersin?
+P|classique-274|Telefonda konuşurken ellerinle ne yaparsın?|Birini beklerken ellerinle ne yaparsın?
+P|classique-275|Kahvene kaç şeker atarsın?|Bardağına kaç buz küpü atarsın?
+P|classique-278|Ne giyeceğini bilmediğinde hangi kıyafeti giyersin?|Delik deşik olana kadar hangi kıyafeti giyersin?
+P|classique-283|Avrupa'nın hangi şehrini ilk keşfetmek isterdin?|Hafta sonu için Avrupa'nın hangi şehrini önerirdin?
+P|classique-284|Sence en faydalı meslek hangisi?|On yaşındayken hangi meslek seni hayallere sürüklüyordu?
+P|classique-286|Sence insan kaç yaşında gerçekten yetişkin olur?|İlk alışverişini kaç yaşında tek başına yaptın?
+P|classique-294|Evinde kaç tane boş kavanoz saklıyorsun?|«Ne olur ne olmaz» diye kaç tane karton kutu saklıyorsun?
+P|classique-295|Kaç komşunu adıyla tanıyorsun?|Mahallende kaç esnaf seni tanıyor?
+P|classique-296|Evinde kaç tane kutu oyunu var?|Şimdiye kadar kaç yapbozu bitirdin?
+P|classique-297|Kaç doğum gününü ezbere biliyorsun?|Kaç kapı şifresini ezbere biliyorsun?
+P|classique-298|Yatağını toplamak kaç dakikanı alır?|Bulaşık yıkamak kaç dakikanı alır?
+P|classique-299|Hayatın boyunca kaç telefonun oldu?|Hayatın boyunca kaç bilgisayarın oldu?
+P|classique-300|Sence bir sinema bileti kaç TL?|Sence bir fast-food menüsü kaç TL?
+P|classique-301|Yılbaşında kaç tane iyi niyet kararı alırsın?|Bu yıl kaç yeni alışkanlığı sürdürmeyi başardın?
+P|classique-302|Rafında kaç okunmamış kitap bekliyor?|Kaç kitabı ödünç verip bir daha hiç görmedin?
+P|classique-304|Haftada kaç kez düzgün bir yemek pişirirsin?|Haftada kaç kez dışarıda yersin?
+P|classique-305|Haftada kaç saatini yolda geçirirsin?|Haftada kaç saatini temizlik yaparak geçirirsin?
+P|classique-306|Evinde kaç pencere sokağa bakıyor?|Yatağından mutfağa gitmek için kaç kapı açman gerekiyor?
+P|classique-307|Pazartesi günleri alarmını saat kaça kurarsın?|Cumartesi günleri alarmını saat kaça kurarsın?
+P|classique-309|Alarmın çaldığında aklına gelen ilk kelime ne?|Yağmur yağdığını gördüğünde aklına gelen ilk kelime ne?
+P|classique-310|Çıkmadan kaç dakika önce kalkarsın?|Bir randevuya kaç dakika erken varırsın?
+P|classique-312|Sabah ilk hangi kıyafeti giyersin?|Akşam eve gelince ilk hangi kıyafeti çıkarırsın?
+P|classique-314|Pazar günleri yataktan çıkman kaç dakika sürer?|Kışın duştan çıkman kaç dakika sürer?
+P|classique-317|Alarmdan beş dakika önce uyandığında ne yaparsın?|Gecenin ortasında uyandığında ne yaparsın?
+P|classique-323|Bir günde kaç kahve ya da çay içersin?|Günde kaç kez su şişeni doldurursun?
+P|classique-325|Fırınında bir poğaça kaç TL?|Fırınında bir ekmek kaç TL?
+P|classique-329|Sabahın ilk acıkma anı saat kaç civarı?|Öğleden sonranın ilk yorgunluk anı saat kaç civarı?
+P|classique-330|Evden çıkmadan hemen önce cebine hangi eşyayı koyarsın?|Eve girer girmez cebinden hangi eşyayı çıkarırsın?
+P|classique-333|Akşamları saat kaçta esnemeye başlarsın?|Akşamları saat kaçta acıkmaya başlarsın?
+P|classique-334|Yatağının altında ne var?|Dolabının üstünde ne var?
+P|classique-335|Seni boş yere uyandıran birine ne dersin?|Yanında horlayan birine ne dersin?
+P|classique-355|Çamaşır makinesini çalıştırırken ceplerinde ne bulursun?|Ertesi kış eski bir paltonun dibinde ne bulursun?
+P|classique-358|Sence iyi bir şemsiye kaç TL?|Sence iyi bir sırt çantası kaç TL?
+P|classique-360|Anahtarlığında kaç anahtar var?|Çantanda ya da kalemliğinde kaç kalem var?
+P|classique-365|Cüzdanında kaç tane fiş dolaşıyor?|Cüzdanında kaç tane bozuk para dolaşıyor?
+P|classique-373|Dişlerini kaç dakikada fırçalarsın?|Saçını kaç dakikada kurutursun?
+P|classique-394|Tarifsiz kaç yemek yapabilirsin?|Kaç pasta tarifini ezbere biliyorsun?
+P|classique-407|Sence bir kavanoz kakaolu fındık kreması kaç TL?|Sence bir paket mısır gevreği kaç TL?
+P|classique-414|Yüzde kaç indirimden sonra işe yaramaz bir şey alırsın?|Yüzde kaç indirimden sonra buna iyi fırsat dersin?
+P|classique-416|Bir şey arıyor musunuz diye soran satış elemanına ne dersin?|Sana mağaza kartın var mı diye sorulunca ne dersin?
+P|classique-417|Bir şemsiyeye en fazla kaç TL verirdin?|Bir kupaya en fazla kaç TL verirdin?
+P|classique-419|Ayda kaç kargo alırsın?|Ayda kaç mektup alırsın?
+P|classique-422|Uzun bir yolculukta trende ne yaparsın?|Direksiyonda olmadığın zaman arabada ne yaparsın?
+P|classique-424|Denize kaç kilometre uzakta yaşıyorsun?|En yakın dağa kaç kilometre uzakta yaşıyorsun?
+P|classique-426|Metro iki istasyonun arasında durduğunda ne dersin?|Navigasyon seni geri döndürdüğünde ne dersin?
+P|classique-427|Mola vermeden kaç saat yol yapabilirsin?|Sıkılmadan kaç saat trende kalabilirsin?
+P|classique-428|Geçen yıl kaç kez trene bindin?|Geçen yıl kaç kez uçağa bindin?
+P|classique-435|Bir gardaki sandviç kaç TL?|Bir gardaki kahve kaç TL?
+P|classique-445|Telefonunun şarjı bittiğinde ne yaparsın?|Telefonunu evde unuttuğunda ne yaparsın?
+P|classique-452|Kaç yastıkla uyursun?|Kışın kaç battaniyeyle uyursun?
+P|classique-458|Geç saate kadar uyuyacağın bir gece kaç saat uyursun?|Çok erken kalkacağın günün arifesinde kaç saat uyursun?
+P|classique-482|Sence bir müze bileti kaç TL?|Sence bir havuz bileti kaç TL?
+P|classique-493|Bir misafir geldiğinde ortalık dağınıksa ne dersin?|Biri dağınıklık dolabını açtığında ne dersin?
+P|classique-494|Evinde büyük bir temizlik kaç saat sürer?|Parçalı bir mobilyayı kurman kaç saat sürer?
+P|classique-495|En çok hangi ev aletini kullanırsın?|Yeni bir eve taşınırken ilk hangi ev aletini alırdın?
+P|classique-505|Soyunma kabininde kaç dakika geçirirsin?|Bir gömleği ütülemek için kaç dakika harcarsın?
+P|classique-517|Şortla çıkmak için hava kaç derece olmalı?|Denize girmek için hava kaç derece olmalı?
+P|classique-520|Tam dışarı çıktığın anda yağmur başlayınca ne dersin?|Tam eve girdiğin anda güneş çıkınca ne dersin?
+P|classique-534|Asansörde karşılaştığın bir komşuya ne dersin?|Postacıyla karşılaşınca ne dersin?
+P|classique-539|Apartmanında ya da evinde kaç kat var?|Evinden on dakika mesafede kaç fırın var?
+P|classique-548|Şu an hangi diziyi izliyorsun?|Herkese hangi diziyi önerirsin?
+P|classique-551|Her yıl aynı dönemde hangi filmi izlersin?|Hangi filmi neredeyse ezbere biliyorsun?
+P|classique-556|Evinde telefonlar dahil kaç ekran var?|Evinde kaç tane kumanda var?
+P|classique-569|Şans getiren sayın hangisi?|Bir spor forması için hangi numarayı seçerdin?
+P|classique-573|İyi bir poğaça için kaç TL ödemeye razı olursun?|İyi bir kahve için kaç TL ödemeye razı olursun?
+P|classique-579|Yaklaşık kaç farklı şifren var?|Yaklaşık kaç tane online hesabın var?
+P|classique-600|Sabah iş arkadaşlarını nasıl selamlarsın?|Bir partiye varınca arkadaşlarını nasıl selamlarsın?
+P|classique-606|Öğle yemeğinden önce saat kaçta acıkmaya başlarsın?|İşte saat kaçta saate bakmaya başlarsın?
+P|classique-607|İşe varınca ilk ne yaparsın?|Arkadaşlarının evine varınca ilk ne yaparsın?
+P|classique-617|Kaliteli bir yastık almak için nereye giderdin?|İyi bir tava almak için nereye giderdin?
+P|classique-618|Sence basit bir kol saati kaç TL?|Sence kaliteli bir yastık kaç TL?
+P|classique-625|On yıldır görüşmediğin eski bir ortaokul arkadaşınla sokakta karşılaşsan ne derdin?|Hoşuna gitmeyen bir hediye alsan ne derdin?
+P|classique-627|Sence 55 cm sert kabuklu bir kabin valizi kaç TL?|Sence sağlam bir sırt çantası kaç TL?
+P|classique-630|Bir salon halısına en fazla kaç TL öderdin?|Pamuklu bir çift kişilik nevresim takımına en fazla kaç TL öderdin?
+P|classique-632|Gün boyu şarj aletini unutsan nasıl tepki verirdin?|Bir restoranda en sevdiğin yemek bitmiş olsa nasıl tepki verirdin?
+P|classique-641|Rahat bir çift ayakkabı için en fazla ne kadar bütçe ayırırdın?|Bir powerbank için en fazla ne kadar bütçe ayırırdın?
+P|classique-643|Bir randevuyu unutsan ilk refleksin ne olurdu?|Bir yabancı sana yol sorsa ilk refleksin ne olurdu?
+P|classique-644|Hoşuna gitmeyen bir hediye alsan nasıl tepki verirdin?|Bir komşu çok gürültü yapsa nasıl tepki verirdin?
+P|classique-645|Bir arkadaşın son dakikada iptal etse nasıl tepki verirdin?|Biri adını unutsa nasıl tepki verirdin?
+P|classique-654|Kaliteli bir yastığa kaç TL'den sonra tereddüt ederdin?|İyi bir tavaya kaç TL'den sonra tereddüt ederdin?
+P|classique-657|Yakın biri film izlerken seni arasa ağzından hangi cümle çıkardı?|Bir randevuyu unutsan ağzından hangi cümle çıkardı?
+P|classique-677|Biri adını unutsa ilk refleksin ne olurdu?|Sana yanlış yemek getirseler ilk refleksin ne olurdu?
+P|classique-708|Bir restoranda en sevdiğin yemek bitmiş olsa ilk refleksin ne olurdu?|Sana hoşuna gitmeyen bir plan önerseler ilk refleksin ne olurdu?
+P|classique-721|Bir arkadaşın sana kırılgan bir şey ödünç verse ilk tepkin ne olurdu?|Son dakikada bir davet alsan ilk tepkin ne olurdu?
+P|classique-746|Sence kaliteli bir matara kaç TL eder?|Sence güneş ışığıyla uyandıran bir saat kaç TL eder?
+R|classique-001|10 dakika;15 dakika;5 dakika|10 dakika;15 dakika;20 dakika
+R|classique-002|30 dakika;45 dakika;20 dakika|20 dakika;30 dakika;10 dakika
+R|classique-004|02.00;01.00;03.00|02.00;03.00;01.30
+R|classique-005|10 kez;20 kez;50 kez|5 kez;10 kez;15 kez
+R|classique-006|10;15;8|20;12;30
+R|classique-009|7 saat;8 saat;6,5 saat|5 saat;8 saat;10 saat
+R|classique-010|20 dakika;30 dakika;15 dakika|10 dakika;15 dakika;5 dakika
+R|classique-011|20 dakika;15 dakika;30 dakika|5 dakika;10 dakika;3 dakika
+R|classique-012|20.00;19.30;21.00|18.00;17.30;19.00
+R|classique-013|3 saat;4 saat;2 saat|5 saat;7 saat;10 saat
+R|classique-014|3 kez;2 kez;4 kez|2 kez;3 kez;1 kez
+R|classique-016|5 bardak;6 bardak;3 bardak|8 kez;10 kez;5 kez
+R|classique-017|anahtarlarım;telefonum;gözlüğüm|anahtarlarım;cüzdanım;telefonum
+R|classique-018|bir İsviçre çakısı;bir kitap;bir olta|telefonum;defterim;arabam
+R|classique-019|telefonum;bir kitap;bir bardak su|telefonum;anahtarlarım;cüzdanım
+R|classique-020|eski bir koltuk;bazı biblolar;bir tost makinesi|bulaşıklar;eski kanepe;televizyon
+R|classique-021|bir tatil;bir kitap;bir masaj kuponu|bir kitap;çikolata;bir mum
+R|classique-022|tren;uçak;araba|metro;bisikletim;araba
+R|classique-024|bir ekmek yapma makinesi;bir yoga matı;bir raklet ızgarası|bir çift spor ayakkabı;bir gadget;bir video oyunu
+R|classique-025|siyah;mavi;beyaz|gri;bej;siyah
+R|classique-027|siyah;kırmızı;mavi|lacivert;siyah;bej
+R|classique-030|bir yavru kedi;bir panda;bir tavşan|bir kurt;bir yaban domuzu;bir ayı
+R|classique-032|makarna;pizza;lazanya|omlet;makarna;graten
+R|classique-033|elma;muz;çilek|çilek;elma;mango
+R|classique-034|mısır gevreği;tost;bir poğaça|bir çikolata;bir yoğurt;bir meyve
+R|classique-035|brokoli;ıspanak;Brüksel lahanası|havuç;domates;kabak
+R|classique-036|vanilya;çikolata;çilek|çilek;limon;kola
+R|classique-037|İtalya;Japonya;Fransa|Portekiz;İspanya;Yunanistan
+R|classique-038|Türkiye;Brezilya;Arjantin|ABD;Türkiye;Brezilya
+R|classique-040|Instagram;WhatsApp;TikTok|Facebook;X;Snapchat
+R|classique-042|sörf;tenis;tırmanış|futbol;ragbi;tenis
+R|classique-043|Dinlenirim;Dizi izlerim;Yürüyüşe çıkarım|Kitap okurum;Film izlerim;Yapboz yaparım
+R|classique-046|Ayakkabılarımı çıkarırım;Anahtarlarımı bırakırım;Üstümü değiştiririm|Telefonuma bakarım;Su içerim;Perdeleri açarım
+R|classique-048|seksek;futbol;ebelemece|misket;saklambaç;ip atlama
+R|classique-051|Squid Game;Stranger Things;Lupin|Friends;Game of Thrones;The Office
+R|classique-053|gitar;piyano;davul|keman;saksafon;piyano
+R|classique-057|itfaiyeci;veteriner;astronot|fırıncı;bahçıvan;pilot
+R|classique-058|cerrah;çöpçü;öğretmen|hemşire;itfaiyeci;çiftçi
+R|classique-061|yaz;ilkbahar;sonbahar|yaz;kış;ilkbahar
+R|classique-062|Zara;Nike;Levi's|Adidas;Nike;Puma
+R|classique-063|Ferrari;Porsche;Tesla|Toyota;Ford;Volkswagen
+R|classique-064|Leo;Can;Defne|Minnoş;Pamuk;Tekir
+R|classique-065|Harry Potter;Sherlock Holmes;Asteriks|Bugs Bunny;Mulan;Gandalf
+R|classique-067|salon;mutfak;yatak odası|salon;mutfak;çalışma odası
+R|classique-070|Off;Of;Ah|Yok artık;Hay aksi;Ciddi misin?
+R|classique-071|12;14;16|8;10;18
+R|classique-073|600 TL;800 TL;1000 TL|1000 TL;1500 TL;2000 TL
+R|classique-074|150 TL;120 TL;200 TL|30 TL;25 TL;40 TL
+R|classique-075|500 TL;750 TL;1000 TL|400 TL;300 TL;500 TL
+R|classique-076|10 ülke;15 ülke;5 ülke|5 dil;3 dil;4 dil
+R|classique-077|20 kişi;10 kişi;30 kişi|10 kişi;15 kişi;20 kişi
+R|classique-079|10 kitap;5 kitap;20 kitap|5 kez;10 kez;3 kez
+R|classique-080|2 gün;3 gün;bir hafta|3 gün;bir hafta;1 gün
+R|classique-081|10 grup;15 grup;20 grup|5 kişi;3 kişi;10 kişi
+R|classique-083|18 °C;19 °C;20 °C|20 °C;22 °C;25 °C
+R|classique-084|30 dakika;45 dakika;1 saat|30 dakika;45 dakika;1 saat
+R|classique-085|10 km;15 km;20 km|20 km;50 km;100 km
+R|classique-086|3 saat;4 saat;5 saat|2 saat;3 saat;1 saat
+R|classique-087|3 bölüm;4 bölüm;2 bölüm|3 bölüm;2 bölüm;5 bölüm
+R|classique-088|10 dakika;15 dakika;5 dakika|10 dakika;15 dakika;20 dakika
+R|classique-089|3/10;5/10;8/10|5/10;7/10;9/10
+R|classique-091|3/10;5/10;8/10|4/10;6/10;8/10
+R|classique-092|7/10;6/10;8/10|8/10;7/10;9/10
+R|classique-094|2/10;5/10;8/10|3/10;6/10;9/10
+R|classique-096|3/10;5/10;2/10|2/10;4/10;1/10
+R|classique-097|5/10;7/10;3/10|6/10;8/10;4/10
+R|classique-101|07.00;06.30;07.30|09.00;10.00;08.30
+R|classique-102|5 dakika;10 dakika;15 dakika|10 dakika;20 dakika;30 dakika
+R|classique-104|telefonum;laptopum;tabletim|anahtarlarım;montum;ayakkabılarım
+R|classique-105|30 dakika;45 dakika;20 dakika|1 saat;1,5 saat;2 saat
+R|classique-106|bir simit;bir muz;bir kahve|krep;tost;yumurta
+R|classique-109|3 kez;5 kez;10 kez|5 kez;10 kez;15 kez
+R|classique-110|08.00;07.30;08.30|08.30;09.00;09.15
+R|classique-114|mutfak;salon;yatak odası|salon;mutfak;koridor
+R|classique-115|07.00;06.30;07.30|07.00;06.00;06.45
+R|classique-116|müzik dinlerim;ekranı kaydırırım;kitap okurum|ekranı kaydırırım;dergi okurum;telefona bakarım
+R|classique-118|bir poğaça;bir açma;bir tarçınlı rulo|poğaçalar;donutlar;kekler
+R|classique-119|2 kez;3 kez;1 kez|1 kez;2 kez;3 kez
+R|classique-122|10 dakika;15 dakika;5 dakika|20 dakika;30 dakika;15 dakika
+R|classique-123|makarna;pizza;sandviç|patlamış mısır;cips;çikolata
+R|classique-126|2 yastık;1 yastık;3 yastık|4 kırlent;3 kırlent;5 kırlent
+R|classique-129|gitmem lazım;yolum uzun;çok yorgunum|seni sonra ararım;bir işim var;görüşürüz
+R|classique-132|8 saat;7 saat;9 saat|6 saat;7 saat;5 saat
+R|classique-133|kanepe;trende;arkadaşlarda|kanepe;hamak;plaj
+R|classique-135|kahve içerim;geç saate kadar uyurum;pazara giderim|valizleri açarım;plaja giderim;çantaları bırakırım
+R|classique-140|makarna;omlet;pizza|makarna;sandviç;yumurta
+R|classique-141|2;4;1|1;2;3
+R|classique-142|3 gün;2 gün;4 gün|2 hafta;10 gün;3 hafta
+R|classique-146|dinlenme;rahatlık;güneş|hızlı;yorucu;yoğun
+R|classique-148|2 saat;3 saat;1 saat|3 saat;4 saat;5 saat
+R|classique-150|5;8;10|10;15;20
+R|classique-151|yüzde 20;yüzde 10;yüzde 15|yüzde 30;yüzde 20;yüzde 50
+R|classique-153|30 dakika;1 saat;15 dakika|5 dakika;10 dakika;20 dakika
+R|classique-154|😂;👍;😅|🤷;😅;👍
+R|classique-158|2 saat;4 saat;1 saat|3 saat;6 saat;8 saat
+R|classique-159|2 kez;3 kez;1 kez|5 kez;10 kez;3 kez
+R|classique-160|WhatsApp;Google Haritalar;Instagram|TikTok;Instagram;YouTube
+R|classique-165|2;3;1|3;5;2
+R|classique-166|ekmek;süt;makarna|tuz;tereyağı;şeker
+R|classique-167|makarna;tuvalet kâğıdı;kahve|pirinç;makarna;konserve
+R|classique-168|30 dakika;45 dakika;20 dakika|5 dakika;10 dakika;15 dakika
+R|classique-169|2000 TL;2500 TL;1500 TL|1500 TL;1800 TL;1200 TL
+R|classique-170|kurabiye reyonu;fırın reyonu;peynir tezgâhı|temizlik ürünleri;dondurulmuş gıda;evcil hayvan reyonu
+R|classique-173|Migros;BİM;A101|BİM;A101;ŞOK
+R|classique-176|Cumartesi;Cuma akşamı;Pazar|Pazartesi;Cuma;Salı
+R|classique-177|kurabiye;çikolata;cips|şekerleme;pasta;mısır gevreği
+R|classique-178|30 TL;40 TL;35 TL|100 TL;120 TL;150 TL
+R|classique-180|18 °C;15 °C;19 °C|5 °C;10 °C;0 °C
+R|classique-181|19 °C;20 °C;21 °C|22 °C;25 °C;20 °C
+R|classique-182|güneş gözlüğü;plaj şemsiyesi;bir şapka|vantilatör;mayom;güneş kremi
+R|classique-184|şekerleme yaparım;gölgede otururum;havuza giderim|film izlerim;kitap okurum;evde otururum
+R|classique-186|Temmuz;Ağustos;Haziran|Aralık;Kasım;Ocak
+R|classique-190|şemsiyem;yağmurluğum;bir kapüşon|şemsiyem;anahtarlarım;kulaklığım
+R|classique-193|3 gün;5 gün;2 gün|3 gün;5 gün;7 gün
+R|classique-194|soğuk;brr;donuyorum|sıcak;boğucu;off
+R|classique-196|20 dakika;30 dakika;15 dakika|15 dakika;20 dakika;10 dakika
+R|classique-197|pencere kenarı;en arka;kapının yanı|ortada;koridor tarafı;en arka
+R|classique-198|metro;otobüs;banliyö treni|tren;bisikletim;yürümek
+R|classique-199|15 dakika;10 dakika;30 dakika|10 dakika;15 dakika;20 dakika
+R|classique-200|müzik dinlerim;kitap okurum;telefona bakarım|telefona bakarım;sabırla beklerim;onu ararım
+R|classique-201|pardon;önemli değil;affedersin|vay;affedersin;bir şey demem
+R|classique-204|gece yarısı;23.30;01.00|23.00;gece yarısı;22.30
+R|classique-205|eldivenlerim;telefonum;anahtarlarım|sakız;bir mendil;anahtarlar
+R|classique-206|25 TL;20 TL;30 TL|150 TL;100 TL;200 TL
+R|classique-207|5;3;10|10;5;15
+R|classique-208|5 dakika;10 dakika;3 dakika|10 dakika;15 dakika;5 dakika
+R|classique-210|2 kez;1 kez;hiç|3 kez;1 kez;5 kez
+R|classique-211|2;3;1|5;8;10
+R|classique-215|3;2;4|2;1;3
+R|classique-216|2;3;1|4;5;3
+R|classique-217|çamaşır makinesi;süpürge;buzdolabı|çamaşır makinesi;Wi-Fi modemi;fırın
+R|classique-221|5;4;8|2;3;1
+R|classique-222|akşam;22.00;sabah|18.00;08.00;12.00
+R|classique-223|banyo;yatak odası;koridor|salon;çalışma odası;yatak odası
+R|classique-239|Nutellalı tost;çikolatalı kruvasan;kurabiye|bir pasta;bir yoğurt;meyve komposto
+R|classique-240|yürüyüş;kitap okumak;film|yürüyüş;kutu oyunu;parka gitmek
+R|classique-241|3;5;2|2;3;1
+R|classique-242|gözlüğüm;telefonum;anahtarlarım|mendiller;çoraplar;bir kalem
+R|classique-243|eyvah;hay aksi;ciddi misin|eyvah;hay aksi;yine mi
+R|classique-244|2 kez;1 kez;3 kez|1 kez;2 kez;3 kez
+R|classique-245|trende;seyahatteyken;sokağın ortasında|toplantıda;derste;sınavda
+R|classique-246|bardaklar;tabaklar;telefonum|kulaklıklar;şarj aletleri;kalemler
+R|classique-248|10 dakika;15 dakika;20 dakika|30 dakika;45 dakika;20 dakika
+R|classique-249|yemek sırasında;gece;duşta|şekerleme sırasında;pazar sabahı;akşam
+R|classique-250|tişörtler;gömlekler;beyaz kazaklar|çoraplar;eldivenler;atkılar
+R|classique-251|1 kez;2 kez;5 kez|10 kez;5 kez;3 kez
+R|classique-253|ay;pardon;sorun değil|teşekkürler;çok teşekkürler;sağ ol
+R|classique-254|3000 TL;4000 TL;2500 TL|2000 TL;3000 TL;4000 TL
+R|classique-255|annem;en iyi arkadaşım;kız kardeşim|en iyi arkadaşım;annem;kız kardeşim
+R|classique-256|3;5;2|5;2;3
+R|classique-258|bir kafe;benim evim;mahalle barı|bir kafe;istasyonun önü;park
+R|classique-259|5;6;4|8;10;6
+R|classique-260|23.00;gece yarısı;22.00|gece yarısı;01.00;23.00
+R|classique-261|tatlım;meleğim;şekerim|afacan;ufaklık;tatlım
+R|classique-262|çiçek;çikolata;bir tatlı|çay;kuruyemiş;kahve
+R|classique-263|erkek kardeşim;babam;bir arkadaş|kız kardeşim;en iyi arkadaşım;annem
+R|classique-265|10;15;20|20;10;5
+R|classique-266|Cumartesi;Cuma;Pazar|Pazar;Pazartesi;Perşembe
+R|classique-271|kalemim;saçım;sakalım|kalemim;gözlüğüm;dudaklarım
+R|classique-274|karalama yaparım;dolaşırım;eller cebimde|kollarımı kavuştururum;telefonuma bakarım;eller cebimde
+R|classique-275|bir;iki;sıfır|3;4;2
+R|classique-278|kot pantolon;siyah tişört;bir kazak|kot;bir kazak;bir çift çorap
+R|classique-283|Roma;Lizbon;Prag|Barselona;Amsterdam;Lizbon
+R|classique-284|hemşire;fırıncı;öğretmen|itfaiyeci;veteriner;astronot
+R|classique-286|18;25;30|10;12;15
+R|classique-294|3;5;10|2;4;5
+R|classique-295|5;3;10|3;5;2
+R|classique-296|10;5;15|3;5;10
+R|classique-297|5;10;3|4;6;8
+R|classique-298|2 dakika;5 dakika;1 dakika|15 dakika;10 dakika;20 dakika
+R|classique-299|5;6;8|3;2;4
+R|classique-300|250 TL;300 TL;200 TL|350 TL;300 TL;400 TL
+R|classique-301|3;2;5|2;1;3
+R|classique-302|10;5;20|3;5;2
+R|classique-304|3 kez;5 kez;4 kez|2 kez;3 kez;4 kez
+R|classique-305|5 saat;8 saat;10 saat|3 saat;2 saat;5 saat
+R|classique-306|3;2;4|2;3;4
+R|classique-307|06.30;07.00;06.45|08.00;09.00;alarm yok
+R|classique-309|yine mi;şimdiden mi;hayır|eyvah;harika;off
+R|classique-310|30 dakika;45 dakika;20 dakika|5 dakika;10 dakika;15 dakika
+R|classique-312|bir tişört;bir kazak;çorap|ayakkabılarım;ceketim;pantolonum
+R|classique-314|10 dakika;30 dakika;1 saat|3 dakika;5 dakika;10 dakika
+R|classique-317|tekrar uyurum;telefona bakarım;yatakta kalırım|saate bakarım;diğer yöne dönerim;bir bardak su içerim
+R|classique-323|3;2;5|2;3;4
+R|classique-325|30 TL;25 TL;35 TL|15 TL;12 TL;20 TL
+R|classique-329|10.00;09.30;11.00|15.00;14.30;16.00
+R|classique-330|anahtarlarım;telefonum;cüzdanım|anahtarlarım;telefonum;toplu taşıma kartım
+R|classique-333|22.00;21.30;23.00|19.00;20.00;19.30
+R|classique-334|ayakkabılar;kutular;toz|valizler;kutular;bir çanta
+R|classique-335|bırak uyuyayım;komik değil;git yat|diğer tarafa dön;horlamayı kes;yan yat
+R|classique-355|mendiller;fişler;bozuk paralar|eski bir fiş;bozuk paralar;bir mendil
+R|classique-358|500 TL;400 TL;750 TL|1500 TL;1200 TL;2000 TL
+R|classique-360|5;3;8|3;5;10
+R|classique-365|5;10;3|6;10;2
+R|classique-373|2 dakika;3 dakika;1 dakika|5 dakika;10 dakika;15 dakika
+R|classique-394|5;10;3|3;5;1
+R|classique-407|150 TL;200 TL;250 TL|100 TL;80 TL;130 TL
+R|classique-414|50;30;70|30;40;50
+R|classique-416|hayır teşekkürler;sadece bakıyorum;gerek yok sağ ol|hayır teşekkürler;bugün değil;hayır yok
+R|classique-417|500 TL;400 TL;750 TL|250 TL;400 TL;150 TL
+R|classique-419|2;3;1|0;1;4
+R|classique-422|kitap okurum;film izlerim;müzik dinlerim|pencereden bakarım;uyurum;müzik dinlerim
+R|classique-424|50 km;150 km;500 km|15 km;100 km;300 km
+R|classique-426|yine mi;hep bizim başımıza;dalga mı geçiyorsun|olmaz ya;gerçekten mi;yanlış yol bu
+R|classique-427|3 saat;4 saat;2 saat|4 saat;5 saat;3 saat
+R|classique-428|5 kez;2 kez;10 kez|1 kez;2 kez;hiç
+R|classique-435|200 TL;150 TL;250 TL|100 TL;80 TL;120 TL
+R|classique-445|şarj aleti ararım;sıkılırım;etrafı toplarım|panik yaparım;geri dönerim;idare ederim
+R|classique-452|2;1;3|1;2;3
+R|classique-458|10 saat;9 saat;11 saat|4 saat;5 saat;6 saat
+R|classique-482|200 TL;150 TL;250 TL|100 TL;80 TL;150 TL
+R|classique-493|dağınıklık için kusura bakma;rahatına bak;bakma|hiçbir şeye dokunma;kapıyı kapat;benim dağınıklığım
+R|classique-494|3 saat;4 saat;5 saat|2 saat;3 saat;1 saat
+R|classique-495|çamaşır makinesi;mikrodalga;bulaşık makinesi|çamaşır makinesi;buzdolabı;süpürge
+R|classique-505|10 dakika;15 dakika;20 dakika|5 dakika;10 dakika;15 dakika
+R|classique-517|20 derece;25 derece;22 derece|22 derece;25 derece;20 derece
+R|classique-520|tam da benim şansım;dalga mı geçiyorsun;hep bana|tabii ki;ne ironi;artık geç
+R|classique-534|merhaba;iyi günler;nasılsın|merhaba;iyi günler;teşekkürler
+R|classique-539|5;4;6|2;1;3
+R|classique-548|The Crown;Stranger Things;Lupin|Breaking Bad;Friends;Game of Thrones
+R|classique-551|Love Actually;Evde Tek Başına;Elf|Shrek;Aslan Kral;Mean Girls
+R|classique-556|5;7;6|2;3;4
+R|classique-569|7;3;13|10;7;23
+R|classique-573|30 TL;50 TL;40 TL|80 TL;120 TL;100 TL
+R|classique-579|5;10;15|20;30;50
+R|classique-600|günaydın;merhaba;naber|hey;selam çocuklar;merhaba
+R|classique-606|11.30;11.00;12.00|16.00;17.00;15.30
+R|classique-607|kahve alırım;e-postalarıma bakarım;selam veririm|selam veririm;eşyalarımı bırakırım;içecek ararım
+T|quotidien|Günlük hayat
+T|objets|Eşyalar
+T|goûts|Zevkler
+T|chiffres|Sayılar
+T|sur 10|10 üzerinden

@@ -1,0 +1,823 @@
+825|Cân bằng
+826|Lợi thế số đông
+827|Số đông sẽ thắng khoảng <strong>{n} ván trên 10</strong>
+828|Trung bình {n} nghi phạm
+829|Trung bình {n} nghi phạm
+830|Để cân bằng lại:
+831|Ước tính theo thiết kế game, được tinh chỉnh dựa trên kết quả của nhóm bạn.
+832|Điều tra và có manh mối trong tay.
+833|Đối lập
+834|Nói dối, ẩn mình, đánh lạc hướng những lời tố cáo.
+835|Trung lập
+836|Chơi cho riêng mình.
+837|Tự chọn họ của mình trong lúc chia thẻ.
+838|Không vai
+839|Trả lời. Lắng nghe. Nghi ngờ.
+840|Bạn nhận câu “Bạn tắm mấy phút?” và trả lời “10 phút”. Nếu ai đó nói “45 phút”, có thể họ nhận câu hỏi khác.
+841|Tìm ra những người không trả lời cùng câu hỏi với bạn.
+842|Không có.
+843|Phe bạn vạch mặt các nghi phạm.
+844|Thầy bói
+845|Biết có bao nhiêu. Không biết là ai.
+846|Thẻ của Thầy bói ghi: 2 nghi phạm. Cả nhóm tìm ra một người rồi? Họ nhấn mạnh: “Còn một người nữa, tìm tiếp đi!”
+847|Giúp số đông mà không bị lộ.
+848|Biết chính xác số nghi phạm (kẻ lạc đề, Kẻ mạo danh, Kẻ phản bội, Nhà ảo thuật, Nhà tiên tri và Tắc kè đã sang phe lạc đề).
+849|Chiến thắng của số đông, không có thưởng thêm.
+850|Chỉ dùng được khi số nghi phạm là ẩn số (chế độ Hỗn loạn, hoặc có Tắc kè trong ván).
+851|BẠN LÀ THẦY BÓI
+852|Bạn biết một bí mật mà không ai khác biết.
+853|Thị trưởng
+854|Phiếu của họ được tính gấp đôi.
+855|Dan là Thị trưởng và bỏ phiếu chống Hugo. Hugo nhận 4 phiếu thay vì 3 và bị tố cáo, mà không ai biết phiếu của ai được tính đôi.
+856|Thuyết phục mọi người… và đừng nhầm.
+857|Khi bỏ phiếu kín, phiếu của họ được tính gấp đôi. Ứng dụng tự áp dụng mà không tiết lộ họ là ai.
+858|Cần bỏ phiếu kín: khi bỏ phiếu chung, quyền năng này không áp dụng được.
+859|Một Thị trưởng bị thuyết phục nhầm người có thể làm đảo lộn cả ván.
+860|BẠN LÀ THỊ TRƯỞNG
+861|Khi bỏ phiếu, phiếu của bạn sẽ được tính gấp đôi.
+862|Sẽ không ai biết đâu.
+863|Thầy đoán
+864|Thoáng thấy câu hỏi còn lại.
+865|Manh mối của họ: “Chủ đề: phòng tắm. Đáp án mong đợi: một khoảng thời gian.” Khi Emma trả lời “20 phút” với giọng ngượng ngùng, họ nghi ngay cô ấy.
+866|Dùng manh mối để dẫn dắt cuộc tranh luận.
+867|Nhận một manh mối về câu hỏi của kẻ lạc đề: chủ đề và kiểu đáp án mong đợi. Không biết có bao nhiêu kẻ lạc đề.
+868|Manh mối rất quý, nhưng chưa đủ để tìm ra kẻ lạc đề ngay.
+869|BẠN LÀ THẦY ĐOÁN
+870|Bạn thoáng thấy câu hỏi của kẻ lạc đề.
+871|Nhà giả kim
+872|Một từ. Chỉ một từ thôi.
+873|Từ khóa của họ: “chờ”. Khi Lucas trả lời “20 phút, tức lắm”, họ hiểu Lucas đang nói về chuyện chờ đợi.
+874|Tận dụng từ khóa mà không bị coi là kẻ lạc đề.
+875|Nhận một từ khóa lấy từ câu hỏi của kẻ lạc đề, được chọn sao cho không lộ thẳng câu hỏi.
+876|Làm lố quá thì chính họ sẽ bị nghi.
+877|BẠN LÀ NHÀ GIẢ KIM
+878|Một từ của câu hỏi kia đã rơi vào vạc của bạn.
+879|Kẻ mạo danh
+880|Không có câu hỏi. Chỉ có sự tự tin.
+881|Họ không có câu hỏi nào. Mọi người nói “10 phút”, “mười lăm phút”… Họ trả lời “12 phút” mà chẳng biết đang nói chuyện gì.
+882|Không bị vạch mặt.
+883|Biết ngay từ đầu mình là nghi phạm.
+884|Thắng nếu không bị tố cáo (+2). Nếu bị vạch mặt, có thể thử gỡ gạc.
+885|Không bao giờ được trả lời đầu tiên.
+886|Được tính là một nghi phạm cần vạch mặt.
+887|BẠN LÀ KẺ MẠO DANH
+888|Bạn không có câu hỏi nào.
+889|Hãy lắng nghe những người khác.
+890|Bịa một câu trả lời nghe có lý.
+891|Đừng để bị vạch mặt.
+892|Kẻ phản bội
+893|Đúng câu hỏi. Sai phe.
+894|Họ có cùng câu hỏi với số đông và trả lời đúng. Khi tranh luận, họ tố cáo Sarah, người vô tội, để bảo vệ kẻ lạc đề thật sự.
+895|Bảo vệ kẻ lạc đề và hướng lời tố cáo sang người vô tội.
+896|Nhận câu hỏi của số đông nên câu trả lời hoàn toàn đáng tin. Không biết những kẻ lạc đề khác là ai.
+897|Không bị vạch mặt: +2. Mỗi người vô tội bị tố cáo oan: +1 (tối đa 2).
+898|Không gỡ gạc: họ đã biết câu hỏi của số đông.
+899|BẠN LÀ KẺ PHẢN BỘI
+900|Bạn có cùng câu hỏi với số đông…
+901|… nhưng bạn chơi cho phe lạc đề. Bạn không biết họ là ai.
+902|Hãy bảo vệ họ: hướng sự nghi ngờ sang người vô tội.
+903|Nhà ảo thuật
+904|Hòa lẫn vào đám đông.
+905|Họ có câu hỏi của kẻ lạc đề nhưng biết số đông đang trả lời bằng một khoảng thời gian, nên nói “15 phút” thay vì “trong bếp”.
+906|Nhận câu hỏi của kẻ lạc đề và một manh mối giới hạn về câu hỏi của số đông: kiểu đáp án mong đợi.
+907|Như kẻ lạc đề: +2 nếu không bị tố cáo. Nếu bị vạch mặt, có thể thử gỡ gạc.
+908|Manh mối giúp hòa lẫn vào đám đông, nhưng không bảo vệ hoàn toàn.
+909|BẠN LÀ NHÀ ẢO THUẬT
+910|Bạn là kẻ lạc đề, và bạn biết điều đó.
+911|Nhà tiên tri
+912|Không có câu hỏi. Có ba manh mối.
+913|Ba manh mối của họ: “7 giờ”, “8 giờ rưỡi”, “9 giờ”. Họ đoán là chuyện thức dậy và tự tin mở màn với “8 giờ”.
+914|Hòa lẫn vào những người vô tội mà không bị nhận ra.
+915|Không nhận câu hỏi nào, nhưng thấy ba đáp án có thể có cho câu hỏi của số đông. Tự đoán chủ đề rồi bịa một câu trả lời đáng tin.
+916|Khác với Kẻ mạo danh, họ có thể trả lời đầu tiên.
+917|Không còn quyền năng nào sau khi trả lời.
+918|Cần các câu hỏi có đáp án mẫu (bộ Cổ điển).
+919|BẠN LÀ NHÀ TIÊN TRI
+920|Bạn không biết câu hỏi.
+921|Nhưng bạn có ba manh mối.
+922|Chú hề
+923|Hãy đáng nghi. Thật có duyên.
+924|Họ trả lời “3 tiếng” cho câu hỏi về tắm, ngập ngừng, tự mâu thuẫn… Nếu cả nhóm tố cáo họ thì họ thắng.
+925|Bị tố cáo.
+926|Có câu hỏi của số đông và chơi một mình.
+927|Bỏ phiếu chung: bị chỉ mặt. Bỏ phiếu kín: nhận hơn một nửa số phiếu. Thành công: +3.
+928|Không tính là nghi phạm: tố cáo họ là một sai lầm của số đông.
+929|BẠN LÀ CHÚ HỀ
+930|Mục tiêu của bạn không phải là tìm kẻ lạc đề.
+931|Mục tiêu của bạn là khiến mọi người tin rằng chính bạn là kẻ đó.
+932|Con bạc (đã bỏ)
+933|Cược vào người thắng.
+934|Vai đã bị gỡ khỏi trò chơi.
+935|Đoán xem phe nào sẽ thắng.
+936|Trước khi bỏ phiếu, họ bí mật cược xem số đông hay kẻ lạc đề thắng.
+937|Cược đúng: +3. Số đông thắng một phần: +1 dù cược thế nào. Cược sai: 0.
+938|Để giữ bí mật, ai cũng đưa ra dự đoán: chỉ dự đoán của Con bạc được tính.
+939|Không tính là nghi phạm.
+940|BẠN LÀ CON BẠC
+941|Bạn có câu hỏi của số đông, nhưng chơi cho riêng mình.
+942|Trước khi bỏ phiếu, bạn sẽ bí mật cược vào phe thắng.
+943|Con rối
+944|Một câu trả lời bắt buộc. Không ai nghi.
+945|Ứng dụng bắt họ nói “một cái ô”. Họ nói y nguyên rồi giải thích: “Ừ thì mình lúc nào cũng mang theo, phòng khi mưa mà!” Không bị tố cáo? Họ thắng.
+946|Nói câu trả lời bắt buộc… mà không bị tố cáo.
+947|Nhận câu hỏi của số đông và một câu trả lời do ứng dụng áp đặt, được chọn để nghe có vẻ lạc đề. Họ phải nói đúng từng chữ, rồi thuyết phục mọi người rằng mình không phải kẻ lạc đề.
+948|Không bị tố cáo: +3. Bị tố cáo: 0, và số đông đã phí một lượt tố cáo vào người vô tội.
+949|Phải nói đúng câu trả lời bắt buộc.
+950|BẠN LÀ CON RỐI
+951|Ứng dụng giật dây bạn.
+952|Đến lượt bạn, hãy nói đúng câu trả lời này… rồi tự tìm cách để không bị tố cáo.
+953|Tắc kè
+954|Chọn phe của bạn. Bí mật.
+955|Trước khi xem câu hỏi, họ chọn “lạc đề”: họ nhận câu hỏi của kẻ lạc đề và thắng cùng phe đó nếu không bị vạch mặt.
+956|Thắng cùng phe mình đã chọn.
+957|Bí mật chọn theo kẻ lạc đề hoặc theo số đông, rồi nhận câu hỏi của phe đã chọn.
+958|Chiến thắng của phe đã chọn. Nếu ở phe lạc đề, họ là nghi phạm cần vạch mặt.
+959|Đã chọn là không đổi được.
+960|Không bao giờ thấy cả hai câu hỏi.
+961|BẠN LÀ TẮC KÈ
+962|Chọn phe của bạn. Sẽ không ai biết bạn chọn phe nào.
+963|Bệnh nhân số 0
+964|Mọi chuyện bắt đầu từ họ.
+965|Họ có câu “Bạn có thể chờ xe buýt bao nhiêu phút?”. Giữa hai vòng, khi mọi người nhắm mắt, họ lây nhiễm cho Léa, và Léa nhận cùng câu hỏi đó.
+966|Lây nhiễm cho người chơi mà không bị phát hiện.
+967|Giữa hai vòng trả lời, khi mọi người nhắm mắt, họ lây nhiễm cho một người chơi: người đó nhận câu hỏi của họ và sang phe họ.
+968|+2 nếu không bị tố cáo, +1 cho mỗi người bị nhiễm không bị vạch mặt.
+969|Chỉ có ở chế độ Virus.
+970|BẠN LÀ BỆNH NHÂN SỐ 0
+971|Giữa các vòng, bạn sẽ lây nhiễm cho những người chơi khác.
+972|Người bị nhiễm
+973|Đã sang phe bên kia.
+974|Léa từng trả lời “10 phút” cho câu hỏi về tắm. Khi bị nhiễm, cô nhận câu hỏi về xe buýt: vòng sau, cô phải nhích dần về “15 phút” mà không tự lộ.
+975|Nhận câu hỏi của bệnh nhân số 0 giữa ván và từ giờ chơi cho phe virus.
+976|Như kẻ lạc đề: +2 nếu không bị tố cáo.
+977|BẠN BỊ NHIỄM RỒI
+978|Câu hỏi của bạn vừa thay đổi.
+979|Giờ bạn chơi cho phe virus.
+980|một địa điểm
+981|một con số
+982|một khoảng thời gian hoặc một thời điểm
+983|thứ gì đó để ăn hoặc uống
+984|một đồ vật
+985|một hoạt động
+986|một con vật
+987|một màu sắc
+988|một thương hiệu hoặc một ứng dụng
+989|một cái tên
+990|tên một bộ phim, series hoặc game
+991|thứ gì đó liên quan đến âm nhạc (bài hát, nghệ sĩ, nhạc cụ…)
+992|một nghề
+993|một từ hoặc một câu ngắn
+994|một câu trả lời ngắn
+995|Thường có 1 đến 2 kẻ lạc đề (nhiều hơn khi nhóm đông), đôi khi không có ai.
+996|Cay nồng
+997|Nhiều ván có nhiều kẻ lạc đề hơn.
+998|Khó đoán
+999|Số lượng nào cũng có cơ hội như nhau.
+1000|Cần ít nhất {n} người chơi.
+1001|Tối đa {n} người chơi.
+1002|Người chơi {n} chưa có tên.
+1003|“{name}…” dài quá {n} ký tự.
+1004|Có hai người chơi tên “{name}”. Hãy thêm chữ cái đầu để phân biệt.
+1005|Chế độ Virus chơi từ {n} người trở lên: cần đủ người để lây nhiễm.
+1006|Số lượng không hợp lệ cho {role}.
+1007|{role}: tối đa {n}.
+1008|Số vai đặc biệt nhiều hơn số người chơi.
+1009|Với {players} người chơi, tối đa {n} vai đặc biệt để ván chơi vẫn dễ theo dõi (đã chọn {chosen}).
+1010|Với {players} người chơi, tối đa {n} vai đặc biệt để ván chơi vẫn dễ theo dõi (đã chọn {chosen}).
+1011|Thị trưởng cần bỏ phiếu kín: phiếu của họ được tính gấp đôi mà không ai biết. Hãy bật bỏ phiếu kín trong phần tùy chọn, hoặc bỏ Thị trưởng.
+1012|Thầy bói biết số nghi phạm: chỉ có ích khi con số đó là ẩn số. Hãy chuyển sang chế độ Hỗn loạn hoặc thêm một Tắc kè.
+1013|Số kẻ lạc đề không hợp lệ.
+1014|Cần ít nhất một kẻ lạc đề hoặc một Kẻ mạo danh: Tắc kè có thể theo số đông và để ván không có nghi phạm nào. Muốn chơi mà có thể không có kẻ lạc đề, hãy chọn chế độ Hỗn loạn.
+1015|Kẻ phản bội có câu hỏi của số đông: cần thêm ít nhất một kẻ lạc đề, một Kẻ mạo danh hoặc một Nhà ảo thuật.
+1016|Cần ít nhất một kẻ lạc đề (hoặc một Kẻ mạo danh). Muốn chơi mà có thể không có kẻ lạc đề, hãy chọn chế độ Hỗn loạn.
+1017|Với {players} người chơi, tối đa {n} nghi phạm (gồm kẻ lạc đề, các vai đối lập và Tắc kè) để vẫn nhận ra được số đông. Cấu hình hiện tại: lên đến {current}.
+1018|Với {players} người chơi, tối đa {n} nghi phạm (gồm kẻ lạc đề, các vai đối lập và Tắc kè) để vẫn nhận ra được số đông. Cấu hình hiện tại: lên đến {current}.
+1019|Với các vai này, có thể chỉ còn một người ở phe số đông. Hãy bỏ một vai trung lập (Chú hề, Con bạc) hoặc một nghi phạm, hoặc thêm người chơi.
+1020|Cách chia của chế độ Hỗn loạn không cho phép bốc thăm.
+1021|Chế độ Blitz cần một đồng hồ trả lời và một đồng hồ tranh luận.
+1022|Hãy chọn ít nhất một bộ câu hỏi.
+1023|Đã bỏ {role}: giờ đã biết số nghi phạm.
+1024|Đã bỏ {role}: vai này cần bỏ phiếu kín.
+1025|Bớt một kẻ lạc đề để vẫn còn số đông.
+1026|Đã bỏ {role} để ván chơi cân bằng.
+1027|thông tin cho số đông
+1028|phiếu gấp đôi
+1029|manh mối về câu hỏi còn lại
+1030|từ khóa của câu hỏi còn lại
+1031|không có câu hỏi, tự ứng biến
+1032|đúng câu hỏi, sai phe
+1033|kẻ lạc đề giấu mình tốt hơn
+1034|không có câu hỏi, nhưng có ba manh mối
+1035|đánh lạc hướng
+1036|đánh lạc hướng bắt buộc
+1037|phe chưa rõ
+1038|Nhiều nghi phạm đối với nhóm
+1039|Ít nghi phạm đối với nhóm
+1040|Số nghi phạm vừa phải
+1041|Nhóm đông: câu trả lời nhiễu hơn
+1042|Nhóm nhỏ: câu trả lời nào cũng quan trọng
+1043|Câu hỏi dễ
+1044|Câu hỏi chuyên gia
+1045|Vòng gương thường xuyên
+1046|Không có vòng gương
+1047|Chế độ Mù: câu hỏi bị ẩn đến lúc bỏ phiếu
+1048|Gỡ gạc: câu hỏi bị ẩn đến lúc bỏ phiếu
+1049|Bỏ phiếu kín: khó thông đồng hơn
+1050|Tranh luận rất ngắn
+1051|Không biết số kẻ lạc đề
+1052|Virus: người bị nhiễm đổi câu trả lời giữa ván
+1053|{role}: {reason}
+1054|Nhóm bạn hay vạch mặt được kẻ lạc đề
+1055|Nhóm bạn hay bị lừa
+1056|Trong {n} ván, số đông của nhóm này thành công khoảng {pct}% số lần.
+1057|Trong {n} ván, số đông của nhóm này thành công khoảng {pct}% số lần.
+1058|Ván cân bằng
+1059|Lợi thế cho số đông
+1060|Lợi thế cho kẻ lạc đề
+1061|Hãy chọn câu hỏi chuyên gia.
+1062|Hãy bật biến thể Mù.
+1063|Hãy chọn câu hỏi dễ.
+1064|Hãy tắt biến thể Mù.
+1065|Thêm một kẻ lạc đề.
+1066|Thử chế độ Mù: câu hỏi bị ẩn đến lúc bỏ phiếu.
+1067|Chỉnh vòng gương sang “Thường xuyên”.
+1068|Bỏ một vai manh mối (Thầy bói, Nhà tiên tri, Nhà giả kim).
+1069|Thêm một Kẻ phản bội: họ bảo vệ kẻ lạc đề.
+1070|Thêm một Chú hề để làm rối manh mối.
+1071|Hãy bật các vai: một Chú hề sẽ làm rối manh mối.
+1072|Bớt một kẻ lạc đề.
+1073|Bỏ Kẻ phản bội.
+1074|Quay lại chế độ Thường: câu hỏi sẽ được hiện ra lúc tranh luận.
+1075|Bỏ Chú hề.
+1076|Thêm một Nhà tiên tri hoặc một Nhà giả kim: họ có manh mối.
+1077|Thêm một Thầy bói: họ biết số nghi phạm.
+1078|Kéo dài phần tranh luận.
+1079|{n} kẻ lạc đề cho {players} người chơi.
+1080|Nhóm bạn hay thắng: thêm một kẻ lạc đề và các câu hỏi tinh tế hơn.
+1081|Nhóm bạn hay bị lừa: bớt một kẻ lạc đề và các câu hỏi đơn giản hơn.
+1082|Tranh luận {n} giây: ai cũng có thời gian nói.
+1083|Nên bỏ phiếu chung: bỏ phiếu kín sẽ mất nhiều thời gian để chuyền tay.
+1084|Kẻ mạo danh
+1085|Tắc kè và Thầy bói
+1086|Thêm một kẻ lạc đề
+1087|Bớt một kẻ lạc đề
+1088|Hỗn loạn “{preset}”
+1089|Câu hỏi đủ mọi mức
+1090|Câu hỏi vừa
+1091|Vòng gương: không bao giờ
+1092|Vòng gương: bình thường
+1093|Vòng gương: thường xuyên
+1094|Không có biến thể Mù
+1095|Biến thể Mù
+1096|Không gỡ gạc
+1097|Có gỡ gạc
+1098|Tranh luận dài hơn
+1099|Bỏ {role}
+1100|Thêm {role}
+1101|Phiên chơi đã kết thúc.
+1102|Không có cặp câu hỏi nào phù hợp với các bộ lọc này.
+1103|Hãy chọn {n} nghi phạm.
+1104|Hãy chọn {n} nghi phạm.
+1105|Hãy chọn {n} nghi phạm, hoặc tuyên bố “Không có kẻ lạc đề”.
+1106|Hãy chọn {n} nghi phạm, hoặc tuyên bố “Không có kẻ lạc đề”.
+1107|Hãy chọn từ {min} đến {max} nghi phạm, hoặc tuyên bố “Không có kẻ lạc đề”.
+1108|Hãy chọn từ {min} đến {max} nghi phạm.
+1109|Mỗi người chọn tối đa {n} nghi phạm. Người nhiều phiếu nhất bị tố cáo. Nếu hòa ở mức giới hạn: nghi ngờ thì có lợi cho người bị tố cáo.
+1110|Mỗi người chọn tối đa {n} nghi phạm. {n} người nhiều phiếu nhất bị tố cáo. Nếu hòa ở mức giới hạn: nghi ngờ thì có lợi cho người bị tố cáo.
+1111|Mỗi người chọn các nghi phạm của mình (tối đa {max}) hoặc “Không có kẻ lạc đề”. Người chơi nào được hơn một nửa số người bỏ phiếu chỉ mặt sẽ bị tố cáo.
+1112|Mỗi người chọn các nghi phạm của mình (tối đa {max}). Người chơi nào được hơn một nửa số người bỏ phiếu chỉ mặt sẽ bị tố cáo.
+1113|Ván này không thể chọn “Không có kẻ lạc đề”.
+1114|Hãy chọn nghi phạm HOẶC “Không có kẻ lạc đề”, không chọn cả hai.
+1115|Một người chơi bị chọn hai lần.
+1116|Người chơi không xác định.
+1117|Phải chọn đúng {n} nghi phạm.
+1118|Phải chọn đúng {n} nghi phạm.
+1119|Hãy chọn ít nhất {n} nghi phạm.
+1120|Hãy chọn ít nhất {n} nghi phạm.
+1121|Tối đa {n} nghi phạm.
+1122|Đã tắt tùy chọn bỏ phiếu trắng.
+1123|Bỏ phiếu trắng: không được chọn gì cả.
+1124|Hãy chọn nghi phạm HOẶC “Không có kẻ lạc đề”.
+1125|Hãy chọn ít nhất một nghi phạm.
+1126|Bạn không thể bỏ phiếu chống chính mình.
+1127|{n} phiếu đã bỏ
+1128|{n} phiếu đã bỏ
+1129|{n} phiếu trắng
+1130|{n} phiếu trắng
+1131|Phiếu của Thị trưởng được tính gấp đôi: tổng cộng {n} phiếu.
+1132|Hòa ở mức giới hạn ({n} phiếu mỗi người): nghi ngờ thì có lợi cho những người hòa nhau.
+1133|Không ai bỏ phiếu: không có ai bị tố cáo.
+1134|{n} người nhiều phiếu nhất bị tố cáo.
+1135|{n} người nhiều phiếu nhất bị tố cáo.
+1136|Số phiếu cần để tố cáo: {threshold} (hơn một nửa của {expressed}).
+1137|Chưa đạt mức tối thiểu và hòa ở đầu bảng: không tố cáo thêm ai.
+1138|Chưa đủ số nghi phạm tối thiểu đã báo: người nhiều phiếu nhất trong số còn lại bị tố cáo.
+1139|Số phiếu “Không có kẻ lạc đề”: {n}.
+1140|Cả nhóm tuyên bố: không có kẻ lạc đề.
+1141|Quyết định chung của nhóm.
+1142|40 cặp câu hỏi quanh bàn ăn.
+1143|30 cặp câu hỏi về công việc và học hành.
+1144|40 cặp câu hỏi để đi thật xa.
+1145|40 cặp câu hỏi cho bữa tiệc.
+1146|20 cặp câu hỏi khiến bạn phân vân.
+1147|20 cặp câu hỏi lạc quẻ hoàn toàn.
+1148|30 cặp câu hỏi gần như giống hệt nhau.
+1149|30 cặp câu hỏi từ sân vận động và phòng thay đồ.
+1150|30 cặp câu hỏi cho tín đồ phim ảnh và cày series.
+1151|30 cặp câu hỏi có nhịp điệu.
+1152|30 cặp câu hỏi về ký ức giờ ra chơi.
+1153|30 cặp câu hỏi về chuyện trong nhà.
+1154|30 cặp câu hỏi kết nối.
+1155|30 cặp câu hỏi ngoài trời.
+1156|30 cặp câu hỏi dễ chơi với trẻ em.
+1157|30 cặp câu hỏi từ Giáng sinh đến mùa hè.
+1158|30 cặp câu hỏi, tay cầm trong tay.
+1159|30 cặp câu hỏi về tàu điện ngầm và các khu phố.
+1160|30 cặp câu hỏi của trí tưởng tượng.
+1161|30 cặp câu hỏi về phim, series, ngôi sao và Internet.
+1162|30 cặp câu hỏi thoang thoảng mùi bữa xế tuổi thơ.
+1163|40 câu hỏi chớp nhoáng, hoàn hảo cho Blitz.
+1164|Tự tạo các cặp câu hỏi của riêng bạn.
+1165|Không quảng cáo
+1166|Gỡ quảng cáo cuối ván chơi.
+1167|Tất cả bộ premium, hiện tại và tương lai, các bộ sưu tập theo mùa quanh năm, và Câu hỏi của tôi. Không bao gồm “Không quảng cáo”.
+1168|Chuyển trạng thái bị cấm: {from} → {to}
+1169|Không thể thực hiện ở giai đoạn {phase} (cần: {expected}).
+1170|Không thể: tất cả người chơi đều là Kẻ mạo danh.
+1171|Một Tắc kè chưa chọn phe.
+1172|Chưa đến lượt người chơi này.
+1173|Không thể xem lại thẻ ở giai đoạn {phase}.
+1174|Gợi ý về câu hỏi của kẻ lạc đề
+1175|Từ khóa của câu hỏi của kẻ lạc đề
+1176|Gợi ý về câu hỏi của những người khác
+1177|Không thể chọn phe.
+1178|Tắc kè phải chọn trước.
+1179|Bản ghi lời nói ngoài giai đoạn trả lời.
+1180|Bệnh nhân số 0 bị lộ ở lượt kiểm tra vòng {round}, trước khi kịp lây cho ai.
+1181|Ván này không có virus.
+1182|Người chơi này không thể bị nhiễm.
+1183|Ván này dùng bỏ phiếu kín.
+1184|Cuộc bỏ phiếu đã đóng.
+1185|Ván này dùng bỏ phiếu chung.
+1186|Chưa đến lượt người bỏ phiếu này.
+1187|Bệnh nhân số 0, bị lộ ở lượt kiểm tra vòng {round}, nằm trong số những người bị tố cáo.
+1188|1 lần là nghi phạm mà không bị vạch mặt
+1189|{n} lần là nghi phạm mà không bị vạch mặt
+1190|bị tố cáo 1 lần
+1191|bị tố cáo {n} lần
+1192|THÁM TỬ
+1193|{n} phiếu đúng
+1194|{n} phiếu đúng
+1195|VUA LỪA ĐẢO
+1196|ĐÁNG NGHI NHẤT
+1197|BÓNG MA
+1198|{n} ván không bị tố cáo
+1199|{n} ván không bị tố cáo
+1200|CHÚ HỀ HOÀN HẢO
+1201|{n} lần thành công với vai Chú hề
+1202|{n} lần thành công với vai Chú hề
+1203|NGƯỜI VÔ TỘI BỊ OAN
+1204|bị tố cáo oan 1 lần
+1205|bị tố cáo oan {n} lần
+1206|BẬC THẦY HỖN LOẠN
+1207|1 ván ở chế độ Hỗn loạn
+1208|{n} ván ở chế độ Hỗn loạn
+1209|Ngôi sao của buổi tối
+1210|{n} điểm
+1211|{n} điểm
+1212|Kẻ lạc đề xuất sắc nhất
+1213|Điều tra viên xuất sắc nhất
+1214|{n} điểm ghi được ở phe số đông
+1215|{n} điểm ghi được ở phe số đông
+1216|Bị tố cáo nhiều nhất
+1217|Chú hề xuất sắc nhất
+1218|{n} lần thành công
+1219|{n} lần thành công
+1220|Kín tiếng nhất
+1221|Kết quả được yêu cầu mà không bỏ phiếu.
+1222|+1: không ai lạc đề, tinh mắt đấy
+1223|+{n}: vạch mặt được nghi phạm
+1224|+{n}: vạch mặt được nghi phạm
+1225|+1: bạn đã nhận ra không có kẻ lạc đề nào
+1226|+{n}: phiếu đúng
+1227|+{n}: phiếu đúng
+1228|+2: không bị vạch mặt
+1229|+{n}: người vô tội bị tố cáo oan
+1230|+{n}: người vô tội bị tố cáo oan
+1231|+1: gỡ gạc thành công
+1232|+3: Con rối đã nói câu trả lời bắt buộc mà không bị tố cáo
+1233|+3: Chú hề đã khiến mọi người tố cáo mình
+1234|+{n}: nhóm bỏ lọt lượt kiểm tra
+1235|+{n}: nhóm bỏ lọt các lượt kiểm tra
+1236|+{n}: người bị nhiễm chưa từng bị vạch mặt
+1237|+{n}: những người bị nhiễm chưa từng bị vạch mặt
+1238|0 điểm
+1239|Không ai lạc đề… và các bạn đã nhận ra!
+1240|Không có kẻ lạc đề nào. Các bạn đã tố cáo người vô tội!
+1241|Tất cả nghi phạm đã bị vạch mặt!
+1242|Nghi phạm đã bị vạch mặt!
+1243|Vạch mặt được {n} trên {total} nghi phạm, nhưng người vô tội phải chịu oan.
+1244|Vạch mặt được {n} trên {total} nghi phạm, nhưng người vô tội phải chịu oan.
+1245|Vạch mặt được {n} trên {total} nghi phạm.
+1246|Vạch mặt được {n} trên {total} nghi phạm.
+1247|Các nghi phạm thoát rồi!
+1248|Nghi phạm thoát rồi!
+1249|Khác biệt nằm ở một từ rất nhỏ. Hãy nghe thật kỹ sắc thái.
+1250|Một từ bắt đầu bằng “{letter}”, gồm {n} chữ cái.
+1251|“{word}”
+1252|Chủ đề: {theme}. Đáp án mong đợi: {kind}.
+1253|Đáp án mong đợi: {kind}.
+1254|Số đông trả lời bằng {kind}. Điểm khác với câu hỏi của bạn rất tinh tế.
+1255|Số đông trả lời bằng {kind}. Một từ trong câu hỏi của họ bắt đầu bằng “{letter}”.
+1256|ba rưỡi
+1257|2 phút
+1258|95 phút
+1259|một giây
+1260|3 tiếng
+1261|4 giờ sáng
+1262|15:47
+1263|đúng 12 giờ trưa
+1264|12 giờ 30 đêm
+1265|Iceland
+1266|Mông Cổ
+1267|Peru
+1268|Phần Lan
+1269|Reykjavik
+1270|Timbuktu
+1271|Bù Gia Mập
+1272|Ulaanbaatar
+1273|trong một ngọn hải đăng
+1274|trên đỉnh một chiếc cần cẩu
+1275|trong một cái chòi
+1276|trên một chiếc thuyền
+1277|một cái ghế đẩu
+1278|một cái rổ rá
+1279|một cái ô
+1280|một cái la bàn
+1281|cá mòi
+1282|một củ atisô
+1283|súp nguội
+1284|một củ cải đỏ
+1285|môn curling
+1286|làm gốm
+1287|hát yodel
+1288|bắn cung
+1289|một con lạc đà không bướu
+1290|một con nhím
+1291|một con sứa
+1292|một con lười
+1293|màu be
+1294|xanh táo
+1295|tím nhạt
+1296|xám chuột
+1297|một chiếc áo poncho
+1298|đôi guốc gỗ
+1299|một cái mũ len có bông
+1300|một chiếc áo choàng
+1301|huấn luyện viên cá heo
+1302|người gác hải đăng
+1303|thợ thổi thủy tinh
+1304|phi hành gia
+1305|3 tuổi
+1306|67 tuổi
+1307|12 tuổi
+1308|45 tuổi
+1309|20.000 đồng
+1310|10 triệu đồng
+1311|500 đồng
+1312|999.000 đồng
+1313|máy tính bỏ túi
+1314|la bàn
+1315|ứng dụng thời tiết
+1316|đèn pin
+1317|một hãng chẳng ai biết
+1318|hàng nhãn riêng của siêu thị
+1319|một hãng của Thụy Điển
+1320|cô hàng xóm
+1321|một chú lính cứu hỏa
+1322|bác đưa thư
+1323|một nhà ảo thuật
+1324|Hùng
+1325|Bích
+1326|Kiwi
+1327|Bông Xù
+1328|một phim tài liệu về chim cánh cụt
+1329|một bộ phim cao bồi cũ
+1330|một bộ phim câm
+1331|nhạc đàn accordion
+1332|tiếng hát của cá voi
+1333|hát yodel
+1334|một ban nhạc kèn đồng
+1335|lúc rạng sáng
+1336|giữa đêm khuya
+1337|vào thứ Ba
+1338|vào tháng 11
+1339|“Trời đất ơi!”
+1340|“Ối giời ơi!”
+1341|“Xui thật!”
+1342|“Chết cha!”
+1343|không chắc lắm
+1344|tùy từng ngày
+1345|không biết
+1346|Cổ điển
+1347|Chuyện đời thường của mọi người. Lý tưởng để bắt đầu.
+1348|Ẩm thực
+1349|Nói về nấu ăn, ăn vặt và các món gia đình.
+1350|Công việc
+1351|Họp hành, email và giờ nghỉ uống cà phê.
+1352|Du lịch
+1353|Vali, sân bay và những điểm đến trong mơ.
+1354|Tiệc bạn bè
+1355|Nhậu nhẹ, karaoke và những lần về muộn.
+1356|Tình huống khó
+1357|Chọn cái này hay cái kia? Bối cảnh thay đổi tất cả.
+1358|Vô lý
+1359|Những câu hỏi lạc quẻ hoàn toàn.
+1360|Tấm gương / Chuyên gia
+1361|Chỉ một chi tiết thay đổi. Chúc may mắn.
+1362|Thể thao
+1363|Sân vận động, giày thể thao và những buổi tập cứ hoãn mãi.
+1364|Phim & series
+1365|Câu thoại, phim nhiều phần và những tối nằm dài trên sofa.
+1366|Âm nhạc
+1367|Điệp khúc, buổi hòa nhạc và những bài hát nghe mà ngại.
+1368|Tuổi thơ & trường học
+1369|Căng tin, giờ ra chơi và cặp sách.
+1370|Nhà cửa & trang trí
+1371|Sofa, ngăn kéo bừa bộn và đồ tự làm.
+1372|Công nghệ & mạng xã hội
+1373|Pin, thông báo và emoji.
+1374|Thiên nhiên & động vật
+1375|Rừng, đại dương và những sinh vật kỳ lạ.
+1376|Gia đình (mọi lứa tuổi)
+1377|Những câu hỏi đơn giản, chơi cùng trẻ em.
+1378|Lễ hội & các mùa
+1379|Giáng sinh, bánh ngọt, pháo hoa và kỳ nghỉ.
+1380|Game
+1381|Máy chơi game, trùm cuối và những ván thua.
+1382|Thành phố & di chuyển
+1383|Tàu điện ngầm, các khu phố và chỗ đậu xe.
+1384|Nếu như…?
+1385|Siêu năng lực, thần đèn và du hành thời gian.
+1386|Văn hóa đại chúng
+1387|Phim, series, game, âm nhạc, người nổi tiếng và Internet.
+1388|Hoài niệm
+1389|Phim hoạt hình, bữa xế và những chiếc điện thoại cũ.
+1390|Phản xạ
+1391|Những câu hỏi chớp nhoáng: lý tưởng cho Blitz.
+1392|Con số
+1393|Phút
+1394|Giờ / thời lượng
+1395|Quốc gia
+1396|Thành phố
+1397|Đồ vật
+1398|Hoạt động
+1399|Món ăn
+1400|Ứng dụng
+1401|Thương hiệu
+1402|Động vật
+1403|Màu sắc
+1404|Tên
+1405|Cách nói
+1406|Địa điểm
+1407|Tuổi
+1408|Giá
+1409|Phim / series
+1410|Quần áo
+1411|Nghề
+1412|Thời điểm
+1413|Halloween
+1414|Rùng rợn, bí ngô và kẹo.
+1415|Giáng sinh
+1416|Cây thông, quà tặng và những bữa ăn kéo dài mãi.
+1417|Mùa hè
+1418|Kem, bãi biển và những buổi tối kết thúc muộn.
+1419|Tựu trường
+1420|Sổ tay mới và những quyết tâm tốt đẹp.
+1421|Kỳ nghỉ đông & xuân
+1422|Trượt tuyết, sô cô la và ngủ nướng.
+1423|từ {from} đến {to}
+1424|{a} và {b}
+1425|Các cặp câu hỏi của riêng bạn.
+1426|Nhà tiên tri cần các câu hỏi có đáp án mẫu: hãy thêm bộ Cổ điển (miễn phí).
+1427|Không có câu hỏi nào với các bộ và mức độ này. Hãy thêm một bộ hoặc đổi độ khó.
+1428|Không có phiên Sinh tồn nào đang diễn ra.
+1429|Mỗi câu hỏi phải có ít nhất 8 ký tự.
+1430|Mỗi câu hỏi tối đa 140 ký tự.
+1431|Hãy kết thúc mỗi câu hỏi bằng dấu chấm hỏi.
+1432|Hai câu hỏi giống hệt nhau: hãy đổi ít nhất một chi tiết.
+1433|Cặp câu hỏi này đã có rồi.
+1434|Câu hỏi sắp có bằng ngôn ngữ này
+1435|Trình duyệt này không có tính năng đọc văn bản thành giọng nói: giọng đọc sẽ im lặng.
+1436|Điện thoại này chưa cài giọng đọc nào cho ngôn ngữ này: giọng đọc sẽ im lặng. Bạn có thể thêm trong phần cài đặt của điện thoại (chuyển văn bản thành giọng nói).
+1437|Dùng giọng đọc có sẵn trong điện thoại, không cần Internet.
+1438|Ngôn ngữ
+1439|Câu hỏi đã dịch: {done} trên {total} bộ. Các bộ còn lại sắp có bằng ngôn ngữ này.
+1440|Giọng người dẫn
+1441|Đọc to hướng dẫn
+1442|“Chuyền điện thoại cho Léa”, “Mọi người nhắm mắt lại”, “Hết giờ tranh luận”… Không bao giờ đọc nội dung thẻ hay phiếu bầu.
+1443|Tốc độ
+1444|Chậm
+1445|Nhanh
+1446|Tốc độ giọng đọc
+1447|Thử giọng đọc
+1448|Léa
+1449|Chuyền điện thoại cho {name}.
+1450|Thiết bị này không hỗ trợ chuyển văn bản thành giọng nói.
+1451|Giọng người dẫn: điện thoại có thể đọc to các hướng dẫn (“Chuyền điện thoại cho Léa”, “Mọi người nhắm mắt lại”…). Không bao giờ đọc nội dung thẻ hay phiếu bầu. Chỉnh trong Cài đặt.
+1452|Kẻ lạc đề đồng bọn
+1453|Từ 7 người chơi, với ít nhất hai kẻ lạc đề có vai.
+1454|Các kẻ lạc đề có vai (Kẻ mạo danh, Kẻ phản bội, Nhà ảo thuật, Nhà tiên tri) biết nhau ngay từ lúc chia thẻ: thẻ của họ hiện tên đồng bọn. Họ có thể che chắn cho nhau khi tranh luận mà không bị phát hiện.
+1455|Nếu không đồng bọn nào bị vạch mặt, mỗi người được +1 ngoài số điểm thông thường.
+1456|Đồng bọn của bạn
+1457|Các đồng bọn của bạn
+1458|Cùng phe với bạn. Hãy che chắn cho nhau mà đừng để bị phát hiện: nếu không ai trong các bạn bị vạch mặt, mỗi người +1.
+1459|Đến lượt trả lời. {name}, tới bạn.
+1460|{name}, tới bạn.
+1461|Hết vòng. Ai là bệnh nhân số 0?
+1462|Mọi người nhắm mắt lại. Bệnh nhân số 0, mở mắt và cầm điện thoại lên.
+1463|Bệnh nhân số 0, đặt điện thoại xuống và nhắm mắt lại.
+1464|Mọi người mở mắt ra. Ai cũng sẽ xem lại thẻ của mình.
+1465|Hết giờ. Chuyển sang bỏ phiếu.
+1466|Còn mười giây nữa.
+1467|Tranh luận! Tìm xem ai đã lạc đề.
+1468|Đến lượt các bạn bỏ phiếu: ai đã lạc đề?
+1469|Chuyền điện thoại cho {name} để bỏ phiếu.
+1470|Cả nhóm đã tố cáo {names}.
+1471|Không ai bị tố cáo.
+1472|Các đồng bọn {names} chưa bị vạch mặt (+1 mỗi người).
+1473|Các đồng bọn {names} đã bị phát hiện.
+1474|đồng bọn
+1475|Từ {n} người chơi.
+1476|Chưa kích hoạt: hãy thêm ít nhất hai kẻ lạc đề có vai để họ biết nhau.
+1477|Các kẻ lạc đề có vai biết nhau ngay từ đầu và có thể che chắn cho nhau, như trong Ma sói.
+1478|Sắp có bằng ngôn ngữ này
+1479|Thêm {n}
+1480|Bộ này chưa được dịch sang ngôn ngữ này. Sắp có rồi.
+1481|Kẻ lạc đề đồng bọn: họ biết nhau và che chắn cho nhau
+1482|+1: không đồng bọn nào bị vạch mặt
+1483|Đổi câu hỏi
+1484|Đổi câu hỏi?
+1485|Mọi người nhận một câu hỏi mới. Cùng người chơi, cùng luật: chỉ cần chuyền điện thoại thêm một lượt nữa.
+1486|Câu hỏi mới
+1487|Câu hỏi mới! Chuyền điện thoại thêm một lượt nữa.
+1488|Đáp án
+1489|Đổi ngôn ngữ
+1490|Nóng bỏng (18+)
+1491|Crush, hẹn hò và tâm sự. Chỉ dành cho người lớn.
+1492|Tiền bạc & Mua sắm
+1493|Giảm giá, ngân sách và những lần mua theo cảm hứng.
+1494|Tình bạn & Tâm sự
+1495|Bạn bè, bí mật và những ơn nghĩa.
+1496|Xa xỉ & Đời trong mơ
+1497|Cung điện, phi cơ riêng và những giấc mơ lớn.
+1498|Rắc rối & Xoay xở
+1499|Hỏng hóc, bất ngờ và kế hoạch B.
+1500|Tâm lý & Tính cách
+1501|Thói quen, giới hạn và những tật nhỏ.
+1502|Tình yêu & Cặp đôi
+1503|Cuộc sống đôi lứa, những thói quen riêng và những lần bất đồng.
+1504|Làm đẹp & Ngoại hình
+1505|Tiệm tóc, phong cách và phòng tắm.
+1506|Nói dối & Lý do
+1507|Lời nói dối nhỏ và những lý do to đùng.
+1508|Thú cưng & Bạn đồng hành
+1509|Chó, mèo và những người bạn cùng nhà có lông.
+1510|Quà tặng & Bất ngờ
+1511|Ý tưởng quà tặng, gói quà và những điều bất ngờ.
+1512|Trường học & Học tập
+1513|Bài giảng, kỳ thi và đời sinh viên.
+1514|Hàng xóm & Đời sống xã hội
+1515|Hàng xóm, chung cư và cách cư xử.
+1516|Đám cưới & Dịp trọng đại
+1517|Đám cưới, lễ rửa tội và những bữa tiệc lớn.
+1518|Nhà hàng & Dịch vụ khách hàng
+1519|Phục vụ bàn, đặt chỗ và chăm sóc khách hàng.
+1520|Cuộc sống người lớn & Giấy tờ
+1521|Giấy tờ, hóa đơn và các cuộc hẹn.
+1522|Giao thông & Đi lại
+1523|Tàu hỏa, xe hơi và những lần trễ giờ.
+1524|Nỗi sợ & Lòng can đảm
+1525|Những cú giật mình nhỏ và thử thách lớn.
+1526|Tiệc & Tình bạn
+1527|Tiệc tùng, bạn bè và tâm sự.
+1528|Ẩm thực & Nhà hàng
+1529|Nấu ăn, ăn vặt, nhà hàng và phục vụ bàn.
+1530|Màn hình & Âm nhạc
+1531|Phim, series, văn hóa đại chúng và playlist.
+1532|Game & Công nghệ
+1533|Máy chơi game, ứng dụng, pin và thông báo.
+1534|Du lịch & Di chuyển
+1535|Vali, tàu hỏa, tàu điện ngầm và các thành phố lớn.
+1536|Thiên nhiên & Động vật
+1537|Không khí trong lành, khu vườn và thú cưng.
+1538|Gia đình & Kỷ niệm
+1539|Bữa cơm gia đình, ký ức tuổi thơ và nỗi nhớ.
+1540|Cuộc sống người lớn
+1541|Giấy tờ, thủ tục và những chuyện rắc rối đời thường.
+1542|Tiền bạc & Xa xỉ
+1543|Giảm giá, ngân sách, cung điện và cuộc sống trong mơ.
+1544|Cuộc sống đôi lứa, những buổi hẹn hò và đám cưới.
+1545|Tâm lý & Tính cách
+1546|Tật nhỏ, nỗi sợ và nét tính cách.
+1547|Tiệc tùng & Quà tặng
+1548|Sinh nhật, lễ hội và những điều bất ngờ.
+1549|Giờ ra chơi, bài giảng, kỳ thi và đời sinh viên.
+1550|Nếu như… & Tình huống khó
+1551|Siêu năng lực, cuộc đời trong mơ và những lựa chọn bất khả thi.
+1552|Gói Gia đình
+1553|Tất cả các bộ để chơi cùng gia đình, kể cả thanh thiếu niên, cùng các chủ đề sắp ra mắt.
+1554|Gói Bạn bè
+1555|Tất cả các bộ cho những buổi tụ tập bạn bè, cùng các chủ đề sắp ra mắt.
+1556|Gói Người lớn (18+)
+1557|4 bộ chỉ dành cho người lớn: công việc, cuộc sống người lớn, cặp đôi và Nóng bỏng.
+1558|Gia đình
+1559|Bạn bè
+1560|Người lớn (18+)
+1561|Gói theo đối tượng
+1562|Tất cả các bộ cho cùng một đối tượng, rẻ hơn mua lẻ từng bộ.
+1563|Có ai dưới 18 tuổi đang chơi không?
+1564|Các bộ và câu hỏi dành cho người lớn đã được ẩn.
+1565|Tất cả câu hỏi đều có sẵn.
+1566|Chỉ dành cho người lớn
+1567|Bóng đá
+1568|Trận đấu, câu lạc bộ, áo đấu và những đêm xem bóng.
+1569|Bóng rổ
+1570|Ném rổ, NBA, giày sneaker và sân bóng đường phố.
+1571|Quần vợt
+1572|Vợt, giải đấu và những pha giao bóng bất tận.
+1573|Công thức 1
+1574|Grand Prix, các đội đua và những lần vào pit.
+1575|Tập gym
+1576|Phòng gym, buổi tập, protein và kỷ lục cá nhân.
+1577|Công nghệ
+1578|Đổi mới, gadget và thiết bị.
+1579|Trí tuệ nhân tạo
+1580|Robot, AI và công nghệ mới.
+1581|Xa xỉ
+1582|Thương hiệu và đồ vật cao cấp.
+1583|Triệu phú
+1584|Giàu sang, những khoản chi vô lý và cuộc sống trong mơ.
+1585|Quần áo và xu hướng.
+1586|Văn hóa & Kiến thức
+1587|Lịch sử, khoa học và vũ trụ.
+1588|Lịch sử
+1589|Các thời đại và sự kiện.
+1590|Khoa học
+1591|Khám phá và hiện tượng.
+1592|Vũ trụ
+1593|Hành tinh, tên lửa và phi hành gia.
+1594|Các thế hệ
+1595|Từ thập niên 80 đến Gen Z.
+1596|Thập niên 80
+1597|Hoài niệm thập niên 80.
+1598|Thập niên 90
+1599|Văn hóa thập niên 90.
+1600|Thập niên 2000
+1601|Tuổi thơ và những điều quen thuộc của thập niên 2000.
+1602|Thập niên 2010
+1603|Âm nhạc và xu hướng thập niên 2010.
+1604|Gen Z
+1605|Những điều quen thuộc của cả một thế hệ.
+1606|Tuổi thơ
+1607|Trò chơi, bữa xế và ký ức tuổi thơ.
+1608|Phép lịch sự & Quy tắc xã hội
+1609|Chào hỏi, tiền boa, đi trễ và cách cư xử.
+1610|Manga & Anime
+1611|Phim hoạt hình, manga và các sự kiện fan.
+1612|Kinh doanh
+1613|Khởi nghiệp và doanh nghiệp.
+1614|Quy tắc & Vi phạm nhỏ
+1615|Vượt đèn đỏ, tiền phạt và những lần lỡ tay.
+1616|Điều cấm kỵ xã hội
+1617|Hành vi kỳ quặc, ngượng ngùng hoặc bị chê trách.
+1618|Bao nhiêu thì chịu?
+1619|Những câu hỏi trả lời bằng một số tiền.
+1620|Bị tẩy chay
+1621|Những câu trả lời châm ngòi cho các cuộc tranh cãi bất tận.
+1622|Nhà cửa & Đời sống
+1623|Trang trí, dọn dẹp, đồ đạc, thói quen và hàng xóm.
+1624|Thương hiệu & Tiêu dùng
+1625|Sản phẩm, cửa hàng, quảng cáo và mua sắm.
+1626|Đi chơi & Giải trí
+1627|Công viên giải trí, buổi biểu diễn, lễ hội và hoạt động.
+1628|Ai trong phòng?
+1629|Đáp án chính là những người chơi quanh bàn.
+1630|Chỉ đáp án sai
+1631|Cấm trả lời đúng: cố tình trả lời lạc quẻ.
+1632|Lạc đề
+1633|Những câu bình thường nhưng đặt vào chỗ khác lại cực hài.
+1634|Trải nghiệm
+1635|Đánh giá, bình luận và những trải nghiệm tệ hại.
+1636|Xã hội & Quan điểm
+1637|Tranh luận, tranh cãi, hành vi và giá trị.
+1638|Cửa hàng & Mua sắm
+1639|Cửa hàng, khuyến mãi, mua sắm bốc đồng, người bán và người mua.
+1640|Gặp gỡ & Tương tác
+1641|Người lạ, những cuộc trò chuyện và ấn tượng đầu tiên.
+1642|Câu hỏi sắp có
+1643|Câu hỏi của chủ đề này sắp có.
+1644|Có trong bộ {p}
+1645|Chủ đề sắp ra mắt
+1646|Sắp có
+1647|Cả 6 chế độ (Thường, Hỗn loạn, Blitz, Sinh tồn, Mù, Virus), tối đa 16 người chơi, cả 11 vai, cân bằng và cân bằng lại, bỏ phiếu kín, gỡ gạc, hộ chiếu, tổng kết buổi tối, 244 cặp câu hỏi của bộ Cổ điển và bộ sưu tập của mùa hiện tại.

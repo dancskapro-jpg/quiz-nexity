@@ -1,0 +1,824 @@
+1|Wyjdź z gry
+2|Wyjść z gry?
+3|Gra zostanie przerwana: bez punktów i bez statystyk.
+4|Wyjdź
+5|Gram dalej
+6|Podejrzani do zdemaskowania: {n}
+7|Podejrzani do zdemaskowania: {n}
+8|Liczba podejrzanych nieznana, może nikogo
+9|Od {min} do {max} podejrzanych
+10|Karta {i} z {n}
+11|Runda {round} · karta {i} / {n}
+12|Karta {i} / {n}
+13|Podaj telefon do
+14|Reszta odwraca wzrok.
+15|Jestem {name}
+16|Pokaż moją kartę
+17|Dotknij, żeby zobaczyć swoją kartę.
+18|Jasne
+19|Kameleon · {family}
+20|Do wyboru
+21|Dołącz do przeciwników
+22|Dołącz do większości
+23|Wybór ostateczny. Zobaczysz tylko jedno pytanie.
+24|Twoje pytanie
+25|Runda {round} / {rounds} · wciąż jesteś zdrowy: twoje pytanie się nie zmienia.
+26|Odpowiadaj na głos, nie czytając swojego pytania.
+27|JESTEŚ ZARAŻONY!
+28|WCIĄŻ ZARAŻONY
+29|Twoje pytanie nie jest takie jak u reszty… i dobrze o tym wiesz.
+30|Runda {round} / {rounds}.
+31|Po tej rundzie, gdy wszyscy zamkną oczy, zarazisz jednego gracza (zostało zarażeń: {n}).
+32|Po tej rundzie, gdy wszyscy zamkną oczy, zarazisz jednego gracza (zostało zarażeń: {n}).
+33|Koniec zarażeń: teraz chroń swoich zarażonych aż do głosowania.
+34|Pacjent zero wybrał ciebie. Twoje pytanie właśnie się zmieniło.
+35|Teraz grasz dla wirusa: nie daj się zdemaskować i zmieniaj odpowiedzi subtelnie.
+36|Runda {round} / {rounds}. Twoje pytanie wciąż jest pytaniem wirusa.
+37|Wirus
+38|Brak podejrzanych do zdemaskowania.
+39|podejrzany do zdemaskowania.
+40|podejrzanych do zdemaskowania.
+41|Wliczając intruzów, role przeciwników i Kameleony, które przeszły na stronę intruzów.
+42|Dołączyłeś do <strong>przeciwników</strong>: jesteś podejrzanym do zdemaskowania.
+43|Dołączyłeś do <strong>większości</strong>.
+44|Trzy możliwe odpowiedzi na pytanie większości
+45|Zgadnij temat i wymyśl wiarygodną odpowiedź. Możesz odpowiadać pierwszy.
+46|Twoja narzucona odpowiedź
+47|Powiedz ją dokładnie w swojej kolejce, potem się broń. Jeśli nikt cię nie oskarży, wygrywasz.
+48|Kolejność
+49|Ślepy
+50|Runda {round} / {rounds}
+51|Odpowiedź {i} / {n}
+52|Na głos. Nie mów swojego pytania.
+53|Odpowiedź (opcjonalnie)
+54|Np. 12 minut
+55|Ostatnia udzielona odpowiedź
+56|Udzielona odpowiedź
+57|Czas minął dla: {name}.
+58|Badanie · runda {round}
+59|Kto jest pacjentem zero?
+60|Pogadajcie chwilę, potem razem wskażcie podejrzanego.
+61|Jeśli to pacjent zero, epidemia się kończy: koniec zarażeń, zostanie tylko znaleźć zarażonego.
+62|Jeśli to pacjent zero, epidemia się kończy: koniec zarażeń, zostanie tylko znaleźć zarażonych (liczba: {n}).
+63|Jeśli to pacjent zero, nikt jeszcze nie został zarażony: wygrywacie od razu.
+64|Jeśli się pomylicie, zdobywa 1 punkt.
+65|Pacjent zero?
+66|Zostało zarażeń: {n}, jeśli go nie znajdziecie.
+67|Zostało zarażeń: {n}, jeśli go nie znajdziecie.
+68|Pomiń
+69|Zbadaj: {name}
+70|Wybierzcie podejrzanego
+71|Badanie pozytywne
+72|{name} był pacjentem zero!
+73|Epidemia się kończy: koniec zarażeń.
+74|Został jeden zarażony do zdemaskowania w głosowaniu.
+75|Zarażonych do zdemaskowania w głosowaniu: {n}.
+76|Nikt nie został zarażony: partia wygrana.
+77|Badanie negatywne
+78|To nie {name}
+79|Pacjent zero wciąż jest na wolności… i zdobywa 1 punkt. Uwaga: {name} mimo wszystko mógł zostać zarażony.
+80|Przejdź do zarażania
+81|Ostatnia debata
+82|Zobacz wyniki
+83|Zarażenie {i} / {n}
+84|Wszyscy zamykają oczy
+85|Tylko pacjent zero otwiera oczy, bierze telefon i naciska przycisk.
+86|Cicho: oczy zostają zamknięte aż do sygnału.
+87|Jestem pacjentem zero
+88|Pacjent zero
+89|Kogo zarazisz?
+90|Wybrana osoba dostaje twoje pytanie i dołącza do twojej drużyny. Dowie się o tym, gdy ponownie zobaczy swoją kartę.
+91|już zarażony
+92|Bez dźwięku, bez wibracji: nikt nie usłyszy twojego wyboru.
+93|Odłóż telefon i zamknij oczy
+94|Za kilka sekund wszyscy będą mogli otworzyć oczy.
+95|Każdy ponownie sprawdza swoją kartę
+96|Wszyscy otwierają oczy
+97|Każdy ponownie zobaczy swoją kartę: któreś pytanie mogło się zmienić…
+98|Debata
+99|Pytanie większości
+100|Jeśli to nie było twoje… byłeś poza tematem.
+101|Tryb Ślepy
+102|Tajne pytanie
+103|Nikt nie zobaczy pytania przed głosowaniem.
+104|Pozostaje ukryte aż do końca głosowania.
+105|Polegajcie tylko na odpowiedziach i rozmowie. Nawet intruzi nie wiedzą, że nimi są.
+106|Rewanż włączony: zdemaskowani podejrzani będą mogli je zgadywać.
+107|Pauza
+108|Oskarżajcie, bronicie się, uzasadniajcie odpowiedzi. Głosujcie, gdy będziecie gotowi.
+109|Czas minął: przejdźcie do głosowania.
+110|Przejdź do głosowania
+111|Wznów
+112|Zobacz moje pytanie jeszcze raz
+113|Kto chce jeszcze raz zobaczyć swoje pytanie?
+114|Patrzy na nie sam, reszta odwraca wzrok.
+115|Anuluj
+116|Zobacz swoje pytanie jeszcze raz
+117|Zobacz moją kartę jeszcze raz
+118|Dotknij, żeby ponownie zobaczyć swoją kartę.
+119|Okej, chowam
+120|ty
+121|Podejrzany
+122|Nikt nie jest intruzem
+123|Maksymalnie podejrzanych: {n}.
+124|Zatwierdź: brak intruza
+125|Oskarż
+126|Głosowanie grupy
+127|Kto był poza tematem?
+128|Głos {i} / {n}
+129|Tajne głosowanie · podaj telefon do
+130|Nikt nie zobaczy twojego głosu.
+131|Głos zapisany
+132|Oddaj telefon.
+133|Wybierz swoich podejrzanych
+134|Wybierz swojego podejrzanego
+135|Jeden głos liczy się podwójnie: głos Burmistrza.
+136|Wstrzymuję się
+137|Zatwierdź mój głos
+138|Rewanż {i} / {n}
+139|Rewanż
+140|Zdemaskowany
+141|Ostatnia szansa
+142|{name}, jakie było pytanie pozostałych?
+143|Sposób odpowiadania
+144|Na głos
+145|Na piśmie
+146|Twoja propozycja
+147|Myślę, że to było…
+148|Powiedz swoją propozycję na głos. Grupa oceni ją po ujawnieniu.
+149|Propozycja złożona
+150|Werdykt rewanżu
+151|Pytanie większości brzmiało
+152|Grupa decyduje: czy propozycja jest wystarczająco bliska?
+153|Odpowiedź ustna
+154|Pudło
+155|Zaliczone
+156|Gracz {n}
+157|Wybierz co najmniej jeden odblokowany pakiet z pytaniami.
+158|Zasady
+159|Kto gra?
+160|Gracze
+161|od {min} do {max}
+162|Liczba graczy
+163|Zmień awatar gracza {name}
+164|Imię gracza {n}
+165|Losowe awatary
+166|Imiona i awatary zostają na tym telefonie na następny raz.
+167|Dalej
+168|Wybierz swój awatar
+169|Awatar {n} (zajęty, zostanie wymieniony)
+170|Awatar {n}
+171|Zajęty awatar jest wymieniany z drugim graczem.
+172|Zamknij
+173|Normalny
+174|Podstawowa gra.
+175|Liczba intruzów jest ogłaszana. Prosto i szybko.
+176|Chaos
+177|Ilu intruzów? Tajemnica.
+178|Może żadnego, może kilku. „Brak intruza” staje się możliwą odpowiedzią.
+179|Blitz
+180|Wszystko dzieje się bardzo szybko.
+181|5 sekund na odpowiedź, 20 na debatę. Do ustawienia.
+182|Przetrwanie
+183|Po 3 życia każdy.
+184|Seria partii jedna po drugiej. Wygrywa ostatni ocalały.
+185|Oskarżamy bez asekuracji.
+186|Pytanie większości nigdy nie jest pokazywane przed głosowaniem. Liczą się tylko odpowiedzi i rozmowa.
+187|Intruz zaraża.
+188|Na początku tylko jeden intruz. Między rundami potajemnie przekazuje swoje pytanie dalej. Od 5 graczy.
+189|Jaki tryb?
+190|Tryb gry
+191|Intruzi z rolą
+192|Wiedzą, że są intruzami.
+193|Śledczy
+194|Pomagają większości.
+195|Solo
+196|Grają tylko dla siebie.
+197|Wybiera drużynę w tajemnicy.
+198|intruzi: od 0 do {max}, losowo
+199|{n} intruz
+200|{count} intruzów
+201|intruzi z rolą: {list}
+202|rola solo: {list}
+203|role solo: {list}
+204|śledczy: {list}
+205|śledczy: {list}
+206|{n} Kameleon
+207|{n} Kameleonów
+208|Większość, bez roli
+209|{name} (śledczy, większość)
+210|Większość lub intruz (tajne losowanie)
+211|Intruz
+212|{name} (intruz z rolą)
+213|{name} (rola solo)
+214|{name} (drużyna do wyboru)
+215|<strong>{n}</strong> w większości
+216|w tym {list}
+217|od 0 do {max}
+218|<strong>{range}</strong> intruzów
+219|<strong>{n}</strong> intruz
+220|<strong>{count}</strong> intruzów
+221|nie wie o tym
+222|nie wiedzą o tym
+223|<strong>{n}</strong> intruz z rolą
+224|<strong>{count}</strong> intruzów z rolą
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kameleon
+227|<strong>{n}</strong> Kameleonów
+228|drużyna do wyboru
+229|Kto będzie grał
+230|Graczy: {n}
+231|Jedno kółko = jeden gracz. Kto dostanie jaką rolę, wylosuje się na starcie.
+232|Wyrównaj automatycznie
+233|Żadne proste ustawienie nie wystarcza: spróbujcie innego zestawu ról albo innego trybu.
+234|{n} na 10
+235|Wyrównaj partię
+236|Większość wygrałaby około <strong>{before}</strong> partii. Po tej zmianie: <strong>{after}</strong>.
+237|Większość wygrałaby około <strong>{before}</strong> partii. Po tych zmianach: <strong>{after}</strong>.
+238|Gracze, pakiety i tryb się nie zmieniają.
+239|Zostaw moje ustawienia
+240|Zastosuj
+241|Ustawienia wyrównane.
+242|Zostanie zarażony w trakcie gry
+243|Większość
+244|Wirus
+245|Skład
+246|1 pacjent zero i zarażenia: {n}
+247|1 pacjent zero i zarażenia: {n}
+248|<strong>1</strong> pacjent zero <span class="muted">ma pytanie intruzów i o tym wie</span>
+249|<strong>{n}</strong> zarażenie <span class="muted">jedno między każdą rundą</span>
+250|<strong>{n}</strong> zarażeń <span class="muted">jedno między każdą rundą</span>
+251|<strong>{n}</strong> pozostanie zdrowych
+252|<strong>{count}</strong> pozostanie zdrowych
+253|Przebieg
+254|<strong>Rozdanie.</strong> Pacjent zero dostaje pytanie intruzów, wszyscy pozostali pytanie większości.
+255|<strong>Rundy odpowiedzi: {n}.</strong> W każdej rundzie każdy podaje nową odpowiedź.
+256|<strong>Zarażanie.</strong> Między dwiema rundami wszyscy zamykają oczy; pacjent zero bierze telefon i zaraża jednego gracza. Potem każdy ponownie widzi swoją kartę: zarażony poznaje swoje nowe pytanie.
+257|<strong>Głosowanie.</strong> Trzeba zdemaskować zarażonych: {n}. Odpowiedź, która zmienia kierunek między rundami, to wskazówka!
+258|1 zarażenie do 6 graczy, 2 do 10, 3 powyżej. Brak specjalnych ról w tym trybie.
+259|Jego cel:
+260|Przykład
+261|Moc
+262|Zwycięstwo
+263|Warto wiedzieć
+264|Usuń
+265|Dodaj
+266|Burmistrz potrzebuje tajnego głosowania: jego głos liczy się podwójnie, a nikt o tym nie wie.
+267|Przełącz na tajne głosowanie
+268|Tajne głosowanie włączone.
+269|Jasnowidz zna liczbę intruzów: przydaje się tylko wtedy, gdy ta liczba jest tajna (tryb Chaos lub Kameleon w grze).
+270|Jasnowidz też zostaje usunięty: bez Kameleona liczba intruzów jest znana.
+271|Maksymalnie ról przy {players} graczach: {n}. Najpierw usuń jedną.
+272|Maksymalnie ról przy {players} graczach: {n}. Najpierw usuń jedną.
+273|Przy tych ustawieniach nie da się wylosować ról: dodaj graczy albo zmień liczbę intruzów.
+274|brak
+275|Ilu intruzów?
+276|Losowana w każdej partii, od 0 do {max}. Nikt nie wie, ilu ich jest.
+277|Ilu intruzów w trybie Chaos
+278|Słupki pokazują szanse na 0, 1, 2… intruzów.
+279|Dostają inne pytanie… nie wiedząc o tym.
+280|Liczba intruzów
+281|Intruzi: {n} (zalecane)
+282|Intruzi: {count} (zalecane)
+283|zalecane
+284|Jak gra {name}?
+285|Jeden mniej
+286|Jeden więcej
+287|Dotknij roli, żeby ją dodać, albo <strong>?</strong>, żeby zobaczyć, jak się nią gra.
+288|Losowo wybrane role
+289|Wyrównane dla {n} graczy. Dotknij roli, żeby zobaczyć, jak się nią gra.
+290|Losuj ponownie
+291|Wyrównaj
+292|Kto gra przeciwko komu?
+293|Jak grać
+294|Prosto
+295|Intruzi, bez mocy.
+296|Z rolami
+297|Wy wybieracie.
+298|Niespodzianka
+299|Losowe role.
+300|Wszystkie
+301|Łatwy
+302|Średni
+303|Ekspert
+304|Nigdy
+305|Czasami
+306|Często
+307|{title}: {value}. {hint}
+308|Bez limitu
+309|Dowolnie
+310|Aktywne pary: {n}
+311|Aktywne pary: {n}
+312|Pary: {n}
+313|Zablokowane
+314|Pytania i ustawienia
+315|Pytania
+316|Zostaw tylko Klasyczny
+317|Zaznacz wszystko
+318|Dotknij pakietu, żeby go zaznaczyć. Pytania są losowane z zaznaczonych pakietów.
+319|Inne pakiety
+320|Do odblokowania: {n}
+321|Podstawowe
+322|Tematyczne
+323|Kolekcje sezonowe
+324|Osobiste
+325|Czas debaty
+326|Długość debaty
+327|Ustawienia zaawansowane
+328|Zmienione: {n}
+329|Zmienione: {n}
+330|Opcjonalnie
+331|Dotknij kafelka, żeby go zmienić.
+332|Głosowanie
+333|Razem
+334|Tajne
+335|Na głos, jednocześnie
+336|Po kolei, w tajemnicy
+337|Wstrzymanie się
+338|Dozwolone
+339|Zabronione
+340|Głosuj na „nikogo”
+341|Głosuj na siebie
+342|Dozwolone
+343|Zabronione
+344|Wskaż samego siebie
+345|Tak
+346|Nie
+347|Zdemaskowany intruz zgaduje pytanie: +1
+348|Pytanie ukryte do głosowania
+349|Czas na odpowiedź
+350|Stoper dla każdego gracza
+351|Zapisuj odpowiedzi
+352|Zachowaj zapis
+353|Trudność
+354|Pytania mniej lub bardziej podobne
+355|Rundy lustrzane
+356|Między pytaniami zmienia się tylko jedno słowo
+357|Wyrównywanie
+358|Auto
+359|Wyłączone
+360|Dostosowuje się do waszej grupy
+361|Zobacz podsumowanie
+362|Jak głosować?
+363|Wszyscy wskazują palcem w tym samym czasie. Szybko, na głos.
+364|Telefon wędruje z rąk do rąk, każdy głosuje sam. Wymagane dla Burmistrza.
+365|Burmistrz zostaje usunięty: potrzebuje tajnego głosowania.
+366|{n} s na osobę, potem następny gracz.
+367|Bez stopera: bierzemy tyle czasu, ile trzeba.
+368|Trudność pytań
+369|Wszystkiego po trochu (zalecane).
+370|Oba pytania są dość różne: intruza łatwo wychwycić.
+371|Pytania zbliżone.
+372|Pytania bardzo podobne: wszystko rozstrzygają szczegóły.
+373|Zawsze dwa wyraźnie różne pytania.
+374|Od czasu do czasu zmienia się tylko jedno słowo („w tygodniu” / „w weekend”).
+375|Więcej rund, w których zmienia się tylko jedno słowo. Dla ekspertów.
+376|Pakiet zablokowany
+377|Kolekcja za darmo {window}. Przez resztę roku jest wliczona w „Odblokuj wszystko”.
+378|Ten pakiet odblokowuje się w sklepie.
+379|Później
+380|Zobacz sklep
+381|Najpierw dodaj pary w „Moje pytania”.
+382|Edytuj
+383|Gotowi?
+384|Tryb
+385|3 życia
+386|Kto gra
+387|1 pacjent zero · zarażenia: {n}
+388|1 pacjent zero · zarażenia: {n}
+389|Ogłoszeni podejrzani: {n}
+390|Ogłoszeni podejrzani: {n}
+391|Podejrzani: nieznana liczba (od {min} do {max})
+392|Pytania
+393|Ustawienia
+394|Debata {n} s
+395|Debata bez limitu
+396|głosowanie razem
+397|tajne głosowanie
+398|rewanż
+399|{n} s na odpowiedź
+400|bez wyrównywania
+401|Dlaczego?
+402|Rozpocznij serię
+403|Rozpocznij partię
+404|{title}: kolekcja darmowa w tej chwili. Pozostałe są wliczone w „Odblokuj wszystko”.
+405|Każda kolekcja jest darmowa w swoim sezonie (następna: {title}, za {n} dzień) i wliczona przez cały rok w „Odblokuj wszystko”.
+406|Każda kolekcja jest darmowa w swoim sezonie (następna: {title}, za {n} dni) i wliczona przez cały rok w „Odblokuj wszystko”.
+407|Każda kolekcja jest darmowa w swoim sezonie i wliczona przez cały rok w „Odblokuj wszystko”.
+408|raczej łatwe
+409|raczej subtelne
+410|średnio trudne
+411|Nowa grupa: na początek pytania: {level}. Poziom dostosuje się po każdej partii.
+412|Preferowane pytania: {level}.
+413|Trudność jest ustawiona ręcznie: dostosowywanie pytań jest wstrzymane.
+414|Partie rozegrane przez tę grupę: {n}. {diff}
+415|Partie rozegrane przez tę grupę: {n}. {diff}
+416| i 
+417|Neutralny
+418|Poza tematem
+419|W temacie
+420|Ujawnij wszystko
+421|Werdykt…
+422|Ujawnienie
+423|Grupa oskarżyła
+424|Oskarżony
+425|Nikt
+426|Grupa ogłosiła: brak intruza.
+427|Żaden gracz nie zebrał wystarczająco głosów.
+428|Ujawnij role
+429|Kto był kim
+430|runda {n}
+431|po stronie przeciwników
+432|po stronie większości
+433|„{said}”
+434|Ujawnij pytania
+435|Runda lustrzana
+436|Większość
+437|Pytanie alternatywne (nikt go nie miał)
+438|{names} nie miał żadnego pytania.
+439|{names} nie mieli żadnego pytania.
+440|{names} miał pytanie większości… grając dla intruzów.
+441|{names} mieli pytanie większości… grając dla intruzów.
+442|Zobacz werdykt
+443|Zwycięstwo większości
+444|Częściowe zwycięstwo
+445|Porażka większości
+446|Wynik
+447|Udostępnij wynik
+448|{name} wykonał numer Błazna!
+449|{name} wygrywa swój rewanż (+1).
+450|{name} przegrywa swój rewanż.
+451|{name}, Zdrajca, zasiał wątpliwości (+{n}).
+452|{name}, Zdrajca, prześlizgnął się przez sito (+{n}).
+453|{name}, Marionetka, powiedział swoją narzuconą odpowiedź i nie został oskarżony (+3).
+454|Pacjent zero: <strong>{name}</strong>
+455|zarażony po rundzie {n}: <strong>{name}</strong>
+456|runda {n} → {name} (znaleziony!)
+457|runda {n} → {name} (pudło)
+458|Badania: {list}.
+459|{name} był Burmistrzem: jego głos liczył się podwójnie.
+460|−1 życie
+461|Odpadł
+462|Jak policzono głosy
+463|Podsumowanie wieczoru
+464|Zobacz zwycięzcę
+465|Następna partia
+466|Zagraj jeszcze raz
+467|Zakończ serię
+468|Zmień zasady
+469|Start
+470|Zakończyć serię?
+471|Ranking zostanie ustalony według aktualnej liczby żyć.
+472|Zakończ
+473|Liczenie głosów
+474|Nie można wygenerować obrazu na tym urządzeniu.
+475|Udostępnij wieczór
+476|Pokaż imiona
+477|Tylko jeśli wszyscy się zgadzają.
+478|Pionowa grafika do udostępnienia
+479|Przytrzymaj obraz, żeby go zapisać lub wysłać. Żadne zdjęcie ani dźwięk nie są nagrywane.
+480|Podsumowanie wieczoru
+481|Udostępnij
+482|Dziś wieczorem jeszcze żadnej partii
+483|Podsumowanie uzupełnia się wraz z zakończonymi partiami.
+484|partie
+485|trafne oskarżenia (tajne głosowanie)
+486|trafne oskarżenia
+487|Trofea
+488|Tytuły
+489|Ranking
+490|{n} partia
+491|{n} partii
+492|{n} pkt
+493|Wieczór rozpoczęty o {time}. Nowy wieczór zaczyna się po 8 godzinach bez partii.
+494|Zacznij nowy wieczór
+495|Nowy wieczór?
+496|Podsumowanie zaczyna się od zera. Statystyki ogólne zostają zachowane.
+497|Zacznij od nowa
+498|Seria Przetrwanie
+499|Rozegrane partie: {n}. Każda partia nadal jest osobną rundą.
+500|Rozegrane partie: {n}. Każda partia nadal jest osobną rundą.
+501|Widz
+502|Widzowie słuchają i komentują, ale nie dostają już karty i nie głosują.
+503|Koniec serii
+504|Wspólne zwycięstwo
+505|Ostatni ocalały
+506|Rozstrzygnięcie remisu: pozostałe życia, potem najmniej oskarżeń, potem punkty.
+507|Paszporty
+508|Twórz i aktualizuj paszporty
+509|Jeden paszport na imię, aktualizowany po każdej partii. Bez konta: zostaje na tym telefonie.
+510|Wyłączone: żadnych nowych paszportów, a istniejące przestają się zmieniać. Statystyki ogólne i historia nadal działają.
+511|Brak paszportów
+512|Zakończ partię: każdy gracz dostanie swój.
+513|Włącz paszporty, żeby tworzyć je od następnej partii.
+514|{n} zwycięstwo
+515|{n} zwycięstw
+516|Usuń paszport gracza {name}
+517|Usuń wszystkie paszporty
+518|Usunięcie paszportu kasuje statystyki tego imienia na tym telefonie. Historia partii zostaje. Usunięty paszport powstanie na nowo, jeśli to imię zagra jeszcze raz (chyba że paszporty są wyłączone).
+519|Tryb prywatny włączony
+520|Nowe partie nie aktualizują paszportów.
+521|Usunąć paszport gracza {name}?
+522|Jego statystyki zostaną skasowane z tego telefonu. Historia partii zostaje.
+523|Usuń
+524|Paszport usunięty.
+525|Usunąć wszystkie paszporty?
+526|Paszporty do usunięcia z tego telefonu: {n}. Historia partii zostaje.
+527|Paszporty do usunięcia z tego telefonu: {n}. Historia partii zostaje.
+528|Usuń wszystko
+529|Wszystkie paszporty zostały usunięte.
+530|Paszport
+531|Paszport HORS SUJET
+532|Pierwsza gra: {date}
+533|Zmień awatar
+534|partia
+535|zwycięstwo · {pct} %
+536|zwycięstw · {pct} %
+537|punkty
+538|najlepsza seria
+539|podejrzany, a nie złapany
+540|trafne tajne głosy
+541|Tytuły
+542|Ulubione role
+543|Jeszcze nie grano żadną rolą specjalną.
+544|Kolekcja ról · {got}/{total}
+545|Ostatnia partia: {date}.
+546|Numer Błazna udany: {n}.
+547|Wygrane rewanże: {n}.
+548|Usuń ten paszport
+549|Awatar gracza {name}
+550|Jego statystyki zostaną usunięte z tego urządzenia. Historia partii zostaje.
+551|Nie udało się teraz wczytać tego języka.
+552|Wszystkie pytania są przetłumaczone: {total} pakietów z {total}.
+553|{n} para
+554|Odblokowane
+555|Odblokuj
+556|Sklep
+557|Wersja testowa
+558|Zakupy w aplikacji (App Store, Google Play) nie są podłączone w tej wersji webowej. „Odblokuj” otwiera zawartość na tym urządzeniu, za darmo, żeby ją wypróbować. Wyświetlane ceny są cenami orientacyjnymi.
+559|Zawsze za darmo
+560|Odblokuj wszystko
+561|Pakiety podstawowe
+562|Pakiety tematyczne
+563|Darmowe w swoim sezonie, wliczone przez cały rok w „Odblokuj wszystko”. Bez osobnego zakupu.
+564|{n} para · darmowa {window}
+565|{n} par · darmowe {window}
+566|Za darmo
+567|Odblokowana
+568|Poza sezonem
+569|Opcje
+570|„Bez reklam”: ta wersja w ogóle nie zawiera reklam. Ten produkt jest przewidziany dla aplikacji mobilnej.
+571|Przywróć zakupy
+572|Odblokować „{title}”?
+573|Wersja testowa: bez płatności. Zawartość jest odblokowana tylko na tym urządzeniu.
+574|Odblokuj za darmo
+575|Odblokowano: {title}.
+576|Odblokowana zawartość na tym urządzeniu: {n}.
+577|Odblokowana zawartość na tym urządzeniu: {n}.
+578|Brak zakupów do przywrócenia na tym urządzeniu.
+579|Moje pytania
+580|Wasze własne pary
+581|Piszcie własne pytania, ze swoimi żartami i nawiązaniami. Mieszają się z oficjalnymi pakietami.
+582|Zawartość „Moje pytania” do odblokowania w sklepie.
+583|Aktywne: {n}
+584|Aktywne: {n}
+585|Ostatnie
+586|Sortowanie
+587|Na razie żadnej pary
+588|Przykład: „Ile czasu zajmuje ci przygotowanie się do wyjścia?” / „Ile czasu zajmuje dojazd do biura?”
+589|poziom {n}
+590|Aktywna
+591|Nieaktywna
+592|Żeby z nich grać, zaznacz pakiet „Moje pytania” w opcjach partii.
+593|Dodaj parę
+594|Usunąć tę parę?
+595|Zostanie trwale usunięta z tego urządzenia.
+596|Edytuj parę
+597|Nowa para
+598|Pytanie A
+599|Który kraj chciałbyś odwiedzić?
+600|Pytanie B, prawie takie samo
+601|W jakim kraju chciałbyś mieszkać?
+602|Typ odpowiedzi
+603|Poziom
+604|Wskazówka: oba pytania powinny wymagać tego samego rodzaju odpowiedzi (dwa czasy, dwa kraje…).
+605|Zapisz
+606|Statystyki
+607|Nowe partie nie są zapisywane.
+608|zakończone partie
+609|gracze
+610|Podsumowanie wieczoru
+611|Na razie nie ma nic do pokazania
+612|Zakończ partię: statystyki zostają na tym telefonie, bez konta.
+613|Według gracza
+614|Gracz
+615|Partie
+616|Zwycięstwa
+617|Punkty
+618|Blefy
+619|Trafne głosy
+620|Błazen
+621|Rewanże
+622|Historia
+623|intruz
+624|Wyczyść statystyki
+625|Wyczyścić statystyki?
+626|Partie, tytuły i historia zostaną usunięte z tego urządzenia.
+627|Wyczyść
+628|Ustawienia
+629|Dźwięk
+630|Efekty dźwiękowe
+631|Wibracje
+632|Na telefonach, które to obsługują.
+633|W tej wersji nie ma muzyki w tle.
+634|Dostępność
+635|Ogranicz animacje
+636|Karty bez obrotu 3D, bez konfetti.
+637|Rozmiar tekstu
+638|Normalny
+639|Duży
+640|Bardzo duży
+641|Wyższy kontrast
+642|Klimat sezonowy
+643|Dekoracje ekranu głównego i kolekcja sezonu (Halloween, Boże Narodzenie, lato, powrót do szkoły, ferie).
+644|Domyślna partia
+645|Wspólnie
+646|Domyślne głosowanie
+647|Rewanż intruza
+648|Odpowiedzi
+649|Czas na odpowiedzi
+650|Tryb Chaos
+651|Rozkład w trybie Chaos
+652|Samouczek przed pierwszą partią
+653|Te ustawienia dotyczą nowych konfiguracji. Twoja ostatnia konfiguracja nadal jest zapamiętana.
+654|Zapomnij ostatnią konfigurację
+655|Dane i prywatność
+656|Tryb prywatny
+657|Partie nie trafiają ani do statystyk, ani do historii.
+658|Paszporty graczy
+659|Jeden profil na imię (statystyki, ulubione role). Wyłączone: koniec z tworzeniem i aktualizowaniem.
+660|Wszystko zostaje na tym urządzeniu: imiona, statystyki, pytania, ustawienia. Bez konta, bez wysyłania danych, bez reklam i bez pomiaru oglądalności w tej wersji.
+661|Uwaga: przeglądarka blokuje pamięć lokalną, nic nie zostanie zachowane po zamknięciu.
+662|Zresetuj rotację pytań
+663|Zresetuj wyrównywanie grup
+664|Zapomnij zapisane imiona
+665|Usuń wszystkie dane
+666|O grze
+667|Język: polski. Interfejs jest gotowy na kolejne języki.
+668|wersja {v} (web, test) · oficjalne pary: {pairs} w pakietach: {packs} · od 3 do 16 graczy.
+669|Pełne zasady
+670|Brak paszportów do usunięcia.
+671|Ostatnia konfiguracja zapomniana.
+672|Zapomnieć imiona?
+673|Zapisana lista graczy zostanie wyczyszczona.
+674|Zapomnij
+675|Imiona zapomniane.
+676|Zresetować wyrównywanie?
+677|Poziom grup i podział ról zaczynają się od zera.
+678|Zresetuj
+679|Wyrównywanie zresetowane.
+680|Zresetować rotację?
+681|Pary, które już były, będą mogły wrócić od następnej partii.
+682|Rotacja zresetowana.
+683|Usunąć wszystkie dane?
+684|Imiona, statystyki, własne pytania, treści odblokowane w trybie testowym i ustawienia zostaną usunięte z tego urządzenia.
+685|Usuń wszystko
+686|Wszystkie dane zostały usunięte.
+687|Wyrównanie waszych grup
+688|raczej łatwe pytania
+689|raczej subtelne pytania
+690|pytania średnio trudne
+691|Większość wygrywa około <strong>{pct} %</strong> · {level}
+692|Jeszcze partii do dostosowania poziomu: {n} · {level}
+693|Jeszcze partii do dostosowania poziomu: {n} · {level}
+694|Ostatnie partie
+695|zwycięstwo
+696|częściowe
+697|porażka
+698|TRYB CHAOS
+699|TRYB BLITZ
+700|TRYB PRZETRWANIE
+701|TRYB ŚLEPY
+702|PARTIA
+703|WIĘKSZOŚĆ
+704|NIKT GO NIE MIAŁ
+705|Ten sam wieczór. Nie to samo pytanie.
+706|PODSUMOWANIE WIECZORU
+707|Trafne oskarżenia: {n} %
+708|Wersja testowa: lokalne odblokowanie, bez płatności
+709|Nieznany produkt.
+710|Partia w toku
+711|Graczy: {n}
+712|Porzuć
+713|Seria Przetrwanie w toku
+714|Ocalałych: {n}
+715|Ocalałych: {n}
+716|Zakończ
+717|Zapis naprawiony
+718|Część danych lokalnych była nieczytelna i została zresetowana.
+719|Kolekcja sezonowa
+720|Za darmo {dates}.
+721|Graj
+722|Ta sama grupa, te same zasady
+723|Menu
+724|Porzucić partię?
+725|Nie wliczy się ani do wyników, ani do statystyk.
+726|Zakończyć serię Przetrwanie?
+727|Aktualne życia zostaną skasowane. Rozegrane już partie zostają w statystykach.
+728|rozdanie kart
+729|odpowiedzi
+730|debata
+731|głosowanie
+732|wyniki
+733|Tylko jeden telefon
+734|Wędruje z rąk do rąk. Każdy w tajemnicy ogląda swoją kartę, a potem ją chowa.
+735|Prawie to samo pytanie
+736|Prawie wszyscy dostają to samo pytanie. Jeden gracz lub kilku dostaje inne, bardzo podobne. Nie wiedzą o tym.
+737|Odpowiadaj na głos
+738|Każdy podaje swoją odpowiedź, nigdy nie czytając na głos swojego pytania. Dziwna odpowiedź może być niewinna.
+739|Debatujcie, głosujcie
+740|Znajdźcie, kto był poza tematem. Potem wszystko wychodzi na jaw: role, pytania, punkty. Jedna partia = jedna runda.
+741|Slajd {i} z {n}
+742|Wstecz
+743|Zaczynamy
+744|Gotowe
+745|Dalej
+746|Cel
+747|Zasada
+748|Większość potajemnie dostaje jedno pytanie. Jeden <strong>intruz</strong> lub kilku dostaje inne, ale bardzo podobne pytanie, nie wiedząc o tym. Każdy odpowiada na głos, nie mówiąc swojego pytania. Grupa debatuje, a potem głosuje, żeby zdemaskować tych, którzy byli poza tematem.
+749|<strong>Od 3 do 16 graczy, jeden telefon. Jedna partia = jedna runda.</strong> Potem: zagraj jeszcze raz, zmień zasady albo wyjdź.
+750|Zapomniałeś pytania? Podczas odpowiedzi i debaty „Zobacz moje pytanie jeszcze raz” pozwala graczowi sprawdzić swoją kartę w samotności, tak jak przy rozdaniu. Stoper debaty zatrzymuje się na czas, gdy patrzy.
+751|Tryby
+752|Liczba intruzów jest ogłaszana.
+753|Tryb domyślny. Zwykli intruzi nie wiedzą, że nimi są.
+754|Zero, jeden lub kilku intruzów. Nikt nie wie.
+755|Liczba intruzów jest losowana i nigdy nie jest ogłaszana. W głosowaniu „Brak intruza” jest możliwą odpowiedzią: większość wygrywa, jeśli trafnie to oceniła.
+756|5 sekund na odpowiedź, 20 na debatę.
+757|Każdy gracz ma stoper na odpowiedź; gdy czas minie, kolej na następnego. Czasy ustawia się przed partią.
+758|3 życia, kilka partii, jeden ocalały.
+759|Seria Przetrwanie łączy niezależne partie. Każdy zaczyna z 3 życiami.
+760|Podejrzany zdemaskowany: −1 życie.
+761|Niewinny oskarżony niesłusznie: −1 życie.
+762|Oskarżony Błazen nic nie traci: taki był jego cel.
+763|Przy 0 żyć zostajesz widzem: słuchasz, ale już nie głosujesz.
+764|Seria kończy się, gdy zostaje mniej niż 3 graczy. Wygrywa ten, kto ma najwięcej żyć; przy remisie ten, kto był najmniej oskarżany, potem ten z największą liczbą punktów. Idealny remis: wspólne zwycięstwo.
+765|Żadne pytanie nie jest pokazywane przed głosowaniem.
+766|Jak tryb Normalny, ale pytanie większości nigdy nie jest ujawniane przed głosowaniem. Intruzi więc nie odkrywają, że są intruzami: wszyscy mogą polegać tylko na odpowiedziach i rozmowie. Oskarżenia są dużo trudniejsze.
+767|Rewanż nie jest potrzebny, żeby to działało. Jeśli rewanż jest włączony, dochodzi do tego: zdemaskowani podejrzani i tak próbują zgadnąć pytanie.
+768|Wariant Ślepy można też włączyć w ustawieniach zaawansowanych innych trybów (Chaos, Blitz, Przetrwanie).
+769|Intruz zaraża pozostałych.
+770|Od 5 graczy. Na początku tylko jeden gracz ma pytanie intruzów: <strong>pacjent zero</strong>, który o tym wie.
+771|Partia ma kilka rund odpowiedzi: w każdej rundzie każdy podaje nową odpowiedź.
+772|Między dwiema rundami wszyscy zamykają oczy; pacjent zero bierze telefon i zaraża jednego gracza. Potem każdy ponownie sprawdza swoją kartę: zarażony poznaje swoje nowe pytanie i od teraz gra dla wirusa.
+773|Pod koniec każdej rundy (oprócz ostatniej) następuje <strong>badanie</strong>: grupa może wskazać, kto jej zdaniem jest pacjentem zero, albo pasować. Trafione: epidemia się kończy, koniec zarażeń, zostaje tylko zdemaskować zarażonych. Pudło: pacjent zero zdobywa +1.
+774|Nikt nie może zostać zarażony dwa razy: pacjent zero zawsze wybiera zdrowego gracza.
+775|1 zarażenie do 6 graczy, 2 do 10, 3 powyżej. Liczba zarażonych do zdemaskowania jest ogłaszana.
+776|Punkty: jak dla intruzów (+2 za każdego niezdemaskowanego zarażonego) oraz +{pts} dla pacjenta zero za każdego zarażonego, który nigdy nie został zdemaskowany.
+777|Cenna wskazówka: odpowiedź, która zmienia kierunek z rundy na rundę.
+778|Role (opcjonalne)
+779|Domyślnie wyłączone. Dziesięć ról w trzech rodzinach, każda w swoim kolorze. Kameleon wybiera rodzinę podczas rozdania, a jego karta przyjmuje kolor wybranej drużyny.
+780|{max} dla {n}
+781|Liczba ról jest ograniczona zależnie od grupy, żeby partia pozostała czytelna: {list} graczy. Przycisk „Ułóż wyrównane role” losuje zestaw w tym limicie, który mieści się w strefie równowagi.
+782|Głosowanie
+783|<strong>Razem</strong> (domyślnie): grupa się umawia i wskazuje podejrzanych na telefonie.
+784|<strong>Tajne</strong>: telefon wędruje z rąk do rąk.
+785|Ogłoszona liczba podejrzanych (K): oskarżonych jest K najczęściej wskazanych graczy. Remis na granicy: wątpliwości działają na korzyść remisujących.
+786|Liczba nieznana: oskarżony jest każdy gracz wskazany przez więcej niż połowę głosujących, którzy oddali głos.
+787|Wstrzymania się nie liczą się. Głosowanie na siebie jest domyślnie zabronione.
+788|Burmistrz w grze: jego głos liczy się podwójnie, automatycznie i bez ujawniania, kim jest.
+789|Rewanż
+790|Opcja. Pytanie większości pozostaje wtedy ukryte aż do końca głosowania. Każdy zdemaskowany podejrzany (w tym Oszust i Kameleon) próbuje je zgadnąć; grupa ocenia, czy jest wystarczająco blisko. Sukces: +{pts} pkt.
+791|Bez rewanżu pytanie większości jest wyświetlane podczas debaty.
+792|Punkty
+793|Każdy zdemaskowany podejrzany: +{pts} dla każdego członka większości (w tajnym głosowaniu: +1 za każdego wskazanego przez ciebie podejrzanego).
+794|Partia bez intruza, trafnie rozpoznana: +{pts} dla większości.
+795|Niezdemaskowany podejrzany: +{pts}.
+796|Udany rewanż: +{pts}.
+797|Błazen, który zostaje oskarżony: +{bouffon}. Marionetka, która nie zostaje oskarżona: +{pantin}.
+798|Zdrajca: +{pts}, jeśli nie zostanie oskarżony, +{per} za każdego niesłusznie oskarżonego niewinnego (maksymalnie {max}). Bez rewanżu: i tak znał pytanie.
+799|Fałszywe oskarżenie: 0. Porzucona partia: brak punktów.
+800|Inteligentne wyrównywanie
+801|Włączone domyślnie, można je wyłączyć w ustawieniach zaawansowanych. Nigdy nie zmienia zasad i niczego nie ujawnia.
+802|<strong>Zalecane ustawienie</strong> zależnie od liczby graczy: 1 intruz do 6 graczy, 2 do 11, 3 powyżej (dostosowane do poziomu grupy).
+803|<strong>Wskaźnik równowagi</strong>: szacunek szans większości przy wybranej konfiguracji oraz wskazówki, jak ją wyrównać. Docelowa strefa: większość wygrywa od 45 do 70 % partii.
+804|<strong>Automatyczne wyrównanie</strong>: poza strefą przycisk proponuje najmniejszą zmianę (od jednego do trzech ustawień: intruzi, rola, trudność, wariant…), która przywraca partię do strefy. Nic nie jest stosowane bez waszej zgody; gracze, pakiety i tryb się nie zmieniają.
+805|<strong>Adaptacyjna trudność</strong>: jeśli wasza grupa prawie zawsze demaskuje intruzów, częściej wypadają subtelniejsze pary; jeśli często daje się nabrać, te prostsze.
+806|<strong>Sprawiedliwy rozkład</strong>: gracz, który właśnie był intruzem albo miał rolę, ma mniejsze szanse, żeby od razu dostać ją ponownie. Losowanie pozostaje losowe.
+807|Kolekcje sezonowe
+808|Halloween, Boże Narodzenie, lato, powrót do szkoły oraz ferie zimowe i wiosenne mają każde swoją kolekcję pytań, darmową w swoim sezonie (według dat urządzenia) i wliczoną przez cały rok w „Odblokuj wszystko”. Ekran główny zmienia dekoracje na czas sezonu; klimat można wyłączyć w Ustawieniach.
+809|Rundy lustrzane
+810|Niektóre pary różnią się tylko szczegółem („w tygodniu” / „w weekend”). Są oznaczane dopiero przy ujawnieniu. Ich częstotliwość ustawia się w ustawieniach zaawansowanych.
+811|Wystąpił błąd.
+812|Ups, ekran niedostępny
+813|Nieznany błąd
+814|Wasze dane nie zostały utracone. Wróćcie do ekranu głównego, żeby kontynuować.
+815|Wróć do ekranu głównego
+816|Wstecz
+817|Krok {i} z {n}
+818|Mniej
+819|Więcej
+820|{n} życie
+821|{n} żyć
+822|Szacowana równowaga
+823|Większość wygrałaby około {pct} % partii
+824|Przewaga intruzów

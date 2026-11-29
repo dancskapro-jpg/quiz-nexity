@@ -239,7 +239,7 @@ case"lot:famille":return`<rect x="8" y="14" width="34" height="50" rx="6" fill="
 case"lot:potes":return`<rect x="8" y="14" width="34" height="50" rx="6" fill="#fff" opacity=".2" transform="rotate(-10 25 39)"/><rect x="78" y="14" width="34" height="50" rx="6" fill="#fff" opacity=".2" transform="rotate(10 95 39)"/><g transform="rotate(-14 46 48)"><path d="M33 26 H57 L53 70 H37 Z" fill="#fff" stroke="${a}" stroke-width="2.6" stroke-linejoin="round"/><path d="M35 40 H55 L53 70 H37 Z" fill="${v.gold}"/><path d="M33 26 H57 L53 70 H37 Z" fill="none" stroke="${a}" stroke-width="2.6" stroke-linejoin="round"/><circle cx="42" cy="52" r="1.8" fill="#fff"/><circle cx="48" cy="60" r="1.5" fill="#fff"/></g><g transform="rotate(14 74 48)"><path d="M61 26 H85 L81 70 H65 Z" fill="#fff" stroke="${a}" stroke-width="2.6" stroke-linejoin="round"/><path d="M63 40 H83 L81 70 H65 Z" fill="${v.rose}"/><path d="M61 26 H85 L81 70 H65 Z" fill="none" stroke="${a}" stroke-width="2.6" stroke-linejoin="round"/><circle cx="72" cy="54" r="1.8" fill="#fff"/><circle cx="76" cy="62" r="1.5" fill="#fff"/></g><path d="M60 16 V8 M52 18 L47 12 M68 18 L73 12" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>`+oe(16,70,3,"#fff",.8)+oe(106,70,3,"#fff",.8)
 case"lot:adultes":return`<rect x="8" y="14" width="34" height="50" rx="6" fill="#fff" opacity=".2" transform="rotate(-10 25 39)"/><path d="M42 14 H66 Q68 36 54 42 Q40 36 42 14 Z" fill="#fff" stroke="${a}" stroke-width="2.6" stroke-linejoin="round"/><path d="M43 24 H65 Q64 36 54 40 Q44 36 43 24 Z" fill="#B0102C"/><path d="M54 42 V64" stroke="${a}" stroke-width="3"/><ellipse cx="54" cy="66" rx="11" ry="3.2" fill="${a}"/><path d="M104 10 A11 11 0 1 0 112 28 A9 9 0 1 1 104 10 Z" fill="${v.gold}"/><circle cx="92" cy="52" r="16" fill="${a}"/><text x="92" y="56" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="800" font-size="11" fill="#fff">18+</text>`+oe(80,18,3,"#fff",.8)+oe(18,70,3,"#fff",.8)
 }return null}
-function hsFlag(c){let F={fr:'<rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/>',en:'<rect width="30" height="20" fill="#012169"/><path d="M0 0 L30 20 M30 0 L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0 L30 20 M30 0 L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0 V20 M0 10 H30" stroke="#fff" stroke-width="6.4"/><path d="M15 0 V20 M0 10 H30" stroke="#C8102E" stroke-width="3.6"/>',es:'<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>',it:'<rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/>',de:'<rect width="30" height="7" fill="#000"/><rect y="6.6" width="30" height="7" fill="#DD0000"/><rect y="13.3" width="30" height="6.7" fill="#FFCE00"/>',pt:'<rect width="30" height="20" fill="#009C3B"/><path d="M15 2.6 L27.4 10 L15 17.4 L2.6 10 Z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.7" fill="#002776"/><path d="M10.5 9.2 Q15 7.9 19.6 10.8" stroke="#fff" stroke-width="1" fill="none"/>',nl:'<rect width="30" height="7" fill="#AE1C28"/><rect y="6.6" width="30" height="7" fill="#fff"/><rect y="13.3" width="30" height="6.7" fill="#21468B"/>'};return`<span class="hs-flag" aria-hidden="true"><svg viewBox="0 0 30 20" preserveAspectRatio="none">${F[c]||F.fr}</svg></span>`}
+function hsFlag(c){let F={fr:'<rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/>',en:'<rect width="30" height="20" fill="#012169"/><path d="M0 0 L30 20 M30 0 L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0 L30 20 M30 0 L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0 V20 M0 10 H30" stroke="#fff" stroke-width="6.4"/><path d="M15 0 V20 M0 10 H30" stroke="#C8102E" stroke-width="3.6"/>',es:'<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>',it:'<rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/>',de:'<rect width="30" height="7" fill="#000"/><rect y="6.6" width="30" height="7" fill="#DD0000"/><rect y="13.3" width="30" height="6.7" fill="#FFCE00"/>',pt:'<rect width="30" height="20" fill="#009C3B"/><path d="M15 2.6 L27.4 10 L15 17.4 L2.6 10 Z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.7" fill="#002776"/><path d="M10.5 9.2 Q15 7.9 19.6 10.8" stroke="#fff" stroke-width="1" fill="none"/>',nl:'<rect width="30" height="7" fill="#AE1C28"/><rect y="6.6" width="30" height="7" fill="#fff"/><rect y="13.3" width="30" height="6.7" fill="#21468B"/>',"ar":"<rect width=\"30\" height=\"20\" fill=\"#007A3D\"/><text x=\"15\" y=\"15\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#fff\" font-family=\"sans-serif\">ع</text>","ja":"<rect width=\"30\" height=\"20\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"6\" fill=\"#BC002D\"/>","ko":"<rect width=\"30\" height=\"20\" fill=\"#fff\"/><path d=\"M10 10 A5 5 0 0 1 20 10 Z\" fill=\"#CD2E3A\"/><path d=\"M10 10 A5 5 0 0 0 20 10 Z\" fill=\"#0047A0\"/><path d=\"M10 10 A2.5 2.5 0 0 0 15 10 A2.5 2.5 0 0 1 20 10\" fill=\"#CD2E3A\"/><path d=\"M10 10 A2.5 2.5 0 0 0 15 10 Z\" fill=\"#0047A0\"/><g stroke=\"#000\" stroke-width=\"1\"><path d=\"M4 4 L7 2 M4.6 5 L7.6 3 M5.2 6 L8.2 4\"/><path d=\"M22 2 L25 4 M22.6 3 L25.6 5 M23.2 4 L26.2 6\"/><path d=\"M4 16 L7 18 M4.6 15 L7.6 17 M5.2 14 L8.2 16\"/><path d=\"M22 18 L25 16 M22.6 17 L25.6 15 M23.2 16 L26.2 14\"/></g>","tr":"<rect width=\"30\" height=\"20\" fill=\"#E30A17\"/><circle cx=\"11.5\" cy=\"10\" r=\"5\" fill=\"#fff\"/><circle cx=\"12.8\" cy=\"10\" r=\"4\" fill=\"#E30A17\"/><polygon points=\"16.20,10.00 17.86,9.46 17.86,7.72 18.88,9.13 20.54,8.59 19.52,10.00 20.54,11.41 18.88,10.87 17.86,12.28 17.86,10.54\" fill=\"#fff\"/>","zh":"<rect width=\"30\" height=\"20\" fill=\"#EE1C25\"/><polygon points=\"5.50,2.30 6.22,4.51 8.54,4.51 6.66,5.88 7.38,8.09 5.50,6.72 3.62,8.09 4.34,5.88 2.46,4.51 4.78,4.51\" fill=\"#FFFF00\"/><polygon points=\"10.50,1.15 10.74,1.88 11.50,1.88 10.88,2.32 11.12,3.05 10.50,2.60 9.88,3.05 10.12,2.32 9.50,1.88 10.26,1.88\" fill=\"#FFFF00\"/><polygon points=\"12.30,3.15 12.54,3.88 13.30,3.88 12.68,4.32 12.92,5.05 12.30,4.60 11.68,5.05 11.92,4.32 11.30,3.88 12.06,3.88\" fill=\"#FFFF00\"/><polygon points=\"12.30,5.95 12.54,6.68 13.30,6.68 12.68,7.12 12.92,7.85 12.30,7.40 11.68,7.85 11.92,7.12 11.30,6.68 12.06,6.68\" fill=\"#FFFF00\"/><polygon points=\"10.50,7.95 10.74,8.68 11.50,8.68 10.88,9.12 11.12,9.85 10.50,9.40 9.88,9.85 10.12,9.12 9.50,8.68 10.26,8.68\" fill=\"#FFFF00\"/>","zh-TW":"<rect width=\"30\" height=\"20\" fill=\"#B22234\"/><text x=\"15\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\" font-family=\"sans-serif\">繁</text>","id":"<rect width=\"30\" height=\"10\" fill=\"#CE1126\"/><rect y=\"10\" width=\"30\" height=\"10\" fill=\"#fff\"/>","hi":"<rect width=\"30\" height=\"7\" fill=\"#FF9933\"/><rect y=\"6.6\" width=\"30\" height=\"7\" fill=\"#fff\"/><rect y=\"13.3\" width=\"30\" height=\"6.7\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.6\" fill=\"none\" stroke=\"#000080\" stroke-width=\".8\"/><circle cx=\"15\" cy=\"10\" r=\".7\" fill=\"#000080\"/>","ru":"<rect width=\"30\" height=\"7\" fill=\"#fff\"/><rect y=\"6.6\" width=\"30\" height=\"7\" fill=\"#0039A6\"/><rect y=\"13.3\" width=\"30\" height=\"6.7\" fill=\"#D52B1E\"/>","pl":"<rect width=\"30\" height=\"10\" fill=\"#fff\"/><rect y=\"10\" width=\"30\" height=\"10\" fill=\"#DC143C\"/>","th":"<rect width=\"30\" height=\"20\" fill=\"#A51931\"/><rect y=\"3.33\" width=\"30\" height=\"13.34\" fill=\"#F4F5F8\"/><rect y=\"6.67\" width=\"30\" height=\"6.66\" fill=\"#2D2A4A\"/>","vi":"<rect width=\"30\" height=\"20\" fill=\"#DA251D\"/><polygon points=\"15.00,4.40 16.35,8.55 20.71,8.55 17.18,11.11 18.53,15.25 15.00,12.69 11.47,15.25 12.82,11.11 9.29,8.55 13.65,8.55\" fill=\"#FFFF00\"/>","sv":"<rect width=\"30\" height=\"20\" fill=\"#006AA7\"/><rect x=\"9.4\" width=\"3.75\" height=\"20\" fill=\"#FECC00\"/><rect y=\"8\" width=\"30\" height=\"4\" fill=\"#FECC00\"/>"};return`<span class="hs-flag" aria-hidden="true"><svg viewBox="0 0 30 20" preserveAspectRatio="none">${F[c]||F.fr}</svg></span>`}
 function hsAddPacks(){for(let p of HS_PACKS){Se.some(x=>x.id===p.id)||Se.push({id:p.id,title:r(p.title),description:r(p.description),free:!1,productId:"pack:"+p.id,accent:p.accent,category:"thematiques"});if(typeof su!="undefined"&&su&&!HS_PARENT[p.id]&&Ss.some(x=>x.pack===p.id)&&!su.some(x=>x.id==="pack:"+p.id)){let i=su.findIndex(x=>x.id==="tout");su.splice(i<0?su.length:i,0,{id:"pack:"+p.id,title:r(p.title),description:"",referencePrice:"2,99 \u20AC",grants:["pack:"+p.id]})}}for(let x of Se){let n=HS_RENAME[x.id];n&&(x.title=r(n[0]),x.description=r(n[1]));HS_CAT[x.id]&&(x.category=HS_CAT[x.id])}if(typeof su!="undefined"&&su)for(let L of HS_LOTS)if(!su.some(x=>x.id===L.id)){let i=su.findIndex(x=>x.id==="tout");su.splice(i<0?su.length:i,0,{id:L.id,title:r(L.title),description:r(L.description),referencePrice:L.price.replace(" \u20AC","\xA0\u20AC"),grants:Object.keys(HS_CAT).filter(k=>HS_CAT[k]===L.cat&&k!=="classique"&&!HS_PARENT[k]).map(k=>"pack:"+k)})}if(typeof su!="undefined"&&su)for(let x of su){let n=x.grants&&x.grants.length===1&&HS_RENAME[x.grants[0].slice(5)];n&&(x.title=r(n[0]))}let rk=new Map(Se.map((x,i)=>[x.id,HS_ORDER.includes(x.id)?HS_ORDER.indexOf(x.id):100+i]));Se.sort((x,y)=>rk.get(x.id)-rk.get(y.id))}
 function hsPrune(){let has=p=>Ss.some(x=>x.pack===p);for(let i=Se.length-1;i>=0;i--)has(Se[i].id)||HS_XP.has(Se[i].id)||Se.splice(i,1);for(let i=qu.length-1;i>=0;i--)has(qu[i].id)||qu.splice(i,1);if(typeof su!="undefined"&&su)for(let i=su.length-1;i>=0;i--){let g=su[i].grants||[];if(g.length===1&&g[0].startsWith("pack:")){if(!has(g[0].slice(5)))su.splice(i,1);else su[i].description=""}}}
 function hsCanReroll(){let g=_();return!!g&&g.config&&g.config.mode!=="survie"&&["DISTRIBUTION","REPONSES","DEBAT","VOTE"].includes(g.phase)}
@@ -273,6 +273,11 @@ css = '''
 .hs-flag svg { display: block; width: 100%; height: 100%; }
 .hs-lang-item .hs-flag { width: 30px; height: 20px; border-radius: 5px; }
 .hs-lang-item .hs-flag svg { margin: 0; color: inherit; }
+.hs-lang-menu { max-height: min(70vh, 520px); overflow-y: auto; overscroll-behavior: contain; }
+[dir="rtl"] .hs-lang { right: auto; left: 16px; }
+[dir="rtl"] .hs-lang-menu { right: auto; left: 0; transform-origin: top left; }
+[dir="rtl"] .hs-lang-item { text-align: right; }
+[dir="rtl"] .hs-lang-item svg { margin-left: 0; margin-right: auto; }
 .hs-age { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--text) 6%, transparent); }
 .hs-age-q { font-weight: 700; }
 .hs-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--text) 10%, transparent); }
@@ -297,10 +302,16 @@ sub('\n</style>\n<div id="app"', css + '\n</style>\n<div id="app"')
 sub('viewBox="0 -100 ${a} 215"', 'viewBox="0 -132 ${a} 247"')
 sub('viewBox="0 -125 ${s} 135"', 'viewBox="0 -152 ${s} 162"')
 
+# 3 bis. Nouvelles langues (19 + français)
+sub('{id:"nl",name:"Nederlands",speech:"nl-NL",locale:"nl-NL"}]', '{id:"nl",name:"Nederlands",speech:"nl-NL",locale:"nl-NL"},{id:"ar",name:"العربية",speech:"ar-SA",locale:"ar-SA"},{id:"ja",name:"日本語",speech:"ja-JP",locale:"ja-JP"},{id:"ko",name:"한국어",speech:"ko-KR",locale:"ko-KR"},{id:"tr",name:"Türkçe",speech:"tr-TR",locale:"tr-TR"},{id:"zh",name:"简体中文",speech:"zh-CN",locale:"zh-CN"},{id:"zh-TW",name:"繁體中文",speech:"zh-TW",locale:"zh-TW"},{id:"id",name:"Bahasa Indonesia",speech:"id-ID",locale:"id-ID"},{id:"hi",name:"हिन्दी",speech:"hi-IN",locale:"hi-IN"},{id:"ru",name:"Русский",speech:"ru-RU",locale:"ru-RU"},{id:"pl",name:"Polski",speech:"pl-PL",locale:"pl-PL"},{id:"th",name:"ไทย",speech:"th-TH",locale:"th-TH"},{id:"vi",name:"Tiếng Việt",speech:"vi-VN",locale:"vi-VN"},{id:"sv",name:"Svenska",speech:"sv-SE",locale:"sv-SE"}]')
+sub('function ra(e){let u=(e!=null?e:typeof navigator!="undefined"?navigator.language:"fr").slice(0,2).toLowerCase();return Ru(u)?u:"fr"}',
+    'function ra(e){let w=String(e!=null?e:typeof navigator!="undefined"?navigator.language:"fr");if(Ru(w))return w;if(/^zh[-_](tw|hk|mo|hant)/i.test(w))return"zh-TW";let u=w.slice(0,2).toLowerCase();return Ru(u)?u:"fr"}')
+sub('function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement.lang=e)}',
+    'function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement.lang=e,document.documentElement.dir=e==="ar"?"rtl":"ltr")}')
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
-sub('sl="6.3"', 'sl="8.0"')
+sub('sl="6.3"', 'sl="8.1"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
@@ -390,4 +401,44 @@ for l in LANGS:
             j['ui'][k.replace('610', str(NCLASS))] = j['ui'].pop(k).replace('610', str(NCLASS))
     open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
     print(l, 'revues:', sum(1 for i in order if os.path.exists(f'{W}/out/{l}.1.txt')), 'paires:', sum(len(v) for v in packs.values()), 'sans traduction revue:', len(missing), 'sans aucune:', still)
+# 6. Nouvelles langues : interface traduite (tr13), Classique traduit, questions du fichier V14
+T13 = f'{W}/tr13'
+KEYS = json.load(open(f'{T13}/keys.json', encoding='utf8'))
+GLOSS = json.load(open(f'{T13}/gloss.json', encoding='utf8'))
+EN_UI = json.load(open(f'{W}/orig-en.json', encoding='utf8'))['ui']
+TAB = {'zh': 'ZH-CN', 'zh-TW': 'ZH-TW'}
+NEW_LANGS = []
+for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['langs']:
+    parts = ['ui.1', 'ui.2', 'cl']
+    if any(subprocess.run(['node', f'{T13}/check.mjs', l, pt_], capture_output=True).returncode for pt_ in parts):
+        print(l, 'pas encore prêt'); continue
+    ui = {k: k for k in EN_UI if re.fullmatch(r'[\d\s.,:%+\-–/]*', k)}
+    tr = {}
+    for pt_ in ('ui.1', 'ui.2'):
+        for line in open(f'{T13}/out/{l}.{pt_}.txt', encoding='utf8'):
+            if '|' in line:
+                n, txt = line.rstrip('\n').split('|', 1)
+                tr[int(n)] = txt.strip()
+    for i, k in enumerate(KEYS):
+        ui[k] = tr[i + 1]
+    for fr_t, loc in GLOSS['gloss'][l]['packs'].items():
+        ui[fr_t] = loc
+    packs, answers, themes = {}, [], {}
+    for line in open(f'{T13}/out/{l}.cl.txt', encoding='utf8'):
+        q = line.rstrip('\n').split('|')
+        if q[0] == 'P':
+            packs.setdefault('classique', []).append(f'{q[1]}|{q[2].strip()}|{q[3].strip()}')
+        elif q[0] == 'R':
+            answers.append('|'.join(q[1:]))
+        elif q[0] == 'T':
+            themes[q[1]] = q[2].strip()
+    for r in V14_TABS[TAB.get(l, l.upper())]:
+        qa, qb = (str(r[3] or '').replace('|', '/').strip(), str(r[4] or '').replace('|', '/').strip())
+        if qa and qb and r[0] in V14_PACK:
+            packs.setdefault(V14_PACK[r[0]], []).append(f'{r[0]}|{qa}|{qb}')
+    j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': themes, 'answers': '\n'.join(answers)}}
+    open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
+    NEW_LANGS.append(l)
+    print(l, 'paires', sum(len(v) for v in packs.values()), 'textes', len(ui))
+print('nouvelles langues prêtes :', NEW_LANGS)
 print('index', len(src), 'paires FR', len(keep) + len(new) + len(bank_new), 'classique', NCLASS)

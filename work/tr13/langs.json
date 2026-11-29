@@ -1,0 +1,84 @@
+{
+ "flags": {
+  "ar": "<rect width=\"30\" height=\"20\" fill=\"#007A3D\"/><text x=\"15\" y=\"15\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#fff\" font-family=\"sans-serif\">ع</text>",
+  "ja": "<rect width=\"30\" height=\"20\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"6\" fill=\"#BC002D\"/>",
+  "ko": "<rect width=\"30\" height=\"20\" fill=\"#fff\"/><path d=\"M10 10 A5 5 0 0 1 20 10 Z\" fill=\"#CD2E3A\"/><path d=\"M10 10 A5 5 0 0 0 20 10 Z\" fill=\"#0047A0\"/><path d=\"M10 10 A2.5 2.5 0 0 0 15 10 A2.5 2.5 0 0 1 20 10\" fill=\"#CD2E3A\"/><path d=\"M10 10 A2.5 2.5 0 0 0 15 10 Z\" fill=\"#0047A0\"/><g stroke=\"#000\" stroke-width=\"1\"><path d=\"M4 4 L7 2 M4.6 5 L7.6 3 M5.2 6 L8.2 4\"/><path d=\"M22 2 L25 4 M22.6 3 L25.6 5 M23.2 4 L26.2 6\"/><path d=\"M4 16 L7 18 M4.6 15 L7.6 17 M5.2 14 L8.2 16\"/><path d=\"M22 18 L25 16 M22.6 17 L25.6 15 M23.2 16 L26.2 14\"/></g>",
+  "tr": "<rect width=\"30\" height=\"20\" fill=\"#E30A17\"/><circle cx=\"11.5\" cy=\"10\" r=\"5\" fill=\"#fff\"/><circle cx=\"12.8\" cy=\"10\" r=\"4\" fill=\"#E30A17\"/><polygon points=\"16.20,10.00 17.86,9.46 17.86,7.72 18.88,9.13 20.54,8.59 19.52,10.00 20.54,11.41 18.88,10.87 17.86,12.28 17.86,10.54\" fill=\"#fff\"/>",
+  "zh": "<rect width=\"30\" height=\"20\" fill=\"#EE1C25\"/><polygon points=\"5.50,2.30 6.22,4.51 8.54,4.51 6.66,5.88 7.38,8.09 5.50,6.72 3.62,8.09 4.34,5.88 2.46,4.51 4.78,4.51\" fill=\"#FFFF00\"/><polygon points=\"10.50,1.15 10.74,1.88 11.50,1.88 10.88,2.32 11.12,3.05 10.50,2.60 9.88,3.05 10.12,2.32 9.50,1.88 10.26,1.88\" fill=\"#FFFF00\"/><polygon points=\"12.30,3.15 12.54,3.88 13.30,3.88 12.68,4.32 12.92,5.05 12.30,4.60 11.68,5.05 11.92,4.32 11.30,3.88 12.06,3.88\" fill=\"#FFFF00\"/><polygon points=\"12.30,5.95 12.54,6.68 13.30,6.68 12.68,7.12 12.92,7.85 12.30,7.40 11.68,7.85 11.92,7.12 11.30,6.68 12.06,6.68\" fill=\"#FFFF00\"/><polygon points=\"10.50,7.95 10.74,8.68 11.50,8.68 10.88,9.12 11.12,9.85 10.50,9.40 9.88,9.85 10.12,9.12 9.50,8.68 10.26,8.68\" fill=\"#FFFF00\"/>",
+  "zh-TW": "<rect width=\"30\" height=\"20\" fill=\"#B22234\"/><text x=\"15\" y=\"15\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\" font-family=\"sans-serif\">繁</text>",
+  "id": "<rect width=\"30\" height=\"10\" fill=\"#CE1126\"/><rect y=\"10\" width=\"30\" height=\"10\" fill=\"#fff\"/>",
+  "hi": "<rect width=\"30\" height=\"7\" fill=\"#FF9933\"/><rect y=\"6.6\" width=\"30\" height=\"7\" fill=\"#fff\"/><rect y=\"13.3\" width=\"30\" height=\"6.7\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.6\" fill=\"none\" stroke=\"#000080\" stroke-width=\".8\"/><circle cx=\"15\" cy=\"10\" r=\".7\" fill=\"#000080\"/>",
+  "ru": "<rect width=\"30\" height=\"7\" fill=\"#fff\"/><rect y=\"6.6\" width=\"30\" height=\"7\" fill=\"#0039A6\"/><rect y=\"13.3\" width=\"30\" height=\"6.7\" fill=\"#D52B1E\"/>",
+  "pl": "<rect width=\"30\" height=\"10\" fill=\"#fff\"/><rect y=\"10\" width=\"30\" height=\"10\" fill=\"#DC143C\"/>",
+  "th": "<rect width=\"30\" height=\"20\" fill=\"#A51931\"/><rect y=\"3.33\" width=\"30\" height=\"13.34\" fill=\"#F4F5F8\"/><rect y=\"6.67\" width=\"30\" height=\"6.66\" fill=\"#2D2A4A\"/>",
+  "vi": "<rect width=\"30\" height=\"20\" fill=\"#DA251D\"/><polygon points=\"15.00,4.40 16.35,8.55 20.71,8.55 17.18,11.11 18.53,15.25 15.00,12.69 11.47,15.25 12.82,11.11 9.29,8.55 13.65,8.55\" fill=\"#FFFF00\"/>",
+  "sv": "<rect width=\"30\" height=\"20\" fill=\"#006AA7\"/><rect x=\"9.4\" width=\"3.75\" height=\"20\" fill=\"#FECC00\"/><rect y=\"8\" width=\"30\" height=\"4\" fill=\"#FECC00\"/>"
+ },
+ "langs": [
+  [
+   "ar",
+   "العربية",
+   "ar-SA"
+  ],
+  [
+   "ja",
+   "日本語",
+   "ja-JP"
+  ],
+  [
+   "ko",
+   "한국어",
+   "ko-KR"
+  ],
+  [
+   "tr",
+   "Türkçe",
+   "tr-TR"
+  ],
+  [
+   "zh",
+   "简体中文",
+   "zh-CN"
+  ],
+  [
+   "zh-TW",
+   "繁體中文",
+   "zh-TW"
+  ],
+  [
+   "id",
+   "Bahasa Indonesia",
+   "id-ID"
+  ],
+  [
+   "hi",
+   "हिन्दी",
+   "hi-IN"
+  ],
+  [
+   "ru",
+   "Русский",
+   "ru-RU"
+  ],
+  [
+   "pl",
+   "Polski",
+   "pl-PL"
+  ],
+  [
+   "th",
+   "ไทย",
+   "th-TH"
+  ],
+  [
+   "vi",
+   "Tiếng Việt",
+   "vi-VN"
+  ],
+  [
+   "sv",
+   "Svenska",
+   "sv-SE"
+  ]
+ ]
+}

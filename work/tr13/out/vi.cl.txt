@@ -1,0 +1,477 @@
+P|classique-001|Bạn tắm mất bao nhiêu phút?|Bạn chờ xe buýt được bao nhiêu phút mà không cáu?
+P|classique-002|Buổi sáng bạn mất bao nhiêu phút để chuẩn bị?|Buổi tối bạn mất bao nhiêu phút để chọn xem gì?
+P|classique-004|Tối thứ Bảy bạn đi ngủ lúc mấy giờ?|Theo bạn, một bữa tiệc vui thì kết thúc lúc mấy giờ?
+P|classique-005|Một ngày bạn xem giờ bao nhiêu lần?|Một ngày bạn mở tủ lạnh bao nhiêu lần?
+P|classique-006|Bạn có bao nhiêu đôi giày?|Nhà bạn có bao nhiêu cái cốc và ly?
+P|classique-009|Một đêm bình thường bạn ngủ mấy tiếng?|Bạn ngồi máy bay được mấy tiếng mà không phát điên?
+P|classique-010|Giấc ngủ trưa lý tưởng của bạn kéo dài bao nhiêu phút?|Ngồi phòng chờ không có điện thoại, bạn trụ được bao nhiêu phút?
+P|classique-011|Bạn ăn bữa trưa trong bao nhiêu phút?|Từ nhà bạn đi bộ đến tiệm bánh mì gần nhất mất bao nhiêu phút?
+P|classique-012|Thường thì bạn ăn tối lúc mấy giờ?|Thường thì bạn tan làm lúc mấy giờ?
+P|classique-013|Một ngày bạn dùng điện thoại mấy tiếng?|Một tuần bạn nấu ăn mấy tiếng?
+P|classique-014|Một tuần bạn ăn mì ống mấy lần?|Một tuần bạn tập thể thao mấy lần?
+P|classique-016|Một ngày bạn uống mấy ly nước?|Một ngày bạn rửa tay bao nhiêu lần?
+P|classique-017|Đồ vật nào bạn làm mất nhiều nhất?|Đồ vật nào bạn luôn kiểm tra trước khi ra khỏi nhà?
+P|classique-018|Bạn sẽ mang món đồ nào ra hoang đảo?|Món đồ nào bạn sẽ không bao giờ cho mượn?
+P|classique-019|Món đồ nào lúc nào cũng nằm trên tủ đầu giường của bạn?|Món đồ nào lúc nào bạn cũng có trong túi?
+P|classique-020|Món đồ nào trong nhà bạn có thể vứt đi mà không tiếc?|Khi chuyển nhà, bạn sẽ đóng gói món đồ nào đầu tiên?
+P|classique-021|Bạn muốn nhận món quà nào?|Bạn hay tặng quà gì nhất?
+P|classique-022|Bạn thích phương tiện di chuyển nào nhất?|Bạn dùng phương tiện di chuyển nào nhiều nhất?
+P|classique-024|Bạn đã mua món đồ nào mà chưa bao giờ dùng?|Bạn đã mua món đồ nào theo cảm hứng nhất thời?
+P|classique-025|Màu nào chiếm nhiều nhất trong tủ quần áo của bạn?|Bạn sẽ chọn màu nào để sơn lại phòng ngủ?
+P|classique-027|Chiếc xe trong mơ của bạn màu gì?|Đi đám cưới bạn sẽ mặc màu gì?
+P|classique-030|Bạn thấy con vật nào dễ thương nhất?|Con vật nào bạn sợ gặp nhất khi đi trong rừng?
+P|classique-032|Món ăn yêu thích của bạn là gì?|Món nào bạn nấu được mà không cần công thức?
+P|classique-033|Bạn ăn loại trái cây nào thường xuyên nhất?|Bạn sẽ cho loại trái cây nào vào đĩa trái cây hoàn hảo?
+P|classique-034|Bữa sáng bạn ăn gì?|Bạn ăn gì khi đói bụng lúc 4 giờ chiều?
+P|classique-035|Hồi nhỏ bạn ghét loại rau nào?|Bây giờ bạn ăn loại rau nào nhiều nhất?
+P|classique-036|Bạn luôn chọn kem vị gì?|Bạn thích kẹo vị gì nhất?
+P|classique-037|Theo bạn, nước nào có đồ ăn ngon nhất?|Bạn muốn về hưu ở nước nào?
+P|classique-038|Bạn muốn nước nào vô địch World Cup?|Theo bạn, nước nào có vận động viên giỏi nhất?
+P|classique-040|Bạn mở ứng dụng nào thường xuyên nhất?|Ứng dụng nào bạn có thể xóa mà không tiếc?
+P|classique-042|Bạn muốn thử môn thể thao nào?|Môn thể thao nào bạn thích xem trên TV?
+P|classique-043|Chiều Chủ nhật bạn làm gì?|Bạn làm gì khi trời mưa cả ngày?
+P|classique-046|Về đến nhà bạn làm gì đầu tiên?|Thức dậy bạn làm gì đầu tiên?
+P|classique-048|Hồi đi học, giờ ra chơi bạn chơi trò gì nhiều nhất?|Bạn muốn chơi lại trò nào hồi nhỏ?
+P|classique-051|Bạn xem hết bộ phim truyền hình nào nhanh nhất?|Bộ phim truyền hình nào bạn có thể xem lại từ đầu?
+P|classique-053|Bạn muốn biết chơi nhạc cụ nào?|Bạn thấy nhạc cụ nào khó chịu nhất?
+P|classique-057|Hồi nhỏ bạn mơ làm nghề gì?|Nghề nào bạn có thể làm thử một năm cho biết?
+P|classique-058|Bạn thấy nghề nào khó nhất?|Bạn ngưỡng mộ nghề nào nhất?
+P|classique-061|Mùa yêu thích của bạn là mùa nào?|Theo bạn, mùa nào trôi qua nhanh nhất?
+P|classique-062|Bạn mặc thương hiệu quần áo nào nhiều nhất?|Bạn thèm thương hiệu giày nào?
+P|classique-063|Bạn mơ ước hãng xe nào?|Hãng xe nào bạn gặp nhiều nhất trên đường nhà bạn?
+P|classique-064|Bạn muốn mang cái tên nào?|Bạn sẽ đặt tên gì cho một chú mèo?
+P|classique-065|Bạn muốn gặp nhân vật hư cấu nào?|Nhân vật hư cấu nào giống bạn nhất?
+P|classique-067|Bạn thích phòng nào nhất trong nhà?|Bạn ở phòng nào trong nhà nhiều nhất?
+P|classique-070|Bạn nói gì khi bị đụng ngón chân út?|Bạn nói gì khi vừa trễ chuyến xe buýt trong gang tấc?
+P|classique-071|Bạn có chiếc điện thoại đầu tiên năm bao nhiêu tuổi?|Bạn đi máy bay lần đầu năm bao nhiêu tuổi?
+P|classique-073|Theo bạn, một bữa ăn ngon ở nhà hàng giá bao nhiêu (tính bằng nghìn đồng)?|Bạn sẵn sàng trả bao nhiêu cho một buổi hòa nhạc hay (tính bằng nghìn đồng)?
+P|classique-074|Từ bao nhiêu nghìn đồng thì một ly cà phê bị coi là quá đắt?|Từ bao nhiêu nghìn đồng thì một ổ bánh mì bị coi là quá đắt?
+P|classique-075|Bạn chi bao nhiêu nghìn đồng cho một món quà sinh nhật?|Bạn chi bao nhiêu nghìn đồng cho một bữa ăn mang về?
+P|classique-076|Bạn đã đi qua bao nhiêu nước?|Bạn muốn nói được bao nhiêu thứ tiếng?
+P|classique-077|Bạn sẽ mời bao nhiêu người đến bữa tiệc sinh nhật lý tưởng?|Phòng khách nhà bạn nhét vừa bao nhiêu người?
+P|classique-079|Một năm bạn đọc bao nhiêu cuốn sách?|Một năm bạn đi xem phim bao nhiêu lần?
+P|classique-080|Bạn nhịn đường được bao nhiêu ngày?|Bạn nhịn mạng xã hội được bao nhiêu ngày?
+P|classique-081|Điện thoại bạn có bao nhiêu nhóm chat?|Mỗi tháng bạn thật sự gọi điện cho bao nhiêu người?
+P|classique-083|Phòng ngủ cần bao nhiêu độ để ngủ ngon?|Ngoài trời cần bao nhiêu độ để bạn mặc áo thun ra đường?
+P|classique-084|Bạn ngâm bồn tắm được bao nhiêu phút?|Bạn xếp hàng chờ một quán ngon được bao nhiêu phút?
+P|classique-085|Bạn đi bộ không nghỉ được bao nhiêu cây số?|Bạn sẵn sàng đi bao nhiêu cây số để đến một quán ngon?
+P|classique-086|Bạn cày phim bộ liên tục được mấy tiếng?|Bạn ở trong bảo tàng được mấy tiếng?
+P|classique-087|Tối cuối tuần bạn xem liền mấy tập?|Bạn cho một bộ phim bao nhiêu tập trước khi bỏ?
+P|classique-088|Phải mất bao nhiêu phút một bộ phim mới cuốn được bạn?|Trước giờ chiếu phim, bạn chịu được bao nhiêu phút quảng cáo?
+P|classique-089|Thang 10 điểm, bạn là người buổi sáng đến mức nào?|Thang 10 điểm, bạn thích bất ngờ đến mức nào?
+P|classique-091|Thang 10 điểm, bạn thích trời lạnh đến mức nào?|Thang 10 điểm, bạn thích đồ ăn cay đến mức nào?
+P|classique-092|Thang 10 điểm, bạn chấm tuần này của bạn mấy điểm?|Thang 10 điểm, bạn chấm bữa ăn gần nhất mấy điểm?
+P|classique-094|Thang 10 điểm, bạn thích phim kinh dị đến mức nào?|Thang 10 điểm, bạn thích tàu lượn siêu tốc đến mức nào?
+P|classique-096|Thang 10 điểm, bạn thích đi chợ đến mức nào?|Thang 10 điểm, bạn thích dọn dẹp nhà cửa đến mức nào?
+P|classique-097|Thang 10 điểm, bạn thua có phong độ đến mức nào?|Thang 10 điểm, bạn hiếu thắng đến mức nào?
+P|classique-101|Ngày thường đồng hồ báo thức của bạn reo lúc mấy giờ?|Không có báo thức, bạn muốn thức dậy lúc mấy giờ?
+P|classique-102|Báo thức reo rồi bạn nằm thêm trên giường bao nhiêu phút?|Bạn mất bao nhiêu phút để tỉnh hẳn?
+P|classique-104|Về đến nhà bạn cắm sạc món đồ nào?|Món đồ nào bạn luôn để ở lối vào?
+P|classique-105|Ngày thường bạn mất bao nhiêu phút để chuẩn bị?|Ngày lễ bạn mất bao nhiêu phút để chuẩn bị?
+P|classique-106|Sáng nào vội bạn ăn gì?|Sáng nào rảnh rỗi bạn ăn gì?
+P|classique-109|Trước khi rời giường bạn xem điện thoại bao nhiêu lần?|Trong lúc chuẩn bị bạn xem giờ bao nhiêu lần?
+P|classique-110|Buổi sáng bạn ra khỏi nhà lúc mấy giờ?|Buổi sáng bạn đến nơi lúc mấy giờ?
+P|classique-114|Bạn ăn sáng ở phòng nào?|Bạn gọi cuộc điện thoại đầu tiên trong ngày ở phòng nào?
+P|classique-115|Ngày thường bạn dậy lúc mấy giờ?|Đi nghỉ bạn dậy lúc mấy giờ?
+P|classique-116|Buổi sáng trên đường đi làm bạn làm gì?|Ngồi trong phòng chờ bạn làm gì?
+P|classique-118|Sáng Chủ nhật bạn mua loại bánh ngọt nào?|Bạn sẽ mang loại bánh ngọt nào đến cho đồng nghiệp để họ vui?
+P|classique-119|Tháng này bạn đã đi trễ mấy lần?|Tháng này bạn đã lỡ xe buýt hoặc tàu mấy lần?
+P|classique-122|Bạn mất bao nhiêu phút để ngủ thiếp đi?|Nằm trên giường bạn lướt điện thoại bao nhiêu phút?
+P|classique-123|Tối không muốn nấu ăn thì bạn ăn gì?|Bạn ăn gì khi xem một bộ phim hay?
+P|classique-126|Giường bạn có bao nhiêu cái gối?|Ghế sofa của bạn có bao nhiêu cái gối ôm?
+P|classique-129|Bạn nói gì để rời bữa tiệc mà không ai phật lòng?|Bạn nói gì để kết thúc một cuộc gọi kéo dài mãi?
+P|classique-132|Bạn cần ngủ mấy tiếng để khỏe khoắn?|Đêm qua bạn ngủ được mấy tiếng?
+P|classique-133|Ngoài giường nhà mình, bạn ngủ ngon nhất ở đâu?|Bạn ngủ trưa ngon nhất ở đâu?
+P|classique-135|Sáng thứ Bảy bạn làm gì đầu tiên?|Vừa đến nơi nghỉ mát bạn làm gì đầu tiên?
+P|classique-140|Tối ở nhà một mình bạn ăn gì?|Về trễ và đói meo thì bạn ăn gì?
+P|classique-141|Một tháng bạn ngủ nướng mấy lần?|Một tháng bạn tổng vệ sinh nhà mấy lần?
+P|classique-142|Cuối tuần lý tưởng nên kéo dài mấy ngày?|Bạn cần bao nhiêu ngày nghỉ để thật sự thư giãn?
+P|classique-146|Từ nào tóm tắt cuối tuần lý tưởng của bạn?|Từ nào tóm tắt cuối tuần vừa rồi của bạn?
+P|classique-148|Bạn ở chợ đồ cũ được mấy tiếng?|Ngày đẹp trời bạn ở công viên được mấy tiếng?
+P|classique-150|Mỗi ngày bạn thật sự dùng bao nhiêu ứng dụng?|Bạn xóa được bao nhiêu ứng dụng mà không mất gì?
+P|classique-151|Pin còn bao nhiêu phần trăm thì bạn bắt đầu lo?|Pin còn bao nhiêu phần trăm thì bạn cắm sạc?
+P|classique-153|Nhắn tin mà chưa được trả lời, bạn chờ bao nhiêu phút thì bắt đầu lo?|Thường bạn mất bao nhiêu phút để trả lời một tin nhắn?
+P|classique-154|Bạn gửi emoji nào nhiều nhất?|Không biết trả lời gì thì bạn dùng emoji nào?
+P|classique-158|Bạn nhịn không nhìn điện thoại được mấy tiếng?|Bạn nhịn không nói chuyện với ai được mấy tiếng?
+P|classique-159|Một ngày bạn xem thời tiết mấy lần?|Một ngày bạn xem email mấy lần?
+P|classique-160|Nếu chỉ được giữ một ứng dụng, bạn sẽ giữ cái nào?|Ứng dụng nào làm bạn tốn thời gian nhất?
+P|classique-165|Mỗi tuần bạn đi chợ ở bao nhiêu nơi khác nhau?|Quanh nhà bạn biết bao nhiêu tiệm bánh mì?
+P|classique-166|Lần nào đi chợ bạn cũng mua gì?|Bạn luôn quên mua gì?
+P|classique-167|Bạn mua món gì với số lượng lớn khi có khuyến mãi?|Món gì bạn luôn trữ sẵn trong tủ bếp?
+P|classique-168|Thường bạn ở siêu thị bao nhiêu phút?|Bạn sẵn sàng xếp hàng ở quầy thu ngân bao nhiêu phút?
+P|classique-169|Mỗi tuần bạn chi bao nhiêu nghìn đồng đi chợ?|Bạn chi bao nhiêu nghìn đồng để đổ đầy bình xăng?
+P|classique-170|Quầy nào trong siêu thị làm bạn muốn mua hết?|Quầy nào trong siêu thị bạn đi ngang mà không dừng lại?
+P|classique-173|Bạn hay đến siêu thị nào nhất?|Bạn thấy siêu thị nào rẻ nhất?
+P|classique-176|Ngày nào trong tuần siêu thị đông nhất?|Ngày nào trong tuần phương tiện công cộng đông nhất?
+P|classique-177|Đi chợ lúc đói thì món gì lọt vào xe đẩy của bạn?|Hồi nhỏ bạn hay giấu món gì dưới đáy xe đẩy?
+P|classique-178|Theo bạn, một gói mì ống giá bao nhiêu nghìn đồng?|Theo bạn, một cục bơ giá bao nhiêu nghìn đồng?
+P|classique-180|Từ bao nhiêu độ thì bạn bật máy sưởi?|Từ bao nhiêu độ thì bạn lôi mũ len ra?
+P|classique-181|Mùa đông phòng khách nhà bạn bao nhiêu độ?|Phải bao nhiêu độ thì mới ăn tối ngoài trời được?
+P|classique-182|Món đồ nào bạn lôi ra ngay khi có nắng đầu tiên?|Cuối hè bạn cất món đồ nào đầu tiên?
+P|classique-184|Chiều nắng nóng gay gắt bạn làm gì?|Chiều mưa như trút bạn làm gì?
+P|classique-186|Tháng nào trong năm đi nghỉ là tuyệt nhất?|Tháng nào trong năm ở nhà là tuyệt nhất?
+P|classique-190|Bạn luôn tiếc vì quên mang món đồ nào khi gặp mưa to?|Món đồ nào bạn hay làm mất nhất trên phương tiện công cộng?
+P|classique-193|Bạn chịu được bao nhiêu ngày mưa liên tiếp?|Bạn chịu được bao nhiêu ngày nắng nóng liên tiếp?
+P|classique-194|Bạn nói gì khi bước ra ngoài mà trời lạnh cóng?|Bạn nói gì khi bước vào một căn phòng nóng hầm hập?
+P|classique-196|Chuyến đi thường xuyên nhất của bạn mất bao nhiêu phút?|Bạn sẵn sàng đi bộ bao nhiêu phút để khỏi phải đi xe buýt?
+P|classique-197|Trên xe buýt bạn ngồi ở đâu?|Trong rạp chiếu phim bạn ngồi ở đâu?
+P|classique-198|Phương tiện nào làm bạn cáu nhất?|Phương tiện nào làm bạn thấy thư thái nhất?
+P|classique-199|Để kịp tàu bạn đến sớm bao nhiêu phút?|Bạn chịu được bạn bè đến trễ bao nhiêu phút?
+P|classique-200|Bạn làm gì khi tàu bị trễ?|Bạn làm gì khi chờ một người đến trễ?
+P|classique-201|Bạn nói gì khi ai đó huých vào bạn trên tàu điện?|Bạn nói gì khi ai đó chen ngang hàng của bạn?
+P|classique-204|Chuyến xe buýt hoặc tàu cuối gần nhà bạn chạy lúc mấy giờ?|Đi chơi vào ngày thường, bạn về nhà muộn nhất lúc mấy giờ?
+P|classique-205|Món đồ nào không bao giờ rời túi áo khoác của bạn?|Món đồ nào bạn luôn tìm thấy dưới đáy túi?
+P|classique-206|Theo bạn, một vé xe buýt giá bao nhiêu nghìn đồng?|Theo bạn, một cuốn tạp chí ở sạp báo giá bao nhiêu nghìn đồng?
+P|classique-207|Năm nay bạn đã đi tàu bao nhiêu chuyến?|Năm nay bạn đã có bao nhiêu cuối tuần ở ngoài nhà?
+P|classique-208|Từ nhà bạn đến trạm xe hoặc ga gần nhất mất bao nhiêu phút?|Đi bộ đến siêu thị mất bao nhiêu phút?
+P|classique-210|Năm nay bạn đã đi taxi bao nhiêu lần?|Năm nay bạn đã thuê xe đạp hoặc xe scooter bao nhiêu lần?
+P|classique-211|Chùm chìa khóa của bạn treo bao nhiêu cái móc khóa?|Bạn có bao nhiêu cái thẻ tích điểm?
+P|classique-215|Nhà bạn có bao nhiêu cái gương?|Nhà bạn có bao nhiêu cái đồng hồ?
+P|classique-216|Nhà bạn có bao nhiêu cái ô?|Nhà bạn có bao nhiêu cái mũ len?
+P|classique-217|Thiết bị nào trong nhà bạn ồn nhất?|Thiết bị nào trong nhà bạn lúc nào cũng hỏng đúng lúc không ngờ?
+P|classique-221|Nhà bạn có bao nhiêu sợi cáp sạc?|Nhà bạn có bao nhiêu cặp kính râm?
+P|classique-222|Mấy giờ bạn nghe thấy hàng xóm rõ nhất?|Mấy giờ đường phố nhà bạn ồn nhất?
+P|classique-223|Phòng nào trong nhà bạn lạnh nhất?|Phòng nào trong nhà bạn bừa bộn nhất?
+P|classique-239|Món ăn vặt nào làm bạn nhớ lại tuổi thơ?|Bạn gọi món tráng miệng nào mà không cần suy nghĩ?
+P|classique-240|Bạn làm hoạt động nào để tự thưởng mà không tốn một đồng?|Bạn sẽ gợi ý hoạt động miễn phí nào cho một người bạn đang buồn chán?
+P|classique-241|Nhà bạn có bao nhiêu cây nến?|Nhà bạn có bao nhiêu cái chăn mỏng?
+P|classique-242|Món đồ nào bạn tìm khắp nơi trong khi nó đang nằm trong tay?|Món đồ nào bạn luôn tìm thấy trong máy giặt?
+P|classique-243|Bạn nói gì khi làm đổ cà phê?|Bạn nói gì khi điện thoại rơi xuống đất?
+P|classique-244|Bạn đã bao nhiêu lần bị kẹt ngoài cửa vì quên chìa khóa?|Bạn đã làm vỡ màn hình điện thoại bao nhiêu lần?
+P|classique-245|Chỗ nào là tệ nhất để điện thoại hết pin?|Chỗ nào là tệ nhất để bật cười không dừng được?
+P|classique-246|Bạn làm hỏng món đồ nào nhiều nhất?|Bạn mua lại món đồ nào nhiều nhất?
+P|classique-248|Bạn chờ máy với tổng đài chăm sóc khách hàng được bao nhiêu phút?|Ở nhà hàng, bạn chờ món được bao nhiêu phút mà không cằn nhằn?
+P|classique-249|Lúc nào là tệ nhất để nhận một cuộc gọi?|Lúc nào là tệ nhất để có người bấm chuông cửa nhà bạn?
+P|classique-250|Bạn làm dơ món quần áo nào nhiều nhất?|Bạn làm mất món quần áo nào nhiều nhất?
+P|classique-251|Một tháng bạn bấm « quên mật khẩu » bao nhiêu lần?|Một tháng bạn đi tìm kính hoặc chìa khóa bao nhiêu lần?
+P|classique-253|Bạn nói gì với người giẫm vào chân bạn?|Bạn nói gì với người giữ cửa cho bạn?
+P|classique-254|Theo bạn, sửa màn hình điện thoại tốn bao nhiêu nghìn đồng?|Theo bạn, một đôi giày thể thao tạm ổn giá bao nhiêu nghìn đồng?
+P|classique-255|Bạn gọi cho ai đầu tiên để báo tin vui?|Chủ nhật buồn chán bạn gọi cho ai?
+P|classique-256|Có bao nhiêu người bạn có thể giúp bạn chuyển nhà ngày mai?|Có bao nhiêu người bạn biết món ăn yêu thích của bạn?
+P|classique-258|Bạn gặp bạn bè ở đâu nhiều nhất?|Bạn hẹn gặp một người chưa quen ở đâu?
+P|classique-259|Cần bao nhiêu người để có một buổi tối chơi game vui?|Bạn mời được bao nhiêu người đến ăn tối mà không áp lực?
+P|classique-260|Bạn rời bữa tối ở nhà bạn bè lúc mấy giờ?|Bạn rời tiệc sinh nhật lúc mấy giờ?
+P|classique-261|Bạn gọi em bé bằng biệt danh gì?|Bạn gọi chú cún con bằng biệt danh gì?
+P|classique-262|Được mời đến nhà bạn bè, bạn mang gì theo?|Bạn bè ghé chơi bất ngờ, bạn mời họ món gì?
+P|classique-263|Bạn sẽ gọi ai giúp lắp đồ nội thất?|Bạn sẽ gọi ai giúp chọn bộ đồ?
+P|classique-265|Bạn quen bạn thân được bao nhiêu năm rồi?|Bạn sống ở thành phố của mình bao nhiêu năm rồi?
+P|classique-266|Ngày nào trong tuần là lý tưởng để gặp bạn bè?|Ngày nào trong tuần là lý tưởng để không làm gì cả?
+P|classique-271|Lúc suy nghĩ bạn hay vô thức sờ món đồ nào?|Bạn hay cắn món đồ nào mà không nhận ra?
+P|classique-274|Khi nghe điện thoại bạn làm gì với đôi tay?|Khi chờ ai đó bạn làm gì với đôi tay?
+P|classique-275|Bạn cho bao nhiêu thìa đường vào cà phê?|Bạn cho bao nhiêu viên đá vào ly?
+P|classique-278|Không biết mặc gì thì bạn mặc món nào?|Bạn mặc món đồ nào đến khi rách thủng mới thôi?
+P|classique-283|Bạn muốn khám phá thành phố châu Âu nào đầu tiên?|Bạn gợi ý thành phố châu Âu nào cho một kỳ nghỉ cuối tuần?
+P|classique-284|Bạn thấy nghề nào hữu ích nhất?|Hồi mười tuổi bạn mơ làm nghề gì?
+P|classique-286|Theo bạn, bao nhiêu tuổi thì thật sự là người lớn?|Bạn tự đi chợ lần đầu năm bao nhiêu tuổi?
+P|classique-294|Nhà bạn giữ bao nhiêu cái hũ rỗng?|Bạn giữ bao nhiêu cái hộp các-tông « phòng khi cần »?
+P|classique-295|Bạn biết tên bao nhiêu người hàng xóm?|Ở khu bạn ở, có bao nhiêu người bán hàng nhận ra bạn?
+P|classique-296|Nhà bạn có bao nhiêu bộ board game?|Bạn đã xếp xong bao nhiêu bộ ghép hình?
+P|classique-297|Bạn thuộc lòng ngày sinh nhật của bao nhiêu người?|Bạn thuộc lòng bao nhiêu mật mã cửa?
+P|classique-298|Bạn dọn giường mất bao nhiêu phút?|Bạn rửa chén mất bao nhiêu phút?
+P|classique-299|Cả đời bạn đã dùng bao nhiêu chiếc điện thoại?|Cả đời bạn đã dùng bao nhiêu chiếc máy tính?
+P|classique-300|Theo bạn, một vé xem phim giá bao nhiêu nghìn đồng?|Theo bạn, một suất ăn ở tiệm đồ ăn nhanh giá bao nhiêu nghìn đồng?
+P|classique-301|Đầu năm bạn đặt ra bao nhiêu mục tiêu?|Năm nay bạn đã giữ được bao nhiêu thói quen mới?
+P|classique-302|Trên kệ của bạn có bao nhiêu cuốn sách chưa đọc?|Bạn đã cho mượn bao nhiêu cuốn sách mà không bao giờ thấy lại?
+P|classique-304|Một tuần bạn nấu một bữa ra trò mấy lần?|Một tuần bạn ăn ngoài mấy lần?
+P|classique-305|Một tuần bạn mất mấy tiếng cho việc di chuyển?|Một tuần bạn mất mấy tiếng cho việc dọn dẹp?
+P|classique-306|Nhà bạn có bao nhiêu cửa sổ nhìn ra đường?|Từ giường ra bếp phải mở bao nhiêu cánh cửa?
+P|classique-307|Thứ Hai bạn đặt báo thức lúc mấy giờ?|Thứ Bảy bạn đặt báo thức lúc mấy giờ?
+P|classique-309|Báo thức reo lên thì từ đầu tiên bạn nghĩ đến là gì?|Thấy trời mưa thì từ đầu tiên bạn nghĩ đến là gì?
+P|classique-310|Bạn dậy trước khi ra khỏi nhà bao nhiêu phút?|Bạn đến sớm bao nhiêu phút khi có hẹn?
+P|classique-312|Buổi sáng bạn mặc món đồ nào đầu tiên?|Tối về nhà bạn cởi món đồ nào đầu tiên?
+P|classique-314|Chủ nhật bạn mất bao nhiêu phút để ra khỏi giường?|Mùa đông bạn mất bao nhiêu phút để bước ra khỏi phòng tắm?
+P|classique-317|Bạn làm gì khi tỉnh dậy trước báo thức năm phút?|Bạn làm gì khi tỉnh giấc giữa đêm?
+P|classique-323|Một ngày bạn uống bao nhiêu ly cà phê hoặc trà?|Một ngày bạn rót đầy bình nước mấy lần?
+P|classique-325|Ở tiệm bánh nhà bạn, một cái bánh sừng bò giá bao nhiêu nghìn đồng?|Ở tiệm bánh nhà bạn, một ổ bánh mì giá bao nhiêu nghìn đồng?
+P|classique-329|Khoảng mấy giờ thì buổi sáng bạn bắt đầu thấy thèm ăn vặt?|Khoảng mấy giờ thì buổi chiều bạn bắt đầu thấy uể oải?
+P|classique-330|Ngay trước khi ra ngoài bạn bỏ món đồ nào vào túi?|Vừa về đến nhà bạn lôi món đồ nào ra khỏi túi?
+P|classique-333|Buổi tối bạn bắt đầu ngáp lúc mấy giờ?|Buổi tối bạn bắt đầu thấy đói lúc mấy giờ?
+P|classique-334|Dưới gầm giường của bạn có gì?|Trên nóc tủ quần áo của bạn có gì?
+P|classique-335|Bạn nói gì với người đánh thức bạn vô cớ?|Bạn nói gì với người ngáy bên cạnh bạn?
+P|classique-355|Bạn tìm thấy gì trong túi quần áo khi bỏ vào máy giặt?|Mùa đông năm sau bạn tìm thấy gì ở đáy chiếc áo khoác cũ?
+P|classique-358|Theo bạn, một cái ô tốt giá bao nhiêu nghìn đồng?|Theo bạn, một cái ba lô tốt giá bao nhiêu nghìn đồng?
+P|classique-360|Chùm chìa khóa của bạn có bao nhiêu cái chìa?|Trong túi hoặc hộp bút của bạn có bao nhiêu cây bút?
+P|classique-365|Ví của bạn có bao nhiêu tờ hóa đơn nằm lăn lóc?|Ví của bạn có bao nhiêu đồng xu nằm lăn lóc?
+P|classique-373|Bạn đánh răng trong bao nhiêu phút?|Bạn sấy tóc trong bao nhiêu phút?
+P|classique-394|Bạn nấu được bao nhiêu món mà không cần công thức?|Bạn thuộc lòng bao nhiêu công thức làm bánh?
+P|classique-407|Bạn đoán một hũ sốt sô-cô-la hạt phết bánh mì giá bao nhiêu nghìn đồng?|Bạn đoán một hộp ngũ cốc giá bao nhiêu nghìn đồng?
+P|classique-414|Giảm bao nhiêu phần trăm thì bạn mua một món vô dụng?|Giảm bao nhiêu phần trăm thì bạn gọi là món hời?
+P|classique-416|Bạn nói gì với nhân viên bán hàng khi họ hỏi bạn có cần tìm gì không?|Bạn nói gì khi bị hỏi có thẻ của cửa hàng không?
+P|classique-417|Bạn trả tối đa bao nhiêu nghìn đồng cho một cái ô?|Bạn trả tối đa bao nhiêu nghìn đồng cho một cái cốc?
+P|classique-419|Một tháng bạn nhận bao nhiêu kiện hàng?|Một tháng bạn nhận bao nhiêu lá thư?
+P|classique-422|Đi tàu đường dài bạn làm gì?|Ngồi xe mà không phải lái, bạn làm gì?
+P|classique-424|Nhà bạn cách biển bao nhiêu cây số?|Nhà bạn cách ngọn núi gần nhất bao nhiêu cây số?
+P|classique-426|Bạn nói gì khi tàu điện dừng giữa hai ga?|Bạn nói gì khi GPS bắt bạn quay đầu xe?
+P|classique-427|Bạn lái xe được mấy tiếng không nghỉ?|Bạn ngồi tàu được mấy tiếng mà không chán?
+P|classique-428|Năm ngoái bạn đi tàu bao nhiêu lần?|Năm ngoái bạn đi máy bay bao nhiêu lần?
+P|classique-435|Một cái bánh mì kẹp ở ga tàu giá bao nhiêu nghìn đồng?|Một ly cà phê ở ga tàu giá bao nhiêu nghìn đồng?
+P|classique-445|Bạn làm gì khi điện thoại hết pin?|Bạn làm gì khi quên điện thoại ở nhà?
+P|classique-452|Bạn ngủ với bao nhiêu cái gối?|Mùa đông bạn đắp bao nhiêu cái chăn?
+P|classique-458|Đêm được ngủ nướng, bạn ngủ mấy tiếng?|Đêm trước ngày phải dậy thật sớm, bạn ngủ mấy tiếng?
+P|classique-482|Theo bạn, một vé vào bảo tàng giá bao nhiêu nghìn đồng?|Theo bạn, một vé vào hồ bơi giá bao nhiêu nghìn đồng?
+P|classique-493|Bạn nói gì khi khách đến mà nhà chưa dọn gì?|Bạn nói gì khi ai đó mở tủ đồ bừa bộn của bạn?
+P|classique-494|Tổng vệ sinh nhà bạn mất mấy tiếng?|Lắp một món đồ nội thất tự lắp ráp mất bạn mấy tiếng?
+P|classique-495|Bạn dùng thiết bị gia dụng nào nhiều nhất?|Dọn đến nhà mới, bạn sẽ mua thiết bị gia dụng nào đầu tiên?
+P|classique-505|Bạn ở trong phòng thử đồ bao nhiêu phút?|Bạn ủi một cái áo sơ mi mất bao nhiêu phút?
+P|classique-517|Trời phải bao nhiêu độ thì bạn mới mặc quần short ra đường?|Trời phải bao nhiêu độ thì bạn mới xuống biển tắm?
+P|classique-520|Bạn nói gì khi trời bắt đầu mưa đúng lúc bạn bước ra khỏi nhà?|Bạn nói gì khi trời hửng nắng đúng lúc bạn về đến nhà?
+P|classique-534|Bạn nói gì với hàng xóm gặp trong thang máy?|Bạn nói gì với bác đưa thư khi gặp?
+P|classique-539|Tòa nhà hoặc ngôi nhà của bạn có bao nhiêu tầng?|Trong vòng mười phút đi bộ từ nhà bạn có bao nhiêu tiệm bánh mì?
+P|classique-548|Dạo này bạn đang xem phim bộ nào?|Bạn giới thiệu phim bộ nào cho tất cả mọi người?
+P|classique-551|Bạn xem bộ phim nào vào cùng một dịp mỗi năm?|Bạn thuộc gần như từng thoại của bộ phim nào?
+P|classique-556|Nhà bạn có bao nhiêu màn hình, tính cả điện thoại?|Nhà bạn có bao nhiêu cái điều khiển từ xa?
+P|classique-569|Con số may mắn của bạn là gì?|Bạn sẽ chọn số áo nào cho áo thi đấu?
+P|classique-573|Bạn sẵn sàng trả bao nhiêu nghìn đồng cho một cái bánh sừng bò ngon?|Bạn sẵn sàng trả bao nhiêu nghìn đồng cho một ly cà phê ngon?
+P|classique-579|Bạn có khoảng bao nhiêu mật khẩu khác nhau?|Bạn có khoảng bao nhiêu tài khoản trực tuyến?
+P|classique-600|Buổi sáng bạn chào đồng nghiệp thế nào?|Đến một bữa tiệc bạn chào bạn bè thế nào?
+P|classique-606|Mấy giờ thì bạn bắt đầu đói trước bữa trưa?|Mấy giờ thì bạn bắt đầu ngó đồng hồ ở chỗ làm?
+P|classique-607|Đến chỗ làm bạn làm gì đầu tiên?|Đến nhà bạn bè bạn làm gì đầu tiên?
+P|classique-617|Bạn sẽ đến đâu để mua một cái gối chất lượng?|Bạn sẽ đến đâu để mua một cái chảo tốt?
+P|classique-618|Theo bạn, một chiếc đồng hồ đơn giản giá bao nhiêu nghìn đồng?|Theo bạn, một cái gối chất lượng giá bao nhiêu nghìn đồng?
+P|classique-625|Bạn sẽ nói gì nếu gặp lại trên đường một người bạn cấp hai đã mất liên lạc mười năm?|Bạn sẽ nói gì nếu nhận được một món quà mình không thích?
+P|classique-627|Theo bạn, một chiếc vali cabin cứng 55 cm giá bao nhiêu nghìn đồng?|Theo bạn, một cái ba lô chắc chắn giá bao nhiêu nghìn đồng?
+P|classique-630|Bạn sẽ trả tối đa bao nhiêu nghìn đồng cho một tấm thảm phòng khách?|Bạn sẽ trả tối đa bao nhiêu nghìn đồng cho một bộ ga giường đôi bằng cotton?
+P|classique-632|Bạn sẽ phản ứng thế nào nếu quên sạc cả ngày?|Bạn sẽ phản ứng thế nào nếu quán ăn hết món yêu thích của bạn?
+P|classique-641|Bạn dự trù tối đa bao nhiêu nghìn đồng cho một đôi giày êm chân?|Bạn dự trù tối đa bao nhiêu nghìn đồng cho một cục sạc dự phòng?
+P|classique-643|Phản xạ đầu tiên của bạn sẽ là gì nếu quên một cuộc hẹn?|Phản xạ đầu tiên của bạn sẽ là gì nếu một người lạ hỏi đường?
+P|classique-644|Bạn sẽ phản ứng thế nào nếu nhận được một món quà mình không thích?|Bạn sẽ phản ứng thế nào nếu hàng xóm làm ồn quá?
+P|classique-645|Bạn sẽ phản ứng thế nào nếu một người bạn hủy hẹn vào phút chót?|Bạn sẽ phản ứng thế nào nếu ai đó quên tên bạn?
+P|classique-654|Giá vượt mức nào thì bạn do dự khi mua một cái gối chất lượng?|Giá vượt mức nào thì bạn do dự khi mua một cái chảo tốt?
+P|classique-657|Bạn sẽ buột miệng nói câu gì nếu người thân gọi điện lúc đang xem phim?|Bạn sẽ buột miệng nói câu gì nếu quên một cuộc hẹn?
+P|classique-677|Phản xạ đầu tiên của bạn sẽ là gì nếu ai đó quên tên bạn?|Phản xạ đầu tiên của bạn sẽ là gì nếu người ta mang nhầm món cho bạn?
+P|classique-708|Phản xạ đầu tiên của bạn sẽ là gì nếu quán hết món yêu thích của bạn?|Phản xạ đầu tiên của bạn sẽ là gì nếu ai đó rủ bạn một kế hoạch bạn không hứng thú?
+P|classique-721|Phản ứng đầu tiên của bạn sẽ là gì nếu bạn bè cho mượn món đồ dễ vỡ?|Phản ứng đầu tiên của bạn sẽ là gì nếu nhận được lời mời vào phút chót?
+P|classique-746|Bạn nghĩ một cái bình nước chất lượng giá bao nhiêu nghìn đồng?|Bạn nghĩ một cái đồng hồ báo thức bằng ánh sáng giá bao nhiêu nghìn đồng?
+R|classique-001|10 phút;15 phút;5 phút|10 phút;15 phút;20 phút
+R|classique-002|30 phút;45 phút;20 phút|20 phút;30 phút;10 phút
+R|classique-004|2 giờ sáng;1 giờ sáng;3 giờ sáng|2 giờ sáng;3 giờ sáng;1 rưỡi sáng
+R|classique-005|10 lần;20 lần;50 lần|5 lần;10 lần;15 lần
+R|classique-006|10;15;8|20;12;30
+R|classique-009|7 tiếng;8 tiếng;6 tiếng rưỡi|5 tiếng;8 tiếng;10 tiếng
+R|classique-010|20 phút;30 phút;15 phút|10 phút;15 phút;5 phút
+R|classique-011|20 phút;15 phút;30 phút|5 phút;10 phút;3 phút
+R|classique-012|8 giờ tối;7 rưỡi tối;9 giờ tối|6 giờ chiều;5 rưỡi chiều;7 giờ tối
+R|classique-013|3 tiếng;4 tiếng;2 tiếng|5 tiếng;7 tiếng;10 tiếng
+R|classique-014|3 lần;2 lần;4 lần|2 lần;3 lần;1 lần
+R|classique-016|5 ly;6 ly;3 ly|8 lần;10 lần;5 lần
+R|classique-017|chìa khóa;điện thoại;kính|chìa khóa;ví;điện thoại
+R|classique-018|dao đa năng;một cuốn sách;cần câu|điện thoại;sổ tay;xe
+R|classique-019|điện thoại;một cuốn sách;ly nước|điện thoại;chìa khóa;ví
+R|classique-020|cái ghế bành cũ;mấy món đồ lặt vặt;máy nướng bánh mì|bát đĩa;ghế sofa cũ;TV
+R|classique-021|một chuyến đi;một cuốn sách;phiếu massage|một cuốn sách;hộp sô-cô-la;một cây nến
+R|classique-022|tàu hỏa;máy bay;ô tô|xe buýt;xe máy;ô tô
+R|classique-024|máy làm bánh mì;thảm yoga;nồi chiên không dầu|đôi giày thể thao;một món đồ công nghệ;một trò chơi điện tử
+R|classique-025|đen;xanh dương;trắng|xám;be;đen
+R|classique-027|đen;đỏ;xanh dương|xanh navy;đen;be
+R|classique-030|mèo con;gấu trúc;thỏ|sói;heo rừng;gấu
+R|classique-032|mì Ý;pizza;lasagna|trứng chiên;mì Ý;món gratin
+R|classique-033|táo;chuối;dâu|dâu;táo;xoài
+R|classique-034|ngũ cốc;bánh mì nướng;bánh sừng bò|thanh sô-cô-la;hũ sữa chua;một miếng trái cây
+R|classique-035|bông cải xanh;rau chân vịt;cải brussels|cà rốt;cà chua;bí ngòi
+R|classique-036|vani;sô-cô-la;dâu|dâu;chanh;cola
+R|classique-037|Ý;Nhật Bản;Pháp|Bồ Đào Nha;Tây Ban Nha;Hy Lạp
+R|classique-038|Pháp;Brazil;Argentina|Ma-rốc;Sénégal;Bỉ
+R|classique-040|Instagram;Zalo;TikTok|Facebook;X;Snapchat
+R|classique-042|lướt sóng;quần vợt;leo núi|bóng đá;bóng bầu dục;quần vợt
+R|classique-043|nghỉ ngơi;xem phim bộ;đi dạo|đọc sách;xem phim;xếp hình
+R|classique-046|cởi giày;đặt chìa khóa xuống;thay đồ|xem điện thoại;uống nước;kéo rèm
+R|classique-048|nhảy lò cò;đá bóng;rượt bắt|bắn bi;trốn tìm;nhảy dây
+R|classique-051|Squid Game;Stranger Things;Lupin|Friends;Game of Thrones;The Office
+R|classique-053|guitar;piano;trống|violin;saxophone;piano
+R|classique-057|lính cứu hỏa;bác sĩ thú y;phi hành gia|thợ làm bánh;người làm vườn;phi công
+R|classique-058|bác sĩ phẫu thuật;công nhân thu gom rác;giáo viên|y tá;lính cứu hỏa;nông dân
+R|classique-061|mùa hè;mùa xuân;mùa thu|mùa hè;mùa đông;mùa xuân
+R|classique-062|Zara;Nike;Levi's|Adidas;Nike;Puma
+R|classique-063|Ferrari;Porsche;Tesla|Toyota;Hyundai;VinFast
+R|classique-064|Leo;Louis;Emma|Mướp;Miu;Tom
+R|classique-065|Harry Potter;Sherlock Holmes;Doraemon|Thỏ Bugs;Mulan;Gandalf
+R|classique-067|phòng khách;bếp;phòng ngủ|phòng khách;bếp;phòng làm việc
+R|classique-070|Á;Ui da;Trời ạ|Ôi không;Trời ạ;Thật hả?
+R|classique-071|12 tuổi;14 tuổi;16 tuổi|8 tuổi;10 tuổi;18 tuổi
+R|classique-073|300 nghìn;500 nghìn;400 nghìn|500 nghìn;800 nghìn;1 triệu
+R|classique-074|50 nghìn;40 nghìn;60 nghìn|20 nghìn;15 nghìn;30 nghìn
+R|classique-075|200 nghìn;300 nghìn;500 nghìn|150 nghìn;100 nghìn;200 nghìn
+R|classique-076|10 nước;15 nước;5 nước|5 thứ tiếng;3 thứ tiếng;4 thứ tiếng
+R|classique-077|20 người;10 người;30 người|10 người;15 người;20 người
+R|classique-079|10 cuốn;5 cuốn;20 cuốn|5 lần;10 lần;3 lần
+R|classique-080|2 ngày;3 ngày;một tuần|3 ngày;một tuần;1 ngày
+R|classique-081|10 nhóm;15 nhóm;20 nhóm|5 người;3 người;10 người
+R|classique-083|18 °C;19 °C;20 °C|20 °C;22 °C;25 °C
+R|classique-084|30 phút;45 phút;1 tiếng|30 phút;45 phút;1 tiếng
+R|classique-085|10 km;15 km;20 km|20 km;50 km;100 km
+R|classique-086|3 tiếng;4 tiếng;5 tiếng|2 tiếng;3 tiếng;1 tiếng
+R|classique-087|3 tập;4 tập;2 tập|3 tập;2 tập;5 tập
+R|classique-088|10 phút;15 phút;5 phút|10 phút;15 phút;20 phút
+R|classique-089|3/10;5/10;8/10|5/10;7/10;9/10
+R|classique-091|3/10;5/10;8/10|4/10;6/10;8/10
+R|classique-092|7/10;6/10;8/10|8/10;7/10;9/10
+R|classique-094|2/10;5/10;8/10|3/10;6/10;9/10
+R|classique-096|3/10;5/10;2/10|2/10;4/10;1/10
+R|classique-097|5/10;7/10;3/10|6/10;8/10;4/10
+R|classique-101|7 giờ sáng;6 rưỡi sáng;7 rưỡi sáng|9 giờ sáng;10 giờ sáng;8 rưỡi sáng
+R|classique-102|5 phút;10 phút;15 phút|10 phút;20 phút;30 phút
+R|classique-104|điện thoại;laptop;máy tính bảng|chìa khóa;áo khoác;giày
+R|classique-105|30 phút;45 phút;20 phút|1 tiếng;1 tiếng rưỡi;2 tiếng
+R|classique-106|một cái bánh quy;một quả chuối;một ly cà phê|bánh kếp;bánh mì nướng;trứng
+R|classique-109|3 lần;5 lần;10 lần|5 lần;10 lần;15 lần
+R|classique-110|8 giờ sáng;7 rưỡi sáng;8 rưỡi sáng|8 rưỡi sáng;9 giờ sáng;9 giờ 15 sáng
+R|classique-114|bếp;phòng khách;phòng ngủ|phòng khách;bếp;hành lang
+R|classique-115|7 giờ sáng;6 rưỡi sáng;7 rưỡi sáng|7 giờ sáng;6 giờ sáng;6 giờ 45 sáng
+R|classique-116|nghe nhạc;lướt điện thoại;đọc sách|lướt điện thoại;đọc tạp chí;nhìn điện thoại
+R|classique-118|bánh sừng bò;bánh pain au chocolat;bánh cuộn quế|bánh sừng bò;bánh donut;bánh muffin
+R|classique-119|2 lần;3 lần;1 lần|1 lần;2 lần;3 lần
+R|classique-122|10 phút;15 phút;5 phút|20 phút;30 phút;15 phút
+R|classique-123|mì;pizza;bánh mì kẹp|bắp rang;khoai tây chiên;sô-cô-la
+R|classique-126|2 cái;1 cái;3 cái|4 cái;3 cái;5 cái
+R|classique-129|Mình phải đi rồi;Mình còn phải đi xa mới về đến nhà;Mình mệt rã rời|Mình gọi lại sau nhé;Mình có việc phải làm;Nói chuyện sau nhé
+R|classique-132|8 tiếng;7 tiếng;9 tiếng|6 tiếng;7 tiếng;5 tiếng
+R|classique-133|ghế sofa;trên tàu;nhà bạn bè|ghế sofa;võng;bãi biển
+R|classique-135|uống cà phê;ngủ nướng;đi chợ|dọn hành lý;ra biển;bỏ hành lý xuống
+R|classique-140|mì;trứng chiên;pizza|mì;bánh mì kẹp;trứng
+R|classique-141|2;4;1|1;2;3
+R|classique-142|3 ngày;2 ngày;4 ngày|2 tuần;10 ngày;3 tuần
+R|classique-146|nghỉ ngơi;thư giãn;nắng|nhanh;mệt;bận rộn
+R|classique-148|2 tiếng;3 tiếng;1 tiếng|3 tiếng;4 tiếng;5 tiếng
+R|classique-150|5;8;10|10;15;20
+R|classique-151|20%;10%;15%|30%;20%;50%
+R|classique-153|30 phút;1 tiếng;15 phút|5 phút;10 phút;20 phút
+R|classique-154|😂;👍;😅|🤷;😅;👍
+R|classique-158|2 tiếng;4 tiếng;1 tiếng|3 tiếng;6 tiếng;8 tiếng
+R|classique-159|2 lần;3 lần;1 lần|5 lần;10 lần;3 lần
+R|classique-160|Zalo;Google Maps;Instagram|TikTok;Instagram;YouTube
+R|classique-165|2;3;1|3;5;2
+R|classique-166|bánh mì;sữa;mì|muối;bơ;đường
+R|classique-167|mì;giấy vệ sinh;cà phê|gạo;mì;đồ hộp
+R|classique-168|30 phút;45 phút;20 phút|5 phút;10 phút;15 phút
+R|classique-169|600 nghìn;800 nghìn;500 nghìn|100 nghìn;150 nghìn;80 nghìn
+R|classique-170|quầy bánh quy;quầy bánh mì;quầy phô mai|đồ tẩy rửa;đồ đông lạnh;đồ cho thú cưng
+R|classique-173|Co.opmart;WinMart;Lotte Mart|Bách hóa Xanh;Aeon;WinMart
+R|classique-176|thứ Bảy;tối thứ Sáu;Chủ nhật|thứ Hai;thứ Sáu;thứ Ba
+R|classique-177|bánh quy;sô-cô-la;khoai tây chiên|kẹo;bánh ngọt;ngũ cốc
+R|classique-178|25 nghìn;30 nghìn;20 nghìn|40 nghìn;50 nghìn;60 nghìn
+R|classique-180|18 °C;15 °C;19 °C|5 °C;10 °C;0 °C
+R|classique-181|19 °C;20 °C;21 °C|22 °C;25 °C;20 °C
+R|classique-182|kính râm;dù che nắng;mũ lưỡi trai|quạt;đồ bơi;kem chống nắng
+R|classique-184|ngủ trưa;ngồi chỗ mát;đi bơi|xem phim;đọc sách;ở nhà
+R|classique-186|tháng 7;tháng 8;tháng 6|tháng 12;tháng 11;tháng 1
+R|classique-190|ô;áo mưa;mũ trùm|ô;chìa khóa;tai nghe
+R|classique-193|3 ngày;5 ngày;2 ngày|3 ngày;5 ngày;7 ngày
+R|classique-194|Lạnh quá;Brr;Cóng chết mất|Nóng quá;Ngột ngạt quá;Phù
+R|classique-196|20 phút;30 phút;15 phút|15 phút;20 phút;10 phút
+R|classique-197|cạnh cửa sổ;dãy cuối;gần cửa|ở giữa;sát lối đi;ở cuối
+R|classique-198|tàu điện;xe buýt;tàu ngoại ô|tàu hỏa;xe đạp;đi bộ
+R|classique-199|15 phút;10 phút;30 phút|10 phút;15 phút;20 phút
+R|classique-200|nghe nhạc;đọc sách;xem điện thoại|xem điện thoại;kiên nhẫn chờ;gọi cho họ
+R|classique-201|Xin lỗi;Không sao;Cho tôi qua với|Ê;Xin lỗi;Không nói gì
+R|classique-204|nửa đêm;11 rưỡi đêm;1 giờ sáng|11 giờ đêm;nửa đêm;10 rưỡi đêm
+R|classique-205|găng tay;điện thoại;chìa khóa|kẹo cao su;khăn giấy;chìa khóa
+R|classique-206|7 nghìn;10 nghìn;6 nghìn|40 nghìn;50 nghìn;30 nghìn
+R|classique-207|5;3;10|10;5;15
+R|classique-208|5 phút;10 phút;3 phút|10 phút;15 phút;5 phút
+R|classique-210|2 lần;1 lần;chưa lần nào|3 lần;1 lần;5 lần
+R|classique-211|2;3;1|5;8;10
+R|classique-215|3;2;4|2;1;3
+R|classique-216|2;3;1|4;5;3
+R|classique-217|máy giặt;máy hút bụi;tủ lạnh|máy giặt;bộ phát Wi-Fi;lò nướng
+R|classique-221|5;4;8|2;3;1
+R|classique-222|buổi tối;10 giờ đêm;buổi sáng|6 giờ chiều;8 giờ sáng;trưa
+R|classique-223|phòng tắm;phòng ngủ;hành lang|phòng khách;phòng làm việc;phòng ngủ
+R|classique-239|bánh mì phết sô-cô-la;bánh sừng bò sô-cô-la;bánh quy|một cái bánh;sữa chua;chè trái cây
+R|classique-240|đi dạo;đọc sách;xem phim|đi dạo;chơi board game;ra công viên
+R|classique-241|3;5;2|2;3;1
+R|classique-242|kính;điện thoại;chìa khóa|khăn giấy;tất;một cây bút
+R|classique-243|Ôi không;Trời ạ;Thật á|Ôi không;Trời ạ;Lại nữa
+R|classique-244|2 lần;1 lần;3 lần|1 lần;2 lần;3 lần
+R|classique-245|trên tàu;khi đang đi xa;giữa đường|trong cuộc họp;trong lớp;trong giờ thi
+R|classique-246|ly;đĩa;điện thoại|tai nghe;sạc;bút
+R|classique-248|10 phút;15 phút;20 phút|30 phút;45 phút;20 phút
+R|classique-249|lúc ăn tối;ban đêm;lúc đang tắm|lúc ngủ trưa;sáng Chủ nhật;buổi tối
+R|classique-250|áo thun;áo sơ mi;áo len trắng|tất;găng tay;khăn quàng
+R|classique-251|1 lần;2 lần;5 lần|10 lần;5 lần;3 lần
+R|classique-253|Á;Xin lỗi;Không sao|Cảm ơn;Cảm ơn nhiều nha;Cảm ơn nhé
+R|classique-254|1 triệu;1,5 triệu;800 nghìn|800 nghìn;1 triệu;1,2 triệu
+R|classique-255|mẹ;bạn thân;chị gái|bạn thân;mẹ;chị gái
+R|classique-256|3;5;2|5;2;3
+R|classique-258|quán cà phê;nhà mình;quán nhậu gần nhà|quán cà phê;trước ga;công viên
+R|classique-259|5;6;4|8;10;6
+R|classique-260|11 giờ đêm;nửa đêm;10 giờ đêm|nửa đêm;1 giờ sáng;11 giờ đêm
+R|classique-261|cục cưng;thiên thần nhỏ;bé yêu|ngoan lắm;nhóc con;cục bông
+R|classique-262|hoa;trái cây;sô-cô-la|khoai tây chiên;đồ ăn vặt;cà phê
+R|classique-263|anh trai;bố;một người bạn|chị gái;bạn thân;mẹ
+R|classique-265|10 năm;15 năm;20 năm|20 năm;10 năm;5 năm
+R|classique-266|thứ Bảy;thứ Sáu;Chủ nhật|Chủ nhật;thứ Hai;thứ Năm
+R|classique-271|bút;tóc;râu|bút;kính;môi
+R|classique-274|vẽ nguệch ngoạc;đi qua đi lại;đút tay vào túi|khoanh tay;xem điện thoại;đút tay vào túi
+R|classique-275|1;2;0|3;4;2
+R|classique-278|quần jean;áo thun đen;áo len|quần jean;áo len;một đôi tất
+R|classique-283|Roma;Lisbon;Praha|Barcelona;Amsterdam;Lisbon
+R|classique-284|y tá;thợ làm bánh;giáo viên|lính cứu hỏa;bác sĩ thú y;phi hành gia
+R|classique-286|18 tuổi;25 tuổi;30 tuổi|10 tuổi;12 tuổi;15 tuổi
+R|classique-294|3;5;10|2;4;5
+R|classique-295|5;3;10|3;5;2
+R|classique-296|10;5;15|3;5;10
+R|classique-297|5;10;3|4;6;8
+R|classique-298|2 phút;5 phút;1 phút|15 phút;10 phút;20 phút
+R|classique-299|5;6;8|3;2;4
+R|classique-300|100 nghìn;120 nghìn;90 nghìn|80 nghìn;100 nghìn;70 nghìn
+R|classique-301|3;2;5|2;1;3
+R|classique-302|10;5;20|3;5;2
+R|classique-304|3 lần;5 lần;4 lần|2 lần;3 lần;4 lần
+R|classique-305|5 tiếng;8 tiếng;10 tiếng|3 tiếng;2 tiếng;5 tiếng
+R|classique-306|3;2;4|2;3;4
+R|classique-307|6 rưỡi sáng;7 giờ sáng;6 giờ 45 sáng|8 giờ sáng;9 giờ sáng;không đặt báo thức
+R|classique-309|Lại nữa;Sớm vậy;Không|Ôi không;Tuyệt;Hừ
+R|classique-310|30 phút;45 phút;20 phút|5 phút;10 phút;15 phút
+R|classique-312|áo thun;áo len;tất|giày;áo khoác;quần
+R|classique-314|10 phút;30 phút;1 tiếng|3 phút;5 phút;10 phút
+R|classique-317|ngủ tiếp;xem điện thoại;nằm lì trên giường|xem giờ;trở mình;uống một ly nước
+R|classique-323|3;2;5|2;3;4
+R|classique-325|25 nghìn;20 nghìn;30 nghìn|10 nghìn;15 nghìn;20 nghìn
+R|classique-329|10 giờ sáng;9 rưỡi sáng;11 giờ sáng|3 giờ chiều;2 rưỡi chiều;4 giờ chiều
+R|classique-330|chìa khóa;điện thoại;ví|chìa khóa;điện thoại;thẻ xe buýt
+R|classique-333|10 giờ đêm;9 rưỡi tối;11 giờ đêm|7 giờ tối;8 giờ tối;7 rưỡi tối
+R|classique-334|giày;thùng;bụi|vali;thùng;một cái túi
+R|classique-335|Cho tôi ngủ;Không vui đâu;Đi ngủ đi|Trở mình đi;Đừng ngáy nữa;Nằm nghiêng đi
+R|classique-355|khăn giấy;hóa đơn;tiền xu|hóa đơn cũ;tiền xu;khăn giấy
+R|classique-358|150 nghìn;100 nghìn;200 nghìn|500 nghìn;400 nghìn;600 nghìn
+R|classique-360|5;3;8|3;5;10
+R|classique-365|5;10;3|6;10;2
+R|classique-373|2 phút;3 phút;1 phút|5 phút;10 phút;15 phút
+R|classique-394|5;10;3|3;5;1
+R|classique-407|60 nghìn;80 nghìn;100 nghìn|60 nghìn;50 nghìn;80 nghìn
+R|classique-414|50%;30%;70%|30%;40%;50%
+R|classique-416|Không, cảm ơn;Mình chỉ xem thôi;Không cần đâu, cảm ơn|Không, cảm ơn;Hôm nay thì không;Không có
+R|classique-417|200 nghìn;150 nghìn;300 nghìn|100 nghìn;150 nghìn;50 nghìn
+R|classique-419|2;3;1|0;1;4
+R|classique-422|đọc sách;xem phim;nghe nhạc|ngắm cảnh ngoài cửa sổ;ngủ;nghe nhạc
+R|classique-424|50 km;150 km;500 km|15 km;100 km;300 km
+R|classique-426|Lại nữa;Lại bắt đầu rồi;Đùa à|Không thể nào;Thật à;Sai rồi
+R|classique-427|3 tiếng;4 tiếng;2 tiếng|4 tiếng;5 tiếng;3 tiếng
+R|classique-428|5 lần;2 lần;10 lần|1 lần;2 lần;chưa lần nào
+R|classique-435|50 nghìn;40 nghìn;60 nghìn|40 nghìn;30 nghìn;50 nghìn
+R|classique-445|tìm sạc;chán;dọn dẹp|hoảng;quay về lấy;xoay xở không cần
+R|classique-452|2;1;3|1;2;3
+R|classique-458|10 tiếng;9 tiếng;11 tiếng|4 tiếng;5 tiếng;6 tiếng
+R|classique-482|100 nghìn;80 nghìn;120 nghìn|50 nghìn;40 nghìn;60 nghìn
+R|classique-493|Xin lỗi nhà hơi bừa;Cứ tự nhiên nhé;Đừng nhìn|Đừng đụng vào gì cả;Đóng cửa lại;Đó là đống bừa của mình
+R|classique-494|3 tiếng;4 tiếng;5 tiếng|2 tiếng;3 tiếng;1 tiếng
+R|classique-495|máy giặt;lò vi sóng;máy rửa chén|máy giặt;tủ lạnh;máy hút bụi
+R|classique-505|10 phút;15 phút;20 phút|5 phút;10 phút;15 phút
+R|classique-517|20 độ;25 độ;22 độ|22 độ;25 độ;20 độ
+R|classique-520|Xui thật;Đùa à;Lúc nào cũng mình|Biết ngay mà;Trớ trêu thật;Muộn rồi
+R|classique-534|Chào;Chúc một ngày tốt lành;Khỏe không|Chào;Chúc một ngày tốt lành;Cảm ơn
+R|classique-539|5;4;6|2;1;3
+R|classique-548|The Crown;Stranger Things;Lupin|Breaking Bad;Friends;Game of Thrones
+R|classique-551|Love Actually;Home Alone;Elf|Shrek;The Lion King;Mean Girls
+R|classique-556|5;7;6|2;3;4
+R|classique-569|7;3;13|10;7;23
+R|classique-573|30 nghìn;50 nghìn;40 nghìn|40 nghìn;60 nghìn;30 nghìn
+R|classique-579|5;10;15|20;30;50
+R|classique-600|Chào buổi sáng;Chào;Khỏe không|Ê;Chào mọi người;Xin chào
+R|classique-606|11 rưỡi sáng;11 giờ sáng;trưa|4 giờ chiều;5 giờ chiều;3 rưỡi chiều
+R|classique-607|pha cà phê;đọc email;chào mọi người|chào hỏi;đặt đồ xuống;tìm đồ uống
+T|quotidien|Đời sống hằng ngày
+T|objets|Đồ vật
+T|goûts|Sở thích
+T|chiffres|Con số
+T|sur 10|Thang 10 điểm

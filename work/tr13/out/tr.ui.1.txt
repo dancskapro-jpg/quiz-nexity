@@ -1,0 +1,824 @@
+1|Oyundan çık
+2|Oyundan çıkılsın mı?
+3|Oyun yarıda kalacak: puan yok, istatistik yok.
+4|Çık
+5|Oynamaya devam et
+6|Maskesi düşürülecek {n} şüpheli
+7|Maskesi düşürülecek {n} şüpheli
+8|Şüpheli sayısı bilinmiyor, belki hiç yok
+9|{min} ile {max} arasında şüpheli
+10|Kart {i} / {n}
+11|Tur {round} · kart {i} / {n}
+12|Kart {i} / {n}
+13|Telefonu şuna ver:
+14|Diğerleri, başınızı çevirin.
+15|Ben {name}
+16|Kartımı göster
+17|Kartını görmek için dokun.
+18|Anladım
+19|Bukalemun · {family}
+20|Sen seç
+21|Karşı tarafa geç
+22|Çoğunluğa geç
+23|Kesin karar. Sadece tek bir soru göreceksin.
+24|Senin sorun
+25|Tur {round} / {rounds} · hâlâ sağlıklısın: sorun değişmiyor.
+26|Sorunu okumadan, yüksek sesle cevap ver.
+27|BULAŞTI!
+28|HÂLÂ BULAŞIK
+29|Senin sorun diğerlerininki değil… ve bunu biliyorsun.
+30|Tur {round} / {rounds}.
+31|Bu turdan sonra, herkes gözlerini kapatırken bir oyuncuya virüs bulaştıracaksın ({n} bulaştırma hakkın kaldı).
+32|Bu turdan sonra, herkes gözlerini kapatırken bir oyuncuya virüs bulaştıracaksın ({n} bulaştırma hakkın kaldı).
+33|Bulaştırma hakkın kalmadı: oylamaya kadar bulaştırdıklarını korumak sana kalmış.
+34|Sıfır hasta seni seçti. Sorun az önce değişti.
+35|Artık virüs için oynuyorsun: maskeni düşürtme ve cevabını yavaş yavaş kaydır.
+36|Tur {round} / {rounds}. Sorun hâlâ virüsün sorusu.
+37|Virüs
+38|Maskesi düşürülecek şüpheli yok.
+39|şüpheli maskesi düşürülecek.
+40|şüpheli maskesi düşürülecek.
+41|Davetsizler, karşı roller ve davetsizlerin tarafına geçen Bukalemunlar dahil.
+42|<strong>Karşı tarafa</strong> geçtin: maskesi düşürülecek bir şüphelisin.
+43|<strong>Çoğunluğa</strong> geçtin.
+44|Çoğunluğun sorusuna üç olası cevap
+45|Konuyu tahmin et ve inandırıcı bir cevap uydur. İlk sen cevap verebilirsin.
+46|Zorunlu cevabın
+47|Sıran gelince tam olarak bunu söyle, sonra kendini savun. Kimse seni suçlamazsa kazanırsın.
+48|Konuşma sırası
+49|Kör
+50|Tur {round} / {rounds}
+51|Cevap {i} / {n}
+52|Yüksek sesle. Sorunu söyleme.
+53|Cevap (isteğe bağlı)
+54|Örn. 12 dakika
+55|Verilen son cevap
+56|Verilen cevap
+57|{name} için süre doldu.
+58|Tarama · tur {round}
+59|Sıfır hasta kim?
+60|Biraz konuşun, sonra birlikte bir şüpheli seçin.
+61|Sıfır hasta oysa salgın biter: artık bulaştırma olmaz, geriye sadece bulaşık olanı bulmak kalır.
+62|Sıfır hasta oysa salgın biter: artık bulaştırma olmaz, geriye sadece {n} bulaşık oyuncuyu bulmak kalır.
+63|Sıfır hasta oysa henüz kimseye bulaşmamış demektir: hemen kazanırsınız.
+64|Yanılırsanız, o 1 puan alır.
+65|Sıfır hasta mı?
+66|Bulamazsanız {n} bulaştırma hakkı kalıyor.
+67|Bulamazsanız {n} bulaştırma hakkı kalıyor.
+68|Geç
+69|{name} kişisini tara
+70|Bir şüpheli seçin
+71|Tarama pozitif
+72|{name} sıfır hastaymış!
+73|Salgın bitti: artık bulaştırma yok.
+74|Oylamada maskesi düşürülecek bir bulaşık oyuncu kaldı.
+75|Oylamada maskesi düşürülecek {n} bulaşık oyuncu kaldı.
+76|Kimseye bulaşmadı: oyun kazanıldı.
+77|Tarama negatif
+78|{name} değil
+79|Sıfır hasta hâlâ ortalıkta… ve 1 puan alıyor. Dikkat: {name} yine de bulaşmış olabilir.
+80|Bulaştırmaya geç
+81|Son tartışma
+82|Sonuçları gör
+83|Bulaştırma {i} / {n}
+84|Herkes gözlerini kapatsın
+85|Sadece sıfır hasta gözlerini açar, telefonu alır ve düğmeye basar.
+86|Ses yok: sinyale kadar gözler kapalı kalsın.
+87|Ben sıfır hastayım
+88|Sıfır hasta
+89|Kime bulaştıracaksın?
+90|Seçtiğin kişi senin sorunu alır ve senin tarafına geçer. Kartını tekrar görünce öğrenecek.
+91|zaten bulaşık
+92|Ses yok, titreşim yok: seçimini kimse duymayacak.
+93|Telefonu bırak ve gözlerini kapat
+94|Birkaç saniye sonra herkes gözlerini açabilir.
+95|Herkes kartına tekrar bakıyor
+96|Herkes gözlerini açsın
+97|Herkes kartına tekrar bakacak: bir soru değişmiş olabilir…
+98|Tartışma
+99|Çoğunluğun sorusu
+100|Senin sorun bu değilse… konu dışıydın.
+101|Kör mod
+102|Gizli soru
+103|Oylamadan önce kimse soruyu görmeyecek.
+104|Oylamadan sonraya kadar gizli kalır.
+105|Sadece cevaplara ve tartışmaya güvenin. Davetsizler bile davetsiz olduklarını bilmiyor.
+106|Rövanş açık: maskesi düşenler soruyu tahmin etmeye çalışabilir.
+107|Duraklat
+108|Suçlayın, savunun, cevaplarınızı gerekçelendirin. Hazır olunca oy verin.
+109|Süre doldu: oylamaya geçin.
+110|Oylamaya geç
+111|Devam et
+112|Sorumu tekrar gör
+113|Kim sorusunu tekrar görmek istiyor?
+114|Tek başına bakar, diğerleri başını çevirir.
+115|Vazgeç
+116|Sorunu tekrar gör
+117|Kartımı tekrar gör
+118|Kartını tekrar görmek için dokun.
+119|Tamam, gizle
+120|sen
+121|Şüpheli
+122|Kimse davetsiz değil
+123|En fazla {n} şüpheli.
+124|Onayla: davetsiz yok
+125|Suçla
+126|Grup oylaması
+127|Kim konu dışıydı?
+128|Oy {i} / {n}
+129|Gizli oy · telefonu şuna ver:
+130|Oyunu kimse görmeyecek.
+131|Oy kaydedildi
+132|Telefonu geri ver.
+133|Şüphelini ya da şüphelilerini seç
+134|Şüphelini seç
+135|Bir oy çift sayılır: Belediye Başkanı'nın oyu.
+136|Çekimser kalıyorum
+137|Oyumu onayla
+138|Rövanş {i} / {n}
+139|Rövanş
+140|Maskesi düştü
+141|Son şans
+142|{name}, diğerlerinin sorusu neydi?
+143|Cevap verme şekli
+144|Yüksek sesle
+145|Yazılı
+146|Tahminin
+147|Bence şuydu…
+148|Tahminini yüksek sesle söyle. Grup, açıklamadan sonra karar verecek.
+149|Tahmin yapıldı
+150|Rövanş kararı
+151|Çoğunluğun sorusu şuydu
+152|Grup karar verir: tahmin yeterince yakın mı?
+153|Sözlü cevap
+154|Kaçırdı
+155|Doğru
+156|Oyuncu {n}
+157|Soruları olan, kilidi açık en az bir paket seçin.
+158|Kurallar
+159|Kimler oynuyor?
+160|Oyuncular
+161|{min} ile {max} arası
+162|Oyuncu sayısı
+163|{name} için avatarı değiştir
+164|{n}. oyuncunun adı
+165|Rastgele avatarlar
+166|İsimler ve avatarlar bir sonraki sefer için bu telefonda kalır.
+167|Devam
+168|Avatarını seç
+169|Avatar {n} (alınmış, takas edilecek)
+170|Avatar {n}
+171|Alınmış bir avatar diğer oyuncuyla takas edilir.
+172|Kapat
+173|Normal
+174|Temel oyun.
+175|Davetsiz sayısı açıklanır. Basit ve hızlı.
+176|Kaos
+177|Kaç davetsiz var? Gizem.
+178|Belki hiç yok, belki birkaç tane. “Davetsiz yok” da bir cevap olur.
+179|Blitz
+180|Her şey çok hızlı.
+181|Cevap için 5 saniye, tartışma için 20. Ayarlanabilir.
+182|Hayatta Kalma
+183|Herkesin 3 canı var.
+184|Art arda oynanan oyunlardan oluşan bir seans. Son hayatta kalan kazanır.
+185|Güvenlik ağı olmadan suçla.
+186|Çoğunluğun sorusu oylamadan önce asla gösterilmez. Sadece cevaplar ve tartışma önemli.
+187|Davetsiz bulaştırır.
+188|Başta tek bir davetsiz var. Turlar arasında sorusunu gizlice başkasına geçirir. 5 oyuncudan itibaren.
+189|Hangi mod?
+190|Oyun modu
+191|Rollü davetsizler
+192|Davetsiz olduklarını bilirler.
+193|Dedektifler
+194|Çoğunluğa yardım ederler.
+195|Tek başına
+196|Sadece kendileri için oynarlar.
+197|Tarafını gizlice seçer.
+198|davetsiz: 0 ile {max} arası, rastgele
+199|{n} davetsiz
+200|{count} davetsiz
+201|rollü davetsizler: {list}
+202|tek başına rolü: {list}
+203|tek başına roller: {list}
+204|dedektif: {list}
+205|dedektifler: {list}
+206|{n} Bukalemun
+207|{n} Bukalemun
+208|Çoğunluk, rolsüz
+209|{name} (dedektif, çoğunluk)
+210|Çoğunluk ya da davetsiz (gizli çekiliş)
+211|Davetsiz
+212|{name} (rollü davetsiz)
+213|{name} (tek başına rolü)
+214|{name} (tarafı seçer)
+215|<strong>{n}</strong> çoğunluk
+216|içinde {list}
+217|0 ile {max} arası
+218|<strong>{range}</strong> davetsiz
+219|<strong>{n}</strong> davetsiz
+220|<strong>{count}</strong> davetsiz
+221|davetsiz olduğunu bilmiyor
+222|davetsiz olduklarını bilmiyorlar
+223|<strong>{n}</strong> rollü davetsiz
+224|<strong>{count}</strong> rollü davetsiz
+225|<strong>{n}</strong> tek başına
+226|<strong>{n}</strong> Bukalemun
+227|<strong>{n}</strong> Bukalemun
+228|tarafı seçer
+229|Kimler katılıyor
+230|{n} oyuncu
+231|Bir daire = bir oyuncu. Kimin ne olacağı başlangıçta rastgele belirlenir.
+232|Otomatik dengele
+233|Basit bir ayar yetmiyor: başka bir rol kombinasyonu ya da başka bir mod deneyin.
+234|10'da {n}
+235|Oyunu dengele
+236|Çoğunluk oyunların yaklaşık <strong>{before}</strong> kadarını kazanırdı. Bu değişiklikle: <strong>{after}</strong>.
+237|Çoğunluk oyunların yaklaşık <strong>{before}</strong> kadarını kazanırdı. Bu değişikliklerle: <strong>{after}</strong>.
+238|Oyuncular, paketler ve mod değişmez.
+239|Ayarımı koru
+240|Uygula
+241|Ayar dengelendi.
+242|Oyun sırasında bulaşacak
+243|Çoğunluk
+244|Virüs
+245|Kadro
+246|1 sıfır hasta ve {n} bulaştırma
+247|1 sıfır hasta ve {n} bulaştırma
+248|<strong>1</strong> sıfır hasta <span class="muted">davetsizlerin sorusuna sahip ve bunu biliyor</span>
+249|<strong>{n}</strong> bulaştırma <span class="muted">her tur arasında bir tane</span>
+250|<strong>{n}</strong> bulaştırma <span class="muted">her tur arasında bir tane</span>
+251|<strong>{n}</strong> kişi sağlam kalacak
+252|<strong>{count}</strong> kişi sağlam kalacak
+253|Akış
+254|<strong>Dağıtım.</strong> Sıfır hasta davetsizlerin sorusunu alır, diğer herkes çoğunluğun sorusunu.
+255|<strong>{n} cevap turu.</strong> Her turda herkes yeni bir cevap verir.
+256|<strong>Bulaştırma.</strong> İki tur arasında herkes gözlerini kapatır; sıfır hasta telefonu alır ve bir oyuncuya bulaştırır. Sonra herkes kartına tekrar bakar: bulaşan oyuncu yeni sorusunu öğrenir.
+257|<strong>Oylama.</strong> {n} bulaşık oyuncunun maskesini düşürmelisiniz. İki tur arasında yön değiştiren bir cevap ipucudur!
+258|6 oyuncuya kadar 1 bulaştırma, 10'a kadar 2, ötesinde 3. Bu modda özel rol yok.
+259|Amacı:
+260|Örnek
+261|Güç
+262|Zafer
+263|Bilmekte fayda var
+264|Çıkar
+265|Ekle
+266|Belediye Başkanı gizli oya ihtiyaç duyar: oyu çift sayılır ve kimse bilmez.
+267|Gizli oya geç
+268|Gizli oy açık.
+269|Kâhin davetsiz sayısını bilir: sadece bu sayı gizliyse işe yarar (Kaos modu ya da oyunda bir Bukalemun varsa).
+270|Kâhin de çıkarıldı: Bukalemun olmadan davetsiz sayısı bellidir.
+271|{players} oyuncuyla en fazla {n} rol olur: önce birini çıkarın.
+272|{players} oyuncuyla en fazla {n} rol olur: önce birini çıkarın.
+273|Bu ayarla roller dağıtılamıyor: oyuncu ekleyin ya da davetsiz sayısını değiştirin.
+274|hiç
+275|Kaç davetsiz?
+276|Her oyunda 0 ile {max} arasında rastgele belirlenir. Kimse kaç tane olduğunu bilmez.
+277|Kaosta kaç davetsiz
+278|Çubuklar 0, 1, 2… davetsiz olma ihtimalini gösterir.
+279|Farklı bir soru alırlar… bunu bilmeden.
+280|Davetsiz sayısı
+281|{n} davetsiz (önerilen)
+282|{count} davetsiz (önerilen)
+283|önerilen
+284|{name} nasıl oynar?
+285|Bir eksik
+286|Bir fazla
+287|Eklemek için bir role dokun, nasıl oynandığını görmek için <strong>?</strong> işaretine.
+288|Rastgele dağıtılan roller
+289|{n} oyuncu için dengelendi. Nasıl oynandığını görmek için bir role dokun.
+290|Yeni çekiliş
+291|Dengele
+292|Kim kime karşı oynuyor?
+293|Nasıl oynanır
+294|Basit
+295|Davetsizler var, güç yok.
+296|Rollü
+297|Sen seçersin.
+298|Sürpriz
+299|Rastgele roller.
+300|Hepsi
+301|Kolay
+302|Orta
+303|Uzman
+304|Asla
+305|Bazen
+306|Sık sık
+307|{title}: {value}. {hint}
+308|Sınırsız
+309|Serbest
+310|{n} aktif çift
+311|{n} aktif çift
+312|{n} çift
+313|Kilitli
+314|Sorular ve ayarlar
+315|Sorular
+316|Sadece Klasik kalsın
+317|Hepsini seç
+318|Seçmek için bir pakete dokun. Sorular seçili paketlerden çekilir.
+319|Diğer paketler
+320|{n} tanesinin kilidi açılacak
+321|Temel
+322|Temalı
+323|Mevsimlik koleksiyonlar
+324|Kişisel
+325|Tartışma süresi
+326|Tartışma uzunluğu
+327|Gelişmiş ayarlar
+328|{n} değişti
+329|{n} değişti
+330|İsteğe bağlı
+331|Değiştirmek için bir kutuya dokun.
+332|Oylama
+333|Birlikte
+334|Gizli
+335|Yüksek sesle, hep birlikte
+336|Sırayla, gizlice
+337|Çekimser kalma
+338|İzinli
+339|Yasak
+340|“Kimse” diye oy verme
+341|Kendine oy verme
+342|İzinli
+343|Yasak
+344|Kendini işaret etme
+345|Evet
+346|Hayır
+347|Maskesi düşen davetsiz soruyu tahmin eder: +1
+348|Soru oylamaya kadar gizli
+349|Cevap süresi
+350|Oyuncu başına bir sayaç
+351|Cevapları not et
+352|Yazılı kayıt tut
+353|Zorluk
+354|Az çok birbirine yakın sorular
+355|Ayna turları
+356|Sorular arasında sadece tek bir kelime değişir
+357|Dengeleme
+358|Otomatik
+359|Kapalı
+360|Grubuna uyum sağlar
+361|Özeti gör
+362|Nasıl oy verilir?
+363|Herkes aynı anda parmağıyla işaret eder. Hızlı, yüksek sesle.
+364|Telefon elden ele dolaşır, herkes tek başına oy verir. Belediye Başkanı için gerekli.
+365|Belediye Başkanı çıkarıldı: gizli oya ihtiyacı var.
+366|Herkese {n} saniye, sonra sıradaki oyuncuya geçilir.
+367|Sayaç yok: acele etmeyin.
+368|Soru zorluğu
+369|Her şeyden biraz (önerilen).
+370|İki soru epey farklı: davetsiz çabuk fark edilir.
+371|Birbirine yakın sorular.
+372|Birbirine çok yakın sorular: her şey ayrıntılarda.
+373|Her zaman iki net şekilde farklı soru.
+374|Ara sıra sadece tek bir kelime değişir (“hafta içi” / “hafta sonu”).
+375|Sadece tek kelimenin değiştiği turlar daha sık. Uzmanlar için.
+376|Kilitli paket
+377|Koleksiyon {window} ücretsiz. Yılın geri kalanında “Hepsinin kilidini aç” içinde yer alır.
+378|Bu paketin kilidi mağazadan açılır.
+379|Sonra
+380|Mağazayı gör
+381|Önce “Sorularım” bölümünde çift ekleyin.
+382|Düzenle
+383|Hazır mısınız?
+384|Moda
+385|3 can
+386|Kimler oynuyor
+387|1 sıfır hasta · {n} bulaştırma
+388|1 sıfır hasta · {n} bulaştırma
+389|{n} şüpheli açıklandı
+390|{n} şüpheli açıklandı
+391|Şüpheliler: bilinmiyor ({min} ile {max} arası)
+392|Sorular
+393|Ayarlar
+394|Tartışma {n} sn
+395|Sınırsız tartışma
+396|birlikte oylama
+397|gizli oy
+398|rövanş
+399|cevap için {n} sn
+400|dengeleme yok
+401|Neden?
+402|Seansı başlat
+403|Oyunu başlat
+404|{title}: şu an ücretsiz koleksiyon. Diğerleri “Hepsinin kilidini aç” içinde yer alır.
+405|Her koleksiyon kendi sezonunda ücretsizdir (sıradaki: {title}, {n} gün sonra) ve yıl boyunca “Hepsinin kilidini aç” içinde yer alır.
+406|Her koleksiyon kendi sezonunda ücretsizdir (sıradaki: {title}, {n} gün sonra) ve yıl boyunca “Hepsinin kilidini aç” içinde yer alır.
+407|Her koleksiyon kendi sezonunda ücretsizdir ve yıl boyunca “Hepsinin kilidini aç” içinde yer alır.
+408|oldukça kolay
+409|oldukça ince
+410|orta zorlukta
+411|Yeni grup: başlangıç için {level} sorular. Seviye her oyundan sonra ayarlanacak.
+412|{level} sorular öncelikli.
+413|Zorluk elle ayarlandı: soru ayarlaması duraklatıldı.
+414|Bu grup {n} oyun oynadı. {diff}
+415|Bu grup {n} oyun oynadı. {diff}
+416| ve 
+417|Nötr
+418|Konu dışı
+419|Konuya uygun
+420|Hepsini göster
+421|Karar…
+422|Açıklama
+423|Grup suçladı:
+424|Suçlanan
+425|Kimse
+426|Grup karar verdi: davetsiz yok.
+427|Hiçbir oyuncu yeterli oyu alamadı.
+428|Rolleri göster
+429|Kim kimdi
+430|tur {n}
+431|karşı taraf
+432|çoğunluk tarafı
+433|“{said}”
+434|Soruları göster
+435|Ayna turu
+436|Çoğunluk
+437|Alternatif soru (kimsede yoktu)
+438|{names} kişisinin hiç sorusu yoktu.
+439|{names} kişisinin hiç sorusu yoktu.
+440|{names} çoğunluğun sorusuna sahipti… ama davetsizler için oynuyordu.
+441|{names} çoğunluğun sorusuna sahipti… ama davetsizler için oynuyordu.
+442|Kararı gör
+443|Çoğunluk kazandı
+444|Kısmi zafer
+445|Çoğunluk kaybetti
+446|Sonuç
+447|Sonucu paylaş
+448|{name} Soytarı numarasını başardı!
+449|{name} rövanşı kazandı (+1).
+450|{name} rövanşı kaçırdı.
+451|{name}, Hain, şüphe tohumları ekti (+{n}).
+452|{name}, Hain, parmaklarının arasından kaydı (+{n}).
+453|{name}, Kukla, zorunlu cevabını suçlanmadan söyledi (+3).
+454|Sıfır hasta: <strong>{name}</strong>
+455|{n}. turdan sonra bulaşan: <strong>{name}</strong>
+456|tur {n} → {name} (bulundu!)
+457|tur {n} → {name} (kaçırıldı)
+458|Taramalar: {list}.
+459|{name} Belediye Başkanı'ydı: oyu çift sayıldı.
+460|−1 can
+461|Elendi
+462|Oylar nasıl sayıldı
+463|Gecenin özeti
+464|Kazananı gör
+465|Sonraki oyun
+466|Tekrar oyna
+467|Seansı bitir
+468|Kuralları değiştir
+469|Ana sayfa
+470|Seans bitirilsin mi?
+471|Sıralama mevcut canlara göre yapılacak.
+472|Bitir
+473|Oy sayımı
+474|Bu cihazda görsel oluşturulamıyor.
+475|Geceyi paylaş
+476|İsimleri göster
+477|Sadece herkes kabul ederse.
+478|Dikey paylaşım görseli
+479|Kaydetmek ya da göndermek için görsele uzun bas. Hiçbir fotoğraf, hiçbir ses kaydedilmez.
+480|Gecenin özeti
+481|Paylaş
+482|Bu gece henüz oyun yok
+483|Özet, biten oyunlarla dolar.
+484|oyun
+485|doğru suçlama (gizli oy)
+486|doğru suçlama
+487|Kupalar
+488|Unvanlar
+489|Sıralama
+490|{n} oyun
+491|{n} oyun
+492|{n} puan
+493|Gece saat {time} itibarıyla başladı. 8 saat oyun oynanmazsa yeni bir gece başlar.
+494|Yeni gece başlat
+495|Yeni gece mi?
+496|Özet sıfırdan başlar. Genel istatistikler korunur.
+497|Baştan başla
+498|Hayatta Kalma seansı
+499|{n} oyun oynandı. Her oyun yine bağımsız bir tur.
+500|{n} oyun oynandı. Her oyun yine bağımsız bir tur.
+501|Seyirci
+502|Seyirciler dinler ve yorum yapar ama artık kart almaz, oy vermez.
+503|Seansın sonu
+504|Ortak zafer
+505|Son hayatta kalan
+506|Beraberlik bozma: kalan can, sonra en az suçlanma, sonra puan.
+507|Pasaportlar
+508|Pasaport oluştur ve güncelle
+509|Her isim için bir pasaport, her oyun sonunda güncellenir. Hesap yok: bu telefonda kalır.
+510|Kapalı: yeni pasaport yok, mevcutlar da artık değişmez. Genel istatistikler ve geçmiş devam eder.
+511|Pasaport yok
+512|Bir oyun bitirin: her oyuncu kendi pasaportunu alır.
+513|Bir sonraki oyunda oluşturulması için pasaportları açın.
+514|{n} galibiyet
+515|{n} galibiyet
+516|{name} pasaportunu sil
+517|Tüm pasaportları sil
+518|Bir pasaportu silmek, bu telefondaki o ismin istatistiklerini siler. Oyun geçmişi korunur. Silinen pasaport, o isim tekrar oynarsa yeniden oluşturulur (pasaportlar kapalıysa hariç).
+519|Gizli mod açık
+520|Yeni oyunlar pasaportları güncellemez.
+521|{name} pasaportu silinsin mi?
+522|İstatistikleri bu telefondan silinecek. Oyun geçmişi korunur.
+523|Sil
+524|Pasaport silindi.
+525|Tüm pasaportlar silinsin mi?
+526|{n} pasaport bu telefondan silinecek. Oyun geçmişi korunur.
+527|{n} pasaport bu telefondan silinecek. Oyun geçmişi korunur.
+528|Hepsini sil
+529|Tüm pasaportlar silindi.
+530|Pasaport
+531|HORS SUJET Pasaportu
+532|İlk oyun: {date}
+533|Avatarı değiştir
+534|oyun
+535|galibiyet · %{pct}
+536|galibiyet · %{pct}
+537|puan
+538|en iyi seri
+539|yakalanmadan şüpheli olma
+540|doğru gizli oy
+541|Unvanlar
+542|Favori roller
+543|Henüz özel rol oynanmadı.
+544|Rol koleksiyonu · {got}/{total}
+545|Son oyun: {date}.
+546|Soytarı {n} kez başarıldı.
+547|Kazanılan rövanşlar: {n}.
+548|Bu pasaportu sil
+549|{name} avatarı
+550|İstatistikleri bu cihazdan silinecek. Oyun geçmişi korunur.
+551|Bu dil şu an yüklenemiyor.
+552|Tüm sorular çevrildi: {total} paketin {total} tanesi.
+553|{n} çift
+554|Kilidi açık
+555|Kilidini aç
+556|Mağaza
+557|Test sürümü
+558|Uygulama içi satın alımlar (App Store, Google Play) bu web sürümüne bağlı değil. “Kilidini aç”, içeriği denemeniz için bu cihazda ücretsiz açar. Gösterilen fiyatlar referans fiyatlardır.
+559|Her zaman ücretsiz
+560|Hepsinin kilidini aç
+561|Temel paketler
+562|Temalı paketler
+563|Sezonları boyunca ücretsiz, yıl boyunca “Hepsinin kilidini aç” içinde yer alır. Ayrı satın alma yok.
+564|{n} çift · {window} ücretsiz
+565|{n} çift · {window} ücretsiz
+566|Ücretsiz
+567|Kilidi açıldı
+568|Sezon dışı
+569|Seçenekler
+570|“Reklamsız”: bu sürümde hiç reklam yok. Bu ürün mobil uygulama için planlandı.
+571|Satın alımları geri yükle
+572|“{title}” paketinin kilidi açılsın mı?
+573|Test sürümü: ödeme yok. İçeriğin kilidi sadece bu cihazda açılır.
+574|Ücretsiz aç
+575|{title} açıldı.
+576|Bu cihazda {n} içeriğin kilidi açıldı.
+577|Bu cihazda {n} içeriğin kilidi açıldı.
+578|Bu cihazda geri yüklenecek satın alım yok.
+579|Sorularım
+580|Kendi çiftlerin
+581|Kendi şakalarınla ve göndermelerinle kendi sorularını yaz. Resmi paketlere karışırlar.
+582|“Sorularım” içeriğinin kilidi mağazadan açılır.
+583|{n} aktif
+584|{n} aktif
+585|Son eklenenler
+586|Sırala
+587|Henüz çift yok
+588|Örnek: “Hazırlanman ne kadar sürüyor?” / “İşe gitmen ne kadar sürüyor?”
+589|seviye {n}
+590|Aktif
+591|Pasif
+592|Bunlarla oynamak için oyun seçeneklerinde “Sorularım” paketini işaretleyin.
+593|Çift ekle
+594|Bu çift silinsin mi?
+595|Bu cihazdan kalıcı olarak kaldırılacak.
+596|Çifti düzenle
+597|Yeni çift
+598|Soru A
+599|Hangi ülkeyi görmek isterdin?
+600|B sorusu, neredeyse aynı
+601|Hangi ülkede yaşamak isterdin?
+602|Cevap türü
+603|Seviye
+604|İpucu: iki soru da aynı türde cevap istemeli (iki süre, iki ülke…).
+605|Kaydet
+606|İstatistikler
+607|Yeni oyunlar kaydedilmiyor.
+608|biten oyun
+609|oyuncu
+610|Gecenin özeti
+611|Şimdilik gösterilecek bir şey yok
+612|Bir oyun bitirin: istatistikler hesapsız olarak bu telefonda kalır.
+613|Oyuncuya göre
+614|Oyuncu
+615|Oyunlar
+616|Galibiyetler
+617|Puan
+618|Blöfler
+619|Doğru oylar
+620|Soytarı
+621|Rövanşlar
+622|Geçmiş
+623|davetsiz
+624|İstatistikleri sil
+625|İstatistikler silinsin mi?
+626|Oyunlar, unvanlar ve geçmiş bu cihazdan silinecek.
+627|Sil
+628|Ayarlar
+629|Ses
+630|Ses efektleri
+631|Titreşim
+632|Destekleyen telefonlarda.
+633|Bu sürümde fon müziği yok.
+634|Erişilebilirlik
+635|Animasyonları azalt
+636|3D çevirme olmadan kartlar, konfeti yok.
+637|Yazı boyutu
+638|Normal
+639|Büyük
+640|Çok büyük
+641|Yüksek kontrast
+642|Mevsimlik tema
+643|Ana ekran dekoru ve sezonun koleksiyonu (Cadılar Bayramı, Yılbaşı, yaz, okula dönüş, tatiller).
+644|Varsayılan oyun
+645|Birlikte
+646|Varsayılan oylama
+647|Davetsizin rövanşı
+648|Cevaplar
+649|Cevap süresi
+650|Kaos modu
+651|Kaos modu dağılımı
+652|İlk oyundan önce öğretici
+653|Bu ayarlar yeni kurulumlarda geçerli olur. Son kurulumun hatırlanmaya devam eder.
+654|Son kurulumu unut
+655|Veriler ve gizlilik
+656|Gizli mod
+657|Oyunlar istatistiklere ve geçmişe eklenmez.
+658|Oyuncu pasaportları
+659|Her isim için bir profil (istatistikler, favori roller). Kapalıyken: yeni oluşturma ve güncelleme yok.
+660|Her şey bu cihazda kalır: isimler, istatistikler, sorular, ayarlar. Hesap yok, veri gönderimi yok, bu sürümde reklam ve ölçümleme yok.
+661|Dikkat: yerel depolama tarayıcı tarafından engelleniyor, kapatınca hiçbir şey saklanmayacak.
+662|Soru rotasyonunu sıfırla
+663|Grup dengelemesini sıfırla
+664|Kayıtlı isimleri unut
+665|Tüm verileri sil
+666|Hakkında
+667|Dil: Türkçe. Arayüz başka dilleri almaya hazır.
+668|sürüm {v} (web, test) · {packs} pakette {pairs} resmi çift · 3 ile 16 oyuncu.
+669|Tüm kurallar
+670|Silinecek pasaport yok.
+671|Son kurulum unutuldu.
+672|İsimler unutulsun mu?
+673|Kayıtlı oyuncu listesi temizlenecek.
+674|Unut
+675|İsimler unutuldu.
+676|Dengeleme sıfırlansın mı?
+677|Grup seviyeleri ve rol dağılımı sıfırdan başlar.
+678|Sıfırla
+679|Dengeleme sıfırlandı.
+680|Rotasyon sıfırlansın mı?
+681|Daha önce oynanan çiftler bir sonraki oyundan itibaren tekrar gelebilir.
+682|Rotasyon sıfırlandı.
+683|Tüm veriler silinsin mi?
+684|İsimler, istatistikler, kişisel sorular, testte açılan içerikler ve ayarlar bu cihazdan silinecek.
+685|Hepsini sil
+686|Tüm veriler silindi.
+687|Gruplarının dengelemesi
+688|oldukça kolay sorular
+689|oldukça ince sorular
+690|orta zorlukta sorular
+691|Çoğunluk yaklaşık <strong>%{pct}</strong> başarılı · {level}
+692|Seviye ayarlanmadan önce {n} oyun daha · {level}
+693|Seviye ayarlanmadan önce {n} oyun daha · {level}
+694|Son oyunlar
+695|galibiyet
+696|kısmi
+697|yenilgi
+698|KAOS MODU
+699|BLITZ MODU
+700|HAYATTA KALMA MODU
+701|KÖR MOD
+702|OYUN
+703|ÇOĞUNLUK
+704|KİMSEDE YOKTU
+705|Aynı gece. Aynı soru değil.
+706|GECENİN ÖZETİ
+707|%{n} doğru suçlama
+708|Test sürümü: yerel kilit açma, ödeme yok
+709|Bilinmeyen ürün.
+710|Oyun sürüyor
+711|{n} oyuncu
+712|Bırak
+713|Hayatta Kalma seansı sürüyor
+714|{n} hayatta kalan
+715|{n} hayatta kalan
+716|Bitir
+717|Kayıt onarıldı
+718|Yerel verilerin bir kısmı okunamıyordu ve sıfırlandı.
+719|Sezon koleksiyonu
+720|{dates} ücretsiz.
+721|Oyna
+722|Aynı grup, aynı kurallar
+723|Menü
+724|Oyun bırakılsın mı?
+725|Skorlara ve istatistiklere sayılmayacak.
+726|Hayatta Kalma seansı bitirilsin mi?
+727|Mevcut canlar silinecek. Daha önce oynanan oyunlar istatistiklerde kalır.
+728|kart dağıtımı
+729|cevaplar
+730|tartışma
+731|oylama
+732|sonuçlar
+733|Tek bir telefon
+734|Elden ele dolaşır. Herkes kartına gizlice bakar, sonra gizler.
+735|Neredeyse aynı soru
+736|Neredeyse herkes aynı soruyu alır. Bir ya da birkaç oyuncu farklı ama çok yakın bir soru alır. Bunu bilmezler.
+737|Yüksek sesle cevap ver
+738|Herkes sorusunu hiç okumadan cevabını verir. Tuhaf bir cevap masum olabilir.
+739|Tartışın, oy verin
+740|Kimin konu dışı olduğunu bulun. Sonra her şey açıklanır: roller, sorular, puanlar. Bir oyun = bir tur.
+741|Slayt {i} / {n}
+742|Geri
+743|Başlayalım
+744|Bitti
+745|İleri
+746|Amaç
+747|Mantığı
+748|Çoğunluk gizlice bir soru alır. Bir ya da birkaç <strong>davetsiz</strong> farklı ama çok yakın bir soru alır, üstelik bunu bilmeden. Herkes sorusunu söylemeden yüksek sesle cevap verir. Grup tartışır, sonra konu dışı kalanların maskesini düşürmek için oy verir.
+749|<strong>3 ile 16 oyuncu, tek bir telefon. Bir oyun = tek bir tur.</strong> Sonra: tekrar oyna, kuralları değiştir ya da çık.
+750|Sorunu unuttun mu? Cevaplar ve tartışma sırasında “Sorumu tekrar gör” bir oyuncunun kartına, dağıtımdaki gibi tek başına bakmasını sağlar. Bakarken tartışma sayacı durur.
+751|Modlar
+752|Davetsiz sayısı açıklanır.
+753|Varsayılan mod. Sıradan davetsizler davetsiz olduklarını bilmez.
+754|Sıfır, bir ya da birkaç davetsiz. Kimse bilmez.
+755|Davetsiz sayısı rastgele belirlenir ve asla açıklanmaz. Oylamada “Davetsiz yok” da geçerli bir cevaptır: çoğunluk doğru tahmin ederse kazanır.
+756|Cevap için 5 saniye, tartışma için 20.
+757|Her oyuncunun cevap vermek için bir sayacı var; süre dolunca sıra sonraki oyuncuya geçer. Süreler oyundan önce ayarlanır.
+758|3 can, birkaç oyun, tek bir hayatta kalan.
+759|Hayatta Kalma seansı bağımsız oyunları art arda dizer. Herkes 3 canla başlar.
+760|Maskesi düşen şüpheli: −1 can.
+761|Haksız yere suçlanan masum: −1 can.
+762|Suçlanan Soytarı bir şey kaybetmez: amacı buydu.
+763|0 canda seyirci olursun: dinlersin ama artık oy vermezsin.
+764|Seans 3'ten az oyuncu kalınca biter. En çok canı olan kazanır; beraberlikte en az suçlanan, sonra en çok puanı olan. Tam beraberlik: ortak zafer.
+765|Oylamadan önce hiçbir soru gösterilmez.
+766|Normal mod gibi, ama çoğunluğun sorusu oylamadan önce asla açıklanmaz. Böylece davetsizler davetsiz olduklarını öğrenmez: herkes sadece cevaplara ve tartışmaya güvenebilir. Suçlamalar çok daha zor.
+767|Çalışması için rövanşa gerek yok. Rövanş açıksa buna eklenir: maskesi düşen şüpheliler yine de soruyu tahmin etmeye çalışır.
+768|Kör varyant, diğer modların (Kaos, Blitz, Hayatta Kalma) gelişmiş ayarlarından da açılabilir.
+769|Davetsiz diğerlerine bulaştırır.
+770|5 oyuncudan itibaren. Başta sadece bir oyuncuda davetsizlerin sorusu var: bunu bilen <strong>sıfır hasta</strong>.
+771|Oyun birkaç cevap turundan oluşur: her turda herkes yeni bir cevap verir.
+772|İki tur arasında herkes gözlerini kapatır; sıfır hasta telefonu alır ve bir oyuncuya bulaştırır. Sonra herkes kartına tekrar bakar: bulaşan oyuncu yeni sorusunu öğrenir ve artık virüs için oynar.
+773|Her turun sonunda (sonuncusu hariç) <strong>tarama</strong>: grup sıfır hasta olduğunu düşündüğü kişiyi seçebilir ya da geçebilir. Bulunursa: salgın biter, artık bulaştırma olmaz, geriye sadece bulaşık olanların maskesini düşürmek kalır. Kaçırılırsa: sıfır hasta +1 alır.
+774|Kimse iki kez bulaşamaz: sıfır hasta her zaman sağlam bir oyuncu seçer.
+775|6 oyuncuya kadar 1 bulaştırma, 10'a kadar 2, ötesinde 3. Maskesi düşürülecek bulaşık sayısı açıklanır.
+776|Puanlar: davetsizlerdeki gibi (maskesi düşmeyen her bulaşık için +2) ve sıfır hasta için hiç maskesi düşmeyen her bulaşık başına +{pts}.
+777|Değerli ipucu: bir turdan diğerine yön değiştiren cevap.
+778|Roller (isteğe bağlı)
+779|Varsayılan olarak kapalı. Üç ailede on rol, her birinin kendi rengi var. Bukalemun kart dağıtımı sırasında ailesini seçer ve kartı seçtiği tarafın rengine bürünür.
+780|{n} oyuncuda {max}
+781|Oyunun anlaşılır kalması için rol sayısı grup büyüklüğüne göre sınırlıdır: {list}. “Dengeli roller oluştur” düğmesi bu sınır içinde, dengeli bölgede kalan rastgele bir set çeker.
+782|Oylama
+783|<strong>Birlikte</strong> (varsayılan): grup anlaşır ve şüphelileri telefonda seçer.
+784|<strong>Gizli</strong>: telefon elden ele dolaşır.
+785|Şüpheli sayısı açıklanmışsa (K): en çok oy alan K oyuncu suçlanır. Sınırda beraberlik olursa: beraber kalanlar şüpheden yararlanır.
+786|Sayı bilinmiyorsa: oy kullananların yarısından fazlası tarafından gösterilen her oyuncu suçlanır.
+787|Çekimserler sayılmaz. Kendine oy vermek varsayılan olarak yasak.
+788|Belediye Başkanı oyunda: oyu çift sayılır, kim olduğu belli edilmeden otomatik uygulanır.
+789|Rövanş
+790|İsteğe bağlı. Bu durumda çoğunluğun sorusu oylamadan sonraya kadar gizli kalır. Maskesi düşen her şüpheli (Sahtekâr ve Bukalemun dahil) soruyu tahmin etmeye çalışır; grup yeterince yakın olup olmadığına karar verir. Başarılırsa: +{pts} puan.
+791|Rövanş yoksa çoğunluğun sorusu tartışma sırasında gösterilir.
+792|Puanlar
+793|Maskesi düşen her şüpheli: çoğunluğun her üyesi için +{pts} (gizli oylamada: işaret ettiğin her şüpheli için +1).
+794|Davetsiz olmayan oyunu doğru görmek: çoğunluğa +{pts}.
+795|Maskesi düşmeyen şüpheli: +{pts}.
+796|Başarılı rövanş: +{pts}.
+797|Suçlanan Soytarı: +{bouffon}. Suçlanmayan Kukla: +{pantin}.
+798|Hain: suçlanmazsa +{pts}, haksız yere suçlanan her masum için +{per} (en fazla {max}). Rövanş yok: soruyu zaten biliyordu.
+799|Yanlış suçlama: 0. Yarıda bırakılan oyun: puan yok.
+800|Akıllı dengeleme
+801|Varsayılan olarak açık, gelişmiş ayarlardan kapatılabilir. Kuralları asla değiştirmez ve hiçbir şey açıklamaz.
+802|Oyuncu sayısına göre <strong>önerilen ayar</strong>: 6'ya kadar 1 davetsiz, 11'e kadar 2, ötesinde 3 (grubun seviyesine göre ayarlanır).
+803|<strong>Denge göstergesi</strong>: seçilen kurulumla çoğunluğun şans tahmini ve dengelemek için ipuçları. Hedef bölge: çoğunluk oyunların %45 ile %70 arasını kazanır.
+804|<strong>Otomatik dengeleme</strong>: bölge dışındayken bir düğme, oyunu bölgeye döndüren en küçük değişikliği önerir (bir ila üç ayar: davetsizler, rol, zorluk, varyant…). Onayınız olmadan hiçbir şey uygulanmaz; oyuncular, paketler ve mod değişmez.
+805|<strong>Uyarlanabilir zorluk</strong>: grubunuz davetsizleri neredeyse hep yakalıyorsa daha ince çiftler daha sık çıkar; sık sık tuzağa düşüyorsa daha basit olanlar.
+806|<strong>Adil dağılım</strong>: az önce davetsiz olan ya da rol alan bir oyuncunun hemen tekrar alma ihtimali düşüktür. Çekiliş yine de rastgele kalır.
+807|Mevsimlik koleksiyonlar
+808|Cadılar Bayramı, Yılbaşı, yaz, okula dönüş ve kış ve bahar tatillerinin her birinin kendi soru koleksiyonu var; sezonu boyunca ücretsiz (cihazın tarihine göre) ve yıl boyunca “Hepsinin kilidini aç” içinde yer alır. Ana ekran sezon boyunca görünümünü değiştirir; tema Ayarlar'dan kapatılabilir.
+809|Ayna turları
+810|Bazı çiftler sadece tek bir ayrıntıyla farklıdır (“hafta içi” / “hafta sonu”). Sadece açıklamada belirtilirler. Ne sıklıkla çıkacakları gelişmiş ayarlardan ayarlanır.
+811|Bir hata oluştu.
+812|Hay aksi, ekran kullanılamıyor
+813|Bilinmeyen hata
+814|Verilerin kaybolmadı. Devam etmek için ana sayfaya dön.
+815|Ana sayfaya dön
+816|Geri
+817|Adım {i} / {n}
+818|Daha az
+819|Daha fazla
+820|{n} can
+821|{n} can
+822|Tahmini denge
+823|Çoğunluk oyunların yaklaşık %{pct} kadarını kazanırdı
+824|Davetsizlerin avantajı

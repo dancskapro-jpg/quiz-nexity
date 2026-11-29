@@ -1,0 +1,823 @@
+825|Wyważony
+826|Przewaga większości
+827|Większość wygrałaby około <strong>{n} partii na 10</strong>
+828|{n} podejrzany średnio
+829|{n} podejrzanych średnio
+830|Żeby wyrównać szanse:
+831|Szacunek projektanta gry, dopracowywany na podstawie wyników waszej grupy.
+832|Prowadzą śledztwo i mają wskazówki.
+833|Przeciwnicy
+834|Blefują, ukrywają się, zrzucają oskarżenia na innych.
+835|Neutralni
+836|Grają dla siebie.
+837|Wybiera swoją rodzinę podczas rozdawania kart.
+838|Bez roli
+839|Odpowiadaj. Słuchaj. Podejrzewaj.
+840|Masz „Ile minut spędzasz pod prysznicem?” i odpowiadasz „10 minut”. Jeśli ktoś powie „45 minut”, to pewnie miał inne pytanie.
+841|Wyłapać tych, którzy nie odpowiadają na to samo pytanie co ty.
+842|Brak.
+843|Twoja strona demaskuje podejrzanych.
+844|Jasnowidz
+845|Wie ilu. Nie wie kto.
+846|Jego karta mówi: 2 podejrzanych. Grupa znalazła jednego? Naciska: „Jest jeszcze jeden, szukajcie dalej!”
+847|Pomóc większości, nie zdradzając się.
+848|Zna dokładną liczbę podejrzanych (intruzów, Oszustów, Zdrajców, Iluzjonistów, Wyroczni i Kameleonów, którzy przeszli na stronę intruzów).
+849|Zwycięstwo większości, bez dodatkowego bonusu.
+850|Dostępny tylko wtedy, gdy liczba podejrzanych jest nieznana (tryb Chaos lub Kameleon w grze).
+851|JESTEŚ JASNOWIDZEM
+852|Znasz sekret, którego nie zna nikt inny.
+853|Burmistrz
+854|Jego głos liczy się podwójnie.
+855|Dan jest Burmistrzem i głosuje przeciwko Hugonowi. Hugo dostaje 4 głosy zamiast 3 i zostaje oskarżony, a nikt nie wie, czyj głos się podwoił.
+856|Przekonać innych… i się nie pomylić.
+857|W tajnym głosowaniu jego głos liczy się podwójnie. Aplikacja robi to, nie ujawniając, kim jest.
+858|Wymaga tajnego głosowania: przy głosowaniu wspólnym jego moc nie mogłaby zadziałać.
+859|Burmistrz przekonany co do niewłaściwej osoby może przechylić losy partii.
+860|JESTEŚ BURMISTRZEM
+861|W głosowaniu twój głos będzie liczył się podwójnie.
+862|Nikt się o tym nie dowie.
+863|Wróżbita
+864|Zerka na drugie pytanie.
+865|Jego wskazówka: „Temat: łazienka. Oczekiwana odpowiedź: czas trwania.” Kiedy Emma odpowiada „20 minut” trochę niezręcznym tonem, zaczyna ją podejrzewać.
+866|Użyć wskazówki, żeby pokierować dyskusją.
+867|Dostaje wskazówkę o pytaniu intruzów: jego temat i rodzaj oczekiwanej odpowiedzi. Nie zna liczby intruzów.
+868|Wskazówka jest cenna, ale nie wystarczy, żeby od razu znaleźć intruzów.
+869|JESTEŚ WRÓŻBITĄ
+870|Zerkasz na pytanie intruzów.
+871|Alchemik
+872|Jedno słowo. Tylko jedno.
+873|Jego słowo kluczowe: „czekać”. Kiedy Lucas odpowiada „20 minut, to mnie wkurza”, domyśla się, że Lucas mówił o czekaniu.
+874|Wykorzystać słowo kluczowe, nie wyglądając samemu na intruza.
+875|Dostaje słowo kluczowe z pytania intruzów, dobrane tak, żeby nie zdradzać go wprost.
+876|Jeśli przesadzi, to on będzie podejrzany.
+877|JESTEŚ ALCHEMIKIEM
+878|Słowo z drugiego pytania wpadło do twojego kotła.
+879|Oszust
+880|Bez pytania. Samo tupet.
+881|Nie ma żadnego pytania. Inni mówią „10 min”, „kwadrans”… On odpowiada „12 minut”, nie mając pojęcia, o co chodzi.
+882|Nie dać się zdemaskować.
+883|Od początku wie, że jest podejrzany.
+884|Wygrywa, jeśli nie zostanie oskarżony (+2). Zdemaskowany może spróbować rewanżu.
+885|Nigdy nie odpowiada pierwszy.
+886|Liczy się jako podejrzany do zdemaskowania.
+887|JESTEŚ OSZUSTEM
+888|Nie masz żadnego pytania.
+889|Słuchaj innych.
+890|Wymyśl wiarygodną odpowiedź.
+891|Nie daj się zdemaskować.
+892|Zdrajca
+893|Dobre pytanie. Zła strona.
+894|Ma to samo pytanie co większość i odpowiada szczerze. W dyskusji oskarża niewinną Sarę, żeby ochronić prawdziwego intruza.
+895|Chronić intruzów i kierować oskarżenia na niewinnych.
+896|Dostaje pytanie większości, więc jego odpowiedzi są w pełni wiarygodne. Nie wie, kim są pozostali intruzi.
+897|Niezdemaskowany: +2. Każdy niesłusznie oskarżony niewinny: +1 (maksymalnie 2).
+898|Bez rewanżu: zna już pytanie większości.
+899|JESTEŚ ZDRAJCĄ
+900|Masz to samo pytanie co większość…
+901|… ale grasz dla intruzów. Nie wiesz, kim oni są.
+902|Chroń ich: kieruj podejrzenia na niewinnych.
+903|Iluzjonista
+904|Wtapia się w tło.
+905|Ma pytanie intruzów, ale wie, że większość odpowiada czasem trwania, więc mówi „15 minut” zamiast „w kuchni”.
+906|Dostaje pytanie intruzów i ograniczoną wskazówkę o pytaniu większości: rodzaj oczekiwanej odpowiedzi.
+907|Jak intruz: +2, jeśli nie zostanie oskarżony. Zdemaskowany może spróbować rewanżu.
+908|Wskazówka pomaga się wtopić, ale nie chroni całkowicie.
+909|JESTEŚ ILUZJONISTĄ
+910|Jesteś intruzem i o tym wiesz.
+911|Wyrocznia
+912|Bez pytania. Trzy wskazówki.
+913|Jego trzy wskazówki: „7:00”, „8:30”, „9:00”. Domyśla się, że chodzi o pobudkę, i z pewną miną rzuca „8:00” jako pierwszy.
+914|Wtopić się wśród niewinnych, nie dając się rozpoznać.
+915|Nie dostaje żadnego pytania, ale poznaje trzy możliwe odpowiedzi na pytanie większości. Musi sam zgadnąć temat i wymyślić wiarygodną odpowiedź.
+916|W przeciwieństwie do Oszusta może odpowiadać jako pierwszy.
+917|Żadnej mocy po udzieleniu odpowiedzi.
+918|Potrzebuje pytań z przykładowymi odpowiedziami (pakiet Klasyczny).
+919|JESTEŚ WYROCZNIĄ
+920|Nie znasz pytania.
+921|Ale masz trzy wskazówki.
+922|Błazen
+923|Bądź podejrzany. Z klasą.
+924|Odpowiada „3 godziny” na pytanie o prysznic, waha się, przeczy sam sobie… Jeśli grupa go oskarży, to on wygrywa.
+925|Dać się oskarżyć.
+926|Ma pytanie większości i gra tylko dla siebie.
+927|Głosowanie wspólne: zostać wskazanym. Tajne głosowanie: dostać ponad połowę oddanych głosów. Sukces: +3.
+928|Nie liczy się jako podejrzany: oskarżenie go to błąd większości.
+929|JESTEŚ BŁAZNEM
+930|Twoim celem nie jest znalezienie intruza.
+931|Twoim celem jest sprawić, żeby wszyscy uwierzyli, że to ty.
+932|Gracz (usunięty)
+933|Stawia na zwycięzcę.
+934|Rola usunięta z gry.
+935|Zgadnąć, która strona wygra.
+936|Przed głosowaniem w tajemnicy obstawia zwycięstwo większości albo intruzów.
+937|Trafny zakład: +3. Częściowe zwycięstwo większości: +1 niezależnie od zakładu. Chybiony zakład: 0.
+938|Żeby zachować tajemnicę, wszyscy typują wynik: liczy się tylko typ Gracza.
+939|Nie liczy się jako podejrzany.
+940|JESTEŚ GRACZEM
+941|Masz pytanie większości, ale grasz dla siebie.
+942|Przed głosowaniem w tajemnicy obstawisz zwycięską stronę.
+943|Marionetka
+944|Narzucona odpowiedź. Zero podejrzeń.
+945|Aplikacja narzuca jej „parasol”. Mówi to dokładnie tak, a potem się tłumaczy: „No tak, zawsze go biorę, na wszelki wypadek!” Nieoskarżona? Wygrywa.
+946|Powiedzieć narzuconą odpowiedź… i nie dać się oskarżyć.
+947|Dostaje pytanie większości oraz odpowiedź narzuconą przez aplikację, wybraną tak, żeby brzmiała nie na temat. Musi ją powiedzieć słowo w słowo, a potem przekonać wszystkich, że nie jest intruzem.
+948|Nieoskarżona: +3. Oskarżona: 0, a większość zmarnowała oskarżenie na niewinnej osobie.
+949|Musi powiedzieć dokładnie narzuconą odpowiedź.
+950|JESTEŚ MARIONETKĄ
+951|Aplikacja pociąga za sznurki.
+952|Gdy przyjdzie twoja kolej, powiedz dokładnie tę odpowiedź… a potem sam się postaraj, żeby cię nie oskarżono.
+953|Kameleon
+954|Wybierz swoją stronę. W tajemnicy.
+955|Zanim zobaczy swoje pytanie, wybiera „intruz”: dostaje pytanie intruzów i wygrywa razem z nimi, jeśli nie zostanie zdemaskowany.
+956|Wygrać ze stroną, którą wybrał.
+957|W tajemnicy wybiera, czy dołączyć do intruzów, czy do większości, a potem dostaje pytanie wybranej strony.
+958|Zwycięstwo wybranej strony. Po stronie intruzów jest podejrzanym do zdemaskowania.
+959|Wybór jest ostateczny.
+960|Nigdy nie widzi obu pytań.
+961|JESTEŚ KAMELEONEM
+962|Wybierz swoją stronę. Nikt nie dowie się, którą.
+963|Pacjent zero
+964|Wszystko zaczyna się od niego.
+965|Ma pytanie „Ile minut możesz czekać na autobus?”. Między rundami, gdy wszyscy mają zamknięte oczy, zaraża Leę, która dostaje to samo pytanie.
+966|Zarażać graczy, nie dając się wykryć.
+967|Między dwiema rundami odpowiedzi, gdy wszyscy zamykają oczy, zaraża gracza: ten dostaje jego pytanie i dołącza do jego strony.
+968|+2, jeśli nie zostanie oskarżony, +1 za każdego zarażonego, który nie zostanie zdemaskowany.
+969|Tylko tryb Wirus.
+970|JESTEŚ PACJENTEM ZERO
+971|Między rundami będziesz zarażać innych graczy.
+972|Zarażony
+973|Przeszedł na drugą stronę.
+974|Lea odpowiadała „10 minut” na pytanie o prysznic. Po zarażeniu dostaje pytanie o autobus: w następnej rundzie musi niepostrzeżenie zsunąć się w stronę „15 minut”.
+975|Dostaje pytanie pacjenta zero w trakcie gry i od teraz gra dla wirusa.
+976|Jak intruz: +2, jeśli nie zostanie oskarżony.
+977|JESTEŚ ZARAŻONY
+978|Twoje pytanie właśnie się zmieniło.
+979|Teraz grasz dla wirusa.
+980|miejsce
+981|liczba
+982|czas trwania lub moment
+983|coś do jedzenia lub picia
+984|przedmiot
+985|czynność
+986|zwierzę
+987|kolor
+988|marka lub aplikacja
+989|imię lub nazwa
+990|tytuł filmu, serialu lub gry
+991|coś związanego z muzyką (utwór, artysta, instrument…)
+992|zawód
+993|słowo lub krótkie zdanie
+994|krótka odpowiedź
+995|Najczęściej 1–2 intruzów (więcej w większych grupach), czasem żadnego.
+996|Ostry
+997|Więcej partii z kilkoma intruzami.
+998|Nieprzewidywalny
+999|Każda liczba ma takie same szanse.
+1000|Potrzeba co najmniej {n} graczy.
+1001|Maksymalnie {n} graczy.
+1002|Gracz {n} nie ma imienia.
+1003|„{name}…” ma więcej niż {n} znaków.
+1004|Dwóch graczy nazywa się „{name}”. Dodajcie inicjał, żeby ich rozróżnić.
+1005|Tryb Wirus wymaga co najmniej {n} graczy: musi być kogo zarażać.
+1006|Nieprawidłowa liczba dla roli {role}.
+1007|{role}: maksymalnie {n}.
+1008|Więcej ról specjalnych niż graczy.
+1009|Przy {players} graczach maksymalnie {n} rola specjalna, żeby partia pozostała czytelna (wybrano: {chosen}).
+1010|Przy {players} graczach maksymalnie {n} ról specjalnych, żeby partia pozostała czytelna (wybrano: {chosen}).
+1011|Burmistrz potrzebuje tajnego głosowania: jego głos liczy się podwójnie, a nikt o tym nie wie. Włączcie tajne głosowanie w opcjach albo usuńcie Burmistrza.
+1012|Jasnowidz zna liczbę podejrzanych: przydaje się tylko wtedy, gdy ta liczba jest nieznana. Przełączcie na tryb Chaos albo dodajcie Kameleona.
+1013|Nieprawidłowa liczba intruzów.
+1014|Potrzebny jest co najmniej jeden intruz lub Oszust: Kameleon mógłby dołączyć do większości i zostawić partię bez podejrzanego. Żeby grać z możliwością zera intruzów, wybierzcie tryb Chaos.
+1015|Zdrajca ma pytanie większości: potrzebny jest też co najmniej jeden intruz, Oszust lub Iluzjonista.
+1016|Potrzebny jest co najmniej jeden intruz (lub Oszust). Żeby grać z możliwością zera intruzów, wybierzcie tryb Chaos.
+1017|Przy {players} graczach może być co najwyżej {n} podejrzany (wliczając intruzów, role przeciwników i Kameleony), żeby większość dała się wyłonić. Obecne ustawienie: do {current}.
+1018|Przy {players} graczach może być co najwyżej {n} podejrzanych (wliczając intruzów, role przeciwników i Kameleony), żeby większość dała się wyłonić. Obecne ustawienie: do {current}.
+1019|Przy tych rolach tylko jedna osoba mogłaby znaleźć się po stronie większości. Usuńcie rolę neutralną (Błazen, Gracz) lub podejrzanego albo dodajcie graczy.
+1020|Rozkład trybu Chaos nie pozwala na żadne losowanie.
+1021|Tryb Blitz wymaga timera odpowiedzi i timera dyskusji.
+1022|Wybierzcie co najmniej jeden pakiet pytań.
+1023|Rola {role} została usunięta: liczba podejrzanych jest już znana.
+1024|Rola {role} została usunięta: wymaga tajnego głosowania.
+1025|O jednego intruza mniej, żeby zachować większość.
+1026|Rola {role} została usunięta, żeby partia była wyważona.
+1027|informacja dla większości
+1028|podwójny głos
+1029|wskazówka o drugim pytaniu
+1030|słowo kluczowe z drugiego pytania
+1031|bez pytania, improwizuje
+1032|dobre pytanie, zła strona
+1033|lepiej zamaskowany intruz
+1034|bez pytania, ale z trzema wskazówkami
+1035|fałszywy trop
+1036|narzucony fałszywy trop
+1037|niepewna strona
+1038|Dużo podejrzanych jak na tę grupę
+1039|Mało podejrzanych jak na tę grupę
+1040|Odpowiednia liczba podejrzanych
+1041|Duża grupa: więcej szumu w odpowiedziach
+1042|Mała grupa: liczy się każda odpowiedź
+1043|Łatwe pytania
+1044|Pytania dla ekspertów
+1045|Częste rundy lustrzane
+1046|Bez rund lustrzanych
+1047|Tryb Ślepy: pytanie ukryte do głosowania
+1048|Rewanż: pytanie ukryte do głosowania
+1049|Tajne głosowanie: mniej ustalania się
+1050|Bardzo krótka dyskusja
+1051|Nieznana liczba intruzów
+1052|Wirus: zarażeni zmieniają odpowiedź w trakcie gry
+1053|{role}: {reason}
+1054|Wasza grupa często demaskuje intruzów
+1055|Wasza grupa często daje się nabrać
+1056|Na {n} partię większość tej grupy wygrywa w około {pct}% przypadków.
+1057|Na {n} partii większość tej grupy wygrywa w około {pct}% przypadków.
+1058|Wyważona partia
+1059|Przewaga większości
+1060|Przewaga intruzów
+1061|Wybierzcie pytania dla ekspertów.
+1062|Włączcie wariant Ślepy.
+1063|Wybierzcie łatwe pytania.
+1064|Wyłączcie wariant Ślepy.
+1065|Dodajcie intruza.
+1066|Wypróbujcie tryb Ślepy: pytanie pozostaje ukryte do głosowania.
+1067|Ustawcie rundy lustrzane na „Często”.
+1068|Usuńcie rolę ze wskazówką (Jasnowidz, Wyrocznia, Alchemik).
+1069|Dodajcie Zdrajcę: chroni intruzów.
+1070|Dodajcie Błazna, żeby zamieszać.
+1071|Włączcie role: Błazen zamiesza w tropach.
+1072|Usuńcie intruza.
+1073|Usuńcie Zdrajcę.
+1074|Wróćcie do trybu Normalnego: pytanie zostanie pokazane podczas dyskusji.
+1075|Usuńcie Błazna.
+1076|Dodajcie Wyrocznię lub Alchemika: dostają wskazówkę.
+1077|Dodajcie Jasnowidza: zna liczbę podejrzanych.
+1078|Wydłużcie dyskusję.
+1079|Intruzów: {n} na {players} graczy.
+1080|Wasza grupa często wygrywa: o jednego intruza więcej i bardziej subtelne pytania.
+1081|Wasza grupa często daje się nabrać: o jednego intruza mniej i prostsze pytania.
+1082|Dyskusja {n} s: każdy ma czas, żeby się wypowiedzieć.
+1083|Zalecane głosowanie wspólne: tajne głosowanie trwałoby długo.
+1084|Oszust
+1085|Kameleon i Jasnowidz
+1086|O jednego intruza więcej
+1087|O jednego intruza mniej
+1088|Chaos „{preset}”
+1089|Pytania na każdym poziomie
+1090|Pytania średnie
+1091|Rundy lustrzane: nigdy
+1092|Rundy lustrzane: normalnie
+1093|Rundy lustrzane: często
+1094|Bez wariantu Ślepy
+1095|Wariant Ślepy
+1096|Bez rewanżu
+1097|Z rewanżem
+1098|Dłuższa dyskusja
+1099|Usuń: {role}
+1100|Dodaj: {role}
+1101|Sesja zakończona.
+1102|Brak pary pytań dla tych filtrów.
+1103|Wskaż {n} podejrzanego.
+1104|Wskaż {n} podejrzanych.
+1105|Wskaż {n} podejrzanego albo ogłoś „Brak intruza”.
+1106|Wskaż {n} podejrzanych albo ogłoś „Brak intruza”.
+1107|Wskaż od {min} do {max} podejrzanych albo ogłoś „Brak intruza”.
+1108|Wskaż od {min} do {max} podejrzanych.
+1109|Każdy wybiera maksymalnie {n} podejrzanego. Oskarżony zostaje gracz z największą liczbą głosów. Remis na granicy: wątpliwości działają na korzyść oskarżonych.
+1110|Każdy wybiera maksymalnie {n} podejrzanych. Oskarżonych zostaje {n} graczy z największą liczbą głosów. Remis na granicy: wątpliwości działają na korzyść oskarżonych.
+1111|Każdy wybiera swoich podejrzanych (maksymalnie {max}) albo „Brak intruza”. Oskarżony zostaje każdy gracz wskazany przez więcej niż połowę głosujących, którzy zabrali głos.
+1112|Każdy wybiera swoich podejrzanych (maksymalnie {max}). Oskarżony zostaje każdy gracz wskazany przez więcej niż połowę głosujących, którzy zabrali głos.
+1113|„Brak intruza” nie jest możliwy w tej partii.
+1114|Wybierz podejrzanych LUB „Brak intruza”, nie jedno i drugie.
+1115|Jeden gracz jest wybrany dwa razy.
+1116|Nieznany gracz.
+1117|Trzeba wskazać dokładnie {n} podejrzanego.
+1118|Trzeba wskazać dokładnie {n} podejrzanych.
+1119|Wskaż co najmniej {n} podejrzanego.
+1120|Wskaż co najmniej {n} podejrzanych.
+1121|Maksymalnie {n} podejrzany.
+1122|Wstrzymanie się od głosu jest wyłączone.
+1123|Wstrzymanie się: nie wybieraj nikogo.
+1124|Wybierz podejrzanych LUB „Brak intruza”.
+1125|Wybierz co najmniej jednego podejrzanego.
+1126|Nie możesz głosować na siebie.
+1127|Oddany głos: {n}
+1128|Oddane głosy: {n}
+1129|Wstrzymujących się: {n}
+1130|Wstrzymujących się: {n}
+1131|Głos Burmistrza liczy się podwójnie: łącznie {n} głosów.
+1132|Remis przy {n} głosach na granicy: wątpliwości działają na korzyść remisujących.
+1133|Nikt nie zagłosował: brak oskarżeń.
+1134|Oskarżonych zostaje {n} graczy z największą liczbą głosów.
+1135|Oskarżonych zostaje {n} graczy z największą liczbą głosów.
+1136|Próg oskarżenia: {threshold} głosów (ponad połowa z {expressed}).
+1137|Nie osiągnięto minimum i jest remis na czele: brak dodatkowego oskarżenia.
+1138|Nie osiągnięto zapowiedzianego minimum podejrzanych: oskarżony zostaje kolejny gracz z największą liczbą głosów.
+1139|Głosy na „Brak intruza”: {n}.
+1140|Grupa ogłasza: brak intruza.
+1141|Decyzja grupy.
+1142|40 par do stołu.
+1143|30 par o pracy i nauce.
+1144|40 par, żeby polecieć daleko.
+1145|40 par na imprezę.
+1146|20 par, które zbijają z tropu.
+1147|20 par kompletnie obok tematu.
+1148|30 niemal identycznych par.
+1149|30 par ze stadionu i szatni.
+1150|30 par dla kinomanów i serialoholików.
+1151|30 par z rytmem.
+1152|30 par ze wspomnień z długiej przerwy.
+1153|30 par z domowego zacisza.
+1154|30 par z sieci.
+1155|30 par pod gołym niebem.
+1156|30 par łatwych do zagrania z dziećmi.
+1157|30 par od Bożego Narodzenia po lato.
+1158|30 par z padem w ręku.
+1159|30 par z metra i okolicy.
+1160|30 par z wyobraźni.
+1161|30 par o filmach, serialach, gwiazdach i internecie.
+1162|30 par pachnących podwieczorkiem z dawnych lat.
+1163|40 błyskawicznych poleceń, idealnych do trybu Blitz.
+1164|Twórzcie własne pary.
+1165|Bez reklam
+1166|Usuwa reklamy po zakończeniu partii.
+1167|Wszystkie pakiety premium, obecne i przyszłe, kolekcje sezonowe przez cały rok oraz Moje pytania. Nie obejmuje „Bez reklam”.
+1168|Niedozwolone przejście: {from} → {to}
+1169|Działanie niemożliwe w fazie {phase} (oczekiwano: {expected}).
+1170|Niemożliwe: wszyscy gracze są Oszustami.
+1171|Kameleon nie wybrał jeszcze strony.
+1172|To nie jest kolej tego gracza.
+1173|Nie można ponownie zobaczyć karty w fazie {phase}.
+1174|Wskazówka o pytaniu intruzów
+1175|Słowo kluczowe z pytania intruzów
+1176|Wskazówka o pytaniu pozostałych
+1177|Nie można wybrać strony.
+1178|Kameleon musi najpierw wybrać.
+1179|Transkrypcja poza fazą odpowiedzi.
+1180|Pacjent zero zdemaskowany podczas badań w rundzie {round}, zanim kogokolwiek zaraził.
+1181|W tej partii nie ma wirusa.
+1182|Ten gracz nie może zostać zarażony.
+1183|Ta partia ma tajne głosowanie.
+1184|Głosowanie jest już zakończone.
+1185|Ta partia ma głosowanie wspólne.
+1186|To nie jest kolej tego głosującego.
+1187|Pacjent zero, zdemaskowany podczas badań w rundzie {round}, jest wśród oskarżonych.
+1188|raz podejrzany bez zdemaskowania
+1189|{n} razy podejrzany bez zdemaskowania
+1190|raz oskarżony
+1191|oskarżony {n} razy
+1192|DETEKTYW
+1193|{n} trafny głos
+1194|{n} trafnych głosów
+1195|KRÓL BLEFU
+1196|NAJBARDZIEJ PODEJRZANY
+1197|DUCH
+1198|{n} partia bez oskarżenia
+1199|{n} partii bez oskarżenia
+1200|IDEALNY BŁAZEN
+1201|{n} sukces jako Błazen
+1202|{n} sukcesów jako Błazen
+1203|NIESŁUSZNIE OSKARŻONY
+1204|raz niesłusznie oskarżony
+1205|niesłusznie oskarżony {n} razy
+1206|MISTRZ CHAOSU
+1207|1 partia w trybie Chaos
+1208|{n} partii w trybie Chaos
+1209|Gwiazda wieczoru
+1210|{n} punkt
+1211|{n} punktów
+1212|Najlepszy intruz
+1213|Najlepszy śledczy
+1214|{n} punkt zdobyty w większości
+1215|{n} punktów zdobytych w większości
+1216|Najczęściej oskarżany
+1217|Najlepszy Błazen
+1218|{n} sukces
+1219|{n} sukcesów
+1220|Najdyskretniejszy
+1221|Wynik zażądany bez głosowania.
+1222|+1: nikt nie był nie na temat, dobre oko
+1223|+{n}: podejrzany zdemaskowany
+1224|+{n}: podejrzani zdemaskowani
+1225|+1: zauważyłeś, że nie było żadnego intruza
+1226|+{n}: trafny głos
+1227|+{n}: trafne głosy
+1228|+2: niezdemaskowany
+1229|+{n}: niewinny niesłusznie oskarżony
+1230|+{n}: niewinni niesłusznie oskarżeni
+1231|+1: udany rewanż
+1232|+3: Marionetka powiedziała narzuconą odpowiedź i nie została oskarżona
+1233|+3: Błazen zdołał się dać oskarżyć
+1234|+{n}: badanie przeoczone przez grupę
+1235|+{n}: badania przeoczone przez grupę
+1236|+{n}: zarażony nigdy niezdemaskowany
+1237|+{n}: zarażeni nigdy niezdemaskowani
+1238|0 punktów
+1239|Nikt nie był nie na temat… i to zauważyliście!
+1240|Nie było żadnego intruza. Oskarżyliście niewinnych!
+1241|Wszyscy podejrzani zdemaskowani!
+1242|Podejrzany zdemaskowany!
+1243|{n} z {total} podejrzanych zdemaskowano, ale niewinni za to zapłacili.
+1244|{n} z {total} podejrzanych zdemaskowano, ale niewinni za to zapłacili.
+1245|{n} z {total} podejrzanych zdemaskowano.
+1246|{n} z {total} podejrzanych zdemaskowano.
+1247|Podejrzani wychodzą z tego cało!
+1248|Podejrzany wychodzi z tego cało!
+1249|Różnica tkwi w jednym malutkim słowie. Wsłuchaj się w niuanse.
+1250|Słowo zaczynające się na „{letter}”, {n} liter.
+1251|„{word}”
+1252|Temat: {theme}. Oczekiwana odpowiedź: {kind}.
+1253|Oczekiwana odpowiedź: {kind}.
+1254|Większość odpowiada: {kind}. Różnica względem twojego pytania jest bardzo subtelna.
+1255|Większość odpowiada: {kind}. Jedno ze słów jej pytania zaczyna się na „{letter}”.
+1256|trzy i pół
+1257|2 minuty
+1258|95 minut
+1259|jedna sekunda
+1260|3 godziny
+1261|4 rano
+1262|15:47
+1263|równo w południe
+1264|wpół do pierwszej w nocy
+1265|Islandia
+1266|Mongolia
+1267|Peru
+1268|Finlandia
+1269|Reykjavik
+1270|Timbuktu
+1271|Pcim
+1272|Ułan Bator
+1273|w latarni morskiej
+1274|na szczycie dźwigu
+1275|w szopie
+1276|na łodzi
+1277|stołek
+1278|durszlak
+1279|parasol
+1280|kompas
+1281|sardynki
+1282|karczoch
+1283|zimna zupa
+1284|rzodkiewka
+1285|curling
+1286|ceramika
+1287|jodłowanie
+1288|łucznictwo
+1289|lama
+1290|jeż
+1291|meduza
+1292|leniwiec
+1293|beżowy
+1294|jabłkowa zieleń
+1295|fiołkowy
+1296|mysi szary
+1297|poncho
+1298|chodaki
+1299|czapka z pomponem
+1300|peleryna
+1301|trener delfinów
+1302|latarnik
+1303|szklarz-dmuchacz
+1304|astronauta
+1305|3 lata
+1306|67 lat
+1307|12 lat
+1308|45 lat
+1309|2 zł
+1310|500 zł
+1311|30 groszy
+1312|99 zł
+1313|kalkulator
+1314|kompas
+1315|pogoda
+1316|latarka
+1317|nieznana marka
+1318|ta ze sklepu
+1319|szwedzka marka
+1320|sąsiadka
+1321|strażak
+1322|listonosz
+1323|magik
+1324|Zdzisław
+1325|Bogumiła
+1326|Kiwi
+1327|Puszek
+1328|film dokumentalny o pingwinach
+1329|stary western
+1330|film niemy
+1331|akordeon
+1332|śpiew wielorybów
+1333|jodłowanie
+1334|orkiestra dęta
+1335|o świcie
+1336|w środku nocy
+1337|we wtorki
+1338|w listopadzie
+1339|„Do licha!”
+1340|„A to ci dopiero!”
+1341|„Ale pech!”
+1342|„Rety!”
+1343|nie bardzo wiem
+1344|zależy od dnia
+1345|nie mam pojęcia
+1346|Klasyczny
+1347|Codzienność każdego z nas. Idealny na początek.
+1348|Jedzenie
+1349|O gotowaniu, podjadaniu i rodzinnych daniach.
+1350|Praca
+1351|Spotkania, maile i przerwy na kawę.
+1352|Podróże
+1353|Walizki, lotniska i wymarzone kierunki.
+1354|Impreza ze znajomymi
+1355|Drinki, karaoke i późne powroty.
+1356|Dylematy
+1357|To czy tamto? Kontekst zmienia wszystko.
+1358|Absurd
+1359|Pytania kompletnie obok tematu.
+1360|Lustro / Ekspert
+1361|Zmienia się tylko jeden szczegół. Powodzenia.
+1362|Sport
+1363|Stadiony, trampki i treningi, które ciągle odkładamy.
+1364|Kino & seriale
+1365|Kultowe teksty, sagi i wieczory na kanapie.
+1366|Muzyka
+1367|Refreny, koncerty i wstydliwe hity.
+1368|Dzieciństwo & szkoła
+1369|Stołówka, długa przerwa i tornistry.
+1370|Dom & wystrój
+1371|Kanapy, szuflady pełne rupieci i majsterkowanie.
+1372|Technologia & sieci
+1373|Bateria, powiadomienia i emotki.
+1374|Natura & zwierzęta
+1375|Lasy, oceany i dziwne stworzenia.
+1376|Rodzina (w każdym wieku)
+1377|Proste pytania do grania z dziećmi.
+1378|Święta & pory roku
+1379|Boże Narodzenie, fajerwerki i wakacje.
+1380|Gry wideo
+1381|Konsole, bossowie i przegrane partie.
+1382|Miasto & transport
+1383|Metro, dzielnice i miejsca parkingowe.
+1384|A gdyby…?
+1385|Supermoce, dżiny i podróże w czasie.
+1386|Popkultura
+1387|Filmy, seriale, gry, muzyka, celebryci i internet.
+1388|Nostalgia
+1389|Bajki, podwieczorki i stare telefony.
+1390|Refleks
+1391|Błyskawiczne polecenia: idealne w trybie Blitz.
+1392|Liczba
+1393|Minuty
+1394|Godzina / czas trwania
+1395|Kraj
+1396|Miasto
+1397|Przedmiot
+1398|Czynność
+1399|Jedzenie
+1400|Aplikacja
+1401|Marka
+1402|Zwierzę
+1403|Kolor
+1404|Imię
+1405|Wyrażenie
+1406|Miejsce
+1407|Wiek
+1408|Cena
+1409|Film / serial
+1410|Ubranie
+1411|Zawód
+1412|Moment
+1413|Halloween
+1414|Dreszcze, dynie i słodycze.
+1415|Boże Narodzenie
+1416|Choinki, prezenty i niekończące się obiady.
+1417|Lato
+1418|Lody, plaże i imprezy do późna.
+1419|Powrót do szkoły
+1420|Nowe terminarze i dobre postanowienia.
+1421|Ferie zimowe i wiosenne
+1422|Narty, czekolada i długie wylegiwanie się.
+1423|od {from} do {to}
+1424|{a} i {b}
+1425|Wasze własne pary.
+1426|Wyrocznia potrzebuje pytań z przykładowymi odpowiedziami: dodajcie pakiet Klasyczny (darmowy).
+1427|Brak pytań dla tych pakietów i tego poziomu. Dodajcie pakiet lub zmieńcie trudność.
+1428|Brak trwającej sesji Przetrwania.
+1429|Każde pytanie musi mieć co najmniej 8 znaków.
+1430|Maksymalnie 140 znaków na pytanie.
+1431|Zakończcie każde pytanie znakiem zapytania.
+1432|Oba pytania są identyczne: zmieńcie przynajmniej jeden szczegół.
+1433|Ta para już istnieje.
+1434|Pytania wkrótce w tym języku
+1435|Ta przeglądarka nie ma syntezy mowy, więc głos pozostaje niemy.
+1436|Na tym telefonie nie ma zainstalowanego głosu dla tego języka, więc głos pozostaje niemy. Możecie go dodać w ustawieniach telefonu (synteza mowy).
+1437|Używa wbudowanego głosu telefonu, bez internetu.
+1438|Język
+1439|Przetłumaczone pytania: {done} pakietów z {total}. Pozostałe wkrótce pojawią się w tym języku.
+1440|Głos prowadzącego
+1441|Czytaj polecenia na głos
+1442|„Przekaż telefon Lei”, „Wszyscy zamykają oczy”, „Koniec dyskusji”… Nigdy zawartości karty ani głosu.
+1443|Prędkość
+1444|Wolno
+1445|Szybko
+1446|Prędkość głosu
+1447|Przetestuj głos
+1448|Lea
+1449|Przekaż telefon: {name}.
+1450|Synteza mowy nie jest dostępna na tym urządzeniu.
+1451|Głos prowadzącego: telefon może czytać polecenia na głos („Przekaż telefon Lei”, „Wszyscy zamykają oczy”…). Nigdy zawartości karty ani głosu. Ustawisz to w Ustawieniach.
+1452|Wspólnicy intruzi
+1453|Od 7 graczy, z co najmniej dwoma intruzami z rolą.
+1454|Intruzi z rolą (Oszust, Zdrajca, Iluzjonista, Wyrocznia) znają się od rozdania kart: ich karta pokazuje imiona wspólników. Mogą się nawzajem kryć podczas dyskusji, nie dając się przyłapać.
+1455|Jeśli żaden wspólnik nie zostanie zdemaskowany, każdy dostaje +1 do zwykłych punktów.
+1456|Twój wspólnik
+1457|Twoi wspólnicy
+1458|Ta sama strona co ty. Kryjcie się nawzajem i nie dajcie się przyłapać: jeśli nikt z was nie zostanie zdemaskowany, +1 dla każdego.
+1459|Czas na odpowiedzi. {name}, twoja kolej.
+1460|{name}, twoja kolej.
+1461|Koniec rundy. Kto jest pacjentem zero?
+1462|Wszyscy zamykają oczy. Pacjent zero, otwórz oczy i weź telefon.
+1463|Pacjent zero, odłóż telefon i zamknij oczy.
+1464|Wszyscy otwierają oczy. Każdy jeszcze raz zobaczy swoją kartę.
+1465|Czas minął. Przechodzimy do głosowania.
+1466|Zostało tylko dziesięć sekund.
+1467|Dyskusja! Znajdźcie, kto był nie na temat.
+1468|Wasza kolej na głosowanie: kto był nie na temat?
+1469|Przekaż telefon, żeby zagłosował: {name}.
+1470|Grupa oskarżyła: {names}.
+1471|Nikt nie został oskarżony.
+1472|Wspólnicy {names} nie zostali zdemaskowani (+1 dla każdego).
+1473|Wspólnicy {names} zostali przyłapani.
+1474|wspólnicy
+1475|Od {n} graczy.
+1476|Nieaktywne: dodajcie co najmniej dwóch intruzów z rolą, żeby się znali.
+1477|Intruzi z rolą znają się od początku i mogą się kryć, jak wilkołaki.
+1478|Wkrótce w tym języku
+1479|jeszcze {n}
+1480|Ten pakiet nie jest jeszcze przetłumaczony na ten język. Wkrótce się pojawi.
+1481|Wspólnicy intruzi: znają się i kryją nawzajem
+1482|+1: żaden wspólnik niezdemaskowany
+1483|Zmień pytanie
+1484|Zmienić pytanie?
+1485|Wszyscy dostają nowe pytanie. Ci sami gracze, te same zasady: telefon po prostu znów idzie w obieg.
+1486|Nowe pytanie
+1487|Nowe pytanie! Puśćcie telefon w obieg jeszcze raz.
+1488|Odpowiedź
+1489|Zmień język
+1490|Spicy (18+)
+1491|Crushe, randki i zwierzenia. Tylko dla dorosłych.
+1492|Pieniądze & Zakupy
+1493|Wyprzedaże, budżety i impulsywne zakupy.
+1494|Przyjaźń & Zwierzenia
+1495|Kumple, sekrety i wyświadczone przysługi.
+1496|Luksus & Wymarzone życie
+1497|Pałace, prywatne odrzutowce i marzenia o wielkości.
+1498|Wpadki & Radzenie sobie
+1499|Awarie, niespodzianki i plan B.
+1500|Psychologia & Osobowość
+1501|Nawyki, granice i małe dziwactwa.
+1502|Miłość & Związki
+1503|Życie we dwoje, jego rytuały i kłótnie.
+1504|Uroda & Wygląd
+1505|Fryzjer, styl i łazienka.
+1506|Kłamstwa & Wymówki
+1507|Małe kłamstwa i wielkie wymówki.
+1508|Zwierzaki & Spółka
+1509|Psy, koty i inni włochaci współlokatorzy.
+1510|Prezenty & Niespodzianki
+1511|Pomysły na prezenty, pakowanie i niespodzianki.
+1512|Szkoła & Studia
+1513|Lekcje, egzaminy i życie studenckie.
+1514|Sąsiedzi & Życie społeczne
+1515|Sąsiedzi, blok i savoir-vivre.
+1516|Wesela & Wielkie okazje
+1517|Wesela, chrzciny i wielkie uroczystości.
+1518|Restauracje & Obsługa klienta
+1519|Kelnerzy, rezerwacje i obsługa klienta.
+1520|Dorosłe życie & Urzędy
+1521|Papiery, rachunki i wizyty.
+1522|Transport & Przemieszczanie się
+1523|Pociągi, samochody i opóźnienia.
+1524|Strach & Odwaga
+1525|Małe strachy i wielkie wyzwania.
+1526|Impreza & Przyjaźń
+1527|Imprezy, kumple i zwierzenia.
+1528|Jedzenie & Restauracje
+1529|Gotowanie, podjadanie, restauracje i kelnerzy.
+1530|Ekrany & Muzyka
+1531|Filmy, seriale, popkultura i playlisty.
+1532|Gry wideo & Technologia
+1533|Konsole, aplikacje, bateria i powiadomienia.
+1534|Podróże & Transport
+1535|Walizki, pociągi, metro i wielkie miasta.
+1536|Natura & Zwierzęta
+1537|Świeże powietrze, ogrody i zwierzęta domowe.
+1538|Rodzina & Wspomnienia
+1539|Rodzinne obiady, wspomnienia z dzieciństwa i nostalgia.
+1540|Dorosłe życie
+1541|Papiery, formalności i codzienne zawracanie głowy.
+1542|Pieniądze & Luksus
+1543|Wyprzedaże, budżety, pałace i wymarzone życie.
+1544|Życie we dwoje, randki i wesela.
+1545|Psychologia & Osobowość
+1546|Dziwactwa, lęki i cechy charakteru.
+1547|Imprezy & Prezenty
+1548|Urodziny, święta i niespodzianki.
+1549|Długa przerwa, lekcje, egzaminy i życie studenckie.
+1550|A gdyby… & Dylematy
+1551|Supermoce, wymarzone życia i niemożliwe wybory.
+1552|Zestaw Z rodziną
+1553|Wszystkie pakiety do grania w rodzinie, z nastolatkami włącznie, oraz przyszłe tematy.
+1554|Zestaw Ze znajomymi
+1555|Wszystkie pakiety na imprezy ze znajomymi oraz przyszłe tematy.
+1556|Zestaw Dla dorosłych (18+)
+1557|4 pakiety tylko dla dorosłych: praca, dorosłe życie, związki i Spicy.
+1558|Z rodziną
+1559|Ze znajomymi
+1560|Dla dorosłych (18+)
+1561|Zestawy według grupy
+1562|Wszystkie pakiety dla jednej grupy, taniej niż osobno.
+1563|Grają osoby poniżej 18 lat?
+1564|Pakiety i pytania dla dorosłych są ukryte.
+1565|Wszystkie pytania są dostępne.
+1566|Tylko dla dorosłych
+1567|Piłka nożna
+1568|Mecze, kluby, koszulki i wieczory z piłką.
+1569|Koszykówka
+1570|Kosze, NBA, sneakersy i boiska osiedlowe.
+1571|Tenis
+1572|Rakiety, turnieje i niekończące się wymiany.
+1573|Formuła 1
+1574|Grand Prix, zespoły i pit stopy.
+1575|Siłownia
+1576|Siłownia, treningi, białko i rekordy życiowe.
+1577|Technologia
+1578|Innowacje, gadżety i urządzenia.
+1579|Sztuczna inteligencja
+1580|Roboty, AI i nowe technologie.
+1581|Luksus
+1582|Prestiżowe marki i przedmioty.
+1583|Milioner
+1584|Bogactwo, absurdalne wydatki i wymarzone życie.
+1585|Ubrania i trendy.
+1586|Kultura & Wiedza
+1587|Historia, nauka i kosmos.
+1588|Historia
+1589|Epoki i wydarzenia.
+1590|Nauka
+1591|Odkrycia i zjawiska.
+1592|Kosmos
+1593|Planety, rakiety i astronauci.
+1594|Pokolenia
+1595|Od lat 80. do pokolenia Z.
+1596|Lata 80.
+1597|Nostalgia za latami 80.
+1598|Lata 90.
+1599|Kultura lat 90.
+1600|Lata 2000
+1601|Dzieciństwo i nawiązania z lat 2000.
+1602|Lata 2010
+1603|Muzyka i trendy lat 2010.
+1604|Pokolenie Z
+1605|Nawiązania pokoleniowe.
+1606|Dzieciństwo
+1607|Zabawy, podwieczorki i wspomnienia z dzieciństwa.
+1608|Grzeczność & Savoir-vivre
+1609|Cmoknięcia na powitanie, napiwki, spóźnienia i dobre maniery.
+1610|Manga & Anime
+1611|Seriale anime, mangi i konwenty.
+1612|Biznes
+1613|Przedsiębiorczość i firmy.
+1614|Zasady & Drobne wykroczenia
+1615|Czerwone światła, mandaty i małe potknięcia.
+1616|Społecznie nie do przyjęcia
+1617|Dziwne, żenujące lub źle widziane zachowania.
+1618|Za jaką cenę?
+1619|Pytania, na które odpowiada się kwotą pieniędzy.
+1620|Towarzyskie skreślenie
+1621|Odpowiedzi, które wywołują niekończące się kłótnie.
+1622|Dom & Codzienność
+1623|Wystrój, sprzątanie, przedmioty, nawyki i sąsiedzi.
+1624|Marki & Konsumpcja
+1625|Produkty, sklepy, reklamy i zakupy.
+1626|Wyjścia & Rozrywka
+1627|Parki rozrywki, spektakle, festiwale i atrakcje.
+1628|Kto w pokoju?
+1629|Odpowiedziami są gracze siedzący przy stole.
+1630|Tylko złe odpowiedzi
+1631|Zakaz dobrych odpowiedzi: odpowiadamy celowo obok tematu.
+1632|Poza kontekstem
+1633|Zwykłe zdania, które w innym miejscu stają się przezabawne.
+1634|Doświadczenia
+1635|Opinie, komentarze i nieudane doświadczenia.
+1636|Społeczeństwo & Opinie
+1637|Debaty, kontrowersje, zachowania i wartości.
+1638|Handel & Zakupy
+1639|Sklepy, promocje, zakupy pod wpływem impulsu, sprzedawcy i klienci.
+1640|Spotkania & Relacje
+1641|Nieznajomi, rozmowy i pierwsze wrażenia.
+1642|Pytania wkrótce
+1643|Pytania z tego tematu pojawią się wkrótce.
+1644|Wliczone w pakiet {p}
+1645|Tematy wkrótce
+1646|Wkrótce
+1647|Wszystkie 6 trybów (Normalny, Chaos, Blitz, Przetrwanie, Ślepy, Wirus), do 16 graczy, 11 ról, wyrównywanie i ponowne wyrównywanie szans, tajne głosowanie, rewanż, paszporty, podsumowanie wieczoru, 244 pary z pakietu Klasyczny i kolekcja aktualnego sezonu.

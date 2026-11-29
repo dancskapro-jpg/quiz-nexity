@@ -1,0 +1,477 @@
+P|classique-001|Ile minut spędzasz pod prysznicem?|Ile minut możesz czekać na autobus bez nerwów?
+P|classique-002|Ile minut zajmuje ci poranne szykowanie się?|Ile minut spędzasz wieczorem na wybieraniu, co obejrzeć?
+P|classique-004|O której chodzisz spać w sobotni wieczór?|O której kończy się udana impreza?
+P|classique-005|Ile razy dziennie sprawdzasz, która godzina?|Ile razy dziennie otwierasz lodówkę?
+P|classique-006|Ile par butów masz?|Ile kubków i kubeczków jest u ciebie w domu?
+P|classique-009|Ile godzin śpisz w zwykłą noc?|Ile godzin wytrzymałbyś w samolocie bez szału?
+P|classique-010|Ile minut trwa twoja idealna drzemka?|Ile minut wytrzymasz w poczekalni bez telefonu?
+P|classique-011|W ile minut zjadasz obiad?|Ile minut idzie się od ciebie do najbliższej piekarni?
+P|classique-012|O której zwykle jesz kolację?|O której zwykle kończysz pracę?
+P|classique-013|Ile godzin dziennie spędzasz w telefonie?|Ile godzin tygodniowo spędzasz na gotowaniu?
+P|classique-014|Ile razy w tygodniu jesz makaron?|Ile razy w tygodniu ćwiczysz?
+P|classique-016|Ile szklanek wody pijesz dziennie?|Ile razy dziennie myjesz ręce?
+P|classique-017|Co gubisz najczęściej?|Co zawsze sprawdzasz przed wyjściem z domu?
+P|classique-018|Jaką rzecz zabrałbyś na bezludną wyspę?|Jakiej rzeczy nigdy byś nikomu nie pożyczył?
+P|classique-019|Co zawsze leży na twojej szafce nocnej?|Co zawsze masz w torbie?
+P|classique-020|Jaką rzecz z domu mógłbyś wyrzucić bez żalu?|Co spakowałbyś pierwsze podczas przeprowadzki?
+P|classique-021|Jaki prezent chciałbyś dostać?|Jaki prezent dajesz najczęściej?
+P|classique-022|Jaki środek transportu lubisz najbardziej?|Jakiego środka transportu używasz najczęściej?
+P|classique-024|Co kupiłeś i nigdy nie użyłeś?|Co kupiłeś pod wpływem impulsu?
+P|classique-025|Jaki kolor dominuje w twojej szafie?|Jaki kolor wybrałbyś do pomalowania sypialni?
+P|classique-027|Jakiego koloru byłby twój wymarzony samochód?|W jakim kolorze poszedłbyś na wesele?
+P|classique-030|Jakie zwierzę uważasz za najsłodsze?|Jakiego zwierzaka bałbyś się spotkać w lesie?
+P|classique-032|Jakie jest twoje ulubione danie?|Jakie danie umiesz ugotować bez przepisu?
+P|classique-033|Jaki owoc jesz najczęściej?|Jaki owoc dodałbyś do idealnej sałatki owocowej?
+P|classique-034|Co jesz na śniadanie?|Co jesz, kiedy o 16:00 dopada cię mały głód?
+P|classique-035|Jakiego warzywa nienawidziłeś jako dziecko?|Jakie warzywo jesz dziś najczęściej?
+P|classique-036|Jaki smak lodów wybierasz zawsze?|Jaki smak cukierków lubisz najbardziej?
+P|classique-037|Który kraj ma według ciebie najlepszą kuchnię?|W jakim kraju chciałbyś spędzić emeryturę?
+P|classique-038|Który kraj chciałbyś zobaczyć jako mistrza świata w piłce nożnej?|Który kraj ma według ciebie najlepszych sportowców?
+P|classique-040|Którą aplikację otwierasz najczęściej?|Którą aplikację mógłbyś usunąć bez żalu?
+P|classique-042|Jaki sport chciałbyś wypróbować?|Jaki sport chętnie oglądasz w telewizji?
+P|classique-043|Co robisz w niedzielne popołudnie?|Co robisz, kiedy cały dzień pada deszcz?
+P|classique-046|Co robisz najpierw po powrocie do domu?|Co robisz najpierw po przebudzeniu?
+P|classique-048|W jaką grę grałeś najczęściej na szkolnym podwórku?|W jaką dziecięcą grę chciałbyś zagrać jeszcze raz?
+P|classique-051|Jaki serial obejrzałeś najszybciej?|Jaki serial mógłbyś oglądać od nowa od początku?
+P|classique-053|Na jakim instrumencie chciałbyś umieć grać?|Jaki instrument uważasz za najbardziej irytujący?
+P|classique-057|Jakim zawodem marzyłeś, by zostać jako dziecko?|Jaki zawód mógłbyś wykonywać przez rok, żeby go wypróbować?
+P|classique-058|Który zawód wydaje ci się najtrudniejszy?|Którego zawodu podziwiasz najbardziej?
+P|classique-061|Jaka jest twoja ulubiona pora roku?|Która pora roku mija według ciebie najszybciej?
+P|classique-062|Jakiej marki ubrania nosisz najczęściej?|Jakie buty jakiej marki chciałbyś mieć?
+P|classique-063|O jakiej marce samochodu marzysz?|Jaką markę samochodu widzisz najczęściej na swojej ulicy?
+P|classique-064|Jakie imię chciałbyś nosić?|Jakie imię dałbyś kotu?
+P|classique-065|Jaką postać fikcyjną chciałbyś poznać?|Jaka postać fikcyjna jest do ciebie najbardziej podobna?
+P|classique-067|Jaki pokój w domu lubisz najbardziej?|W którym pokoju w domu spędzasz najwięcej czasu?
+P|classique-070|Co mówisz, kiedy uderzysz się w mały palec u nogi?|Co mówisz, kiedy autobus ucieka ci sprzed nosa?
+P|classique-071|Ile miałeś lat, kiedy dostałeś pierwszy telefon?|Ile miałeś lat, kiedy pierwszy raz leciałeś samolotem?
+P|classique-073|Ile twoim zdaniem kosztuje dobry obiad w restauracji (w złotych)?|Ile byłbyś gotów zapłacić za dobry koncert (w złotych)?
+P|classique-074|Od jakiej kwoty w złotych kawa jest już za droga?|Od jakiej kwoty w złotych bochenek chleba jest już za drogi?
+P|classique-075|Ile złotych wydajesz na prezent urodzinowy?|Ile złotych wydajesz na jedzenie na wynos?
+P|classique-076|W ilu krajach byłeś?|Ilu języków chciałbyś się nauczyć?
+P|classique-077|Ile osób zaprosiłbyś na swoje idealne urodziny?|Ile osób zmieści się w twoim salonie?
+P|classique-079|Ile książek czytasz rocznie?|Ile razy w roku chodzisz do kina?
+P|classique-080|Ile dni wytrzymasz bez cukru?|Ile dni wytrzymasz bez mediów społecznościowych?
+P|classique-081|Ile grupowych czatów masz w telefonie?|Do ilu osób naprawdę dzwonisz co miesiąc?
+P|classique-083|Ile stopni powinno być w sypialni, żeby dobrze spać?|Ile stopni musi być na dworze, żebyś wyszedł w samej koszulce?
+P|classique-084|Ile minut możesz siedzieć w wannie?|Ile minut postałbyś w kolejce do dobrej restauracji?
+P|classique-085|Ile kilometrów przeszedłbyś bez zatrzymywania się?|Ile kilometrów jesteś gotów przejechać do dobrej restauracji?
+P|classique-086|Ile godzin możesz oglądać serial jednym ciągiem?|Ile godzin możesz spędzić w muzeum?
+P|classique-087|Ile odcinków oglądasz pod rząd w weekendowy wieczór?|Ile odcinków dajesz serialowi, zanim odpuścisz?
+P|classique-088|Po ilu minutach film cię wciąga?|Ile minut reklam przed filmem jesteś w stanie znieść?
+P|classique-089|W skali od 1 do 10, na ile jesteś rannym ptaszkiem?|W skali od 1 do 10, jak bardzo lubisz niespodzianki?
+P|classique-091|W skali od 1 do 10, jak bardzo lubisz zimno?|W skali od 1 do 10, jak bardzo lubisz ostre jedzenie?
+P|classique-092|W skali od 1 do 10, jaką ocenę dałbyś swojemu tygodniowi?|W skali od 1 do 10, jaką ocenę dałbyś swojemu ostatniemu posiłkowi?
+P|classique-094|W skali od 1 do 10, jak bardzo lubisz horrory?|W skali od 1 do 10, jak bardzo lubisz rollercoastery?
+P|classique-096|W skali od 1 do 10, jak bardzo lubisz robić zakupy spożywcze?|W skali od 1 do 10, jak bardzo lubisz sprzątać?
+P|classique-097|W skali od 1 do 10, jak dobrze znosisz porażki?|W skali od 1 do 10, jak bardzo jesteś ambitny w rywalizacji?
+P|classique-101|O której dzwoni twój budzik w dni robocze?|O której chciałbyś się budzić bez budzika?
+P|classique-102|Ile minut zostajesz w łóżku po dzwonku budzika?|Ile minut potrzebujesz, żeby naprawdę się obudzić?
+P|classique-104|Co podłączasz do prądu po powrocie do domu?|Co zawsze zostawiasz w przedpokoju?
+P|classique-105|Ile minut szykujesz się w dzień roboczy?|Ile minut szykujesz się na wielkie wyjście?
+P|classique-106|Co jesz rano, kiedy się spieszysz?|Co jesz rano, kiedy masz mnóstwo czasu?
+P|classique-109|Ile razy sprawdzasz telefon, zanim wstaniesz z łóżka?|Ile razy sprawdzasz godzinę, kiedy się szykujesz?
+P|classique-110|O której wychodzisz z domu rano?|O której docierasz rano na miejsce?
+P|classique-114|W którym pokoju jesz śniadanie?|W którym pokoju wykonujesz pierwszy telefon dnia?
+P|classique-115|O której wstajesz w dzień roboczy?|O której wstajesz na wakacjach?
+P|classique-116|Co robisz w drodze rano?|Co robisz w poczekalni?
+P|classique-118|Jakie ciastko lub drożdżówkę kupujesz w niedzielę rano?|Jakie słodkie wypieki przyniósłbyś współpracownikom, żeby sprawić im radość?
+P|classique-119|Ile razy spóźniłeś się w tym miesiącu?|Ile razy w tym miesiącu uciekł ci autobus albo pociąg?
+P|classique-122|Ile minut zajmuje ci zasypianie?|Ile minut spędzasz w telefonie już w łóżku?
+P|classique-123|Co jesz wieczorem, kiedy nie chce ci się gotować?|Co jesz przy dobrym filmie?
+P|classique-126|Ile poduszek masz na łóżku?|Ile poduszek dekoracyjnych masz na kanapie?
+P|classique-129|Co mówisz, żeby wyjść z imprezy i nikogo nie urazić?|Co mówisz, żeby zakończyć rozmowę telefoniczną, która się ciągnie?
+P|classique-132|Ile godzin snu potrzebujesz, żeby czuć się dobrze?|Ile godzin snu miałeś tej nocy?
+P|classique-133|Gdzie śpisz najlepiej poza własnym łóżkiem?|Gdzie ucinasz sobie najlepsze drzemki?
+P|classique-135|Jaka jest pierwsza rzecz, którą robisz w sobotę rano?|Jaka jest pierwsza rzecz, którą robisz po przyjeździe na wakacje?
+P|classique-140|Co jesz, kiedy wieczorem jesteś sam w domu?|Co jesz, kiedy wracasz późno i jesteś piekielnie głodny?
+P|classique-141|Ile razy w miesiącu pozwalasz sobie dłużej pospać?|Ile razy w miesiącu robisz generalne porządki?
+P|classique-142|Ile dni powinien trwać idealny weekend?|Ile dni urlopu potrzebujesz, żeby naprawdę odpocząć?
+P|classique-146|Jakie słowo podsumowuje twój idealny weekend?|Jakie słowo podsumowuje twój ostatni weekend?
+P|classique-148|Ile godzin możesz spędzić na pchlim targu?|Ile godzin możesz spędzić w parku w piękny dzień?
+P|classique-150|Z ilu aplikacji naprawdę korzystasz każdego dnia?|Ile aplikacji mógłbyś usunąć, nic nie tracąc?
+P|classique-151|Przy ilu procentach baterii zaczynasz panikować?|Przy ilu procentach baterii podłączasz telefon do ładowania?
+P|classique-153|Ile minut możesz czekać na odpowiedź na wiadomość, zanim zaczniesz się martwić?|Ile minut zwykle zajmuje ci odpowiedź na wiadomość?
+P|classique-154|Jakie emotikony wysyłasz najczęściej?|Jakiej emotikony używasz, kiedy nie wiesz, co odpisać?
+P|classique-158|Ile godzin wytrzymasz bez patrzenia w telefon?|Ile godzin wytrzymasz bez rozmowy z kimkolwiek?
+P|classique-159|Ile razy dziennie sprawdzasz pogodę?|Ile razy dziennie zaglądasz do skrzynki mailowej?
+P|classique-160|Którą aplikację zostawiłbyś, gdybyś mógł zatrzymać tylko jedną?|Która aplikacja zjada ci najwięcej czasu?
+P|classique-165|W ilu różnych sklepach robisz cotygodniowe zakupy spożywcze?|Ile piekarni znasz w okolicy swojego domu?
+P|classique-166|Co kupujesz za każdym razem, gdy robisz zakupy?|O zakupie czego zawsze zapominasz?
+P|classique-167|Co kupujesz na zapas, kiedy jest w promocji?|Co zawsze masz w zapasie w szafkach?
+P|classique-168|Ile minut zwykle spędzasz w supermarkecie?|Ile minut jesteś gotów stać w kolejce do kasy?
+P|classique-169|Ile złotych wydajesz na cotygodniowe zakupy spożywcze?|Ile złotych wydajesz na pełny bak?
+P|classique-170|Który dział w supermarkecie sprawia, że chcesz kupić wszystko?|Który dział w supermarkecie mijasz bez zatrzymywania się?
+P|classique-173|W którym supermarkecie robisz zakupy najczęściej?|Który supermarket uważasz za najtańszy?
+P|classique-176|W który dzień tygodnia w supermarkecie jest największy tłok?|W który dzień tygodnia w komunikacji miejskiej jest największy tłok?
+P|classique-177|Co ląduje w twoim koszyku, kiedy robisz zakupy na głodniaka?|Co chowałeś na dnie koszyka jako dziecko?
+P|classique-178|Ile twoim zdaniem kosztuje paczka makaronu (w złotych)?|Ile twoim zdaniem kosztuje kostka masła (w złotych)?
+P|classique-180|Przy ilu stopniach włączasz ogrzewanie?|Przy ilu stopniach wyciągasz czapkę?
+P|classique-181|Jaka temperatura jest zimą w twoim salonie (w stopniach)?|Jaka musi być temperatura, żeby zjeść kolację w ogródku (w stopniach)?
+P|classique-182|Co wyciągasz od razu, gdy pojawią się pierwsze promienie słońca?|Co chowasz jako pierwsze pod koniec lata?
+P|classique-184|Co robisz w upalne popołudnie?|Co robisz w deszczowe popołudnie?
+P|classique-186|Który miesiąc roku jest najlepszy na wyjazd na wakacje?|Który miesiąc roku jest najlepszy, żeby zostać w domu?
+P|classique-190|Jakiej rzeczy zawsze żałujesz, że nie wziąłeś, gdy złapie cię ulewa?|Co najczęściej gubisz w komunikacji miejskiej?
+P|classique-193|Ile deszczowych dni z rzędu jesteś w stanie znieść?|Ile upalnych dni z rzędu jesteś w stanie znieść?
+P|classique-194|Co mówisz, kiedy wychodzisz na dwór, a jest siarczysty mróz?|Co mówisz, kiedy wchodzisz do przegrzanego pokoju?
+P|classique-196|Ile minut trwa twoja najczęstsza podróż?|Ile minut jesteś gotów iść pieszo, żeby nie jechać autobusem?
+P|classique-197|Gdzie siadasz w autobusie?|Gdzie siadasz w kinie?
+P|classique-198|Który środek transportu psuje ci humor najbardziej?|Który środek transportu uspokaja cię najbardziej?
+P|classique-199|Ile minut wcześniej przychodzisz na pociąg?|Ile minut spóźnienia tolerujesz u znajomego?
+P|classique-200|Co robisz, kiedy twój pociąg ma opóźnienie?|Co robisz, kiedy czekasz na kogoś, kto się spóźnia?
+P|classique-201|Co mówisz, kiedy ktoś cię popchnie w metrze?|Co mówisz, kiedy ktoś wpycha się przed ciebie w kolejce?
+P|classique-204|O której odjeżdża ostatni autobus lub tramwaj w pobliżu twojego domu?|Najpóźniej o której wracasz z wyjścia w tygodniu?
+P|classique-205|Co nigdy nie opuszcza kieszeni twojego płaszcza?|Co zawsze znajdujesz na dnie torby?
+P|classique-206|Ile twoim zdaniem kosztuje bilet na autobus (w złotych)?|Ile twoim zdaniem kosztuje czasopismo w kiosku (w złotych)?
+P|classique-207|Ile razy w tym roku jechałeś pociągiem?|Ile weekendów w tym roku spędziłeś poza domem?
+P|classique-208|Ile minut idzie się do najbliższego przystanku lub stacji?|Ile minut idzie się pieszo do supermarketu?
+P|classique-210|Ile razy w tym roku jechałeś taksówką?|Ile razy w tym roku wypożyczyłeś rower lub hulajnogę?
+P|classique-211|Ile breloczków masz przy kluczach?|Ile kart lojalnościowych masz?
+P|classique-215|Ile luster jest u ciebie w domu?|Ile zegarów jest u ciebie w domu?
+P|classique-216|Ile parasoli masz w domu?|Ile czapek zimowych masz w domu?
+P|classique-217|Które urządzenie w domu hałasuje najbardziej?|Które urządzenie w domu zawsze psuje się w najgorszym momencie?
+P|classique-221|Ile kabli do ładowarek masz w domu?|Ile par okularów przeciwsłonecznych masz w domu?
+P|classique-222|O której godzinie najlepiej słychać twoich sąsiadów?|O której godzinie na twojej ulicy jest najgłośniej?
+P|classique-223|W którym pokoju w twoim domu jest najzimniej?|W którym pokoju w twoim domu panuje największy bałagan?
+P|classique-239|Jaka podwieczorkowa przekąska przenosi cię z powrotem do dzieciństwa?|Jaki deser zamawiasz bez wahania?
+P|classique-240|Co robisz, żeby sprawić sobie przyjemność, nie wydając ani złotówki?|Jaką darmową aktywność zaproponowałbyś znudzonemu znajomemu?
+P|classique-241|Ile świeczek masz w domu?|Ile pledów masz w domu?
+P|classique-242|Czego szukasz wszędzie, choć trzymasz to w ręku?|Co zawsze znajdujesz w pralce?
+P|classique-243|Co mówisz, kiedy wylejesz kawę?|Co mówisz, kiedy telefon spadnie ci na podłogę?
+P|classique-244|Ile razy zatrzasnąłeś sobie drzwi bez kluczy?|Ile razy stłukłeś ekran telefonu?
+P|classique-245|Jakie jest najgorsze miejsce, żeby rozładował ci się telefon?|Jakie jest najgorsze miejsce na atak śmiechu?
+P|classique-246|Co psujesz najczęściej?|Co kupujesz ponownie najczęściej?
+P|classique-248|Ile minut możesz czekać na linii z obsługą klienta?|Ile minut możesz czekać na jedzenie w restauracji bez narzekania?
+P|classique-249|Jaki jest najgorszy moment na telefon?|Jaki jest najgorszy moment na dzwonek do drzwi?
+P|classique-250|Które ubranie plamisz najczęściej?|Które ubranie gubisz najczęściej?
+P|classique-251|Ile razy w miesiącu klikasz „nie pamiętam hasła”?|Ile razy w miesiącu szukasz okularów albo kluczy?
+P|classique-253|Co mówisz komuś, kto nadepnie ci na stopę?|Co mówisz komuś, kto przytrzyma ci drzwi?
+P|classique-254|Ile twoim zdaniem kosztuje naprawa ekranu w telefonie (w złotych)?|Ile twoim zdaniem kosztuje porządna para adidasów (w złotych)?
+P|classique-255|Do kogo dzwonisz najpierw, żeby podzielić się dobrą wiadomością?|Do kogo dzwonisz, kiedy w niedzielę się nudzisz?
+P|classique-256|Ilu znajomych mogłoby pomóc ci jutro w przeprowadzce?|Ilu znajomych zna twoje ulubione danie?
+P|classique-258|Gdzie najczęściej spotykasz się ze znajomymi?|Gdzie umówiłbyś się z kimś, kogo jeszcze nie znasz?
+P|classique-259|Ile osób potrzeba na dobry wieczór z grami planszowymi?|Ile osób możesz zaprosić na kolację bez stresu?
+P|classique-260|O której wychodzisz z kolacji u znajomych?|O której wychodzisz z urodzinowej imprezy?
+P|classique-261|Jak pieszczotliwie nazywasz niemowlę?|Jak pieszczotliwie nazywasz szczeniaka?
+P|classique-262|Co przynosisz, kiedy ktoś cię zaprosi do domu?|Co proponujesz, kiedy znajomi wpadną bez zapowiedzi?
+P|classique-263|Do kogo zadzwonisz, żeby pomógł ci złożyć mebel?|Do kogo zadzwonisz, żeby pomógł ci wybrać strój?
+P|classique-265|Od ilu lat znasz swojego najlepszego przyjaciela?|Od ilu lat mieszkasz w swoim mieście?
+P|classique-266|Jaki dzień tygodnia jest idealny na spotkanie ze znajomymi?|Jaki dzień tygodnia jest idealny na nicnierobienie?
+P|classique-271|Czym machinalnie bawisz się, kiedy myślisz?|Co przygryzasz, nawet o tym nie wiedząc?
+P|classique-274|Co robisz z rękami, kiedy rozmawiasz przez telefon?|Co robisz z rękami, kiedy na kogoś czekasz?
+P|classique-275|Ile łyżeczek cukru dodajesz do kawy?|Ile kostek lodu wrzucasz do szklanki?
+P|classique-278|Co zakładasz, kiedy nie wiesz, w co się ubrać?|Co nosisz, aż się zrobią w tym dziury?
+P|classique-283|Które europejskie miasto chciałbyś odkryć jako pierwsze?|Które europejskie miasto poleciłbyś na weekend?
+P|classique-284|Jaki zawód uważasz za najbardziej pożyteczny?|Jaki zawód był twoim marzeniem w wieku dziesięciu lat?
+P|classique-286|W jakim wieku człowiek naprawdę staje się dorosły?|Ile miałeś lat, kiedy pierwszy raz sam robiłeś zakupy?
+P|classique-294|Ile pustych słoików trzymasz w domu?|Ile kartonów trzymasz „na wszelki wypadek”?
+P|classique-295|Ilu sąsiadów znasz z imienia?|Ilu sprzedawców w twojej okolicy cię rozpoznaje?
+P|classique-296|Ile gier planszowych masz w domu?|Ile puzzli udało ci się już ułożyć?
+P|classique-297|Ile urodzin znasz na pamięć?|Ile kodów do domofonu znasz na pamięć?
+P|classique-298|Ile minut zajmuje ci pościelenie łóżka?|Ile minut zajmuje ci zmywanie naczyń?
+P|classique-299|Ile telefonów miałeś w życiu?|Ile komputerów miałeś w życiu?
+P|classique-300|Ile twoim zdaniem kosztuje bilet do kina (w złotych)?|Ile twoim zdaniem kosztuje zestaw w fast foodzie (w złotych)?
+P|classique-301|Ile postanowień noworocznych robisz?|Ile nowych nawyków udało ci się utrzymać w tym roku?
+P|classique-302|Ile nieprzeczytanych książek czeka na twojej półce?|Ile książek pożyczyłeś i nigdy już nie zobaczyłeś?
+P|classique-304|Ile razy w tygodniu gotujesz prawdziwy posiłek?|Ile razy w tygodniu jesz na mieście?
+P|classique-305|Ile godzin tygodniowo spędzasz w drodze?|Ile godzin tygodniowo spędzasz na sprzątaniu?
+P|classique-306|Ile okien w twoim domu wychodzi na ulicę?|Ile drzwi trzeba otworzyć, żeby dojść z łóżka do kuchni?
+P|classique-307|Na którą nastawiasz budzik w poniedziałek?|Na którą nastawiasz budzik w sobotę?
+P|classique-309|Jakie jest pierwsze słowo, które przychodzi ci do głowy, gdy dzwoni budzik?|Jakie jest pierwsze słowo, które przychodzi ci do głowy, gdy widzisz, że pada?
+P|classique-310|Ile minut przed wyjściem wstajesz?|Ile minut wcześniej przychodzisz na umówione spotkanie?
+P|classique-312|Co zakładasz jako pierwsze rano?|Co zdejmujesz jako pierwsze po powrocie wieczorem?
+P|classique-314|Ile minut zajmuje ci wyjście z łóżka w niedzielę?|Ile minut zajmuje ci wyjście spod prysznica zimą?
+P|classique-317|Co robisz, kiedy budzisz się pięć minut przed budzikiem?|Co robisz, kiedy budzisz się w środku nocy?
+P|classique-323|Ile kaw albo herbat pijesz w ciągu dnia?|Ile razy dziennie napełniasz butelkę z wodą?
+P|classique-325|Ile kosztuje rogalik w twojej piekarni (w złotych)?|Ile kosztuje bochenek chleba w twojej piekarni (w złotych)?
+P|classique-329|Około której godziny odczuwasz pierwszy poranny głód?|Około której godziny dopada cię pierwszy popołudniowy spadek energii?
+P|classique-330|Co wkładasz do kieszeni tuż przed wyjściem?|Co wyjmujesz z kieszeni zaraz po powrocie?
+P|classique-333|O której zaczynasz ziewać wieczorem?|O której robisz się głodny wieczorem?
+P|classique-334|Co jest pod twoim łóżkiem?|Co jest na szafie?
+P|classique-335|Co mówisz komuś, kto budzi cię bez powodu?|Co mówisz komuś, kto chrapie obok ciebie?
+P|classique-355|Co znajdujesz w kieszeniach, kiedy nastawiasz pranie?|Co znajdujesz na dnie starego płaszcza w następną zimę?
+P|classique-358|Ile twoim zdaniem kosztuje dobry parasol (w złotych)?|Ile twoim zdaniem kosztuje dobry plecak (w złotych)?
+P|classique-360|Ile kluczy masz na pęku?|Ile długopisów masz w torbie albo piórniku?
+P|classique-365|Ile paragonów poniewiera się w twoim portfelu?|Ile monet poniewiera się w twoim portfelu?
+P|classique-373|Ile minut myjesz zęby?|Ile minut suszysz włosy?
+P|classique-394|Ile dań umiesz ugotować bez przepisu?|Ile przepisów na ciasto znasz na pamięć?
+P|classique-407|Ile według ciebie kosztuje słoik kremu czekoladowego?|Ile według ciebie kosztuje paczka płatków śniadaniowych?
+P|classique-414|Przy jakiej zniżce (w %) kupujesz coś niepotrzebnego?|Przy jakiej zniżce (w %) mówisz, że to dobra okazja?
+P|classique-416|Co mówisz sprzedawcy, który pyta, czy czegoś szukasz?|Co mówisz, kiedy ktoś pyta, czy masz kartę sklepu?
+P|classique-417|Ile maksymalnie wydałbyś na parasol (w złotych)?|Ile maksymalnie wydałbyś na kubek (w złotych)?
+P|classique-419|Ile paczek dostajesz miesięcznie?|Ile listów dostajesz miesięcznie?
+P|classique-422|Co robisz w pociągu podczas długiej podróży?|Co robisz w samochodzie, kiedy nie prowadzisz?
+P|classique-424|Ile kilometrów dzieli twój dom od morza?|Ile kilometrów dzieli twój dom od najbliższych gór?
+P|classique-426|Co mówisz, kiedy metro staje między dwiema stacjami?|Co mówisz, kiedy nawigacja każe ci zawrócić?
+P|classique-427|Ile godzin możesz jechać samochodem bez przerwy?|Ile godzin możesz jechać pociągiem bez nudy?
+P|classique-428|Ile razy jechałeś pociągiem w zeszłym roku?|Ile razy leciałeś samolotem w zeszłym roku?
+P|classique-435|Ile kosztuje kanapka na dworcu (w złotych)?|Ile kosztuje kawa na dworcu (w złotych)?
+P|classique-445|Co robisz, kiedy w telefonie wyczerpie ci się bateria?|Co robisz, kiedy zapomnisz telefonu z domu?
+P|classique-452|Na ilu poduszkach śpisz?|Pod iloma kocami śpisz zimą?
+P|classique-458|Kiedy możesz pospać do oporu, ile godzin śpisz?|W noc przed bardzo wczesnym wstawaniem, ile godzin śpisz?
+P|classique-482|Ile twoim zdaniem kosztuje bilet do muzeum (w złotych)?|Ile twoim zdaniem kosztuje bilet na basen (w złotych)?
+P|classique-493|Co mówisz, kiedy przychodzi gość, a nic nie jest posprzątane?|Co mówisz, kiedy ktoś otwiera twoją szafę pełną bałaganu?
+P|classique-494|Ile godzin zajmują ci generalne porządki w domu?|Ile godzin zajmuje ci złożenie mebla z paczki?
+P|classique-495|Jakiego sprzętu AGD używasz najczęściej?|Jaki sprzęt AGD kupiłbyś jako pierwszy po wprowadzeniu się do nowego mieszkania?
+P|classique-505|Ile minut spędzasz w przymierzalni?|Ile minut prasujesz koszulę?
+P|classique-517|Jaka musi być temperatura, żebyś wyszedł w krótkich spodenkach (w stopniach)?|Jaka musi być temperatura, żebyś wszedł do morza (w stopniach)?
+P|classique-520|Co mówisz, kiedy zaczyna padać akurat w chwili, gdy wychodzisz?|Co mówisz, kiedy słońce wraca akurat w chwili, gdy wracasz do domu?
+P|classique-534|Co mówisz sąsiadowi, którego spotykasz w windzie?|Co mówisz listonoszowi, kiedy go mijasz?
+P|classique-539|Ile pięter ma twój blok albo dom?|Ile piekarni jest w promieniu dziesięciu minut od twojego domu?
+P|classique-548|Jaki serial oglądasz teraz?|Jaki serial polecasz wszystkim?
+P|classique-551|Jaki film oglądasz co roku o tej samej porze?|Jaki film znasz prawie na pamięć?
+P|classique-556|Ile ekranów jest u ciebie w domu, razem z telefonami?|Ile pilotów jest u ciebie w domu?
+P|classique-569|Jaka jest twoja szczęśliwa liczba?|Jaki numer wybrałbyś na koszulkę sportową?
+P|classique-573|Ile byłbyś gotów zapłacić za dobry rogalik (w złotych)?|Ile byłbyś gotów zapłacić za dobrą kawę (w złotych)?
+P|classique-579|Ile mniej więcej masz różnych haseł?|Ile mniej więcej masz kont w internecie?
+P|classique-600|Jak witasz się z kolegami z pracy rano?|Jak witasz się ze znajomymi, kiedy przychodzisz na imprezę?
+P|classique-606|O której zaczynasz robić się głodny przed obiadem?|O której zaczynasz zerkać na zegar w pracy?
+P|classique-607|Co robisz najpierw po przyjściu do pracy?|Co robisz najpierw po przyjściu do znajomych?
+P|classique-617|Dokąd poszedłbyś, żeby kupić dobrą poduszkę?|Dokąd poszedłbyś, żeby kupić dobrą patelnię?
+P|classique-618|Jak myślisz, ile kosztuje prosty zegarek?|Jak myślisz, ile kosztuje dobra poduszka?
+P|classique-625|Co byś powiedział, gdybyś na ulicy spotkał dawnego kolegę z gimnazjum, z którym nie miałeś kontaktu od dziesięciu lat?|Co byś powiedział, gdybyś dostał prezent, który ci się nie podoba?
+P|classique-627|Ile według ciebie kosztuje twarda walizka kabinowa 55 cm?|Ile według ciebie kosztuje solidny plecak?
+P|classique-630|Ile maksymalnie zapłaciłbyś za dywan do salonu?|Ile maksymalnie zapłaciłbyś za bawełnianą pościel dla dwojga?
+P|classique-632|Jak byś zareagował, gdybyś zapomniał ładowarki na cały dzień?|Jak byś zareagował, gdyby w restauracji skończyło się twoje ulubione danie?
+P|classique-641|Jaki maksymalny budżet przeznaczyłbyś na parę wygodnych butów?|Jaki maksymalny budżet przeznaczyłbyś na powerbank?
+P|classique-643|Jaki byłby twój pierwszy odruch, gdybyś zapomniał o spotkaniu?|Jaki byłby twój pierwszy odruch, gdyby nieznajomy zapytał cię o drogę?
+P|classique-644|Jak byś zareagował, gdybyś dostał prezent, który ci się nie podoba?|Jak byś zareagował, gdyby sąsiad robił za dużo hałasu?
+P|classique-645|Jak byś zareagował, gdyby znajomy odwołał spotkanie w ostatniej chwili?|Jak byś zareagował, gdyby ktoś zapomniał twojego imienia?
+P|classique-654|Od jakiej ceny zastanawiałbyś się dwa razy nad kupnem dobrej poduszki?|Od jakiej ceny zastanawiałbyś się dwa razy nad kupnem dobrej patelni?
+P|classique-657|Jakie zdanie padłoby z twoich ust, gdyby ktoś bliski zadzwonił podczas filmu?|Jakie zdanie padłoby z twoich ust, gdybyś zapomniał o spotkaniu?
+P|classique-677|Jaki byłby twój pierwszy odruch, gdyby ktoś zapomniał twojego imienia?|Jaki byłby twój pierwszy odruch, gdyby podano ci złe danie?
+P|classique-708|Jaki byłby twój pierwszy odruch, gdyby w restauracji skończyło się twoje ulubione danie?|Jaki byłby twój pierwszy odruch, gdyby ktoś zaproponował ci plan, na który nie masz ochoty?
+P|classique-721|Jaka byłaby twoja pierwsza reakcja, gdyby znajomy pożyczył ci coś kruchego?|Jaka byłaby twoja pierwsza reakcja, gdybyś dostał zaproszenie w ostatniej chwili?
+P|classique-746|Ile twoim zdaniem jest warta porządna butelka na wodę?|Ile twoim zdaniem jest wart budzik świetlny?
+R|classique-001|10 minut;15 minut;5 minut|10 minut;15 minut;20 minut
+R|classique-002|30 minut;45 minut;20 minut|20 minut;30 minut;10 minut
+R|classique-004|2:00;1:00;3:00|2:00;3:00;1:30
+R|classique-005|10 razy;20 razy;50 razy|5 razy;10 razy;15 razy
+R|classique-006|10;15;8|20;12;30
+R|classique-009|7 godzin;8 godzin;6,5 godziny|5 godzin;8 godzin;10 godzin
+R|classique-010|20 minut;30 minut;15 minut|10 minut;15 minut;5 minut
+R|classique-011|20 minut;15 minut;30 minut|5 minut;10 minut;3 minuty
+R|classique-012|20:00;19:30;21:00|18:00;17:30;19:00
+R|classique-013|3 godziny;4 godziny;2 godziny|5 godzin;7 godzin;10 godzin
+R|classique-014|3 razy;2 razy;4 razy|2 razy;3 razy;raz
+R|classique-016|5 szklanek;6 szklanek;3 szklanki|8 razy;10 razy;5 razy
+R|classique-017|klucze;telefon;okulary|klucze;portfel;telefon
+R|classique-018|scyzoryk;książkę;wędkę|telefon;notes;samochód
+R|classique-019|telefon;książka;szklanka wody|telefon;klucze;portfel
+R|classique-020|stary fotel;jakieś bibeloty;toster|naczynia;stara kanapa;telewizor
+R|classique-021|wycieczka;książka;voucher na masaż|książka;czekoladki;świeczka
+R|classique-022|pociąg;samolot;samochód|metro;rower;samochód
+R|classique-024|wypiekacz do chleba;mata do jogi;grill do raclette|buty sportowe;gadżet;gra wideo
+R|classique-025|czarny;niebieski;biały|szary;beżowy;czarny
+R|classique-027|czarny;czerwony;niebieski|granatowy;czarny;beżowy
+R|classique-030|kotek;panda;królik|wilk;dzik;niedźwiedź
+R|classique-032|makaron;pizza;lasagne|jajecznica;makaron;zapiekanka
+R|classique-033|jabłka;banany;truskawki|truskawki;jabłka;mango
+R|classique-034|płatki;tosty;rogalik|batonik;jogurt;owoc
+R|classique-035|brokuły;szpinak;brukselka|marchewka;pomidory;cukinia
+R|classique-036|waniliowe;czekoladowe;truskawkowe|truskawkowe;cytrynowe;colowe
+R|classique-037|Włochy;Japonia;Francja|Portugalia;Hiszpania;Grecja
+R|classique-038|Polska;Brazylia;Argentyna|Maroko;Senegal;Belgia
+R|classique-040|Instagram;WhatsApp;TikTok|Facebook;X;Snapchat
+R|classique-042|surfing;tenis;wspinaczka|piłka nożna;rugby;tenis
+R|classique-043|odpoczywam;oglądam serial;idę na spacer|czytam;oglądam film;układam puzzle
+R|classique-046|zdejmuję buty;odkładam klucze;przebieram się|sprawdzam telefon;piję wodę;odsłaniam zasłony
+R|classique-048|klasy;piłka nożna;berek|gra w kulki;chowany;skakanka
+R|classique-051|Squid Game;Stranger Things;Lupin|Przyjaciele;Gra o tron;Biuro
+R|classique-053|gitara;pianino;perkusja|skrzypce;saksofon;pianino
+R|classique-057|strażak;weterynarz;astronauta|piekarz;ogrodnik;pilot
+R|classique-058|chirurg;śmieciarz;nauczyciel|pielęgniarka;strażak;rolnik
+R|classique-061|lato;wiosna;jesień|lato;zima;wiosna
+R|classique-062|Zara;Nike;Levi's|Adidas;Nike;Puma
+R|classique-063|Ferrari;Porsche;Tesla|Toyota;Ford;Volkswagen
+R|classique-064|Leon;Ludwik;Emma|Mruczek;Filemon;Garfield
+R|classique-065|Harry Potter;Sherlock Holmes;Wiedźmin|Królik Bugs;Mulan;Gandalf
+R|classique-067|salon;kuchnia;sypialnia|salon;kuchnia;gabinet
+R|classique-070|ał;au;cholera|o nie;cholera;serio?
+R|classique-071|12;14;16|8;10;18
+R|classique-073|100 zł;150 zł;120 zł|150 zł;250 zł;300 zł
+R|classique-074|20 zł;15 zł;25 zł|5 zł;4 zł;8 zł
+R|classique-075|80 zł;100 zł;150 zł|40 zł;30 zł;60 zł
+R|classique-076|10 krajów;15 krajów;5 krajów|5 języków;3 języki;4 języki
+R|classique-077|20 osób;10 osób;30 osób|10 osób;15 osób;20 osób
+R|classique-079|10 książek;5 książek;20 książek|5 razy;10 razy;3 razy
+R|classique-080|2 dni;3 dni;tydzień|3 dni;tydzień;1 dzień
+R|classique-081|10 grup;15 grup;20 grup|5 osób;3 osoby;10 osób
+R|classique-083|18 °C;19 °C;20 °C|20 °C;22 °C;25 °C
+R|classique-084|30 minut;45 minut;godzinę|30 minut;45 minut;godzinę
+R|classique-085|10 km;15 km;20 km|20 km;50 km;100 km
+R|classique-086|3 godziny;4 godziny;5 godzin|2 godziny;3 godziny;1 godzinę
+R|classique-087|3 odcinki;4 odcinki;2 odcinki|3 odcinki;2 odcinki;5 odcinków
+R|classique-088|10 minut;15 minut;5 minut|10 minut;15 minut;20 minut
+R|classique-089|3 na 10;5 na 10;8 na 10|5 na 10;7 na 10;9 na 10
+R|classique-091|3 na 10;5 na 10;8 na 10|4 na 10;6 na 10;8 na 10
+R|classique-092|7 na 10;6 na 10;8 na 10|8 na 10;7 na 10;9 na 10
+R|classique-094|2 na 10;5 na 10;8 na 10|3 na 10;6 na 10;9 na 10
+R|classique-096|3 na 10;5 na 10;2 na 10|2 na 10;4 na 10;1 na 10
+R|classique-097|5 na 10;7 na 10;3 na 10|6 na 10;8 na 10;4 na 10
+R|classique-101|7:00;6:30;7:30|9:00;10:00;8:30
+R|classique-102|5 minut;10 minut;15 minut|10 minut;20 minut;30 minut
+R|classique-104|telefon;laptop;tablet|klucze;kurtkę;buty
+R|classique-105|30 minut;45 minut;20 minut|godzinę;półtorej godziny;2 godziny
+R|classique-106|ciastko;banan;kawę|naleśniki;tosty;jajka
+R|classique-109|3 razy;5 razy;10 razy|5 razy;10 razy;15 razy
+R|classique-110|8:00;7:30;8:30|8:30;9:00;9:15
+R|classique-114|kuchnia;salon;sypialnia|salon;kuchnia;przedpokój
+R|classique-115|7:00;6:30;7:30|7:00;6:00;6:45
+R|classique-116|słucham muzyki;scrolluję;czytam|scrolluję;czytam gazetę;patrzę w telefon
+R|classique-118|rogalik;drożdżówkę z serem;cynamonkę|rogaliki;pączki;muffinki
+R|classique-119|dwa razy;3 razy;raz|raz;dwa razy;3 razy
+R|classique-122|10 minut;15 minut;5 minut|20 minut;30 minut;15 minut
+R|classique-123|makaron;pizzę;kanapkę|popcorn;chipsy;czekoladę
+R|classique-126|2 poduszki;1 poduszkę;3 poduszki|4 poduszki;3 poduszki;5 poduszek
+R|classique-129|muszę już iść;mam daleko do domu;jestem wykończony|oddzwonię;mam coś do zrobienia;do usłyszenia
+R|classique-132|8 godzin;7 godzin;9 godzin|6 godzin;7 godzin;5 godzin
+R|classique-133|kanapa;pociąg;u znajomych|kanapa;hamak;plaża
+R|classique-135|piję kawę;śpię dalej;idę na targ|rozpakowuję się;idę na plażę;rzucam torby
+R|classique-140|makaron;jajecznica;pizza|makaron;kanapka;jajka
+R|classique-141|2;4;1|1;2;3
+R|classique-142|3 dni;2 dni;4 dni|2 tygodnie;10 dni;3 tygodnie
+R|classique-146|odpoczynek;chill;słońce|szybki;męczący;zabiegany
+R|classique-148|2 godziny;3 godziny;1 godzinę|3 godziny;4 godziny;5 godzin
+R|classique-150|5;8;10|10;15;20
+R|classique-151|20 procent;10 procent;15 procent|30 procent;20 procent;50 procent
+R|classique-153|30 minut;godzinę;15 minut|5 minut;10 minut;20 minut
+R|classique-154|😂;👍;😅|🤷;😅;👍
+R|classique-158|2 godziny;4 godziny;1 godzinę|3 godziny;6 godzin;8 godzin
+R|classique-159|dwa razy;3 razy;raz|5 razy;10 razy;3 razy
+R|classique-160|WhatsApp;Google Maps;Instagram|TikTok;Instagram;YouTube
+R|classique-165|2;3;1|3;5;2
+R|classique-166|chleb;mleko;makaron|sól;masło;cukier
+R|classique-167|makaron;papier toaletowy;kawa|ryż;makaron;konserwy
+R|classique-168|30 minut;45 minut;20 minut|5 minut;10 minut;15 minut
+R|classique-169|300 zł;400 zł;250 zł|250 zł;300 zł;200 zł
+R|classique-170|dział z ciastkami;stoisko z pieczywem;lada z serami|środki czystości;mrożonki;karma dla zwierząt
+R|classique-173|Biedronka;Lidl;Auchan|Biedronka;Lidl;Aldi
+R|classique-176|sobota;piątek wieczorem;czwartek|poniedziałek;piątek;wtorek
+R|classique-177|ciastka;czekolada;chipsy|cukierki;ciasta;płatki
+R|classique-178|4 zł;6 zł;5 zł|8 zł;9 zł;10 zł
+R|classique-180|18 °C;15 °C;19 °C|5 °C;10 °C;0 °C
+R|classique-181|19 °C;20 °C;21 °C|22 °C;25 °C;20 °C
+R|classique-182|okulary przeciwsłoneczne;parasol plażowy;czapka z daszkiem|wentylator;kostium kąpielowy;krem z filtrem
+R|classique-184|ucinam sobie drzemkę;siedzę w cieniu;idę na basen|oglądam film;czytam;siedzę w domu
+R|classique-186|lipiec;sierpień;czerwiec|grudzień;listopad;styczeń
+R|classique-190|parasol;kurtka przeciwdeszczowa;kaptur|parasol;klucze;słuchawki
+R|classique-193|3 dni;5 dni;2 dni|3 dni;5 dni;7 dni
+R|classique-194|zimno;brr;zamarzam|gorąco;duszno;uff
+R|classique-196|20 minut;30 minut;15 minut|15 minut;20 minut;10 minut
+R|classique-197|przy oknie;z tyłu;przy drzwiach|w środku;przy przejściu;z tyłu
+R|classique-198|metro;autobus;kolejka podmiejska|pociąg;rower;spacer
+R|classique-199|15 minut;10 minut;30 minut|10 minut;15 minut;20 minut
+R|classique-200|słucham muzyki;czytam;patrzę w telefon|patrzę w telefon;czekam cierpliwie;dzwonię do niej
+R|classique-201|przepraszam;nic się nie stało;przepraszam bardzo|ej;przepraszam;nic nie mówię
+R|classique-204|północ;23:30;1:00|23:00;północ;22:30
+R|classique-205|rękawiczki;telefon;klucze|guma do żucia;chusteczka;klucze
+R|classique-206|4 zł;5 zł;3,40 zł|12 zł;10 zł;15 zł
+R|classique-207|5;3;10|10;5;15
+R|classique-208|5 minut;10 minut;3 minuty|10 minut;15 minut;5 minut
+R|classique-210|dwa razy;raz;ani razu|3 razy;raz;5 razy
+R|classique-211|2;3;1|5;8;10
+R|classique-215|3;2;4|2;1;3
+R|classique-216|2;3;1|4;5;3
+R|classique-217|pralka;odkurzacz;lodówka|pralka;router Wi-Fi;piekarnik
+R|classique-221|5;4;8|2;3;1
+R|classique-222|wieczorem;22:00;rano|18:00;8:00;w południe
+R|classique-223|łazienka;sypialnia;przedpokój|salon;gabinet;sypialnia
+R|classique-239|tost z Nutellą;rogal czekoladowy;ciastka|ciasto;jogurt;kompot owocowy
+R|classique-240|spacer;czytanie;film|spacer;gra planszowa;wyjście do parku
+R|classique-241|3;5;2|2;3;1
+R|classique-242|okulary;telefon;klucze|chusteczki;skarpetki;długopis
+R|classique-243|o nie;cholera;serio|o nie;cholera;znowu
+R|classique-244|dwa razy;raz;3 razy|raz;dwa razy;3 razy
+R|classique-245|w pociągu;w podróży;na środku ulicy|na spotkaniu;na lekcji;na egzaminie
+R|classique-246|okulary;talerze;telefon|słuchawki;ładowarki;długopisy
+R|classique-248|10 minut;15 minut;20 minut|30 minut;45 minut;20 minut
+R|classique-249|podczas kolacji;w nocy;pod prysznicem|w trakcie drzemki;w niedzielny poranek;wieczorem
+R|classique-250|koszulki;koszule;białe swetry|skarpetki;rękawiczki;szaliki
+R|classique-251|raz;dwa razy;5 razy|10 razy;5 razy;3 razy
+R|classique-253|au;przepraszam;nic się nie stało|dzięki;bardzo dziękuję;dzięki wielkie
+R|classique-254|300 zł;450 zł;250 zł|250 zł;350 zł;400 zł
+R|classique-255|moja mama;mój najlepszy przyjaciel;moja siostra|mój najlepszy przyjaciel;moja mama;moja siostra
+R|classique-256|3;5;2|5;2;3
+R|classique-258|kawiarnia;mój dom;pobliski bar|kawiarnia;przed dworcem;park
+R|classique-259|5;6;4|8;10;6
+R|classique-260|23:00;północ;22:00|północ;1:00;23:00
+R|classique-261|skarbie;aniołku;cukiereczku|dobry piesek;kumpelek;słodziak
+R|classique-262|kwiaty;czekolada;deser|chipsy;przekąski;kawa
+R|classique-263|brat;tata;kumpel|siostra;przyjaciółka;mama
+R|classique-265|10;15;20|20;10;5
+R|classique-266|sobota;piątek;niedziela|niedziela;poniedziałek;czwartek
+R|classique-271|długopis;włosy;broda|długopis;okulary;wargi
+R|classique-274|bazgrzę;chodzę w kółko;ręce w kieszeniach|krzyżuję ramiona;patrzę w telefon;ręce w kieszeniach
+R|classique-275|jedną;dwie;zero|3;4;2
+R|classique-278|dżinsy;czarna koszulka;sweter|dżinsy;sweter;para skarpet
+R|classique-283|Rzym;Lizbona;Praga|Barcelona;Amsterdam;Lizbona
+R|classique-284|pielęgniarka;piekarz;nauczyciel|strażak;weterynarz;astronauta
+R|classique-286|18;25;30|10;12;15
+R|classique-294|3;5;10|2;4;5
+R|classique-295|5;3;10|3;5;2
+R|classique-296|10;5;15|3;5;10
+R|classique-297|5;10;3|4;6;8
+R|classique-298|2 minuty;5 minut;1 minutę|15 minut;10 minut;20 minut
+R|classique-299|5;6;8|3;2;4
+R|classique-300|30 zł;35 zł;28 zł|35 zł;30 zł;40 zł
+R|classique-301|3;2;5|2;1;3
+R|classique-302|10;5;20|3;5;2
+R|classique-304|3 razy;5 razy;4 razy|dwa razy;3 razy;4 razy
+R|classique-305|5 godzin;8 godzin;10 godzin|3 godziny;2 godziny;5 godzin
+R|classique-306|3;2;4|2;3;4
+R|classique-307|6:30;7:00;6:45|8:00;9:00;bez budzika
+R|classique-309|znowu;już;nie|o nie;super;ech
+R|classique-310|30 minut;45 minut;20 minut|5 minut;10 minut;15 minut
+R|classique-312|koszulkę;sweter;skarpetki|buty;kurtkę;spodnie
+R|classique-314|10 minut;30 minut;godzinę|3 minuty;5 minut;10 minut
+R|classique-317|znowu zasypiam;sprawdzam telefon;zostaję w łóżku|sprawdzam godzinę;przewracam się na drugi bok;piję szklankę wody
+R|classique-323|3;2;5|2;3;4
+R|classique-325|5 zł;4,50 zł;4 zł|5 zł;6 zł;4 zł
+R|classique-329|10:00;9:30;11:00|15:00;14:30;16:00
+R|classique-330|klucze;telefon;portfel|klucze;telefon;bilet miesięczny
+R|classique-333|22:00;21:30;23:00|19:00;20:00;19:30
+R|classique-334|buty;pudła;kurz|walizki;pudła;torba
+R|classique-335|daj mi spać;niezabawne;idź spać|przewróć się;przestań chrapać;połóż się na boku
+R|classique-355|chusteczki;paragony;monety|stary paragon;monety;chusteczka
+R|classique-358|80 zł;60 zł;100 zł|200 zł;150 zł;250 zł
+R|classique-360|5;3;8|3;5;10
+R|classique-365|5;10;3|6;10;2
+R|classique-373|2 minuty;3 minuty;1 minutę|5 minut;10 minut;15 minut
+R|classique-394|5;10;3|3;5;1
+R|classique-407|15 zł;20 zł;25 zł|12 zł;10 zł;15 zł
+R|classique-414|50 %;30 %;70 %|30 %;40 %;50 %
+R|classique-416|nie, dziękuję;tylko się rozglądam;dziękuję, nie trzeba|nie, dziękuję;nie dziś;nie mam
+R|classique-417|80 zł;60 zł;100 zł|40 zł;30 zł;20 zł
+R|classique-419|2;3;1|0;1;4
+R|classique-422|czytam;oglądam film;słucham muzyki|patrzę przez okno;śpię;słucham muzyki
+R|classique-424|50 km;150 km;500 km|15 km;100 km;300 km
+R|classique-426|znowu;no i zaczyna się;żartujesz sobie|nie ma mowy;serio;coś tu nie gra
+R|classique-427|3 godziny;4 godziny;2 godziny|4 godziny;5 godzin;3 godziny
+R|classique-428|5 razy;dwa razy;10 razy|raz;dwa razy;ani razu
+R|classique-435|20 zł;18 zł;25 zł|12 zł;10 zł;15 zł
+R|classique-445|szukam ładowarki;nudzę się;sprzątam|panikuję;wracam po niego;jakoś daję radę
+R|classique-452|2;1;3|1;2;3
+R|classique-458|10 godzin;9 godzin;11 godzin|4 godziny;5 godzin;6 godzin
+R|classique-482|30 zł;25 zł;40 zł|25 zł;20 zł;30 zł
+R|classique-493|przepraszam za bałagan;czuj się jak u siebie;nie patrz|niczego nie dotykaj;zamknij drzwi;to mój bałagan
+R|classique-494|3 godziny;4 godziny;5 godzin|2 godziny;3 godziny;1 godzinę
+R|classique-495|pralka;mikrofalówka;zmywarka|pralka;lodówka;odkurzacz
+R|classique-505|10 minut;15 minut;20 minut|5 minut;10 minut;15 minut
+R|classique-517|20 stopni;25 stopni;22 stopnie|22 stopnie;25 stopni;20 stopni
+R|classique-520|jak zwykle;żartujesz sobie;zawsze ja|oczywiście;co za ironia;za późno
+R|classique-534|cześć;miłego dnia;co słychać|cześć;miłego dnia;dziękuję
+R|classique-539|5;4;6|2;1;3
+R|classique-548|Korona;Stranger Things;Lupin|Breaking Bad;Przyjaciele;Gra o tron
+R|classique-551|Love Actually;Kevin sam w domu;Elf|Shrek;Król Lew;Wredne dziewczyny
+R|classique-556|5;7;6|2;3;4
+R|classique-569|7;3;13|10;7;23
+R|classique-573|5 zł;8 zł;6 zł|10 zł;15 zł;8 zł
+R|classique-579|5;10;15|20;30;50
+R|classique-600|dzień dobry;cześć;co słychać|hej;cześć wszystkim;witajcie
+R|classique-606|11:30;11:00;12:00|16:00;17:00;15:30
+R|classique-607|biorę kawę;czytam maile;mówię dzień dobry|mówię cześć;odkładam rzeczy;szukam czegoś do picia
+T|quotidien|Codzienność
+T|objets|Przedmioty
+T|goûts|Gusta
+T|chiffres|Liczby
+T|sur 10|W skali od 1 do 10
