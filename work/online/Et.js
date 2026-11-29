@@ -1,0 +1,13 @@
+function Et(){let e=_();if(!e||e.phase!=="REPONSES")return queueMicrotask(Pe),{html:""};let u=jn(e),n=ce(e,u),s=e.config.answerSeconds>0;return{cls:"game answers",html:`${M({title:t("Ordre de passage"),right:ge()})}
+    <main class="page answers-page">
+      <div class="row between wrap gap info-row"><p class="chip-info">${c(Mi(e))}${he(e.config)?` \xB7 ${t("Aveugle")}`:""}</p>${Ri()}</div>
+      <section class="now-card">
+        ${R(n.avatar,"av lg bob")}
+        <div class="now-text"><span class="eyebrow">${e.virus?`${t("Manche {round} / {rounds}",{round:e.virus.wave+1,rounds:e.virus.waves+1})} \xB7 `:""}${t("R\xE9ponse {i} / {n}",{i:e.answerIndex+1,n:e.answerOrder.length})}</span><h1 class="h-title">${c(n.name)}</h1>
+        <p class="muted small">${t("\xC0 voix haute. Ne dis pas ta question.")}</p></div>
+        ${s?mn("answer-timer",92):""}
+      </section>
+      ${e.config.transcribeAnswers?`<label class="label" for="said">${t("R\xE9ponse (facultatif)")}</label><input id="said" class="input" maxlength="80" placeholder="${t("Ex. 12 minutes")}" data-input="said" autocomplete="off">`:""}
+      <ol class="order ${e.answerOrder.length>9?"compact":""}">${e.answerOrder.map((a,i)=>{let o=ce(e,a);return`<li class="order-item ${i<e.answerIndex?"done":i===e.answerIndex?"now":""}"><span class="order-n">${i+1}</span>${R(o.avatar,"av sm")}<span class="order-name">${c(o.name)}</span>${e.transcripts[a]?`<span class="order-said">\xAB ${c(e.transcripts[a])} \xBB</span>`:""}</li>`}).join("")}</ol>
+    </main>
+    <footer class="actionbar">${z(e.answerIndex===e.answerOrder.length-1?t("Derni\xE8re r\xE9ponse donn\xE9e"):t("R\xE9ponse donn\xE9e"),"next-answer",{kind:"primary",big:!0,guard:!0,sfx:"confirm"})}</footer>`,actions:{quit:qe,said:a=>{nt=a.value},"next-answer":()=>zi(),review:()=>Ni(e,Et)},mount:a=>{var o,d;Ie(`ans:${e.id}:${(d=(o=e.virus)==null?void 0:o.wave)!=null?d:0}:${e.answerIndex}`,e.answerIndex===0?t("Place aux r\xE9ponses. {name}, \xE0 toi.",{name:n.name}):t("{name}, \xE0 toi.",{name:n.name})),nt="",ou==null||ou.stop(),ou=null;let i=a.querySelector("#answer-timer");return i&&(ou=new Hu(e.config.answerSeconds,i,()=>{N("timeout"),Ze([60,40,60]),P(t("Temps \xE9coul\xE9 pour {name}.",{name:n.name})),setTimeout(()=>{var l,m;((l=_())==null?void 0:l.answerIndex)===e.answerIndex&&((m=_())==null?void 0:m.phase)==="REPONSES"&&zi()},700)},l=>{l<=3&&l>0&&N("tick")}).start()),()=>ou==null?void 0:ou.stop()}}}

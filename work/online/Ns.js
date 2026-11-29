@@ -1,0 +1,1 @@
+function Ns(e,u){if(Ne(e,"DISTRIBUTION"),Zu(e)!==u)throw new Y(t("Ce n\u2019est pas le tour de ce joueur."));return Fs(e,u)}

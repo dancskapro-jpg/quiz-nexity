@@ -1,0 +1,1 @@
+function Gs(e,u){if(Ne(e,"DISTRIBUTION"),Zu(e)!==u)throw new Y(t("Ce n\u2019est pas le tour de ce joueur."));if(e.secrets[u].pendingChoice)throw new Y(t("Le Cam\xE9l\xE9on doit d\u2019abord choisir."));let n=e.distributionIndex+1,s={...e,distributionIndex:n};return n>=e.distributionOrder.length?Oe(s,"REPONSES"):s}

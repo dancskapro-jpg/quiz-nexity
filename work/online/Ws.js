@@ -1,0 +1,1 @@
+function Ws(e){return Ne(e,"DEBAT"),{...Oe(e,"VOTE"),ballots:[],voteIndex:0}}

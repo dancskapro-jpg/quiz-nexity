@@ -1,0 +1,1 @@
+function Au(e){try{e&&!Ou&&"wakeLock"in navigator?Ou=await navigator.wakeLock.request("screen"):!e&&Ou&&(await Ou.release(),Ou=null)}catch{Ou=null}}

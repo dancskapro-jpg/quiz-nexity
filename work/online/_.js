@@ -1,0 +1,1 @@
+function _(){let e=Q.data.game;return e&&!ai(e)?(Q.data.game=null,T(!0),null):(e!=null&&e.virus&&!e.virus.screenings&&(e.virus.screenings=[]),e)}

@@ -1,0 +1,1 @@
+function Ve(e){Q.data.game=e,T()}

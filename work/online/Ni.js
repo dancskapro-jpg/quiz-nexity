@@ -1,0 +1,4 @@
+function Ni(e,u,n){fe(`<h2 class="h-title sm">${t("Qui veut revoir sa question ?")}</h2>
+    <p class="muted">${t("Il la regarde seul, les autres d\xE9tournent les yeux.")}</p>
+    <div class="vote-grid review-grid">${e.activePlayerIds.map(s=>{let a=ce(e,s);return`<button class="vote-card" data-m="who" data-id="${s}">${R(a.avatar,"av md")}<span class="vote-name">${c(a.name)}</span></button>`}).join("")}</div>
+    <div class="row end"><button class="btn ghost" data-m="__close">${t("Annuler")}</button></div>`,{who:s=>{re(),n==null||n(),ke={pid:s.dataset.id,stage:"pass",from:u},Ae(t("Passe le t\xE9l\xE9phone \xE0 {name}.",{name:ce(e,s.dataset.id).name})),x(ul,{replace:!0,anim:"fade"})}},{cls:"sheet"})}

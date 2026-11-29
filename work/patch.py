@@ -71,6 +71,7 @@ MERGE = json.load(open(f'{W}/merge.json', encoding='utf8'))
 final_pack = lambda pk: MERGE['map'].get(pk, pk)
 # Nouveaux thèmes (sans questions pour l'instant) et sous-thèmes
 THEMES = json.load(open(f'{W}/themes.json', encoding='utf8'))
+ONLINE_TR = json.load(open(f'{W}/online_tr.json', encoding='utf8')) if os.path.exists(f'{W}/online_tr.json') else {}
 MERGE['order'] = THEMES['order']
 MERGE['map'] = {}  # les packs de la V14 sont déjà les packs du jeu
 MERGE['cats'].update({o['id']: o['cat'] for o in THEMES['packs']})
@@ -127,6 +128,11 @@ data = ('var HS_KEEP=new Set(' + json.dumps(keep, ensure_ascii=False) + '),HS_FR
         + ',HS_REMOVED=new Set(' + json.dumps(sorted(i for i in REMOVED if i in set(keep)), separators=(',', ':')) + ')'
         + ',HS_ADULT=new Set(' + json.dumps(sorted(ADULT), separators=(',', ':')) + ');')
 sub('"use strict";(()=>{', '"use strict";(()=>{' + data)
+LIBS = '/tmp/claude-0/-home-claude/dc4dd740-f8ae-5fd2-a05b-bf1a959759fb/scratchpad/libs/node_modules'
+_peer = open(f'{LIBS}/peerjs/dist/peerjs.min.js', encoding='utf8').read().replace('//# sourceMappingURL=peerjs.min.js.map', '')
+_qr = open(f'{LIBS}/qrcode-generator/qrcode.js', encoding='utf8').read()
+assert '</script' not in _peer + _qr
+sub('</noscript>', '</noscript><script>' + _peer + '</script><script>' + _qr + '</script>')
 sub('return u?{...e,answersA:u[0],answersB:u[1]}:e});function nu(',
     'return u?{...e,answersA:u[0],answersB:u[1]}:e}).filter(e=>HS_KEEP.has(e.id)).map(e=>{let o=HS_FR[e.id];return o?{...e,a:Ga(o[0]),b:Ga(o[1])}:e}).concat(HS_NEW.map(e=>({...e,a:Ga(e.a),b:Ga(e.b)}))).concat(hsBank()).filter(e=>!HS_REMOVED.has(e.id)).map(hsRemap);hsAddPacks();hsPrune();function nu(')
 # Moins de 18 ans : packs adultes et questions adultes masqués
@@ -274,11 +280,12 @@ function hsFetchLang(e){let u=HS_LANG_URL[e],emb=u.charAt(0)==="#";window.__hsLa
 function hsPhoto(e){try{let P=Q.data.settings.hsPhotos;return P&&P[e]||null}catch{return null}}
 function hsPhotoRow(i){let cur=Le&&Le.players[i]&&Le.players[i].avatar;return`<div class="hs-photo">${cur>=1e3&&hsPhoto(cur)?`<span class="hs-photo-cur">${R(cur,"av")}</span>`:""}<label class="btn ghost hs-photo-btn"><input type="file" accept="image/*" data-hsfile="${i}" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><span>${t("Choisir une photo")}</span></label><label class="btn ghost hs-photo-btn"><input type="file" accept="image/*" capture="user" data-hsfile="${i}" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>${t("Prendre un selfie")}</span></label></div><p class="muted small hs-photo-note">${t("La photo reste sur ce t\xE9l\xE9phone.")}</p>`}
 function hsPhotoPick(inp){let f=inp.files&&inp.files[0],i=Number(inp.dataset.hsfile);if(!f||!Le||!Le.players[i])return;let url=URL.createObjectURL(f),img=new Image;img.onload=()=>{try{let S=200,cv=document.createElement("canvas");cv.width=cv.height=S;let x=cv.getContext("2d"),w=img.naturalWidth,h=img.naturalHeight,m=Math.min(w,h);x.drawImage(img,(w-m)/2,(h-m)/2,m,m,0,0,S,S);let d=cv.toDataURL("image/jpeg",.82),st=Q.data.settings,P=st.hsPhotos||(st.hsPhotos={}),id=1e3+(st.hsPhotoSeq=(st.hsPhotoSeq||0)+1);P[id]=d;let used=new Set([...Le.players,...Q.data.roster||[],...Object.values(Q.data.stats&&Q.data.stats.players||{})].map(o=>o&&o.avatar));used.add(id);let ks=Object.keys(P).map(Number).sort((a,b)=>a-b);for(let k of ks)ks.length>40&&!used.has(k)&&(delete P[k],ks.length--);Le.players[i].avatar=id,T(!0),re(),j()}catch{P(t("Impossible d’utiliser cette photo."),"error")}finally{URL.revokeObjectURL(url)}};img.onerror=()=>{URL.revokeObjectURL(url);P(t("Impossible d’utiliser cette photo."),"error")};img.src=url}
-document.addEventListener("change",ev=>{let x=ev.target;x&&x.dataset&&x.dataset.hsfile!=null&&hsPhotoPick(x)},!0);
+document.addEventListener("change",ev=>{let x=ev.target;if(!x||!x.dataset||x.dataset.hsfile==null)return;if(x.dataset.hsfile==="c"){let f=x.files&&x.files[0];f&&hsPhotoData(f,d=>{d?(HSC.photo=d,hsCSave(),hsCRender()):P(t("Impossible d\u2019utiliser cette photo."),"error")});return}hsPhotoPick(x)},!0);
 async function hsSetLang(s){let cur=Q.data.settings.lang||"fr";if(s===cur||!pt.some(x=>x.id===s))return;try{ut()}catch{}if(s!=="fr"&&!await Nt(s)){P(t("Impossible de charger cette langue pour le moment.")+(window.__hsLangErr?" ("+window.__hsLangErr+")":""),"error");return}ct(s),Q.data.settings.lang=s,T(),zu(),j()}
 async function hsReroll(){if(!hsCanReroll())return;let g=_();if(!await te({title:t("Changer de question ?"),text:t("Tout le monde re\xE7oit une nouvelle question. M\xEAmes joueurs, m\xEAmes r\xE8gles : on repasse juste le t\xE9l\xE9phone."),ok:t("Nouvelle question")}))return;try{ut()}catch{}try{ie==null||ie.stop()}catch{}let cfg=JSON.parse(JSON.stringify(g.config));try{Q.data.game=null,Ku(cfg)}catch(err){Q.data.game=g,T(!0),P(err instanceof Error?err.message:String(err),"error");return}T(!0),ru(),x(lu,{replace:!0,anim:"fade"}),P(t("Nouvelle question ! Repassez le t\xE9l\xE9phone."),"success")}
-document.addEventListener("click",ev=>{let b=ev.target.closest&&ev.target.closest("[data-hs]");document.querySelectorAll("details.hs-lang[open]").forEach(d=>{d.contains(ev.target)||d.removeAttribute("open")});if(!b)return;ev.preventDefault(),ev.stopPropagation();b.dataset.hs==="jump"?((document.getElementById(b.dataset.arg)||{scrollIntoView(){}}).scrollIntoView({behavior:"smooth",block:"start"})):b.dataset.hs==="minors"?(Q.data.settings.hsMinors=b.dataset.arg==="1",T(),j()):b.dataset.hs==="reroll"?hsReroll():b.dataset.hs==="lang"&&(b.closest("details")&&b.closest("details").removeAttribute("open"),hsSetLang(b.dataset.arg))},!0);
+document.addEventListener("click",ev=>{let b=ev.target.closest&&ev.target.closest("[data-hs]");document.querySelectorAll("details.hs-lang[open]").forEach(d=>{d.contains(ev.target)||d.removeAttribute("open")});if(!b)return;ev.preventDefault(),ev.stopPropagation();b.dataset.hs==="online"?hsHostStart():b.dataset.hs==="here"?(HSO.skip.add(b.dataset.arg),j()):b.dataset.hs==="c-av"?(HSC.avatar=Number(b.dataset.arg),HSC.photo=null,hsCSave(),hsCRender()):b.dataset.hs==="c-join"?hsCJoin():b.dataset.hs==="c-review"?hsSend(HSC.conn,{t:"review"}):b.dataset.hs==="c-retry"?(HSC.state="form",HSC.msg="",hsCRender()):b.dataset.hs==="jump"?((document.getElementById(b.dataset.arg)||{scrollIntoView(){}}).scrollIntoView({behavior:"smooth",block:"start"})):b.dataset.hs==="minors"?(Q.data.settings.hsMinors=b.dataset.arg==="1",T(),j()):b.dataset.hs==="reroll"?hsReroll():b.dataset.hs==="lang"&&(b.closest("details")&&b.closest("details").removeAttribute("open"),hsSetLang(b.dataset.arg))},!0);
 '''
+helpers += open(f'{W}/online.js', encoding='utf8').read()
 sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
@@ -371,6 +378,33 @@ details[open] > summary .hs-coll-chev { transform: rotate(180deg); }
 .hs-photo-cur .av { width: 100%; height: 100%; }
 .hs-photo-btn { flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
 .hs-photo-note { margin: 2px 0 8px; }
+.hs-online-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin-top: 4px; }
+.hs-qr { width: min(62vw, 230px); margin: 4px auto 6px; padding: 8px; border-radius: 16px; background: #fff; }
+.hs-qr svg { display: block; width: 100%; height: auto; }
+.hs-code-big { margin: 6px 0; text-align: center; font: 800 2rem/1 var(--f-display); letter-spacing: .18em; }
+.hs-link-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.hs-link { font-size: .78rem; color: var(--muted); word-break: break-all; }
+.hs-lobby { max-height: 64vh; overflow-y: auto; }
+.hs-lobby-h { margin: 14px 0 6px; font: 800 .74rem/1.2 var(--f-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.hs-lobby-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.hs-lobby-list li { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.hs-dot { margin-left: auto; width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 3px color-mix(in srgb, var(--mint) 25%, transparent); }
+.hs-lobby-err { color: var(--rose); font-weight: 700; }
+.hs-lobby-foot { margin-top: 12px; }
+.hs-join { display: flex; flex-direction: column; gap: 10px; padding-bottom: 120px; }
+.hs-join-head { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 14px 0 4px; color: var(--accent, #A78BFA); }
+.hs-join-grid { max-height: none; }
+.hs-wait { gap: 12px; text-align: center; }
+.hs-spin { width: 42px; height: 42px; border-radius: 50%; border: 4px solid color-mix(in srgb, var(--text) 18%, transparent); border-top-color: var(--accent, #A78BFA); animation: hsSpin 1s linear infinite; }
+@keyframes hsSpin { to { transform: rotate(360deg); } }
+.hs-remote [data-act="quit"] { visibility: hidden; }
+.hs-ro .info-row button.review-btn { pointer-events: auto; }
+.hs-ro button, .hs-ro input, .hs-ro textarea, .hs-ro [data-act] { pointer-events: none; }
+.hs-ro .actionbar { display: none; }
+.hs-rv-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, var(--bg) 40%); }
+.hs-rv-bar .btn { display: inline-flex; align-items: center; gap: 8px; }
+.hs-ro .timer-zone, .hs-remote .hs-reroll, .hs-remote .icon-btn[data-hs] { display: none; }
+.hs-remote .hs-reroll { visibility: hidden; }
 .hs-age { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--text) 6%, transparent); }
 .hs-age-q { font-weight: 700; }
 .hs-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--text) 10%, transparent); }
@@ -396,6 +430,10 @@ sub('viewBox="0 -100 ${a} 215"', 'viewBox="0 -132 ${a} 247"')
 sub('viewBox="0 -125 ${s} 135"', 'viewBox="0 -152 ${s} 162"')
 
 # 3 bis. Nouvelles langues (19 + français)
+# Mode en ligne : rendu de l'hôte, bouton dans « Qui joue ? », réponses écrites
+sub('(d=Q.cleanup)==null||d.call(Q),Q.cleanup=null;let u;try{u=Q.current()}catch(b){console.error(b),u=qr(b)}Q.view=u;', '(d=Q.cleanup)==null||d.call(Q),Q.cleanup=null;if(HSC){hsCRender();return}hsPre();let u;try{u=Q.current()}catch(b){console.error(b),u=qr(b)}Q.view=u;u=hsPost(u);')
+sub('<button class="link-btn" data-act="shuffle-avatars" data-sfx="tap">${t("Avatars au hasard")}</button>', '<button class="link-btn" data-act="shuffle-avatars" data-sfx="tap">${t("Avatars au hasard")}</button>${hsOnlineBtn()}')
+sub('function Ku(e){let u=Jr(e);', 'function Ku(e){HSO.on&&hsLinked()&&(e.transcribeAnswers=!0);let u=Jr(e);')
 # Avatar photo : galerie ou selfie
 sub('function R(e,u="av"){let n=we[', 'function R(e,u="av"){if(e>=1e3){let d=hsPhoto(e);if(d){let s=Na("avc");return`<svg class="${u}" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="${s}"><circle cx="60" cy="60" r="60"/></clipPath></defs><image href="${d}" width="120" height="120" clip-path="url(#${s})" preserveAspectRatio="xMidYMid slice"/></svg>`}e=0}let n=we[')
 sub('R(C.avatar%we.length,"x")', 'R(C.avatar,"x")')
@@ -409,7 +447,7 @@ sub('function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
-sub('sl="6.3"', 'sl="8.7"')
+sub('sl="6.3"', 'sl="9.0"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
@@ -496,6 +534,8 @@ for l in LANGS:
         j['ui'][k] = v[l]
     for co in THEMES['collections']:
         j['ui'][co['title']] = co['i18n'][l]
+    for k, v in ONLINE_TR.items():
+        j['ui'][k] = v[l]
     for k in list(j['ui']):
         if '610 paires du pack Classique' in k:
             j['ui'][k.replace('610', str(NCLASS))] = j['ui'].pop(k).replace('610', str(NCLASS))
@@ -528,6 +568,8 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
             ui[k] = v[l]
     for co in THEMES['collections']:
         ui[co['title']] = co['i18n'][l]
+    for k, v in ONLINE_TR.items():
+        ui[k] = v[l]
     packs, answers, themes = {}, [], {}
     for line in open(f'{T13}/out/{l}.cl.txt', encoding='utf8'):
         q = line.rstrip('\n').split('|')
