@@ -249,7 +249,9 @@ async function hsSetLang(s){let cur=Q.data.settings.lang||"fr";if(s===cur||!pt.s
 async function hsReroll(){if(!hsCanReroll())return;let g=_();if(!await te({title:t("Changer de question ?"),text:t("Tout le monde re\xE7oit une nouvelle question. M\xEAmes joueurs, m\xEAmes r\xE8gles : on repasse juste le t\xE9l\xE9phone."),ok:t("Nouvelle question")}))return;try{ut()}catch{}try{ie==null||ie.stop()}catch{}let cfg=JSON.parse(JSON.stringify(g.config));try{Q.data.game=null,Ku(cfg)}catch(err){Q.data.game=g,T(!0),P(err instanceof Error?err.message:String(err),"error");return}T(!0),ru(),x(lu,{replace:!0,anim:"fade"}),P(t("Nouvelle question ! Repassez le t\xE9l\xE9phone."),"success")}
 document.addEventListener("click",ev=>{let b=ev.target.closest&&ev.target.closest("[data-hs]");document.querySelectorAll("details.hs-lang[open]").forEach(d=>{d.contains(ev.target)||d.removeAttribute("open")});if(!b)return;ev.preventDefault(),ev.stopPropagation();b.dataset.hs==="minors"?(Q.data.settings.hsMinors=b.dataset.arg==="1",T(),j()):b.dataset.hs==="reroll"?hsReroll():b.dataset.hs==="lang"&&(b.closest("details")&&b.closest("details").removeAttribute("open"),hsSetLang(b.dataset.arg))},!0);
 '''
-sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();let e=document.getElementById("app");')
+sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
+# Voix de l'animateur désactivée par défaut
+sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
 sub('document.readyState==="loading"?document.addEventListener("DOMContentLoaded",lr):lr();})();',
     helpers + 'document.readyState==="loading"?document.addEventListener("DOMContentLoaded",lr):lr();})();')
 
@@ -311,7 +313,7 @@ sub('function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
-sub('sl="6.3"', 'sl="8.1"')
+sub('sl="6.3"', 'sl="8.2"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
