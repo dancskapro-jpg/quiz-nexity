@@ -116,6 +116,8 @@ data = ('var HS_KEEP=new Set(' + json.dumps(keep, ensure_ascii=False) + '),HS_FR
         + ',HS_XP=new Set(' + json.dumps([o['id'] for o in THEMES['packs']], separators=(',', ':')) + ')'
         + ',HS_PARENT=' + json.dumps({o['id']: o['parent'] for o in THEMES['packs'] if o['parent']}, separators=(',', ':'))
         + ',HS_LOTACC=' + json.dumps(THEMES['lot_accent'], separators=(',', ':'))
+        + ',HS_COLL=' + json.dumps([{'id': c['id'], 'cat': c['cat'], 'title': c['title'], 'packs': c['packs']} for c in THEMES['collections']], ensure_ascii=False, separators=(',', ':'))
+        + ',HS_OPEN={}'
         + ',HS_MERGE=' + json.dumps(MERGE['map'], separators=(',', ':'))
         + ',HS_ORDER=' + json.dumps(MERGE['order'], separators=(',', ':'))
         + ',HS_ESS=' + json.dumps(MERGE['essentiels'], separators=(',', ':'))
@@ -137,6 +139,8 @@ sub('function Jr(e){let u=pa([...nu(),...wn()],{packs:e.packs,unlocked:n=>ye(n)&
 sub('o=b=>{let f=ye(b.id),h=Ke(b.id),C=Lu(b.id).length', 'o=b=>{let f=ye(b.id),h=Ke(b.id)&&!hsBlocked(b.id)&&!hsSoon(b.id),C=Lu(b.id).length')
 sub('t("Bient\\xF4t dans cette langue"):t("Verrouill\\xE9")', '(hsBlocked(b.id)?t("R\\xE9serv\\xE9 aux adultes"):t("Bient\\xF4t dans cette langue")):t("Verrouill\\xE9")')
 sub('d=b=>ye(b)&&Ke(b),l=s.filter', 'd=b=>ye(b)&&Ke(b)&&!hsBlocked(b)&&!hsSoon(b),l=s.filter')
+sub('<div class="pack-grid">${s.filter(b=>d(b.id)).map(o).join("")}</div>', '${hsPickGroups(s.filter(b=>d(b.id)),o,e.packs)}')
+sub('<div class="pack-grid">${h.map(o).join("")}</div>', '${b==="saisons"||b==="perso"?`<div class="pack-grid">${h.map(o).join("")}</div>`:hsPickGroups(h,o,[],!0)}')
 # thèmes sans questions : « Questions bientôt », sous-thème annoncé par son parent
 sub('${f&&!h?"soon":""}', '${(f||hsSoon(b.id))&&!h?"soon":""}')
 sub('<span class="pack-sub">${f?', '<span class="pack-sub">${hsSoon(b.id)?t("Questions bient\\xF4t"):f?')
@@ -189,12 +193,16 @@ function hsOwned(pid){return _u(Q.data.entitlements,pid)}
 function hsBuyBtn(pid,price,cls){return hsOwned(pid)?`<span class="owned-tag">${A("check")} ${t("D\xE9bloqu\xE9")}</span>`:`<button class="btn primary sm ${cls||""}" data-act="buy" data-arg="${pid}" data-guard data-sfx="tap" aria-label="${c(t("D\xE9bloquer"))} \xB7 ${c(price)}">${c(price)}</button>`}
 function hsTile(a,mini){let i=su.find(x=>x.id===a.productId);if(!i)return"";let o=ye(a.id);return`<article class="hs-tile ${mini?"mini":""} ${o?"owned":""}">${Ge(a.id,a.accent,"shop-art")}<h3>${c(a.title)}</h3><span class="hs-meta">${g(Dn(a.id),"{n} paire","{n} paires")}</span>${o&&!hsOwned(a.productId)?`<span class="owned-tag">${A("check")} ${t("D\xE9bloqu\xE9")}</span>`:hsBuyBtn(a.productId,i.referencePrice,"hs-price")}</article>`}
 function hsGroup(a,kids){let i=su.find(x=>x.id===a.productId),o=ye(a.id);return`<section class="hs-group" style="--acc:${a.accent}"><div class="hs-group-head ${o?"owned":""}">${Ge(a.id,a.accent,"shop-art")}<div class="hs-group-body"><h3>${c(a.title)}</h3><p class="muted small">${c(a.description)}</p><span class="hs-meta">${g(Dn(a.id),"{n} paire","{n} paires")}</span></div>${i?hsBuyBtn(a.productId,i.referencePrice):""}</div><p class="hs-group-cap">${c(t("Inclus avec le pack {p}",{p:a.title}))}</p><div class="hs-grid three">${kids.map(k=>hsTile(k,!0)).join("")}</div></section>`}
+function hsColl(C,items,inner){let key="shop:"+C.id,open=HS_OPEN[key]===!0,kids=Se.filter(x=>items.some(a=>HS_PARENT[x.id]===a.id)),n=items.length+kids.length,pairs=items.reduce((S,a)=>S+Dn(a.id),0);return`<details class="hs-coll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-arts">${items.slice(0,3).map(a=>Ge(a.id,a.accent,"hs-coll-art")).join("")}</span><span class="hs-coll-txt"><span class="hs-coll-title">${c(t(C.title))}</span><span class="hs-meta">${g(n,"{n} pack","{n} packs")} \xB7 ${g(pairs,"{n} paire","{n} paires")}</span></span><svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="hs-coll-body">${inner}</div></details>`}
+function hsCollOf(id){let p=HS_PARENT[id]||id,C=HS_COLL.find(C=>C.packs.includes(p));return C?C.id:null}
+function hsPickGroups(list,o,packs,flat){let sea=flat?[]:list.filter(b=>b.category==="saisons"),loose=list.filter(b=>!hsCollOf(b.id)&&!sea.includes(b)),out=loose.length?`<div class="pack-grid">${loose.map(o).join("")}</div>`:"";for(let C of HS_COLL){let items=list.filter(b=>hsCollOf(b.id)===C.id);if(!items.length)continue;if(flat){out+=`<p class="hs-coll-h">${c(t(C.title))}</p><div class="pack-grid">${items.map(o).join("")}</div>`;continue}let key="pick:"+C.id,on=items.filter(b=>packs.includes(b.id)).length,open=HS_OPEN[key]!=null?HS_OPEN[key]:on>0;out+=`<details class="hs-pcoll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-title">${c(t(C.title))}</span><span class="hs-pcount ${on?"on":""}">${on}/${items.length}</span><svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="pack-grid">${items.map(o).join("")}</div></details>`}if(sea.length){let key="pick:saisons",on=sea.filter(b=>packs.includes(b.id)).length,open=HS_OPEN[key]!=null?HS_OPEN[key]:on>0;out+=`<details class="hs-pcoll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-title">${c(t("Collections saisonni\xE8res"))}</span><span class="hs-pcount ${on?"on":""}">${on}/${sea.length}</span><svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="pack-grid">${sea.map(o).join("")}</div></details>`}return out}
+document.addEventListener("toggle",ev=>{let d=ev.target;d&&d.dataset&&d.dataset.coll&&(HS_OPEN[d.dataset.coll]=d.open)},!0);
 function hsShop(n){
 let cats=[["famille",r("En famille")],["potes",r("Entre potes")],["adultes",r("Adultes (18+)")]];
 let lots=HS_LOTS.map(L=>{let i=su.find(x=>x.id===L.id);if(!i)return"";let price=hsPx(i.referencePrice),full=i.grants.reduce((S,gr)=>{let p=su.find(x=>x.id===gr);return S+(p?hsPx(p.referencePrice):0)},0),pct=full>price?Math.round(100*(1-price/full)):0,o=hsOwned(L.id);return`<article class="hs-lot ${o?"owned":""}" style="--acc:${HS_LOTACC[L.id]||"#7548EF"}">${Ge(L.id,HS_LOTACC[L.id]||"#7548EF","shop-art")}${pct&&!o?`<span class="hs-save">−${pct}\xA0%</span>`:""}<div class="hs-lot-body"><h3>${c(V(i.title))}</h3><p class="muted small">${c(V(i.description))}</p><span class="hs-meta">${g(i.grants.reduce((S,gr)=>S+(gr.startsWith("pack:")?Dn(gr.slice(5)):0),0),"{n} paire","{n} paires")}</span><div class="hs-lot-buy">${!o&&full>price?`<s class="hs-old">${hsMoney(full)}</s>`:""}${hsBuyBtn(L.id,i.referencePrice)}</div></div></article>`}).join("");
 let nav=`<nav class="hs-shop-nav" aria-label="${c(t("Boutique"))}">${[["hs-sec-lots",r("Lots par public")],...cats.map(([k,l])=>["hs-sec-"+k,l]),["hs-sec-saisons",r("Collections saisonni\xE8res")]].map(([id,l])=>`<button class="hs-chip" data-hs="jump" data-arg="${id}">${c(t(l))}</button>`).join("")}</nav>`;
-let sec=cats.map(([k,lab])=>{let list=Se.filter(a=>a.category===k&&!a.free&&!HS_PARENT[a.id]),out="",grid=[],flush=()=>{grid.length&&(out+=`<div class="hs-grid">${grid.join("")}</div>`),grid=[]};
-for(let a of list){if(hsSoon(a.id)){grid.push(hsSoonCard(a));continue}let kids=Se.filter(x=>HS_PARENT[x.id]===a.id&&!hsSoon(x.id));if(kids.length){flush();out+=hsGroup(a,kids)}else grid.push(hsTile(a))}flush();
+let sec=cats.map(([k,lab])=>{let list=Se.filter(a=>a.category===k&&!a.free&&!HS_PARENT[a.id]),out="",body=items=>{let o2="",grid=[],flush=()=>{grid.length&&(o2+=`<div class="hs-grid">${grid.join("")}</div>`),grid=[]};for(let a of items){if(hsSoon(a.id)){grid.push(hsSoonCard(a));continue}let kids=Se.filter(x=>HS_PARENT[x.id]===a.id&&!hsSoon(x.id));if(kids.length){flush();o2+=hsGroup(a,kids)}else grid.push(hsTile(a))}flush();return o2};
+for(let C of HS_COLL.filter(C=>C.cat===k)){let items=list.filter(a=>C.packs.includes(a.id));items.length&&(out+=hsColl(C,items,body(items)))}let rest=list.filter(a=>!HS_COLL.some(C=>C.packs.includes(a.id)));rest.length&&(out+=body(rest));
 let soonKids=Se.filter(a=>a.category===k&&HS_PARENT[a.id]&&hsSoon(a.id));soonKids.length&&(out+=`<p class="pack-section-title hs-soon-h">${t("Th\xE8mes \xE0 venir")}</p><div class="shop-list">${soonKids.map(hsSoonCard).join("")}</div>`);
 return out?`<h2 class="h-sec hs-anchor" id="hs-sec-${k}">${t(lab)}</h2>${out}`:""}).join("");
 return nav+`<h2 class="h-sec hs-anchor" id="hs-sec-lots">${t("Lots par public")}</h2><p class="muted small">${t("Tous les packs d’un m\xEAme public, moins cher qu’\xE0 l’unit\xE9.")}</p><div class="hs-lots">${lots}</div>`+sec}
@@ -330,6 +338,28 @@ css = '''
 .hs-group-head .shop-art { width: 96px; flex: none; }
 .hs-group-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .hs-group-cap { margin: 2px 0 -2px; font: 800 .7rem/1.2 var(--f-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.hs-coll { margin: 0 0 10px; border-radius: 20px; background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; }
+.hs-coll > summary, .hs-pcoll > summary { list-style: none; display: flex; align-items: center; gap: 12px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.hs-coll > summary::-webkit-details-marker, .hs-pcoll > summary::-webkit-details-marker { display: none; }
+.hs-coll > summary { padding: 12px 14px 12px 12px; }
+.hs-coll > summary:active, .hs-pcoll > summary:active { opacity: .8; }
+.hs-coll-arts { position: relative; flex: none; width: 92px; height: 56px; }
+.hs-coll-art { position: absolute; top: 6px; width: 60px; height: auto; border-radius: 9px; box-shadow: 0 4px 10px rgba(0,0,0,.35); }
+.hs-coll-art:nth-child(1) { left: 0; transform: rotate(-9deg); }
+.hs-coll-art:nth-child(2) { left: 16px; top: 2px; z-index: 1; }
+.hs-coll-art:nth-child(3) { left: 32px; transform: rotate(9deg); z-index: 2; }
+.hs-coll-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.hs-coll-title { font: 800 1rem/1.2 var(--f-display); }
+.hs-coll-chev { flex: none; opacity: .7; transition: transform .2s; }
+details[open] > summary .hs-coll-chev { transform: rotate(180deg); }
+.hs-coll-body { display: flex; flex-direction: column; gap: 10px; padding: 2px 10px 12px; }
+.hs-pcoll { margin: 8px 0 0; padding: 10px 12px; border-radius: 16px; background: color-mix(in srgb, var(--text) 5%, transparent); border: 1px solid var(--line); }
+.hs-pcoll > summary .hs-coll-title { flex: 1; font-size: .92rem; }
+.hs-pcoll[open] > .pack-grid { margin-top: 10px; }
+.hs-pcount { flex: none; padding: 4px 9px; border-radius: 999px; font: 800 .74rem/1 var(--f-display); color: var(--muted); background: color-mix(in srgb, var(--text) 10%, transparent); }
+.hs-pcount.on { color: #fff; background: var(--accent, #7548EF); }
+.hs-coll-h { margin: 12px 0 6px; font: 800 .7rem/1.2 var(--f-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .hs-coll-chev { transition: none; } }
 .hs-age { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--text) 6%, transparent); }
 .hs-age-q { font-weight: 700; }
 .hs-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--text) 10%, transparent); }
@@ -363,7 +393,7 @@ sub('function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
-sub('sl="6.3"', 'sl="8.4"')
+sub('sl="6.3"', 'sl="8.5"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
@@ -448,6 +478,8 @@ for l in LANGS:
         j['ui'][o['title']], j['ui'][o['description']] = o[l]
     for k, v in THEMES['ui'].items():
         j['ui'][k] = v[l]
+    for co in THEMES['collections']:
+        j['ui'][co['title']] = co['i18n'][l]
     for k in list(j['ui']):
         if '610 paires du pack Classique' in k:
             j['ui'][k.replace('610', str(NCLASS))] = j['ui'].pop(k).replace('610', str(NCLASS))
@@ -475,6 +507,11 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
         ui[k] = tr[i + 1]
     for fr_t, loc in GLOSS['gloss'][l]['packs'].items():
         ui[fr_t] = loc
+    for k, v in THEMES['ui'].items():
+        if l in v:
+            ui[k] = v[l]
+    for co in THEMES['collections']:
+        ui[co['title']] = co['i18n'][l]
     packs, answers, themes = {}, [], {}
     for line in open(f'{T13}/out/{l}.cl.txt', encoding='utf8'):
         q = line.rstrip('\n').split('|')
