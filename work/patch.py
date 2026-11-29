@@ -186,7 +186,7 @@ sub(""":'<span class="icon-spacer"></span>'}
     <div class="topbar-mid">""")
 
 # 3. Sélecteur de langue en haut à droite de l'accueil
-sub("""<main class="page home-page">""", """<main class="page home-page">${hsLangPill()}""")
+sub("""<main class="page home-page">""", """<main class="page home-page">${hsLangPill()}${hsMBanner()}""")
 
 helpers = r'''
 function hsBank(){let out=[];for(let[pk,rows]of Object.entries(HS_BANK))for(let[id,ty,a,b]of rows){let m=pk==="miroir";out.push({id,a:Ga(a),b:Ga(b),pack:pk,difficulty:m?3:2,theme:pk,answerType:ty,mirror:m,tags:[ty,pk,...m?["miroir"]:[]],compat:4})}return out}
@@ -277,17 +277,17 @@ function hsFlag(c){let F={fr:'<rect width="10" height="20" fill="#0055A4"/><rect
 function hsPrices(){if(typeof su=="undefined"||!su)return;let E="\xA0€",F={tout:"9,99"+E,"sans-pub":"2,99"+E,"mes-questions":"1,99"+E,"lot:famille":"4,99"+E,"lot:potes":"4,99"+E,"lot:adultes":"2,99"+E},kids=new Set(Object.values(HS_PARENT));for(let x of su)F[x.id]?x.referencePrice=F[x.id]:x.id.startsWith("pack:")&&(x.referencePrice=(HS_PARENT[x.id.slice(5)]?"0,99":kids.has(x.id.slice(5))?"2,99":"1,99")+E)}
 function hsTopBtns(){let own=_u(Q.data.entitlements,"sans-pub");return`<div class="hs-top">${own?`<span class="hs-top-pill hs-noads on">${A("check")}<span>${t("Sans pub")}</span></span>`:`<button class="hs-top-pill hs-noads" data-hs="noads"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M7.5 14.5l1.6-5 1.6 5M8.1 13h2M13.5 9.5v5h1.3a2.5 2.5 0 0 0 0-5z"/><path d="M3 21L21 3"/></svg><span>${t("Sans pub")}</span></button>`}<button class="hs-top-pill hs-shop" data-hs="shop" aria-label="${t("Boutique")}">${A("shop")}<span>${t("Boutique")}</span></button></div>`}
 var hsShopFrom=null;
-function hsNoAdsLogo(s){return`<svg viewBox="0 0 32 32" width="${s}" height="${s}" aria-hidden="true"><rect x="4.5" y="8" width="23" height="16" rx="4.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M9.4 20.2l2.7-8.4 2.7 8.4M10.3 17.7h3.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.7 11.8v8.4h2a4.2 4.2 0 0 0 0-8.4z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M6.2 26.8L25.8 5.2" stroke="#C8285F" stroke-width="5.6" stroke-linecap="round"/><path d="M6.2 26.8L25.8 5.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`}
-function hsShopLogo(s){return`<svg viewBox="0 0 32 32" width="${s}" height="${s}" aria-hidden="true"><path d="M11.5 11.5V9.8a4.5 4.5 0 0 1 9 0v1.7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M6.6 11.2h18.8l-1.5 14.1a2.6 2.6 0 0 1-2.6 2.3H10.7a2.6 2.6 0 0 1-2.6-2.3z" fill="#fff"/><path d="M16 14.6l1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z" fill="#6D4CFF"/></svg>`}
-function hsGameBtns(){let own=_u(Q.data.entitlements,"sans-pub");return`<span class="hs-gbtns ${own?"one":""}">${own?"":`<button class="hs-gbtn hs-gb-noads" data-hs="noads" aria-label="${t("Sans pub")}" title="${t("Sans pub")}">${hsNoAdsLogo(28)}<i class="hs-gb-spark" aria-hidden="true"></i></button>`}<button class="hs-gbtn hs-gb-shop" data-hs="gshop" aria-label="${t("Boutique")}" title="${t("Boutique")}">${hsShopLogo(27)}</button></span>`}
-function hsGBtns(u){if(!u||!u.html||typeof HSC!="undefined"&&HSC||!/\bgame\b/.test(u.cls||""))return u;let h=u.html,i=h.indexOf('<header class="topbar">');if(i<0)return u;let m=h.indexOf('<div class="topbar-mid">',i);if(m<0)return u;let e=h.indexOf("</div>",m);if(e<0||h.indexOf("</header>",i)<e)return u;e+=6;return{...u,html:h.slice(0,e)+hsGameBtns()+h.slice(e)}}
+function hsNoAdsLogo(s){return`<svg viewBox="0 0 32 32" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="8" width="23" height="16" rx="4.5"/><path d="M9.4 20.2l2.7-8.4 2.7 8.4M10.3 17.7h3.6" stroke-width="2.2"/><path d="M17.7 11.8v8.4h2a4.2 4.2 0 0 0 0-8.4z" stroke-width="2.2"/><path d="M5.5 27.5L26.5 4.5" stroke="var(--card, #211C36)" stroke-width="6"/><path d="M5.5 27.5L26.5 4.5" stroke-width="2.6"/></svg>`}
+function hsShopLogo(s){return`<svg viewBox="0 0 32 32" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.5 11.5V9.8a4.5 4.5 0 0 1 9 0v1.7"/><path d="M6.6 11.2h18.8l-1.5 14.1a2.6 2.6 0 0 1-2.6 2.3H10.7a2.6 2.6 0 0 1-2.6-2.3z"/><path d="M16 14.8l1.2 2.5 2.7.4-2 1.9.5 2.7-2.4-1.3-2.4 1.3.5-2.7-2-1.9 2.7-.4z" fill="currentColor" stroke-width="1"/></svg>`}
+function hsGameBtns(){let own=_u(Q.data.entitlements,"sans-pub");return`<span class="hs-gstack">${own?"":`<button class="hs-gtile hs-gt-noads" data-hs="noads" aria-label="${t("Retirer les pubs")}">${hsNoAdsLogo(24)}<span>${t("Sans pub")}</span></button>`}<button class="hs-gtile hs-gt-shop" data-hs="gshop" aria-label="${t("Boutique")}">${hsShopLogo(24)}<span>${t("Boutique")}</span></button></span>`}
+function hsGBtns(u){return u}
 function hsGShop(){hsShopFrom=Q.data.game&&Q.view&&/\bgame\b/.test(Q.view.cls||"")?Q.current:null,x(at)}
 function hsHist(B){let S=B.reduce((a,b)=>a+b,0)||1,mx=Math.max(...B)||1,few=B.length<=4;return`<span class="hs-hist ${few?"":"many"}" aria-hidden="true">${B.map((w,k)=>`<span class="hs-hb">${few?`<b>${Math.round(w/S*100)}%</b>`:""}<span class="hs-bt"><span class="hs-bar" style="--h:${Math.max(6,Math.round(w/mx*100))}%"></span></span><i>${k}</i></span>`).join("")}</span>`}
-function hsNoAds(){let i=su.find(x=>x.id==="sans-pub"),pr=i?i.referencePrice:"";fe(`<div class="hs-noads-modal"><div class="hs-noads-hero"><span class="hs-gbtn hs-gb-noads big">${hsNoAdsLogo(58)}<i class="hs-gb-spark" aria-hidden="true"></i></span></div><h2 class="h-title sm">${t("Joue sans pub")}</h2><p class="muted">${t("Retire les publicit\xE9s de fin de partie.")}</p><div class="row gap end wrap"><button class="btn ghost" data-m="__close">${t("Plus tard")}</button><button class="btn gold" data-m="buy">${t("D\xE9bloquer")} \xB7 ${c(pr)}</button></div></div>`,{buy:()=>{let g=Q.data.game&&Q.view&&/\bgame\b/.test(Q.view.cls||"")?Q.current:null;re(),hsShopFrom=g,x(at),setTimeout(()=>{let b=document.querySelector('[data-act="buy"][data-arg="sans-pub"]');b&&b.click()},450)}})}
+function hsNoAds(){let i=su.find(x=>x.id==="sans-pub"),pr=i?i.referencePrice:"";fe(`<div class="hs-noads-modal"><div class="hs-noads-hero"><span class="hs-gtile hs-gt-noads big">${hsNoAdsLogo(54)}</span></div><h2 class="h-title sm">${t("Joue sans pub")}</h2><p class="muted">${t("Retire les publicit\xE9s de fin de partie.")}</p><div class="row gap end wrap"><button class="btn ghost" data-m="__close">${t("Plus tard")}</button><button class="btn gold" data-m="buy">${t("D\xE9bloquer")} \xB7 ${c(pr)}</button></div></div>`,{buy:()=>{let g=Q.data.game&&Q.view&&/\bgame\b/.test(Q.view.cls||"")?Q.current:null;re(),hsShopFrom=g,x(at),setTimeout(()=>{let b=document.querySelector('[data-act="buy"][data-arg="sans-pub"]');b&&b.click()},450)}})}
 function hsAddPacks(){for(let p of HS_PACKS){Se.some(x=>x.id===p.id)||Se.push({id:p.id,title:r(p.title),description:r(p.description),free:!1,productId:"pack:"+p.id,accent:p.accent,category:"thematiques"});if(typeof su!="undefined"&&su&&Ss.some(x=>x.pack===p.id)&&!su.some(x=>x.id==="pack:"+p.id)){let i=su.findIndex(x=>x.id==="tout");su.splice(i<0?su.length:i,0,{id:"pack:"+p.id,title:r(p.title),description:"",referencePrice:HS_PARENT[p.id]?"1,99 \u20AC":"2,99 \u20AC",grants:["pack:"+p.id]})}}for(let x of Se){let n=HS_RENAME[x.id];n&&(x.title=r(n[0]),x.description=r(n[1]));HS_CAT[x.id]&&(x.category=HS_CAT[x.id])}if(typeof su!="undefined"&&su)for(let L of HS_LOTS)if(!su.some(x=>x.id===L.id)){let i=su.findIndex(x=>x.id==="tout");su.splice(i<0?su.length:i,0,{id:L.id,title:r(L.title),description:r(L.description),referencePrice:L.price.replace(" \u20AC","\xA0\u20AC"),grants:Object.keys(HS_CAT).filter(k=>HS_CAT[k]===L.cat&&k!=="classique"&&!HS_PARENT[k]).map(k=>"pack:"+k)})}if(typeof su!="undefined"&&su)for(let x of su){let n=x.grants&&x.grants.length===1&&HS_RENAME[x.grants[0].slice(5)];n&&(x.title=r(n[0]))}let rk=new Map(Se.map((x,i)=>[x.id,HS_ORDER.includes(x.id)?HS_ORDER.indexOf(x.id):100+i]));Se.sort((x,y)=>rk.get(x.id)-rk.get(y.id));hsPrices()}
 function hsPrune(){let has=p=>Ss.some(x=>x.pack===p);for(let i=Se.length-1;i>=0;i--)has(Se[i].id)||HS_XP.has(Se[i].id)||Se.splice(i,1);for(let i=qu.length-1;i>=0;i--)has(qu[i].id)||qu.splice(i,1);if(typeof su!="undefined"&&su)for(let i=su.length-1;i>=0;i--){let g=su[i].grants||[];if(g.length===1&&g[0].startsWith("pack:")){if(!has(g[0].slice(5)))su.splice(i,1);else su[i].description=""}}}
 function hsCanReroll(){let g=_();return!!g&&g.config&&g.config.mode!=="survie"&&["DISTRIBUTION","REPONSES","DEBAT","VOTE"].includes(g.phase)}
-function hsLeft(e){return e.right&&String(e.right).includes('data-act="quit"')&&hsCanReroll()?`<button class="icon-btn hs-reroll" data-hs="reroll" aria-label="${t("Changer de question")}" title="${t("Changer de question")}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20.5V16h-4.5"/></svg></button>`:'<span class="icon-spacer"></span>'}
+function hsLeft(e){return e.right&&String(e.right).includes('data-act="quit"')&&hsCanReroll()?`<span class="hs-lwrap"><button class="icon-btn hs-reroll" data-hs="reroll" aria-label="${t("Changer de question")}" title="${t("Changer de question")}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20.5V16h-4.5"/></svg></button>${Q.current===lu&&de.stage==="pass"?hsGameBtns():""}</span>`:'<span class="icon-spacer"></span>'}
 function hsLangPill(){let cur=Q.data.settings.lang||"fr",L=pt.find(x=>x.id===cur)||pt[0];return`<details class="hs-lang"><summary aria-label="${t("Changer de langue")}">${hsFlag(cur)}<span class="hs-lang-code">${cur.toUpperCase()}</span><svg class="hs-chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="hs-lang-menu" role="menu">${pt.map(x=>`<button role="menuitemradio" aria-checked="${x.id===cur}" class="hs-lang-item ${x.id===cur?"on":""}" data-hs="lang" data-arg="${x.id}" lang="${x.id}">${hsFlag(x.id)}<span class="hs-lang-name">${x.name}</span>${x.id===cur?'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>':""}</button>`).join("")}</div></details>`}
 async function hsEmbedText(e){let el=document.getElementById("hslang-"+e);if(!el)throw new Error("absent");let b=atob(el.textContent.replace(/\s+/g,"")),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);if(typeof DecompressionStream=="undefined")throw new Error("navigateur trop ancien");return await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream("gzip"))).text()}
 function hsFetchLang(e){let u=HS_LANG_URL[e],emb=u.charAt(0)==="#";window.__hsLangErr="";return(emb?hsEmbedText(e):fetch(u,{credentials:"same-origin"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.text()})).then(x=>{let i=x.indexOf(","),j=x.lastIndexOf(")");window.__hsLang(e,JSON.parse(x.slice(i+1,j)));return Jn.has(e)}).catch(err=>{window.__hsLangErr=String(err&&err.message||err).slice(0,60);return emb?!1:new Promise(s=>{let a=document.createElement("script");a.src=u,a.async=!0,a.onload=()=>s(Jn.has(e)),a.onerror=()=>s(!1),document.head.appendChild(a)})}).then(ok=>(ok||Un.delete(e),ok))}
@@ -297,10 +297,11 @@ function hsPhotoPick(inp){let f=inp.files&&inp.files[0],i=Number(inp.dataset.hsf
 document.addEventListener("change",ev=>{let x=ev.target;if(!x||!x.dataset||x.dataset.hsfile==null)return;if(x.dataset.hsfile==="c"){let f=x.files&&x.files[0];f&&hsPhotoData(f,d=>{d?(HSC.photo=d,hsCSave(),hsCRender()):P(t("Impossible d\u2019utiliser cette photo."),"error")});return}hsPhotoPick(x)},!0);
 async function hsSetLang(s){let cur=Q.data.settings.lang||"fr";if(s===cur||!pt.some(x=>x.id===s))return;try{ut()}catch{}if(s!=="fr"&&!await Nt(s)){P(t("Impossible de charger cette langue pour le moment.")+(window.__hsLangErr?" ("+window.__hsLangErr+")":""),"error");return}ct(s),Q.data.settings.lang=s,T(),zu(),j()}
 async function hsReroll(){if(!hsCanReroll())return;let g=_();if(!await te({title:t("Changer de question ?"),text:t("Tout le monde re\xE7oit une nouvelle question. M\xEAmes joueurs, m\xEAmes r\xE8gles : on repasse juste le t\xE9l\xE9phone."),ok:t("Nouvelle question")}))return;try{ut()}catch{}try{ie==null||ie.stop()}catch{}let cfg=JSON.parse(JSON.stringify(g.config));try{Q.data.game=null,Ku(cfg)}catch(err){Q.data.game=g,T(!0),P(err instanceof Error?err.message:String(err),"error");return}T(!0),ru(),x(lu,{replace:!0,anim:"fade"}),P(t("Nouvelle question ! Repassez le t\xE9l\xE9phone."),"success")}
-document.addEventListener("click",ev=>{let b=ev.target.closest&&ev.target.closest("[data-hs]");document.querySelectorAll("details.hs-lang[open]").forEach(d=>{d.contains(ev.target)||d.removeAttribute("open")});if(!b)return;ev.preventDefault(),ev.stopPropagation();b.dataset.hs==="online"?hsHostStart():b.dataset.hs==="noads"?hsNoAds():b.dataset.hs==="shop"?x(at):b.dataset.hs==="gshop"?hsGShop():b.dataset.hs==="here"?(HSO.skip.add(b.dataset.arg),j()):b.dataset.hs==="c-av"?(HSC.avatar=Number(b.dataset.arg),HSC.photo=null,hsCSave(),hsCRender()):b.dataset.hs==="c-join"?hsCJoin():b.dataset.hs==="c-flip"?hsCFlip():/^draw-(col|undo|redo|clear|tool|filltg)$/.test(b.dataset.hs)?hsDrawTool(b.dataset.hs,b.dataset.arg):b.dataset.hs==="draw-done"?hsDrawFinish():b.dataset.hs==="c-seen"?hsCSeen():b.dataset.hs==="c-review"?hsSend(HSC.conn,{t:"review"}):b.dataset.hs==="c-retry"?(HSC.state="form",HSC.msg="",hsCRender()):b.dataset.hs==="jump"?((document.getElementById(b.dataset.arg)||{scrollIntoView(){}}).scrollIntoView({behavior:"smooth",block:"start"})):b.dataset.hs==="minors"?(Q.data.settings.hsMinors=b.dataset.arg==="1",T(),j()):b.dataset.hs==="reroll"?hsReroll():b.dataset.hs==="lang"&&(b.closest("details")&&b.closest("details").removeAttribute("open"),hsSetLang(b.dataset.arg))},!0);
+document.addEventListener("click",ev=>{let b=ev.target.closest&&ev.target.closest("[data-hs]");document.querySelectorAll("details.hs-lang[open]").forEach(d=>{d.contains(ev.target)||d.removeAttribute("open")});if(!b)return;ev.preventDefault(),ev.stopPropagation();b.dataset.hs==="online"?hsHostStart():b.dataset.hs==="noads"?hsNoAds():b.dataset.hs==="shop"?x(at):b.dataset.hs==="gshop"?hsGShop():b.dataset.hs==="mode-help"?hsModeHelp(b.dataset.arg):b.dataset.hs==="m-resume"?(HSM=null,hsMLoad()&&x(hsM,{anim:"fade"})):b.dataset.hs==="m-drop"?hsMDrop():b.dataset.hs==="here"?(HSO.skip.add(b.dataset.arg),j()):b.dataset.hs==="c-av"?(HSC.avatar=Number(b.dataset.arg),HSC.photo=null,hsCSave(),hsCRender()):b.dataset.hs==="c-join"?hsCJoin():b.dataset.hs==="c-flip"?hsCFlip():/^draw-(col|undo|redo|clear|tool|filltg)$/.test(b.dataset.hs)?hsDrawTool(b.dataset.hs,b.dataset.arg):b.dataset.hs==="draw-done"?hsDrawFinish():b.dataset.hs==="c-seen"?hsCSeen():b.dataset.hs==="c-review"?hsSend(HSC.conn,{t:"review"}):b.dataset.hs==="c-retry"?(HSC.state="form",HSC.msg="",hsCRender()):b.dataset.hs==="jump"?((document.getElementById(b.dataset.arg)||{scrollIntoView(){}}).scrollIntoView({behavior:"smooth",block:"start"})):b.dataset.hs==="minors"?(Q.data.settings.hsMinors=b.dataset.arg==="1",T(),j()):b.dataset.hs==="reroll"?hsReroll():b.dataset.hs==="lang"&&(b.closest("details")&&b.closest("details").removeAttribute("open"),hsSetLang(b.dataset.arg))},!0);
 '''
 helpers += open(f'{W}/online.js', encoding='utf8').read()
 helpers += open(f'{W}/draw.js', encoding='utf8').read()
+helpers += open(f'{W}/meute.js', encoding='utf8').read()
 sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
@@ -489,6 +490,16 @@ html.hs-tv-on #app > .screen { zoom: var(--hs-tvz, 1); }
 @keyframes hsTwinkle { 0%, 100% { transform: scale(.4) rotate(0); opacity: .4; } 50% { transform: scale(1) rotate(45deg); opacity: 1; } }
 html.reduce-motion .hs-gbtn, html.reduce-motion .hs-gbtn::after, html.reduce-motion .hs-gb-spark { animation: none; }
 .hs-remote .hs-gbtns, .hs-tv .hs-gbtns { visibility: hidden; }
+.hs-lwrap { position: relative; display: inline-flex; flex: none; }
+.hs-gstack { position: absolute; top: calc(100% + 10px); left: 0; display: flex; flex-direction: column; gap: 10px; z-index: 6; }
+[dir="rtl"] .hs-gstack { left: auto; right: 0; }
+.hs-gtile { width: 64px; padding: 8px 2px 7px; border-radius: 16px; border: 2px solid var(--line); background: var(--card); display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; transition: transform .15s; }
+.hs-gtile span { font: 800 .64rem/1.1 var(--f-body, inherit); color: var(--text); text-align: center; white-space: nowrap; max-width: 60px; overflow: hidden; text-overflow: ellipsis; }
+.hs-gtile:active { transform: scale(.93); }
+.hs-gt-noads { color: var(--rose); border-color: color-mix(in srgb, var(--rose) 55%, var(--line)); box-shadow: 3px 3px 0 var(--rose); }
+.hs-gt-shop { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, var(--line)); box-shadow: 3px 3px 0 var(--gold); }
+.hs-gtile.big { width: 96px; height: 96px; justify-content: center; border-radius: 26px; box-shadow: 5px 5px 0 var(--rose); }
+.hs-remote .hs-gstack, .hs-tv .hs-gstack { display: none; }
 .hs-hist { display: flex; align-items: flex-end; justify-content: center; gap: 6px; width: 100%; padding: 0 4px; margin-bottom: 2px; }
 .hs-hist.many { gap: 3px; }
 .hs-hb { flex: 1; max-width: 30px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
@@ -543,6 +554,66 @@ html.reduce-motion .hs-gbtn, html.reduce-motion .hs-gbtn::after, html.reduce-mot
 .hs-gal-item { animation: hsGalIn .45s var(--ease, ease) both; animation-delay: calc(var(--i, 0) * .08s); }
 @keyframes hsGalIn { from { transform: translateY(10px) scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
 .hs-tv .hs-gal-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.mode-card { position: relative; }
+.hs-mhelp { position: absolute; top: 8px; right: 8px; z-index: 2; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 800 .82rem/1 var(--f-display); color: var(--text); background: color-mix(in srgb, var(--text) 12%, transparent); border: 1.5px solid color-mix(in srgb, var(--text) 22%, transparent); cursor: pointer; }
+.hs-mhelp:active { transform: scale(.9); }
+[dir="rtl"] .hs-mhelp { right: auto; left: 8px; }
+.hs-base-tag { position: absolute; top: -9px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 99px; font: 800 .64rem/1 var(--f-display); letter-spacing: .04em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, #FF3B5C, #E5484D); box-shadow: 0 3px 0 rgba(0,0,0,.25), 0 0 0 2px var(--bg); }
+[dir="rtl"] .hs-base-tag { left: auto; right: 12px; }
+.mode-card.hs-base { border-color: color-mix(in srgb, #FF3B5C 55%, var(--line)); }
+.mode-grid { padding-top: 6px; }
+.hs-mhelp-modal .hs-mrules { margin: 2px 0 8px; }
+.hs-mrules { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; line-height: 1.45; }
+[dir="rtl"] .hs-mrules { padding-left: 0; padding-right: 20px; }
+.hs-msize { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.hs-msize-opt { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 8px; border-radius: 16px; border: 2px solid var(--line); background: var(--card); color: var(--text); text-align: center; cursor: pointer; }
+.hs-msize-opt strong { font: 800 1.25rem/1 var(--f-display); }
+.hs-msize-opt span { font-size: .74rem; color: var(--muted); font-weight: 700; }
+.hs-msize-opt em { font-style: normal; font-size: .7rem; color: var(--rose); font-weight: 700; }
+.hs-msize-opt.on { border-color: var(--rose); background: color-mix(in srgb, var(--rose) 16%, var(--card)); box-shadow: 3px 3px 0 var(--rose); }
+.hs-msize-opt:disabled { opacity: .45; cursor: default; }
+.hs-mstep .mode-art, .hs-mwin .mode-art { width: 130px; align-self: center; }
+.hs-mcard-page { display: flex; flex-direction: column; align-items: center; padding-top: 8px; }
+.hs-mcard { width: min(100%, 420px); display: flex; flex-direction: column; gap: 10px; padding: 18px; border-radius: 22px; background: var(--card); border: 2px solid var(--line); box-shadow: 5px 5px 0 var(--lilac); }
+.hs-mcard.wolf { border-color: var(--rose); box-shadow: 5px 5px 0 var(--rose); background: color-mix(in srgb, var(--rose) 10%, var(--card)); }
+.hs-mcard-role { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding-bottom: 10px; border-bottom: 1.5px dashed var(--line); }
+.hs-mcard-role .mode-art { width: 110px; }
+.hs-mcard-role strong { font: 800 1.2rem/1.2 var(--f-display); }
+.hs-mcard.wolf .hs-mcard-role strong { color: var(--rose); }
+.hs-mcard-role b.dead { text-decoration: line-through; opacity: .6; }
+.hs-mghosts { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.hs-mghost-list { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.hs-mghost { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; opacity: .65; filter: grayscale(.6); }
+.hs-mroles { list-style: none; margin: 8px 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.hs-mroles li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; background: var(--bg-2, rgba(255,255,255,.04)); font-weight: 700; }
+.hs-mroles li em { margin-left: auto; font-style: normal; font-size: .76rem; padding: 3px 9px; border-radius: 99px; background: color-mix(in srgb, #7DD3FC 22%, transparent); color: #7DD3FC; }
+.hs-mroles li.wolf em { background: color-mix(in srgb, var(--rose) 22%, transparent); color: var(--rose); }
+.hs-mroles li.dead span { text-decoration: line-through; opacity: .6; }
+.hs-mghost-panel { margin: 16px; padding: 14px; border-radius: 16px; border: 1.5px dashed var(--line); }
+.hs-mout { position: relative; display: flex; justify-content: center; margin: 6px 0 4px; }
+.hs-mout .stamp { position: absolute; bottom: -6px; }
+.hs-mout.wolf .av { box-shadow: 0 0 0 4px var(--rose); }
+.hs-mrole { font-weight: 800; color: #7DD3FC; }
+.hs-mrole.wolf { color: var(--rose); }
+.hs-mtally { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.hs-mtally li { display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 12px; background: var(--bg-2, rgba(255,255,255,.04)); font-weight: 700; }
+.hs-mtally li b { margin-left: auto; }
+.hs-breath-page { display: flex; flex-direction: column; gap: 10px; padding-bottom: 110px; }
+.hs-cd { align-self: center; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font: 800 2.4rem/1 var(--f-display); color: var(--gold); border: 4px solid currentColor; }
+.hs-cd.hot { color: var(--rose); }
+.hs-mguess { padding: 12px 14px; border-radius: 14px; background: var(--card); border: 2px solid var(--line); margin: 4px 0 14px; }
+.hs-mwin { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; margin-bottom: 14px; }
+.hs-mwin.meute h1 { color: var(--rose); }
+.hs-mwin.maj h1 { color: #7DD3FC; }
+.hs-mpts { list-style: none; margin: 6px 0 10px; padding: 0; display: flex; flex-direction: column; gap: 6px; width: 100%; }
+.hs-mpts li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 12px; background: var(--card); border: 1.5px solid var(--line); }
+.hs-mpts li.wolf { border-color: color-mix(in srgb, var(--rose) 60%, var(--line)); }
+.hs-mpts-n { display: flex; flex-direction: column; font-weight: 800; min-width: 0; }
+.hs-mpts-n small { font-weight: 700; color: var(--muted); font-size: .72rem; }
+.hs-mpts li b { margin-left: auto; font: 800 1rem/1 var(--f-display); white-space: nowrap; }
+.hs-mpts li.dead .av { filter: grayscale(.7); opacity: .7; }
+.screen.meute.hs-night, .screen.meute .hs-night { }
+.hs-mbanner { border-color: var(--rose); }
 .hs-top { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 14px); left: 16px; z-index: 20; display: flex; gap: 8px; }
 [dir="rtl"] .hs-top { left: auto; right: 16px; }
 .hs-top-pill { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 13px 0 11px; border-radius: 999px; font: 800 .8rem/1 var(--f-display); letter-spacing: .02em; color: var(--text); background: color-mix(in srgb, var(--card) 70%, transparent); border: 1px solid color-mix(in srgb, var(--text) 14%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 6px 20px rgba(0,0,0,.18); -webkit-tap-highlight-color: transparent; }
@@ -604,17 +675,23 @@ sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique'
 # --- v9.2 : mode Dessin ---
 sub('function Et(){let e=_();if(!e||e.phase!=="REPONSES")return queueMicrotask(Pe),{html:""};', 'function Et(){let e=_();if(!e||e.phase!=="REPONSES")return queueMicrotask(Pe),{html:""};if(e.config.hsDraw)return hsDrawEt(e);')
 sub('${pl.map(u=>`<button class="mode-card ${e.mode===u.id?"on":""}" role="radio" aria-checked="${e.mode===u.id}" data-act="mode" data-arg="${u.id}" data-sfx="tap">\n      ${pe(u.id)}<span class="mode-name">${V(u.name)}</span><span class="mode-pitch">${c(V(u.pitch))}</span><span class="mode-detail">${c(V(u.detail))}</span></button>`',
-    '${[...pl,HS_DRAW_MODE].map(u=>`<button class="mode-card ${hsModeOn(e,u.id)?"on":""} ${u.id==="dessin"&&!hsDrawAvail()?"hs-locked":""}" role="radio" aria-checked="${hsModeOn(e,u.id)}" data-act="mode" data-arg="${u.id}" data-sfx="tap">\n      ${hsPe(u.id)}<span class="mode-name">${V(u.name)}</span><span class="mode-pitch">${c(V(u.pitch))}</span><span class="mode-detail">${c(V(u.detail))}</span>${u.id==="dessin"?hsDrawBadge(e):""}</button>`')
-sub('{actions:{mode:u=>{let n=u.dataset.arg,s=Q.data.settings;n==="blitz"', '{actions:{mode:u=>{let n=u.dataset.arg,s=Q.data.settings;if(n==="dessin"){hsDrawPick(e);return}e.hsDraw=!1;n==="blitz"')
-sub('function cl(){let e=Le;', 'function cl(){let e=Le;e.hsDraw&&!hsDrawAvail()&&(e.hsDraw=!1);')
+    '${[...pl,HS_DRAW_MODE,HS_MEUTE_MODE].map(u=>`<button class="mode-card ${hsModeOn(e,u.id)?"on":""} ${u.id==="dessin"&&!hsDrawAvail()||u.id==="meute"&&!hsMAvail(e)?"hs-locked":""} ${u.id==="normal"?"hs-base":""}" role="radio" aria-checked="${hsModeOn(e,u.id)}" data-act="mode" data-arg="${u.id}" data-sfx="tap">\n      ${hsModeBase(u.id)}${hsModeHelpBtn(u.id)}${u.id==="meute"?hsMArt():hsPe(u.id)}<span class="mode-name">${V(u.name)}</span><span class="mode-pitch">${c(V(u.pitch))}</span><span class="mode-detail">${c(V(u.detail))}</span>${u.id==="dessin"?hsDrawBadge(e):u.id==="meute"?hsMBadge(e):""}</button>`')
+sub('{actions:{mode:u=>{let n=u.dataset.arg,s=Q.data.settings;n==="blitz"', '{actions:{mode:u=>{let n=u.dataset.arg,s=Q.data.settings;if(n==="dessin"){hsDrawPick(e);return}if(n==="meute"){hsMPick(e);return}e.hsDraw=!1,e.hsMeute=null;n==="blitz"')
+sub('function cl(){let e=Le;', 'function cl(){let e=Le;e.hsDraw&&!hsDrawAvail()&&(e.hsDraw=!1),hsMFix(e);')
 sub('function Ku(e){HSO.on&&hsLinked()&&(e.transcribeAnswers=!0);', 'function Ku(e){HSO.on&&hsLinked()&&(e.transcribeAnswers=!0);e.hsDraw&&!hsDrawAvail()&&(e.hsDraw=!1);')
-sub('${a(t("Mode"),V(jl[e.mode])+', '${a(t("Mode"),(e.hsDraw?t("Dessin")+" \\xB7 "+t("{n} s",{n:hsDrawSec(e)}):V(jl[e.mode]))+')
+sub('${a(t("Mode"),V(jl[e.mode])+', '${a(t("Mode"),(e.hsMeute?t("La Meute")+" \\xB7 "+(e.hsMeute.size===3?t("Trio"):t("Duo")):e.hsDraw?t("Dessin")+" \\xB7 "+t("{n} s",{n:hsDrawSec(e)}):V(jl[e.mode]))+')
 sub('<div class="row between wrap gap info-row"><p class="chip-info">${c(Mi(e))}</p>${Ri()}</div>', '${e.config.hsDraw?hsGallery(e):""}<div class="row between wrap gap info-row"><p class="chip-info">${c(Mi(e))}</p>${Ri()}</div>')
 sub('actions:{back:()=>le(G),buy:async a=>{let i=a.dataset.arg,o=su.find(', 'actions:{back:()=>{let f=hsShopFrom;hsShopFrom=null,f&&Q.data.game?x(f,{replace:!0,anim:"fade"}):le(G)},buy:async a=>{let i=a.dataset.arg,o=su.find(')
 sub('F=q=>{let B=bu(q,y),be=Math.max(...B);return`<span class="cp-hist" aria-hidden="true">${B.map((Je,or)=>`<span style="--h:${Math.max(8,Math.round(Je/be*100))}%"><i>${or}</i></span>`).join("")}</span>`}', 'F=q=>hsHist(bu(q,y))')
 sub('a[0]=Math.max(a[0],i*(e==="pimente"?.12:.22)),a.map(', 'a[0]=Math.max(a[0],i*(e==="pimente"?.12:.22)),e==="pimente"&&(a[0]=Math.min(a[0],i*.25)),a.map(')
 sub('<p class="muted small">${c(Te[i].hint)} ${t("Les barres montrent les chances pour 0, 1, 2\\u2026 intrus.")}</p>', '<p class="muted small">${y<2&&i==="equilibre"?"":c(Te[i].hint)+" "}${t("Les barres montrent les chances pour 0, 1, 2\\u2026 intrus.")}</p>')
-sub('sl="6.3"', 'sl="9.3"')
+
+# --- v9.4 : La Meute, aide des modes ---
+sub('function Jr(e){let u=pa(', 'function Jr(e){if(e.hsDraw){let a=Jr({...e,hsDraw:!1}),b=a.filter(hsDrawable);return b.length?b:a}let u=pa(')
+sub('function gl(){var yu;let e=Le;if(e.mode==="virus")return fl();', 'function gl(){var yu;let e=Le;if(e.hsMeute)return hsMStep();if(e.mode==="virus")return fl();')
+sub('${a(t("Qui joue"),e.mode==="virus"?', '${a(t("Qui joue"),e.hsMeute?g(e.hsMeute.size,"{n} m\\xE9chant","{n} m\\xE9chants"):e.mode==="virus"?')
+sub('launch:()=>{if(zn(e),e.mode==="survie")', 'launch:()=>{if(e.hsMeute){hsMFix(e);if(e.hsMeute){zn(e),hsMStart(e);return}}Q.data.settings.hsMeute&&hsMClear();if(zn(e),e.mode==="survie")')
+sub('sl="6.3"', 'sl="9.4"')
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
