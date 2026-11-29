@@ -117,7 +117,7 @@ data = ('var HS_KEEP=new Set(' + json.dumps(keep, ensure_ascii=False) + '),HS_FR
         + ',HS_PARENT=' + json.dumps({o['id']: o['parent'] for o in THEMES['packs'] if o['parent']}, separators=(',', ':'))
         + ',HS_LOTACC=' + json.dumps(THEMES['lot_accent'], separators=(',', ':'))
         + ',HS_COLL=' + json.dumps([{'id': c['id'], 'cat': c['cat'], 'title': c['title'], 'packs': c['packs']} for c in THEMES['collections']], ensure_ascii=False, separators=(',', ':'))
-        + ',HS_OPEN={}'
+        + ',HS_OPEN={},HS_LANG_URL=null'
         + ',HS_MERGE=' + json.dumps(MERGE['map'], separators=(',', ':'))
         + ',HS_ORDER=' + json.dumps(MERGE['order'], separators=(',', ':'))
         + ',HS_ESS=' + json.dumps(MERGE['essentiels'], separators=(',', ':'))
@@ -385,6 +385,7 @@ sub('viewBox="0 -100 ${a} 215"', 'viewBox="0 -132 ${a} 247"')
 sub('viewBox="0 -125 ${s} 135"', 'viewBox="0 -152 ${s} 162"')
 
 # 3 bis. Nouvelles langues (19 + français)
+sub('a.src=`lang/${e}.js`', 'a.src=HS_LANG_URL&&HS_LANG_URL[e]||`lang/${e}.js`')
 sub('{id:"nl",name:"Nederlands",speech:"nl-NL",locale:"nl-NL"}]', '{id:"nl",name:"Nederlands",speech:"nl-NL",locale:"nl-NL"},{id:"ar",name:"العربية",speech:"ar-SA",locale:"ar-SA"},{id:"ja",name:"日本語",speech:"ja-JP",locale:"ja-JP"},{id:"ko",name:"한국어",speech:"ko-KR",locale:"ko-KR"},{id:"tr",name:"Türkçe",speech:"tr-TR",locale:"tr-TR"},{id:"zh",name:"简体中文",speech:"zh-CN",locale:"zh-CN"},{id:"zh-TW",name:"繁體中文",speech:"zh-TW",locale:"zh-TW"},{id:"id",name:"Bahasa Indonesia",speech:"id-ID",locale:"id-ID"},{id:"hi",name:"हिन्दी",speech:"hi-IN",locale:"hi-IN"},{id:"ru",name:"Русский",speech:"ru-RU",locale:"ru-RU"},{id:"pl",name:"Polski",speech:"pl-PL",locale:"pl-PL"},{id:"th",name:"ไทย",speech:"th-TH",locale:"th-TH"},{id:"vi",name:"Tiếng Việt",speech:"vi-VN",locale:"vi-VN"},{id:"sv",name:"Svenska",speech:"sv-SE",locale:"sv-SE"}]')
 sub('function ra(e){let u=(e!=null?e:typeof navigator!="undefined"?navigator.language:"fr").slice(0,2).toLowerCase();return Ru(u)?u:"fr"}',
     'function ra(e){let w=String(e!=null?e:typeof navigator!="undefined"?navigator.language:"fr");if(Ru(w))return w;if(/^zh[-_](tw|hk|mo|hant)/i.test(w))return"zh-TW";let u=w.slice(0,2).toLowerCase();return Ru(u)?u:"fr"}')
