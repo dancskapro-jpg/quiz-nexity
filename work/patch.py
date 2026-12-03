@@ -200,7 +200,7 @@ function hsOwned(pid){return _u(Q.data.entitlements,pid)}
 function hsBuyBtn(pid,price,cls){return hsOwned(pid)?`<span class="owned-tag">${A("check")} ${t("D\xE9bloqu\xE9")}</span>`:`<button class="btn primary sm ${cls||""}" data-act="buy" data-arg="${pid}" data-guard data-sfx="tap" aria-label="${c(t("D\xE9bloquer"))} \xB7 ${c(price)}">${c(price)}</button>`}
 function hsTile(a,mini){let i=su.find(x=>x.id===a.productId);if(!i)return"";let o=ye(a.id);return`<article class="hs-tile ${mini?"mini":""} ${o?"owned":""}">${Ge(a.id,a.accent,"shop-art")}<h3>${c(a.title)}</h3><span class="hs-meta">${g(Dn(a.id),"{n} paire","{n} paires")}</span>${o&&!hsOwned(a.productId)?`<span class="owned-tag">${A("check")} ${t("D\xE9bloqu\xE9")}</span>`:hsBuyBtn(a.productId,i.referencePrice,"hs-price")}</article>`}
 function hsGroup(a,kids){let i=su.find(x=>x.id===a.productId),o=ye(a.id);return`<section class="hs-group" style="--acc:${a.accent}"><div class="hs-group-head ${o?"owned":""}">${Ge(a.id,a.accent,"shop-art")}<div class="hs-group-body"><h3>${c(a.title)}</h3><p class="muted small">${c(a.description)}</p><span class="hs-meta">${g(Dn(a.id),"{n} paire","{n} paires")}</span></div>${i?hsBuyBtn(a.productId,i.referencePrice):""}</div><p class="hs-group-cap">${c(t("Inclus avec le pack {p}",{p:a.title}))}</p><div class="hs-grid three">${kids.map(k=>hsTile(k,!0)).join("")}</div></section>`}
-function hsColl(C,items,inner){let key="shop:"+C.id,open=HS_OPEN[key]===!0,kids=Se.filter(x=>items.some(a=>HS_PARENT[x.id]===a.id)),n=items.length+kids.length,pairs=items.reduce((S,a)=>S+Dn(a.id),0);return`<details class="hs-coll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-arts">${items.slice(0,3).map(a=>Ge(a.id,a.accent,"hs-coll-art")).join("")}</span><span class="hs-coll-txt"><span class="hs-coll-title">${c(t(C.title))}</span><span class="hs-meta">${g(n,"{n} pack","{n} packs")} \xB7 ${g(pairs,"{n} paire","{n} paires")}</span></span><svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="hs-coll-body">${inner}</div></details>`}
+function hsColl(C,items,inner){let key="shop:"+C.id,open=HS_OPEN[key]===!0,kids=Se.filter(x=>items.some(a=>HS_PARENT[x.id]===a.id)),n=items.length+kids.length,pairs=items.reduce((S,a)=>S+Dn(a.id),0);return`<details class="hs-coll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-arts">${items.slice(0,3).map(a=>Ge(a.id,a.accent,"hs-coll-art")).join("")}</span><span class="hs-coll-txt"><span class="hs-coll-title">${c(t(C.title))}</span><span class="hs-meta">${g(n,"{n} pack","{n} packs")} \xB7 ${g(pairs,"{n} paire","{n} paires")}</span></span><svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="hs-coll-body">${hsCollBuy(C)}${inner}</div></details>`}
 function hsPickShown(b){return!0}
 function hsPickColl(key,title,items,o,packs,d){let on=items.filter(b=>packs.includes(b.id)&&d(b.id)).length,avail=items.filter(b=>d(b.id)).length,open=HS_OPEN[key]!=null?HS_OPEN[key]:on>0,tops=items.filter(b=>!HS_PARENT[b.id]),pairs=tops.reduce((S,b)=>S+Dn(b.id),0);return`<details class="hs-coll hs-pick-coll" data-coll="${key}" ${open?"open":""}><summary><span class="hs-coll-arts">${tops.slice(0,3).map(b=>Ge(b.id,b.accent,"hs-coll-art")).join("")}</span><span class="hs-coll-txt"><span class="hs-coll-title">${c(t(title))}</span><span class="hs-meta">${g(items.length,"{n} pack","{n} packs")} \xB7 ${g(pairs,"{n} paire","{n} paires")}</span></span>${avail?`<span class="hs-pcount ${on?"on":""}">${on}/${avail}</span>`:`<span class="hs-pcount">${A("lock")}</span>`}<svg class="hs-coll-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><div class="pack-grid">${items.map(o).join("")}</div></details>`}
 function hsPickAll(s,o,packs,d){let top=s.filter(b=>b.id==="classique"||b.id==="perso"),out=`<div class="pack-grid">${top.map(o).join("")}</div>`;for(let[k,lab]of[["famille",r("En famille")],["potes",r("Entre potes")],["adultes",r("Adultes (18+)")]]){let cs=HS_COLL.filter(C=>C.cat===k).map(C=>[C,s.filter(b=>hsCollOf(b.id)===C.id)]).filter(x=>x[1].length);if(!cs.length)continue;out+=`<p class="pack-section-title hs-pick-sec">${t(lab)}</p>`+cs.map(([C,items])=>hsPickColl("pick:"+C.id,C.title,items,o,packs,d)).join("")}let rest=s.filter(b=>!top.includes(b)&&!hsCollOf(b.id)&&b.category!=="saisons");rest.length&&(out+=`<div class="pack-grid">${rest.map(o).join("")}</div>`);let sea=s.filter(b=>b.category==="saisons");sea.length&&(out+=`<p class="pack-section-title hs-pick-sec">${t("Collections saisonni\xE8res")}</p>`+hsPickColl("pick:saisons",r("Collections saisonni\xE8res"),sea,o,packs,d));return out}
@@ -305,7 +305,7 @@ helpers += open(f'{W}/meute.js', encoding='utf8').read()
 helpers += open(f'{W}/meute2.js', encoding='utf8').read()
 helpers += open(f'{W}/extra95.js', encoding='utf8').read()
 helpers += open(f'{W}/demo.js', encoding='utf8').read()
-sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
+sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();hsSeasonFix();hsAddColls();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
 sub('document.readyState==="loading"?document.addEventListener("DOMContentLoaded",lr):lr();})();',
@@ -1034,6 +1034,22 @@ html.reduce-motion .hs-vbil-ic, html.reduce-motion .hs-varr::after, html.reduce-
 .hs-mflip-role { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px; background: rgba(0,0,0,.3); font-weight: 800; font-size: .78rem; color: var(--gold); }
 html.reduce-motion .hs-mflip-in { animation: none; transform: rotateY(180deg); }
 @media (prefers-reduced-motion: reduce) { .hs-mflip-in { animation: none; transform: rotateY(180deg); } }
+/* v9.8 */
+.hs-mric { overflow: hidden; }
+.hs-mric svg.hs-mric-svg { width: 100%; height: 100%; fill: initial; stroke: none; display: block; }
+.hs-mric.lg { width: 76px; height: 76px; }
+.hs-rg-head .hs-mric { border-radius: 50%; }
+.hs-mrport-wrap { align-self: center; width: 150px; border-radius: 22px; box-shadow: 0 0 0 4px var(--fam), 0 8px 0 rgba(0,0,0,.3); overflow: hidden; }
+.hs-mrport-wrap svg { display: block; width: 100%; height: auto; }
+.hs-mrcard .hs-mric.lg { flex: none; }
+.hs-ex-btn { display: flex; align-items: center; gap: 12px; width: 100%; margin: 4px 0 14px; padding: 10px 14px; border-radius: 18px; border: 2px dashed color-mix(in srgb, var(--gold) 60%, var(--line)); background: color-mix(in srgb, var(--gold) 8%, var(--card)); color: var(--text); text-align: left; cursor: pointer; }
+.hs-ex-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--gold); color: #1b1530; }
+.hs-ex-ic svg { width: 24px; height: 24px; }
+.hs-ex-t { display: flex; flex-direction: column; gap: 2px; } .hs-ex-t strong { font-weight: 800; } .hs-ex-t small { color: var(--muted); font-weight: 700; font-size: .75rem; }
+.hs-cbuy { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 12px 14px; margin-bottom: 12px; border-radius: 16px; background: linear-gradient(90deg, color-mix(in srgb, var(--gold) 18%, var(--card)), var(--card)); border: 2px solid color-mix(in srgb, var(--gold) 55%, transparent); }
+.hs-cbuy-t { display: flex; flex-direction: column; gap: 2px; } .hs-cbuy-t strong { font: 800 .95rem/1.2 var(--f-display); }
+.hs-cbuy-p { display: inline-flex; align-items: center; gap: 8px; }
+.hs-cbuy .hs-save { position: static; }
 .hs-top { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 14px); left: 16px; z-index: 20; display: flex; gap: 8px; }
 [dir="rtl"] .hs-top { left: auto; right: 16px; }
 .hs-top-pill { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 13px 0 11px; border-radius: 999px; font: 800 .8rem/1 var(--f-display); letter-spacing: .02em; color: var(--text); background: color-mix(in srgb, var(--card) 70%, transparent); border: 1px solid color-mix(in srgb, var(--text) 14%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 6px 20px rgba(0,0,0,.18); -webkit-tap-highlight-color: transparent; }
@@ -1108,7 +1124,7 @@ sub('<p class="muted small">${c(Te[i].hint)} ${t("Les barres montrent les chance
 
 # --- v9.4 : La Meute, aide des modes ---
 sub('function Jr(e){let u=pa(', 'function Jr(e){if(e.hsDraw){let a=Jr({...e,hsDraw:!1}),b=a.filter(hsDrawable);return b.length?b:a}let u=pa(')
-sub('function gl(){var yu;let e=Le;if(e.mode==="virus")return fl();', 'function gl(){let __r=gl0();return Le.hsDraw&&!Le.hsMeute?hsDrawStep(__r):__r}function gl0(){var yu;let e=Le;if(e.hsMeute)return hsMStep();if(e.mode==="virus")return fl();')
+sub('function gl(){var yu;let e=Le;if(e.mode==="virus")return fl();', 'function gl(){let __r=gl0();return hsExInject(Le.hsDraw&&!Le.hsMeute?hsDrawStep(__r):__r)}function gl0(){var yu;let e=Le;if(e.hsMeute)return hsMStep();if(e.mode==="virus")return fl();')
 sub('${a(t("Qui joue"),e.mode==="virus"?', '${a(t("Qui joue"),e.hsMeute?g(e.hsMeute.size,"{n} m\\xE9chant","{n} m\\xE9chants"):e.mode==="virus"?')
 sub('launch:()=>{if(zn(e),e.mode==="survie")', 'launch:()=>{if(e.hsMeute){hsMFix(e);if(e.hsMeute){zn(e),hsMStart(e);return}}Q.data.settings.hsMeute&&hsMClear();if(zn(e),e.mode==="survie")')
 
@@ -1133,7 +1149,9 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="9.7"')
+sub('sl="6.3"', 'sl="9.8"')
+# v9.8 : collections saisonnières à venir
+sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
 sub('<div class="count-row">\n      <div><span class="label">${t("Joueurs")}</span><span class="muted small">${t("de {min} \\xE0 {max}",{min:pu,max:cu})}</span></div>\n      ${Ia("count",e.players.length,pu,cu,t("Nombre de joueurs"),{big:!0})}\n    </div>', '${hsCountCard(e)}')
 # v9.6 : en Dessin sans téléphones connectés, on dessine juste après avoir vu sa carte
