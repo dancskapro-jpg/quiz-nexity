@@ -353,6 +353,17 @@ css = '''
 .hs-chip { flex: none; padding: 8px 14px; border-radius: 999px; font: 700 .82rem/1 var(--f-body, inherit); color: var(--text); background: var(--bg-2); border: 1px solid var(--line); white-space: nowrap; }
 .hs-chip:active { transform: scale(.96); }
 .hs-anchor { scroll-margin-top: 64px; }
+.hs-perso, .hs-noad2 { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 10px; border-radius: 20px; }
+.hs-perso { background: linear-gradient(120deg, color-mix(in srgb, var(--acc) 28%, var(--bg-2)), var(--bg-2) 70%); border: 2px solid color-mix(in srgb, var(--acc) 65%, transparent); box-shadow: 0 10px 24px -16px var(--acc); }
+.hs-noad2 { background: var(--bg-2); border: 1.5px solid color-mix(in srgb, var(--text) 12%, transparent); }
+.hs-perso .shop-art { width: 84px; flex: none; border-radius: 14px; }
+.hs-noad2 .shop-art { width: 64px; flex: none; border-radius: 12px; }
+.hs-perso-b { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.hs-perso-b h3 { margin: 0; font: 800 .98rem/1.15 var(--f-display); }
+.hs-perso-b p { margin: 0; }
+.hs-perso .hs-opt-inc { text-align: left; font-size: .68rem; margin-top: 2px; }
+.hs-perso .btn, .hs-noad2 .btn { flex: none; }
+.hs-noad2-n { margin-top: -4px; }
 .hs-opts { display: flex; flex-direction: column; gap: 10px; }
 .hs-opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .hs-opt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 10px 10px 12px; border-radius: 22px; background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 30%, var(--bg-2)), var(--bg-2) 72%); border: 2px solid color-mix(in srgb, var(--acc) 70%, transparent); box-shadow: 0 10px 28px -14px var(--acc); }
@@ -363,29 +374,29 @@ css = '''
 .hs-opt-buy .btn { width: 100%; justify-content: center; }
 .hs-opt-buy .owned-tag { justify-content: center; }
 .hs-opt-inc { font-size: .7rem; font-weight: 700; color: var(--muted); text-align: center; }
-.hs-lots2 { display: flex; flex-direction: column; gap: 14px; }
-.hs-lot2 { position: relative; display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: var(--bg-2); border: 2px solid color-mix(in srgb, var(--acc) 65%, transparent); box-shadow: 0 14px 30px -18px var(--acc); }
+.hs-lots2 { display: flex; flex-direction: column; gap: 12px; }
+.hs-lot2 { position: relative; display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: var(--bg-2); border: 2px solid color-mix(in srgb, var(--acc) 65%, transparent); box-shadow: 0 14px 30px -18px var(--acc); }
 .hs-lot2.best { border-color: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 25%, transparent), 0 14px 30px -14px var(--gold); }
-.hs-lot2-top { position: relative; height: 118px; background: radial-gradient(120% 120% at 20% 0%, color-mix(in srgb, var(--acc) 75%, #fff 0%), color-mix(in srgb, var(--acc) 35%, var(--bg-2)) 75%); overflow: hidden; }
-.hs-lot2-arts { position: absolute; left: 50%; bottom: -10px; width: 250px; height: 100px; transform: translateX(-50%); }
-.hs-lot2-arts .shop-art { position: absolute; bottom: 0; width: 112px; height: auto; border-radius: 14px; box-shadow: 0 8px 18px -8px rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.85); }
+.hs-lot2-top { position: relative; height: 76px; background: radial-gradient(120% 120% at 20% 0%, color-mix(in srgb, var(--acc) 75%, #fff 0%), color-mix(in srgb, var(--acc) 35%, var(--bg-2)) 75%); overflow: hidden; }
+.hs-lot2-arts { position: absolute; left: 50%; bottom: -8px; width: 168px; height: 70px; transform: translateX(-50%); }
+.hs-lot2-arts .shop-art { position: absolute; bottom: 0; width: 76px; height: auto; border-radius: 10px; box-shadow: 0 8px 18px -8px rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.85); }
 .hs-lot2-arts .shop-art:nth-child(1) { left: 0; transform: rotate(-12deg) translateY(10px); }
-.hs-lot2-arts .shop-art:nth-child(2) { left: 69px; z-index: 2; transform: translateY(-6px); }
+.hs-lot2-arts .shop-art:nth-child(2) { left: 46px; z-index: 2; transform: translateY(-6px); }
 .hs-lot2-arts .shop-art:nth-child(3) { right: 0; transform: rotate(12deg) translateY(10px); }
-.hs-lot2-pct { position: absolute; top: 10px; right: 10px; z-index: 3; padding: 6px 11px; border-radius: 14px; background: var(--gold); color: #1b1530; font: 900 1.15rem/1 var(--f-display); transform: rotate(4deg); box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
-.hs-lot2-best { position: absolute; top: 10px; left: 10px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 99px; background: #1b1530; color: var(--gold); font-size: .72rem; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; }
+.hs-lot2-pct { position: absolute; top: 8px; right: 8px; z-index: 3; padding: 4px 8px; border-radius: 11px; background: var(--gold); color: #1b1530; font: 900 .92rem/1 var(--f-display); transform: rotate(4deg); box-shadow: 0 6px 14px -6px rgba(0,0,0,.6); }
+.hs-lot2-best { position: absolute; top: 8px; left: 8px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 99px; background: #1b1530; color: var(--gold); font-size: .64rem; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; }
 .hs-lot2-best svg, .hs-lot2-best .ico { width: 14px; height: 14px; }
-.hs-lot2-body { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px 14px; }
-.hs-lot2-body h3 { margin: 0; font: 900 1.2rem/1.15 var(--f-display); }
+.hs-lot2-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px 12px; }
+.hs-lot2-body h3 { margin: 0; font: 800 1.02rem/1.15 var(--f-display); }
 .hs-lot2-body p { margin: 0; }
 .hs-lot2-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
-.hs-lot2-tags span { padding: 3px 8px; border-radius: 99px; font-size: .7rem; font-weight: 800; background: color-mix(in srgb, var(--acc) 18%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 45%, transparent); }
-.hs-lot2-buy { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 6px; padding-top: 10px; border-top: 1px dashed color-mix(in srgb, var(--acc) 40%, transparent); }
+.hs-lot2-tags span { padding: 2px 7px; border-radius: 99px; font-size: .64rem; font-weight: 800; background: color-mix(in srgb, var(--acc) 18%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 45%, transparent); }
+.hs-lot2-buy { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 4px; padding-top: 8px; border-top: 1px dashed color-mix(in srgb, var(--acc) 40%, transparent); }
 .hs-lot2-buy .hs-meta { font-size: .78rem; }
 .hs-lot2-price { display: flex; align-items: center; gap: 8px; }
 .hs-free-end { margin-top: 6px; }
 .hs-up .hs-up-tag { color: #fff; background: rgba(21,19,38,.85); }
-.hs-up-ex { display: flex; flex-direction: column; gap: 3px; margin-top: 4px !important; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, var(--acc) 12%, var(--bg)); border: 1px dashed color-mix(in srgb, var(--acc) 50%, transparent); font-weight: 700; color: var(--gold); }
+.hs-up-ex { display: flex; flex-direction: column; gap: 2px; margin-top: 2px !important; padding: 8px 10px; font-size: .85rem; border-radius: 14px; background: color-mix(in srgb, var(--acc) 12%, var(--bg)); border: 1px dashed color-mix(in srgb, var(--acc) 50%, transparent); font-weight: 700; color: var(--gold); }
 .hs-up-ex .eyebrow { color: var(--muted); font-size: .66rem; }
 
 .hs-lots { display: flex; flex-direction: column; gap: 12px; }
@@ -1286,7 +1297,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.1"')
+sub('sl="6.3"', 'sl="10.2"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1306,7 +1317,7 @@ _free = src[_f0:_f1]
 src = src[:_f0] + '${hsOptions(s)}' + src[_f1:]
 _r0 = src.find('<button class="link-btn" data-act="restore">')
 assert _r0 > 0
-src = src[:_r0] + _free.replace('<section class="free-block">', '<section class="free-block hs-free-end">') + src[_r0:]
+src = src[:_r0] + '${hsNoAds()}' + _free.replace('<section class="free-block">', '<section class="free-block hs-free-end">') + src[_r0:]
 # v10.0 : la section saisonnière devient une collection
 _k0 = src.find('<h2 class="h-sec hs-anchor" id="hs-sec-saisons">')
 _k1 = src.find('${hsSeasonSoon()}', _k0)
