@@ -17386,5 +17386,26 @@
   "th": "รวมอยู่ใน “ปลดล็อกทั้งหมด” ด้วย",
   "vi": "Cũng có trong “Mở khóa tất cả”",
   "sv": "Ingår även i ”Lås upp allt”"
+ },
+ "Bientôt dans la collection": {
+  "en": "Coming soon to this collection",
+  "es": "Próximamente en la colección",
+  "it": "Presto nella collezione",
+  "de": "Bald in der Sammlung",
+  "pt": "Em breve na coleção",
+  "nl": "Binnenkort in de collectie",
+  "ar": "قريبًا في المجموعة",
+  "ja": "近日コレクションに追加",
+  "ko": "곧 컬렉션에 추가",
+  "tr": "Yakında koleksiyonda",
+  "zh": "即将加入合集",
+  "zh-TW": "即將加入合輯",
+  "id": "Segera hadir di koleksi",
+  "hi": "जल्द ही संग्रह में",
+  "ru": "Скоро в коллекции",
+  "pl": "Wkrótce w kolekcji",
+  "th": "เร็ว ๆ นี้ในคอลเลกชัน",
+  "vi": "Sắp có trong bộ sưu tập",
+  "sv": "Snart i samlingen"
  }
 }

@@ -1,0 +1,2 @@
+# en es it de pt nl ar ja ko tr zh zh-TW id hi ru pl th vi sv
+T={"Bientôt dans la collection":["Coming soon to this collection","Próximamente en la colección","Presto nella collezione","Bald in der Sammlung","Em breve na coleção","Binnenkort in de collectie","قريبًا في المجموعة","近日コレクションに追加","곧 컬렉션에 추가","Yakında koleksiyonda","即将加入合集","即將加入合輯","Segera hadir di koleksi","जल्द ही संग्रह में","Скоро в коллекции","Wkrótce w kolekcji","เร็ว ๆ นี้ในคอลเลกชัน","Sắp có trong bộ sưu tập","Snart i samlingen"]}

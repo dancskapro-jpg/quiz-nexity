@@ -218,10 +218,10 @@ function hsShop(n){
 let cats=[["famille",r("En famille")],["potes",r("Entre potes")],["adultes",r("Adultes (18+)")]];
 let lots=hsLots();
 let sec=cats.map(([k,lab])=>{let list=Se.filter(a=>a.category===k&&!a.free&&!HS_PARENT[a.id]),out="",body=items=>{let o2="",grid=[],flush=()=>{grid.length&&(o2+=`<div class="hs-grid">${grid.join("")}</div>`),grid=[]};for(let a of items){if(hsSoon(a.id)){grid.push(hsSoonCard(a));continue}let kids=Se.filter(x=>HS_PARENT[x.id]===a.id&&!hsSoon(x.id));if(kids.length){flush();o2+=hsGroup(a,kids)}else grid.push(hsTile(a))}flush();return o2};
-for(let C of HS_COLL.filter(C=>C.cat===k)){let items=list.filter(a=>C.packs.includes(a.id));items.length&&(out+=hsColl(C,items,body(items)))}let rest=list.filter(a=>!HS_COLL.some(C=>C.packs.includes(a.id)));rest.length&&(out+=body(rest));
+for(let C of HS_COLL.filter(C=>C.cat===k)){let items=list.filter(a=>C.packs.includes(a.id));items.length&&(out+=hsColl(C,items,body(items)+(C.id==="formats"?hsUpInColl():"")))}let rest=list.filter(a=>!HS_COLL.some(C=>C.packs.includes(a.id)));rest.length&&(out+=body(rest));
 let soonKids=Se.filter(a=>a.category===k&&HS_PARENT[a.id]&&hsSoon(a.id));soonKids.length&&(out+=`<p class="pack-section-title hs-soon-h">${t("Th\xE8mes \xE0 venir")}</p><div class="shop-list">${soonKids.map(hsSoonCard).join("")}</div>`);
 return out?`<h2 class="h-sec hs-anchor" id="hs-sec-${k}">${t(lab)}</h2>${out}`:""}).join("");
-return`<h2 class="h-sec hs-anchor" id="hs-sec-lots">${t("Lots par public")}</h2><p class="muted small">${t("Tous les packs d’un m\xEAme public, moins cher qu’\xE0 l’unit\xE9.")}</p>${lots}`+sec+hsUpcoming()}
+return`<h2 class="h-sec hs-anchor" id="hs-sec-lots">${t("Lots par public")}</h2><p class="muted small">${t("Tous les packs d’un m\xEAme public, moins cher qu’\xE0 l’unit\xE9.")}</p>${lots}`+sec}
 function hsSoon(p){if(!HS_XP.has(p))return!1;let c=hsSoon.c||(hsSoon.c=new Set(Ss.map(x=>x.pack)));return!c.has(p)&&!Object.keys(HS_PARENT).some(k=>HS_PARENT[k]===p&&c.has(k))}
 function hsExpand(ps){return[...ps,...Object.keys(HS_PARENT).filter(k=>ps.includes(HS_PARENT[k])&&!ps.includes(k))]}
 function hsParent(id){let p=HS_PARENT[id];return p&&Se.find(x=>x.id===p)}
@@ -395,6 +395,10 @@ css = '''
 .hs-lot2-buy .hs-meta { font-size: .78rem; }
 .hs-lot2-price { display: flex; align-items: center; gap: 8px; }
 .hs-free-end { margin-top: 6px; }
+.hs-up-sub { margin-top: 4px; }
+.hs-up-tile .hs-up-d { margin: 0; font-size: .74rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.hs-up-tile .hs-soon-tag { align-self: stretch; justify-content: center; margin-top: auto; padding: 8px 10px; }
+.hs-up-sub > span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 99px; background: var(--gold); vertical-align: 1px; }
 .hs-up .hs-up-tag { color: #fff; background: rgba(21,19,38,.85); }
 .hs-up-ex { display: flex; flex-direction: column; gap: 2px; margin-top: 2px !important; padding: 8px 10px; font-size: .85rem; border-radius: 14px; background: color-mix(in srgb, var(--acc) 12%, var(--bg)); border: 1px dashed color-mix(in srgb, var(--acc) 50%, transparent); font-weight: 700; color: var(--gold); }
 .hs-up-ex .eyebrow { color: var(--muted); font-size: .66rem; }
@@ -1297,7 +1301,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.2"')
+sub('sl="6.3"', 'sl="10.3"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
