@@ -1256,6 +1256,12 @@ sub('function ra(e){let u=(e!=null?e:typeof navigator!="undefined"?navigator.lan
     'function ra(e){let w=String(e!=null?e:typeof navigator!="undefined"?navigator.language:"fr");if(Ru(w))return w;if(/^zh[-_](tw|hk|mo|hant)/i.test(w))return"zh-TW";let u=w.slice(0,2).toLowerCase();return Ru(u)?u:"fr"}')
 sub('function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement.lang=e)}',
     'function ct(e){mu=e,typeof document!="undefined"&&(document.documentElement.lang=e,document.documentElement.dir=e==="ar"?"rtl":"ltr")}')
+# v10.4 : 23 nouvelles langues (questions V19)
+exec(open(f'{W}/langs23.py', encoding='utf8').read())
+sub('{id:"sv",name:"Svenska",speech:"sv-SE",locale:"sv-SE"}]', '{id:"sv",name:"Svenska",speech:"sv-SE",locale:"sv-SE"},' + ','.join('{id:%s,name:%s,speech:%s,locale:%s}' % (json.dumps(i), json.dumps(n, ensure_ascii=False), json.dumps(lc), json.dumps(lc)) for i, n, lc, _ in L23) + ']')
+sub('document.documentElement.dir=e==="ar"?"rtl":"ltr"', 'document.documentElement.dir=' + json.dumps(RTL) + '.includes(e)?"rtl":"ltr"')
+sub('if(/^zh[-_](tw|hk|mo|hant)/i.test(w))return"zh-TW";', 'if(/^zh[-_](tw|hk|mo|hant)/i.test(w))return"zh-TW";if(/^(no|nn)([-_]|$)/i.test(w))return"nb";')
+sub('};return`<span class="hs-flag"', ',' + ','.join(json.dumps(k) + ':' + json.dumps(v, ensure_ascii=False) for k, v in FLAGS23.items()) + '};return`<span class="hs-flag"')
 # 4. Version et textes chiffrés
 NCLASS = sum(1 for o in fr if o['pack'] == 'classique' and o['id'] not in REMOVED) + sum(1 for r in BANK.get('classique', []) if r[0] not in REMOVED)
 sub('les 610 paires du pack Classique', f'les {NCLASS} paires du pack Classique')
@@ -1301,7 +1307,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.3"')
+sub('sl="6.3"', 'sl="10.4"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1337,6 +1343,7 @@ _h1 = _h1 + len('</div>')
 assert _h0 > 0 and _h1 > _h0, 'accueil introuvable'
 src = src[:_h0] + '<div class="home-actions">${hsHomeActions(s)}</div>' + src[_h1:]
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
+sub('${a(t("Mode"),', '${a(t("Mode de jeu"),')  # « Mode » = aussi le pack Mode (vêtements)
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
 
@@ -1475,5 +1482,24 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
     open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
     NEW_LANGS.append(l)
     print(l, 'paires', sum(len(v) for v in packs.values()), 'textes', len(ui))
+# 7. Les 23 langues de la V19 : questions traduites ; interface en anglais (sauf noms des packs et des univers) en attendant
+V19 = json.load(open(f'{W}/v19/new.json', encoding='utf8'))
+_en = open(f'{OUT}/lang/en.js', encoding='utf8').read()
+EN_FULL_UI = json.loads(_en[_en.index(',') + 1:_en.rindex(')')])['ui']
+for l, _n, _lc, tab in L23:
+    ui = dict(EN_FULL_UI)
+    G = V19['gloss'][tab]
+    for fr_t, loc in list(G['packs'].items()) + list(G['univers'].items()):
+        if loc and str(loc).strip():
+            ui[fr_t] = str(loc).strip()
+    packs = {}
+    for rid, qa, qb in V19['tabs'][tab]:
+        qa, qb = str(qa or '').replace('|', '/').replace('\n', ' ').strip(), str(qb or '').replace('|', '/').replace('\n', ' ').strip()
+        if qa and qb and rid in V14_PACK:
+            packs.setdefault(V14_PACK[rid], []).append(f'{rid}|{qa}|{qb}')
+    j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': {}, 'answers': ''}}
+    open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
+    NEW_LANGS.append(l)
+print('v19 : 23 langues', sum(1 for _ in L23))
 print('nouvelles langues prêtes :', NEW_LANGS)
 print('index', len(src), 'paires FR', len(keep) + len(new) + len(bank_new), 'classique', NCLASS)
