@@ -1,0 +1,404 @@
+@bg
+1801|Играй наистина
+1802|Играчи от целия свят
+1803|Глутницата се играе от 4 играчи нагоре. Вие сте {n}.
+1804|Настрой размера с плъзгача.
+1805|Как мина
+1806|Натрапниците
+1807|Натрапникът беше Сам.
+1808|Режим „Картина“
+1809|Брой рундове
+1810|Нощ: Глутницата елиминира {name}.
+1811|Нощ: никой не беше елиминиран.
+1812|Отговори на картина.
+1813|Нулев пациент: {name}
+1814|Никой друг не вижда картата ти. Не знаеш дали ти си натрапникът: слушай другите.
+1815|Никой не вижда кой за кого е гласувал, дори накрая.
+1816|Колкото повече играчи, толкова повече рундове можете да изиграете.
+1817|Защо домашните трябва да бъдат забранени в училище?
+1818|Въпрос на мнозинството: {q}
+1819|Въпрос на Глутницата: {q}
+1820|Кой за кого гласува
+1821|Кой е натрапникът?
+1822|Пропуск…
+1823|Влез в стая
+1824|Твоята карта
+1825|Гласът ти ще бъде разкрит накрая, освен ако не гласуваш анонимно.
+1826|Докосни зона, за да я запълниш.
+1827|Рунд на отговорите
+1828|Ти избираш правилата, другите сканират QR кода
+1829|Току-що спечели 10 милиона евро: какво правиш първо?
+1830|Един телефон за всички
+1831|Виж примерна игра
+1832|Гласуване: никой не е елиминиран.
+1833|Гласуване: {name} е елиминиран(а).
+1834|Анонимен глас
+1835|Анонимни гласове
+1836|неразкрит
+1837|{name} също пада.
+1838|Препоръчва се {n} натрапник
+1839|Препоръчват се {n} натрапници
+1840|Твой ред е: отговори, без да казваш въпроса си.
+1841|Как се броят точките
+1842|Бяха нужни поне 3 гласа от 4, за да бъде обвинен някой.
+1843|Другите гласуват едновременно с теб. Нужни са поне 3 гласа от 4, за да бъде обвинен някой.
+1844|Точките се събират от рунд на рунд: класирането се показва в края на вечерта.
+1845|Гласовете се разделиха: натрапникът се измъква.
+1846|Този път без точки
+1847|Сам беше разкрит с 3 гласа от 4.
+1848|Виж точките
+1849|за всеки верен глас срещу натрапник
+1850|за неразкрит натрапник
+1851|По време на дебата се разкрива въпросът на мнозинството:
+1852|Няма натрапник!
+1853|Браво: в Хаос „Няма натрапник“ може да е верният отговор.
+1854|Блиц: по 5 секунди на човек за отговор. Няма време за колебание!
+1855|Леа е подозрителната, не аз!
+1856|Нарисувай отговора си, без да преписваш въпроса. Време: {d}.
+1857|Нарисувай отговора си, без думи. Когато времето изтече, телефонът отива при следващия играч.
+1858|Рисувай
+1859|Повлечен с него
+1860|В режим „Наслепо“ въпросът на мнозинството се разкрива едва тук, след гласуването.
+1861|В режим „Наслепо“ въпросът на мнозинството остава скрит до гласуването.
+1862|В Хаос никой не знае колко натрапници има: може би един… може би нито един!
+1863|А ти нищо не каза… подозрително!
+1864|Победители
+1865|Тук виждаш въпроса си. Какво показва картата, зависи от режима: тайна роля, таймер, рисунка, пакет…
+1866|Тук играеш с четирима въображаеми играчи.
+1867|Беше от Глутницата!
+1868|Нужни са поне 3 гласа от 5, за да бъде обвинен някой.
+1869|Остават 3 играчи: ако Глутницата оцелее след това гласуване, ще бъде колкото вас.
+1870|Остават {n} играчи.
+1871|Ден {n}
+1872|Глутницата избира жертвата си…
+1873|Глутницата познава членовете си… но не и въпроса на мнозинството.
+1874|Членовете на Глутницата се познават и знаят, че имат различен въпрос. Ти знаеш само колко са.
+1875|Златната среда
+1876|Играчът с най-много гласове напуска играта и ролята му се разкрива.
+1877|Съмва се
+1878|Изложбата
+1879|Леа беше невинна: вирусът печели.
+1880|Макс се колебае: може би току-що е бил заразен. Но кой е нулевият пациент?
+1881|Всъщност мисля, че има смисъл.
+1882|Нощ {n}
+1883|Отворете очи
+1884|Без рисунка
+1885|Няма отговор навреме: другите те смятат за подозрителен!
+1886|Нулевият пациент е разкрит!
+1887|Никой не е обвинен: никой не губи живот.
+1888|За истински художници
+1889|Кой трябва да напусне играта?
+1890|Пропуск: не повлича никого със себе си.
+1891|Неговото предположение: „{q}“
+1892|Сам има 15 секунди да познае въпроса на мнозинството.
+1893|Сам беше разкрит с 3 гласа от 5.
+1894|Сам губи един живот. Следващата игра започва с тези животи.
+1895|Сам току-що разбра, че е бил извън темата: сега блъфира.
+1896|Сам беше невинен: в Хаос „Няма натрапник“ може да е верният отговор.
+1897|Оцелял
+1898|Новият ти въпрос
+1899|Времето изтече!
+1900|Докосни името на заподозрян.
+@he
+1801|שחקו באמת
+1802|שחקנים מכל העולם
+1803|משחקים בלהקה מ־4 שחקנים. אתם {n}.
+1804|כוונו את הגודל עם המחוון.
+1805|איך זה הלך
+1806|הפולשים
+1807|הפולש היה סאם.
+1808|מצב תמונה
+1809|מספר סיבובים
+1810|לילה: הלהקה הדיחה את {name}.
+1811|לילה: אף אחד לא הודח.
+1812|ענו על תמונה.
+1813|חולה אפס: {name}
+1814|אף אחד אחר לא רואה את הקלף שלך. אינך יודע אם אתה הפולש: הקשב לאחרים.
+1815|אף אחד לא רואה מי הצביע למי, גם לא בסוף.
+1816|ככל שיש יותר שחקנים, אפשר לשחק יותר סיבובים.
+1817|למה צריך לאסור שיעורי בית בבית הספר?
+1818|שאלת הרוב: {q}
+1819|שאלת הלהקה: {q}
+1820|מי הצביע למי
+1821|מי הפולש?
+1822|החטאה…
+1823|הצטרפות לחדר
+1824|הקלף שלך
+1825|ההצבעה שלך תיחשף בסוף, אלא אם תצביע באופן אנונימי.
+1826|הקישו על אזור כדי למלא אותו.
+1827|סבב תשובות
+1828|אתה בוחר את החוקים, האחרים סורקים את קוד ה־QR
+1829|הרגע זכית ב־40 מיליון שקל: מה הדבר הראשון שאתה עושה?
+1830|טלפון אחד לכולם
+1831|צפו במשחק לדוגמה
+1832|הצבעה: אף אחד לא מודח.
+1833|הצבעה: {name} הודח/ה.
+1834|הצבעה אנונימית
+1835|הצבעות אנונימיות
+1836|לא נחשף
+1837|גם {name} נופל/ת.
+1838|מומלץ: {n} פולש
+1839|מומלצים: {n} פולשים
+1840|תורך: ענה בלי לומר את השאלה שלך.
+1841|איך סופרים נקודות
+1842|נדרשו לפחות 3 קולות מתוך 4 כדי להאשים מישהו.
+1843|האחרים מצביעים באותו זמן כמוך. נדרשים לפחות 3 קולות מתוך 4 כדי להאשים מישהו.
+1844|הנקודות מצטברות מסיבוב לסיבוב: הדירוג מוצג בסוף הערב.
+1845|הקולות התפצלו: הפולש יוצא מזה.
+1846|הפעם אין נקודות
+1847|סאם נחשף עם 3 קולות מתוך 4.
+1848|לנקודות
+1849|על כל הצבעה נכונה נגד פולש
+1850|לפולש שלא נחשף
+1851|במהלך הדיון נחשפת שאלת הרוב:
+1852|אין פולש!
+1853|יפה שמת לב: בכאוס, „אין פולש” יכולה להיות התשובה הנכונה.
+1854|בליץ: 5 שניות לכל אחד כדי לענות. אין זמן להסס!
+1855|לאה היא החשודה, לא אני!
+1856|צייר את התשובה שלך בלי להעתיק את השאלה. זמן: {d}.
+1857|צייר את התשובה שלך, בלי מילים. כשהזמן נגמר, הטלפון עובר לשחקן הבא.
+1858|ציור
+1859|נגרר איתו
+1860|במצב עיוור, שאלת הרוב נחשפת רק כאן, אחרי ההצבעה.
+1861|במצב עיוור, שאלת הרוב נשארת מוסתרת עד ההצבעה.
+1862|בכאוס אף אחד לא יודע כמה פולשים יש: אולי אחד… אולי אף אחד!
+1863|ואתה לא אמרת כלום… חשוד!
+1864|מנצחים
+1865|כאן רואים את השאלה שלך. מה שהקלף מציג תלוי במצב: תפקיד סודי, טיימר, ציור, חבילה…
+1866|כאן אתה משחק עם ארבעה שחקנים דמיוניים.
+1867|הוא היה חלק מהלהקה!
+1868|נדרשים לפחות 3 קולות מתוך 5 כדי להאשים מישהו.
+1869|נשארו 3 שחקנים: אם הלהקה תשרוד את ההצבעה הזאת, היא תהיה בגודל שלכם.
+1870|נשארו {n} שחקנים.
+1871|יום {n}
+1872|הלהקה בוחרת את הקורבן שלה…
+1873|הלהקה מכירה את חבריה… אבל לא את שאלת הרוב.
+1874|חברי הלהקה מכירים זה את זה ויודעים שיש להם שאלה אחרת. אתה יודע רק כמה הם.
+1875|נקודת האיזון
+1876|השחקן עם הכי הרבה קולות עוזב את המשחק והתפקיד שלו נחשף.
+1877|השחר עולה
+1878|התערוכה
+1879|לאה הייתה חפה מפשע: הנגיף מנצח.
+1880|מקס מהסס: אולי הוא נדבק הרגע. אבל מי חולה אפס?
+1881|בעצם, אני חושב שזה הגיוני.
+1882|לילה {n}
+1883|פקחו עיניים
+1884|בלי ציור
+1885|אין תשובה בזמן: האחרים חושבים שאתה חשוד!
+1886|חולה אפס נחשף!
+1887|אף אחד לא מואשם: אף אחד לא מאבד חיים.
+1888|לאמנים אמיתיים
+1889|מי צריך לעזוב את המשחק?
+1890|החטאה: הוא לא גורר איתו אף אחד.
+1891|הניחוש שלו: „{q}”
+1892|לסאם יש 15 שניות לנחש את שאלת הרוב.
+1893|סאם נחשף עם 3 קולות מתוך 5.
+1894|סאם מאבד חיים. המשחק הבא מתחיל עם החיים האלה.
+1895|סאם הבין הרגע שהוא לא בנושא: עכשיו הוא מבלף.
+1896|סאם היה חף מפשע: בכאוס, „אין פולש” יכולה להיות התשובה הנכונה.
+1897|שורד
+1898|השאלה החדשה שלך
+1899|נגמר הזמן!
+1900|הקישו על שם של חשוד.
+@sq
+1801|Luaj seriozisht
+1802|Lojtarë nga e gjithë bota
+1803|Tufa luhet nga 4 lojtarë e lart. Jeni {n}.
+1804|Rregullo madhësinë me rrëshqitësin.
+1805|Si shkoi
+1806|Ndërhyrësit
+1807|Ndërhyrësi ishte Sam.
+1808|Modaliteti Imazh
+1809|Numri i raundeve
+1810|Natë: Tufa eliminoi {name}.
+1811|Natë: askush nuk u eliminua.
+1812|Përgjigju një imazhi.
+1813|Pacienti zero: {name}
+1814|Askush tjetër nuk e sheh kartën tënde. Nuk e di nëse je ndërhyrësi: dëgjoji të tjerët.
+1815|Askush nuk sheh kush votoi për kë, as në fund.
+1816|Sa më shumë lojtarë, aq më shumë raunde mund të luani.
+1817|Pse duhet të ndalohen detyrat e shtëpisë në shkollë?
+1818|Pyetja e shumicës: {q}
+1819|Pyetja e Tufës: {q}
+1820|Kush votoi për kë
+1821|Kush është ndërhyrësi?
+1822|Gabim…
+1823|Bashkohu në një dhomë
+1824|Karta jote
+1825|Vota jote do të zbulohet në fund, përveç nëse voton në mënyrë anonime.
+1826|Prek një zonë për ta mbushur.
+1827|Raundi i përgjigjeve
+1828|Ti zgjedh rregullat, të tjerët skanojnë kodin QR
+1829|Sapo fitove 1 miliard lekë: cila është gjëja e parë që bën?
+1830|Një telefon për të gjithë
+1831|Shiko një lojë shembull
+1832|Votim: askush nuk eliminohet.
+1833|Votim: {name} eliminohet.
+1834|Votë anonime
+1835|Vota anonime
+1836|i pazbuluar
+1837|Edhe {name} bie.
+1838|Rekomandohet {n} ndërhyrës
+1839|Rekomandohen {n} ndërhyrës
+1840|Radha jote: përgjigju pa e thënë pyetjen tënde.
+1841|Si llogariten pikët
+1842|Duheshin të paktën 3 vota nga 4 për të akuzuar dikë.
+1843|Të tjerët votojnë në të njëjtën kohë me ty. Duhen të paktën 3 vota nga 4 për të akuzuar dikë.
+1844|Pikët mblidhen nga një raund në tjetrin: renditja shfaqet në fund të mbrëmjes.
+1845|Votat u ndanë: ndërhyrësi ia del.
+1846|Këtë herë asnjë pikë
+1847|Sami u zbulua me 3 vota nga 4.
+1848|Shiko pikët
+1849|për çdo votë të saktë kundër një ndërhyrësi
+1850|për një ndërhyrës të pazbuluar
+1851|Gjatë debatit zbulohet pyetja e shumicës:
+1852|Asnjë ndërhyrës!
+1853|E pe mirë: në Kaos, «Asnjë ndërhyrës» mund të jetë përgjigjja e saktë.
+1854|Blitz: 5 sekonda secili për t’u përgjigjur. Pa kohë për të hezituar!
+1855|Léa është e dyshimta, jo unë!
+1856|Vizato përgjigjen tënde pa e kopjuar pyetjen. Koha: {d}.
+1857|Vizato përgjigjen tënde, pa fjalë. Kur mbaron koha, telefoni kalon te lojtari tjetër.
+1858|Vizato
+1859|I tërhequr me të
+1860|Në modalitetin Verbërisht, pyetja e shumicës zbulohet vetëm këtu, pas votimit.
+1861|Në modalitetin Verbërisht, pyetja e shumicës mbetet e fshehur deri në votim.
+1862|Në Kaos askush nuk e di sa ndërhyrës ka: ndoshta një… ndoshta asnjë!
+1863|Dhe ti s’the asgjë… e dyshimtë!
+1864|Fituesit
+1865|Këtu e sheh pyetjen tënde. Çfarë tregon karta varet nga modaliteti: rol i fshehtë, kohëmatës, vizatim, paketë…
+1866|Këtu luan me katër lojtarë imagjinarë.
+1867|Ishte pjesë e Tufës!
+1868|Duhen të paktën 3 vota nga 5 për të akuzuar dikë.
+1869|Kanë mbetur 3 lojtarë: nëse Tufa i mbijeton këtij votimi, do të jetë po aq e madhe sa ju.
+1870|Kanë mbetur {n} lojtarë.
+1871|Dita {n}
+1872|Tufa zgjedh viktimën e saj…
+1873|Tufa i njeh anëtarët e saj… por jo pyetjen e shumicës.
+1874|Anëtarët e Tufës njihen mes tyre dhe e dinë që kanë një pyetje tjetër. Ti di vetëm sa janë.
+1875|Pika e artë
+1876|Lojtari me më shumë vota largohet nga loja dhe roli i tij zbulohet.
+1877|Po gdhin
+1878|Ekspozita
+1879|Léa ishte e pafajshme: virusi fiton.
+1880|Max heziton: ndoshta sapo u infektua. Po kush është pacienti zero?
+1881|Në fakt, mendoj se ka kuptim.
+1882|Nata {n}
+1883|Hapni sytë
+1884|Pa vizatim
+1885|Asnjë përgjigje në kohë: të tjerët të shohin si të dyshimtë!
+1886|Pacienti zero u zbulua!
+1887|Askush nuk akuzohet: askush nuk humbet jetë.
+1888|Për artistë të vërtetë
+1889|Kush duhet të largohet nga loja?
+1890|Gabim: nuk tërheq askënd me vete.
+1891|Hamendja e tij: «{q}»
+1892|Sami ka 15 sekonda për të gjetur pyetjen e shumicës.
+1893|Sami u zbulua me 3 vota nga 5.
+1894|Sami humb një jetë. Loja tjetër fillon me këto jetë.
+1895|Sami sapo kuptoi që ishte jashtë teme: tani po blofon.
+1896|Sami ishte i pafajshëm: në Kaos, «Asnjë ndërhyrës» mund të jetë përgjigjja e saktë.
+1897|I mbijetuar
+1898|Pyetja jote e re
+1899|Mbaroi koha!
+1900|Prek emrin e një të dyshuari.
+@bs
+1801|Igraj ozbiljno
+1802|Igrači iz cijelog svijeta
+1803|Čopor se igra od 4 igrača. Vas je {n}.
+1804|Podesi veličinu klizačem.
+1805|Kako je prošlo
+1806|Uljezi
+1807|Uljez je bio Sam.
+1808|Način Slika
+1809|Broj rundi
+1810|Noć: Čopor je eliminisao igrača {name}.
+1811|Noć: niko nije eliminisan.
+1812|Odgovori na sliku.
+1813|Nulti pacijent: {name}
+1814|Niko drugi ne vidi tvoju kartu. Ne znaš jesi li uljez: slušaj ostale.
+1815|Niko ne vidi ko je za koga glasao, čak ni na kraju.
+1816|Što više igrača, to više rundi možete odigrati.
+1817|Zašto bi domaće zadaće trebalo zabraniti u školi?
+1818|Pitanje većine: {q}
+1819|Pitanje Čopora: {q}
+1820|Ko je za koga glasao
+1821|Ko je uljez?
+1822|Promašaj…
+1823|Pridruži se sobi
+1824|Tvoja karta
+1825|Tvoj glas bit će otkriven na kraju, osim ako glasaš anonimno.
+1826|Dodirni područje da ga ispuniš.
+1827|Runda odgovora
+1828|Ti biraš pravila, ostali skeniraju QR kod
+1829|Upravo si osvojio 20 miliona KM: šta je prvo što radiš?
+1830|Jedan telefon za sve
+1831|Pogledaj primjer igre
+1832|Glasanje: niko nije eliminisan.
+1833|Glasanje: {name} je eliminisan(a).
+1834|Anonimni glas
+1835|Anonimni glasovi
+1836|nije razotkriven
+1837|Pada i {name}.
+1838|Preporučeno: {n} uljez
+1839|Preporučeno uljeza: {n}
+1840|Tvoj red: odgovori bez izgovaranja svog pitanja.
+1841|Kako se računaju bodovi
+1842|Trebala su najmanje 3 glasa od 4 da se neko optuži.
+1843|Ostali glasaju u isto vrijeme kad i ti. Potrebna su najmanje 3 glasa od 4 da se neko optuži.
+1844|Bodovi se sabiraju iz runde u rundu: poredak se prikazuje na kraju večeri.
+1845|Glasovi su se podijelili: uljez se izvukao.
+1846|Ovaj put bez bodova
+1847|Sam je razotkriven sa 3 glasa od 4.
+1848|Pogledaj bodove
+1849|za svaki tačan glas protiv uljeza
+1850|za uljeza koji nije razotkriven
+1851|Tokom debate otkriva se pitanje većine:
+1852|Nema uljeza!
+1853|Dobro uočeno: u Haosu „Nema uljeza“ može biti tačan odgovor.
+1854|Blitz: svako ima 5 sekundi da odgovori. Nema vremena za oklijevanje!
+1855|Léa je sumnjiva, ne ja!
+1856|Nacrtaj svoj odgovor bez prepisivanja pitanja. Vrijeme: {d}.
+1857|Nacrtaj svoj odgovor, bez riječi. Kad istekne vrijeme, telefon ide sljedećem igraču.
+1858|Crtaj
+1859|Povučen s njim
+1860|U načinu naslijepo pitanje većine otkriva se tek ovdje, nakon glasanja.
+1861|U načinu naslijepo pitanje većine ostaje skriveno do glasanja.
+1862|U Haosu niko ne zna koliko ima uljeza: možda jedan… možda nijedan!
+1863|A ti ništa nisi rekao… sumnjivo!
+1864|Pobjednici
+1865|Ovdje vidiš svoje pitanje. Šta karta prikazuje zavisi od načina: tajna uloga, tajmer, crtež, paket…
+1866|Ovdje igraš sa četiri izmišljena igrača.
+1867|Bio je dio Čopora!
+1868|Potrebna su najmanje 3 glasa od 5 da se neko optuži.
+1869|Ostala su 3 igrača: ako Čopor preživi ovo glasanje, bit će ih koliko i vas.
+1870|Preostalo igrača: {n}.
+1871|Dan {n}
+1872|Čopor bira svoju žrtvu…
+1873|Čopor zna svoje članove… ali ne i pitanje većine.
+1874|Članovi Čopora se poznaju i znaju da imaju drugačije pitanje. Ti znaš samo koliko ih je.
+1875|Zlatna sredina
+1876|Igrač s najviše glasova napušta igru i njegova uloga se otkriva.
+1877|Sviće
+1878|Izložba
+1879|Léa je bila nevina: virus pobjeđuje.
+1880|Max oklijeva: možda je upravo zaražen. Ali ko je nulti pacijent?
+1881|Zapravo, mislim da ima smisla.
+1882|Noć {n}
+1883|Otvorite oči
+1884|Bez crteža
+1885|Nema odgovora na vrijeme: ostalima si sumnjiv!
+1886|Nulti pacijent razotkriven!
+1887|Niko nije optužen: niko ne gubi život.
+1888|Za prave umjetnike
+1889|Ko treba napustiti igru?
+1890|Promašaj: nikoga ne povlači sa sobom.
+1891|Njegov pokušaj: „{q}“
+1892|Sam ima 15 sekundi da pogodi pitanje većine.
+1893|Sam je razotkriven sa 3 glasa od 5.
+1894|Sam gubi život. Sljedeća igra počinje s ovim životima.
+1895|Sam je upravo shvatio da je bio van teme: sad blefira.
+1896|Sam je bio nevin: u Haosu „Nema uljeza“ može biti tačan odgovor.
+1897|Preživjeli
+1898|Tvoje novo pitanje
+1899|Vrijeme je isteklo!
+1900|Dodirni ime osumnjičenog.

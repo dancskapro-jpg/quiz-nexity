@@ -1,0 +1,404 @@
+@nb
+1801|Spill på ordentlig
+1802|Spillere fra hele verden
+1803|Flokken spilles fra 4 spillere. Dere er {n}.
+1804|Juster størrelsen med glidebryteren.
+1805|Slik gikk det
+1806|Inntrengerne
+1807|Inntrengeren var Sam.
+1808|Bildemodus
+1809|Antall runder
+1810|Natt: Flokken eliminerte {name}.
+1811|Natt: ingen ble eliminert.
+1812|Svar på et bilde.
+1813|Pasient null: {name}
+1814|Ingen andre ser kortet ditt. Du vet ikke om du er inntrengeren: lytt til de andre.
+1815|Ingen ser hvem som stemte på hvem, ikke engang til slutt.
+1816|Jo flere spillere, jo flere runder kan dere spille.
+1817|Hvorfor burde lekser forbys på skolen?
+1818|Flertallets spørsmål: {q}
+1819|Flokkens spørsmål: {q}
+1820|Hvem stemte på hvem
+1821|Hvem er inntrengeren?
+1822|Bom…
+1823|Bli med i et rom
+1824|Kortet ditt
+1825|Stemmen din avsløres til slutt, med mindre du stemmer anonymt.
+1826|Trykk på et område for å fylle det.
+1827|Svarrunde
+1828|Du velger reglene, de andre skanner QR-koden
+1829|Du har nettopp vunnet 100 millioner kroner: hva er det første du gjør?
+1830|Én telefon til alle
+1831|Se et eksempelspill
+1832|Avstemning: ingen blir eliminert.
+1833|Avstemning: {name} er eliminert.
+1834|Anonym stemme
+1835|Anonyme stemmer
+1836|ikke avslørt
+1837|{name} ryker også.
+1838|{n} inntrenger anbefalt
+1839|{n} inntrengere anbefalt
+1840|Din tur: svar uten å si spørsmålet ditt.
+1841|Slik telles poengene
+1842|Det trengtes minst 3 stemmer av 4 for å anklage noen.
+1843|De andre stemmer samtidig som deg. Det trengs minst 3 stemmer av 4 for å anklage noen.
+1844|Poengene legges sammen fra runde til runde: rangeringen vises på slutten av kvelden.
+1845|Stemmene var delt: inntrengeren slipper unna.
+1846|Ingen poeng denne gangen
+1847|Sam ble avslørt med 3 stemmer av 4.
+1848|Se poengene
+1849|per riktig stemme mot en inntrenger
+1850|for en inntrenger som ikke blir avslørt
+1851|Under debatten avsløres flertallets spørsmål:
+1852|Ingen inntrenger!
+1853|Godt sett: i Kaos kan «Ingen inntrenger» være riktig svar.
+1854|Blitz: 5 sekunder hver til å svare. Ingen tid til å nøle!
+1855|Det er Léa som er mistenkelig, ikke jeg!
+1856|Tegn svaret ditt uten å kopiere spørsmålet. Tid: {d}.
+1857|Tegn svaret ditt, uten ord. Når tiden er ute, går telefonen videre til neste spiller.
+1858|Tegn
+1859|Dratt med i fallet
+1860|I Blindmodus avsløres flertallets spørsmål først her, etter avstemningen.
+1861|I Blindmodus forblir flertallets spørsmål skjult til avstemningen.
+1862|I Kaos vet ingen hvor mange inntrengere det er: kanskje én … kanskje ingen!
+1863|Og du har ikke sagt noe … mistenkelig!
+1864|Vinnere
+1865|Her ser du spørsmålet ditt. Hva kortet viser, avhenger av modusen: hemmelig rolle, tidtaker, tegning, pakke …
+1866|Her spiller du med fire oppdiktede spillere.
+1867|Han var i Flokken!
+1868|Det trengs minst 3 stemmer av 5 for å anklage noen.
+1869|3 spillere igjen: hvis Flokken overlever denne avstemningen, blir den like mange som dere.
+1870|{n} spillere igjen.
+1871|Dag {n}
+1872|Flokken velger sitt offer …
+1873|Flokken kjenner medlemmene sine … men ikke flertallets spørsmål.
+1874|Flokken kjenner hverandre og vet at de har et annet spørsmål. Du vet bare hvor mange de er.
+1875|Gullpunktet
+1876|Spilleren med flest stemmer forlater spillet, og rollen avsløres.
+1877|Dagen gryr
+1878|Utstillingen
+1879|Léa var uskyldig: viruset vinner.
+1880|Max nøler: kanskje han nettopp ble smittet. Men hvem er pasient null?
+1881|Egentlig synes jeg det gir mening.
+1882|Natt {n}
+1883|Åpne øynene
+1884|Ingen tegning
+1885|Ikke noe svar i tide: de andre synes du er mistenkelig!
+1886|Pasient null avslørt!
+1887|Ingen blir anklaget: ingen mister et liv.
+1888|For ekte kunstnere
+1889|Hvem skal forlate spillet?
+1890|Bom: ingen ryker med ham.
+1891|Gjetningen hans: «{q}»
+1892|Sam har 15 sekunder på å gjette flertallets spørsmål.
+1893|Sam ble avslørt med 3 stemmer av 5.
+1894|Sam mister et liv. Neste spill starter med disse livene.
+1895|Sam skjønte nettopp at han var på siden av temaet: nå bløffer han.
+1896|Sam var uskyldig: i Kaos kan «Ingen inntrenger» være riktig svar.
+1897|Overlevende
+1898|Ditt nye spørsmål
+1899|Tiden er ute!
+1900|Trykk på navnet til en mistenkt.
+@fi
+1801|Pelaa tosissaan
+1802|Pelaajia ympäri maailmaa
+1803|Laumaa pelataan vähintään 4 pelaajalla. Teitä on {n}.
+1804|Säädä kokoa liukusäätimellä.
+1805|Miten kävi
+1806|Tunkeilijat
+1807|Tunkeilija oli Sam.
+1808|Kuvatila
+1809|Kierrosten määrä
+1810|Yö: Lauma pudotti pelaajan {name}.
+1811|Yö: ketään ei pudotettu.
+1812|Vastaa kuvaan.
+1813|Potilas nolla: {name}
+1814|Kukaan muu ei näe korttiasi. Et tiedä, oletko tunkeilija: kuuntele muita.
+1815|Kukaan ei näe, kuka äänesti ketä, ei edes lopussa.
+1816|Mitä enemmän pelaajia, sitä enemmän kierroksia voitte pelata.
+1817|Miksi läksyt pitäisi kieltää koulussa?
+1818|Enemmistön kysymys: {q}
+1819|Lauman kysymys: {q}
+1820|Kuka äänesti ketä
+1821|Kuka on tunkeilija?
+1822|Ohi…
+1823|Liity huoneeseen
+1824|Korttisi
+1825|Äänesi paljastetaan lopussa, ellet äänestä nimettömästi.
+1826|Napauta aluetta täyttääksesi sen.
+1827|Vastauskierros
+1828|Sinä valitset säännöt, muut skannaavat QR-koodin
+1829|Voitit juuri 10 miljoonaa euroa: mitä teet ensimmäiseksi?
+1830|Yksi puhelin kaikille
+1831|Katso esimerkkipeli
+1832|Äänestys: ketään ei pudoteta.
+1833|Äänestys: {name} putoaa.
+1834|Nimetön ääni
+1835|Nimettömät äänet
+1836|ei paljastunut
+1837|Myös {name} kaatuu.
+1838|{n} tunkeilija suositeltu
+1839|{n} tunkeilijaa suositeltu
+1840|Sinun vuorosi: vastaa kertomatta kysymystäsi.
+1841|Näin pisteet lasketaan
+1842|Jonkun syyttämiseen tarvittiin vähintään 3 ääntä neljästä.
+1843|Muut äänestävät samaan aikaan kuin sinä. Jonkun syyttämiseen tarvitaan vähintään 3 ääntä neljästä.
+1844|Pisteet kertyvät kierroksesta toiseen: sijoitukset näytetään illan lopussa.
+1845|Äänet jakautuivat: tunkeilija selviää.
+1846|Ei pisteitä tällä kertaa
+1847|Sam paljastui 3 äänellä neljästä.
+1848|Katso pisteet
+1849|jokaisesta oikeasta äänestä tunkeilijaa vastaan
+1850|paljastumattomalle tunkeilijalle
+1851|Väittelyn aikana enemmistön kysymys paljastetaan:
+1852|Ei tunkeilijaa!
+1853|Hyvin huomattu: Kaaoksessa ”Ei tunkeilijaa” voi olla oikea vastaus.
+1854|Blitz: jokaisella 5 sekuntia aikaa vastata. Ei aikaa epäröidä!
+1855|Léa se epäilyttävä on, en minä!
+1856|Piirrä vastauksesi kopioimatta kysymystäsi. Aika: {d}.
+1857|Piirrä vastauksesi ilman sanoja. Kun aika loppuu, puhelin siirtyy seuraavalle pelaajalle.
+1858|Piirrä
+1859|Vedetty mukaan
+1860|Sokkotilassa enemmistön kysymys paljastetaan vasta täällä, äänestyksen jälkeen.
+1861|Sokkotilassa enemmistön kysymys pysyy piilossa äänestykseen asti.
+1862|Kaaoksessa kukaan ei tiedä, montako tunkeilijaa on: ehkä yksi… ehkä ei yhtään!
+1863|Etkä sinä sanonut mitään… epäilyttävää!
+1864|Voittajat
+1865|Täällä näet kysymyksesi. Se, mitä kortti näyttää, riippuu tilasta: salainen rooli, ajastin, piirros, paketti…
+1866|Täällä pelaat neljän kuvitteellisen pelaajan kanssa.
+1867|Hän kuului Laumaan!
+1868|Jonkun syyttämiseen tarvitaan vähintään 3 ääntä viidestä.
+1869|3 pelaajaa jäljellä: jos Lauma selviää tästä äänestyksestä, sitä on yhtä monta kuin teitä.
+1870|{n} pelaajaa jäljellä.
+1871|Päivä {n}
+1872|Lauma valitsee uhrinsa…
+1873|Lauma tuntee jäsenensä… mutta ei enemmistön kysymystä.
+1874|Lauman jäsenet tuntevat toisensa ja tietävät, että heillä on eri kysymys. Sinä tiedät vain, montako heitä on.
+1875|Kultainen keskitie
+1876|Eniten ääniä saanut pelaaja poistuu pelistä ja hänen roolinsa paljastetaan.
+1877|Päivä koittaa
+1878|Taidenäyttely
+1879|Léa oli syytön: virus voittaa.
+1880|Max epäröi: ehkä hän sai juuri tartunnan. Mutta kuka on potilas nolla?
+1881|Itse asiassa minusta se on järkevää.
+1882|Yö {n}
+1883|Avatkaa silmänne
+1884|Ei piirrosta
+1885|Ei vastausta ajoissa: muut pitävät sinua epäilyttävänä!
+1886|Potilas nolla paljastui!
+1887|Ketään ei syytetä: kukaan ei menetä elämää.
+1888|Oikeille taiteilijoille
+1889|Kenen pitäisi poistua pelistä?
+1890|Ohi: ketään ei vedetä mukaan.
+1891|Hänen arvauksensa: ”{q}”
+1892|Samilla on 15 sekuntia aikaa arvata enemmistön kysymys.
+1893|Sam paljastui 3 äänellä viidestä.
+1894|Sam menettää elämän. Seuraava peli alkaa näillä elämillä.
+1895|Sam tajusi juuri olleensa aiheen vierestä: nyt hän bluffaa.
+1896|Sam oli syytön: Kaaoksessa ”Ei tunkeilijaa” voi olla oikea vastaus.
+1897|Selviytyjä
+1898|Uusi kysymyksesi
+1899|Aika loppui!
+1900|Napauta epäillyn nimeä.
+@hu
+1801|Játssz élesben
+1802|Játékosok a világ minden tájáról
+1803|A Falka 4 játékostól játszható. Most {n} játékos van.
+1804|A méretet a csúszkával állíthatod.
+1805|Így alakult
+1806|A betolakodók
+1807|A betolakodó Sam volt.
+1808|Kép mód
+1809|Körök száma
+1810|Éjszaka: {name} kiesett, a Falka ejtette ki.
+1811|Éjszaka: senki sem esett ki.
+1812|Válaszolj egy képre.
+1813|Nulladik páciens: {name}
+1814|Senki más nem látja a kártyádat. Nem tudod, hogy te vagy-e a betolakodó: figyelj a többiekre.
+1815|Senki sem látja, ki kire szavazott, még a végén sem.
+1816|Minél több a játékos, annál több kört játszhattok.
+1817|Miért kellene betiltani a házi feladatot az iskolában?
+1818|A többség kérdése: {q}
+1819|A Falka kérdése: {q}
+1820|Ki kire szavazott
+1821|Ki a betolakodó?
+1822|Mellé…
+1823|Csatlakozás egy szobához
+1824|A kártyád
+1825|A szavazatod a végén kiderül, hacsak nem névtelenül szavazol.
+1826|Koppints egy területre a kitöltéshez.
+1827|Válaszkör
+1828|Te választod a szabályokat, a többiek beolvassák a QR-kódot
+1829|Most nyertél 4 milliárd forintot: mi az első, amit csinálsz?
+1830|Egy telefon mindenkinek
+1831|Mintajáték megtekintése
+1832|Szavazás: senki sem esik ki.
+1833|Szavazás: {name} kiesett.
+1834|Névtelen szavazat
+1835|Névtelen szavazatok
+1836|nem leplezték le
+1837|{name} is vele bukik.
+1838|{n} betolakodó ajánlott
+1839|{n} betolakodó ajánlott
+1840|Te jössz: válaszolj úgy, hogy nem árulod el a kérdésed.
+1841|Így számoljuk a pontokat
+1842|Legalább 3 szavazat kellett a 4-ből ahhoz, hogy valakit megvádoljatok.
+1843|A többiek veled egy időben szavaznak. Legalább 3 szavazat kell a 4-ből ahhoz, hogy valakit megvádoljatok.
+1844|A pontok körről körre összeadódnak: a rangsor az este végén jelenik meg.
+1845|A szavazatok megoszlottak: a betolakodó megússza.
+1846|Ezúttal nincs pont
+1847|Samet 4-ből 3 szavazattal leplezték le.
+1848|Pontok megtekintése
+1849|minden helyes szavazatért egy betolakodó ellen
+1850|le nem leplezett betolakodónak
+1851|A vita alatt kiderül a többség kérdése:
+1852|Nincs betolakodó!
+1853|Jól látod: Káoszban a „Nincs betolakodó” lehet a helyes válasz.
+1854|Blitz: mindenkinek 5 másodperce van válaszolni. Nincs idő gondolkodni!
+1855|Léa a gyanús, nem én!
+1856|Rajzold le a válaszod a kérdés lemásolása nélkül. Idő: {d}.
+1857|Rajzold le a válaszod, szavak nélkül. Ha lejár az idő, a telefon a következő játékoshoz kerül.
+1858|Rajzolj
+1859|Magával rántotta
+1860|Vak módban a többség kérdése csak itt, a szavazás után derül ki.
+1861|Vak módban a többség kérdése a szavazásig rejtve marad.
+1862|Káoszban senki sem tudja, hány betolakodó van: talán egy… talán egy sem!
+1863|És te semmit sem mondtál… gyanús!
+1864|Győztesek
+1865|Itt látod a kérdésed. Hogy mit mutat a kártya, az a módtól függ: titkos szerep, időzítő, rajz, csomag…
+1866|Itt négy képzeletbeli játékossal játszol.
+1867|A Falkához tartozott!
+1868|Legalább 3 szavazat kell az 5-ből ahhoz, hogy valakit megvádoljatok.
+1869|3 játékos maradt: ha a Falka túléli ezt a szavazást, ugyanannyian lesznek, mint ti.
+1870|{n} játékos maradt.
+1871|{n}. nap
+1872|A Falka kiválasztja az áldozatát…
+1873|A Falka ismeri a tagjait… de a többség kérdését nem.
+1874|A Falka tagjai ismerik egymást, és tudják, hogy más a kérdésük. Te csak azt tudod, hányan vannak.
+1875|Az arany középút
+1876|A legtöbb szavazatot kapott játékos kiesik, és kiderül a szerepe.
+1877|Felvirrad a nap
+1878|A kiállítás
+1879|Léa ártatlan volt: a vírus nyer.
+1880|Max habozik: lehet, hogy épp most fertőződött meg. De ki a nulladik páciens?
+1881|Igazából szerintem van értelme.
+1882|{n}. éjszaka
+1883|Nyissátok ki a szemeteket
+1884|Nincs rajz
+1885|Nem válaszoltál időben: a többiek gyanúsnak tartanak!
+1886|A nulladik páciens lelepleződött!
+1887|Senkit sem vádolnak meg: senki sem veszít életet.
+1888|Igazi művészeknek
+1889|Ki hagyja el a játékot?
+1890|Mellé: senkit sem ránt magával.
+1891|A tippje: „{q}”
+1892|Samnek 15 másodperce van kitalálni a többség kérdését.
+1893|Samet 5-ből 3 szavazattal leplezték le.
+1894|Sam elveszít egy életet. A következő játék ezekkel az életekkel indul.
+1895|Sam épp most jött rá, hogy nem a témáról beszélt: most blöfföl.
+1896|Sam ártatlan volt: Káoszban a „Nincs betolakodó” lehet a helyes válasz.
+1897|Túlélő
+1898|Az új kérdésed
+1899|Lejárt az idő!
+1900|Koppints egy gyanúsított nevére.
+@el
+1801|Παίξε στα σοβαρά
+1802|Παίκτες απ’ όλο τον κόσμο
+1803|Η Αγέλη παίζεται από 4 παίκτες. Είστε {n}.
+1804|Ρύθμισε το μέγεθος με το ρυθμιστικό.
+1805|Πώς πήγε
+1806|Οι παρείσακτοι
+1807|Ο παρείσακτος ήταν ο Sam.
+1808|Λειτουργία Εικόνα
+1809|Αριθμός γύρων
+1810|Νύχτα: η Αγέλη απέκλεισε τον/την {name}.
+1811|Νύχτα: κανείς δεν αποκλείστηκε.
+1812|Απάντησε σε μια εικόνα.
+1813|Ασθενής μηδέν: {name}
+1814|Κανείς άλλος δεν βλέπει την κάρτα σου. Δεν ξέρεις αν είσαι ο παρείσακτος: άκου τους άλλους.
+1815|Κανείς δεν βλέπει ποιος ψήφισε ποιον, ούτε καν στο τέλος.
+1816|Όσο περισσότεροι παίκτες, τόσο περισσότερους γύρους μπορείτε να παίξετε.
+1817|Γιατί θα έπρεπε να απαγορευτούν οι εργασίες για το σπίτι στο σχολείο;
+1818|Ερώτηση της πλειοψηφίας: {q}
+1819|Ερώτηση της Αγέλης: {q}
+1820|Ποιος ψήφισε ποιον
+1821|Ποιος είναι ο παρείσακτος;
+1822|Άστοχο…
+1823|Μπες σε δωμάτιο
+1824|Η κάρτα σου
+1825|Η ψήφος σου θα αποκαλυφθεί στο τέλος, εκτός αν ψηφίσεις ανώνυμα.
+1826|Πάτησε μια περιοχή για να τη γεμίσεις.
+1827|Γύρος απαντήσεων
+1828|Εσύ διαλέγεις τους κανόνες, οι άλλοι σκανάρουν τον κωδικό QR
+1829|Μόλις κέρδισες 10 εκατομμύρια ευρώ: ποιο είναι το πρώτο πράγμα που κάνεις;
+1830|Ένα κινητό για όλους
+1831|Δες ένα παράδειγμα παιχνιδιού
+1832|Ψηφοφορία: κανείς δεν αποκλείεται.
+1833|Ψηφοφορία: αποκλείεται ο/η {name}.
+1834|Ανώνυμη ψήφος
+1835|Ανώνυμες ψήφοι
+1836|δεν αποκαλύφθηκε
+1837|Πέφτει και ο/η {name}.
+1838|Προτείνεται {n} παρείσακτος
+1839|Προτείνονται {n} παρείσακτοι
+1840|Σειρά σου: απάντησε χωρίς να πεις την ερώτησή σου.
+1841|Πώς μετράνε οι πόντοι
+1842|Χρειάζονταν τουλάχιστον 3 ψήφοι στις 4 για να κατηγορηθεί κάποιος.
+1843|Οι άλλοι ψηφίζουν ταυτόχρονα με σένα. Χρειάζονται τουλάχιστον 3 ψήφοι στις 4 για να κατηγορηθεί κάποιος.
+1844|Οι πόντοι αθροίζονται από γύρο σε γύρο: η κατάταξη εμφανίζεται στο τέλος της βραδιάς.
+1845|Οι ψήφοι μοιράστηκαν: ο παρείσακτος τη γλιτώνει.
+1846|Κανένας πόντος αυτή τη φορά
+1847|Ο Sam αποκαλύφθηκε με 3 ψήφους στις 4.
+1848|Δες τους πόντους
+1849|για κάθε σωστή ψήφο εναντίον παρείσακτου
+1850|για παρείσακτο που δεν αποκαλύφθηκε
+1851|Κατά τη συζήτηση, αποκαλύπτεται η ερώτηση της πλειοψηφίας:
+1852|Κανένας παρείσακτος!
+1853|Καλά το είδες: στο Χάος, το «Κανένας παρείσακτος» μπορεί να είναι η σωστή απάντηση.
+1854|Blitz: 5 δευτερόλεπτα ο καθένας για να απαντήσει. Δεν υπάρχει χρόνος για δισταγμούς!
+1855|Η Léa είναι η ύποπτη, όχι εγώ!
+1856|Ζωγράφισε την απάντησή σου χωρίς να αντιγράψεις την ερώτησή σου. Χρόνος: {d}.
+1857|Ζωγράφισε την απάντησή σου, χωρίς λέξεις. Όταν λήξει ο χρόνος, το κινητό πάει στον επόμενο παίκτη.
+1858|Ζωγράφισε
+1859|Παρασύρθηκε μαζί του
+1860|Στη λειτουργία στα τυφλά, η ερώτηση της πλειοψηφίας αποκαλύπτεται μόνο εδώ, μετά την ψηφοφορία.
+1861|Στη λειτουργία στα τυφλά, η ερώτηση της πλειοψηφίας μένει κρυφή μέχρι την ψηφοφορία.
+1862|Στο Χάος, κανείς δεν ξέρει πόσοι παρείσακτοι υπάρχουν: ίσως ένας… ίσως κανένας!
+1863|Κι εσύ δεν είπες τίποτα… ύποπτο!
+1864|Νικητές
+1865|Εδώ βλέπεις την ερώτησή σου. Τι δείχνει η κάρτα εξαρτάται από τη λειτουργία: μυστικός ρόλος, χρονόμετρο, ζωγραφιά, πακέτο…
+1866|Εδώ παίζεις με τέσσερις φανταστικούς παίκτες.
+1867|Ήταν μέλος της Αγέλης!
+1868|Χρειάζονται τουλάχιστον 3 ψήφοι στις 5 για να κατηγορηθεί κάποιος.
+1869|Απομένουν 3 παίκτες: αν η Αγέλη επιβιώσει από αυτή την ψηφοφορία, θα είναι όσοι κι εσείς.
+1870|Απομένουν {n} παίκτες.
+1871|Μέρα {n}
+1872|Η Αγέλη διαλέγει το θύμα της…
+1873|Η Αγέλη γνωρίζει τα μέλη της… αλλά όχι την ερώτηση της πλειοψηφίας.
+1874|Τα μέλη της Αγέλης γνωρίζονται και ξέρουν ότι έχουν διαφορετική ερώτηση. Εσύ ξέρεις μόνο πόσοι είναι.
+1875|Η χρυσή τομή
+1876|Ο παίκτης με τις περισσότερες ψήφους φεύγει από το παιχνίδι και ο ρόλος του αποκαλύπτεται.
+1877|Ξημερώνει
+1878|Η έκθεση
+1879|Η Léa ήταν αθώα: ο ιός κερδίζει.
+1880|Ο Max διστάζει: ίσως μόλις μολύνθηκε. Αλλά ποιος είναι ο ασθενής μηδέν;
+1881|Βασικά, νομίζω ότι στέκει.
+1882|Νύχτα {n}
+1883|Ανοίξτε τα μάτια σας
+1884|Χωρίς ζωγραφιά
+1885|Καμία απάντηση εγκαίρως: οι άλλοι σε βρίσκουν ύποπτο!
+1886|Ο ασθενής μηδέν αποκαλύφθηκε!
+1887|Κανείς δεν κατηγορείται: κανείς δεν χάνει ζωή.
+1888|Για αληθινούς καλλιτέχνες
+1889|Ποιος πρέπει να φύγει από το παιχνίδι;
+1890|Άστοχο: δεν παρασύρει κανέναν μαζί του.
+1891|Η εκτίμησή του: «{q}»
+1892|Ο Sam έχει 15 δευτερόλεπτα για να μαντέψει την ερώτηση της πλειοψηφίας.
+1893|Ο Sam αποκαλύφθηκε με 3 ψήφους στις 5.
+1894|Ο Sam χάνει μια ζωή. Το επόμενο παιχνίδι ξεκινά με αυτές τις ζωές.
+1895|Ο Sam μόλις κατάλαβε ότι ήταν εκτός θέματος: τώρα μπλοφάρει.
+1896|Ο Sam ήταν αθώος: στο Χάος, το «Κανένας παρείσακτος» μπορεί να είναι η σωστή απάντηση.
+1897|Επιζών
+1898|Η νέα σου ερώτηση
+1899|Τέλος χρόνου!
+1900|Πάτησε το όνομα ενός υπόπτου.

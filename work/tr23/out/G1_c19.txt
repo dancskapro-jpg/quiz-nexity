@@ -1,0 +1,404 @@
+@ca
+1801|Jugar de debò
+1802|Jugadors de tot el món
+1803|La Manada es juga a partir de 4 jugadors. Sou {n}.
+1804|Ajusta la mida amb el control lliscant.
+1805|Com ha anat
+1806|Els intrusos
+1807|L’intrús era en Sam.
+1808|Mode Imatge
+1809|Nombre de rondes
+1810|Nit: la Manada ha eliminat {name}.
+1811|Nit: no s’ha eliminat ningú.
+1812|Respon a una imatge.
+1813|Pacient zero: {name}
+1814|Ningú més no veu la teva carta. No saps si ets l’intrús: escolta els altres.
+1815|Ningú no veu qui ha votat qui, ni tan sols al final.
+1816|Com més jugadors, més rondes podeu jugar.
+1817|Per què s’haurien de prohibir els deures a l’escola?
+1818|Pregunta de la majoria: {q}
+1819|Pregunta de la Manada: {q}
+1820|Qui ha votat qui
+1821|Qui és l’intrús?
+1822|Fallat…
+1823|Unir-se a una sala
+1824|La teva carta
+1825|El teu vot es revelarà al final, tret que votis de manera anònima.
+1826|Toca una zona per omplir-la.
+1827|Ronda de respostes
+1828|Tu tries les regles, els altres escanegen el codi QR
+1829|Acabes de guanyar 10 milions d’euros: què és el primer que fas?
+1830|Un mòbil per a tothom
+1831|Veure una partida d’exemple
+1832|Vot: no s’elimina ningú.
+1833|Vot: {name} queda eliminat.
+1834|Vot anònim
+1835|Vots anònims
+1836|no desemmascarat
+1837|{name} també cau.
+1838|{n} intrús recomanat
+1839|{n} intrusos recomanats
+1840|Et toca: respon sense dir la teva pregunta.
+1841|Com es compten els punts
+1842|Calien almenys 3 vots de 4 per acusar algú.
+1843|Els altres voten alhora que tu. Calen almenys 3 vots de 4 per acusar algú.
+1844|Els punts se sumen d’una ronda a l’altra: la classificació es mostra al final de la vetllada.
+1845|Els vots s’han repartit: l’intrús se’n surt.
+1846|Aquesta vegada cap punt
+1847|En Sam ha estat desemmascarat amb 3 vots de 4.
+1848|Veure els punts
+1849|per cada vot encertat contra un intrús
+1850|per a un intrús no desemmascarat
+1851|Durant el debat, es revela la pregunta de la majoria:
+1852|Cap intrús!
+1853|Ben vist: al Caos, «Cap intrús» pot ser la bona resposta.
+1854|Blitz: 5 segons per respondre cadascú. No hi ha temps per dubtar!
+1855|La sospitosa és la Léa, no jo!
+1856|Dibuixa la resposta sense copiar la pregunta. Temps: {d}.
+1857|Dibuixa la resposta, sense paraules. Quan s’acabi el temps, el mòbil passa al següent jugador.
+1858|Dibuixar
+1859|Arrossegat amb ell
+1860|En el mode a cegues, la pregunta de la majoria només es revela aquí, després del vot.
+1861|En el mode a cegues, la pregunta de la majoria queda amagada fins al vot.
+1862|Al Caos, ningú no sap quants intrusos hi ha: potser un… potser cap!
+1863|I tu no has dit res… sospitós!
+1864|Guanyadors
+1865|Aquí veus la teva pregunta. El que mostra la carta depèn del mode: rol secret, temporitzador, dibuix, pack…
+1866|Aquí jugues amb quatre jugadors imaginaris.
+1867|Era de la Manada!
+1868|Calen almenys 3 vots de 5 per acusar algú.
+1869|Queden 3 jugadors: si la Manada sobreviu a aquest vot, serà tan nombrosa com vosaltres.
+1870|Queden {n} jugadors.
+1871|Dia {n}
+1872|La Manada tria la víctima…
+1873|La Manada coneix els seus membres… però no la pregunta de la majoria.
+1874|La Manada es coneix i sap que té una pregunta diferent. Tu només saps quants són.
+1875|El punt just
+1876|El jugador més votat abandona la partida i es revela el seu rol.
+1877|Es fa de dia
+1878|L’exposició
+1879|La Léa era innocent: el virus guanya.
+1880|En Max dubta: potser l’acaben de contagiar. Però qui és el pacient zero?
+1881|De fet, crec que té sentit.
+1882|Nit {n}
+1883|Obriu els ulls
+1884|Sense dibuix
+1885|Cap resposta a temps: els altres et troben sospitós!
+1886|Pacient zero desemmascarat!
+1887|Ningú no és acusat: ningú no perd cap vida.
+1888|Per a veritables artistes
+1889|Qui ha d’abandonar la partida?
+1890|Fallat: no s’emporta ningú.
+1891|La seva proposta: «{q}»
+1892|En Sam té 15 segons per endevinar la pregunta de la majoria.
+1893|En Sam ha estat desemmascarat amb 3 vots de 5.
+1894|En Sam perd una vida. La partida següent comença amb aquestes vides.
+1895|En Sam s’acaba d’adonar que anava fora de tema: ara fa el farol.
+1896|En Sam era innocent: al Caos, «Cap intrús» pot ser la bona resposta.
+1897|Supervivent
+1898|La teva nova pregunta
+1899|S’ha acabat el temps!
+1900|Toca el nom d’un sospitós.
+@ro
+1801|Joacă pe bune
+1802|Jucători din toată lumea
+1803|Haita se joacă de la 4 jucători. Sunteți {n}.
+1804|Ajustează mărimea cu glisorul.
+1805|Cum a decurs
+1806|Intrușii
+1807|Intrusul era Sam.
+1808|Modul Imagine
+1809|Numărul de runde
+1810|Noapte: Haita l-a eliminat pe {name}.
+1811|Noapte: nimeni n-a fost eliminat.
+1812|Răspunde la o imagine.
+1813|Pacientul zero: {name}
+1814|Nimeni altcineva nu-ți vede cartea. Nu știi dacă ești intrusul: ascultă-i pe ceilalți.
+1815|Nimeni nu vede cine pe cine a votat, nici măcar la final.
+1816|Cu cât mai mulți jucători, cu atât mai multe runde puteți juca.
+1817|De ce ar trebui interzise temele la școală?
+1818|Întrebarea majorității: {q}
+1819|Întrebarea Haitei: {q}
+1820|Cine pe cine a votat
+1821|Cine e intrusul?
+1822|Ratat…
+1823|Intră într-o cameră
+1824|Cartea ta
+1825|Votul tău va fi dezvăluit la final, dacă nu votezi anonim.
+1826|Atinge o zonă ca s-o umpli.
+1827|Runda de răspunsuri
+1828|Tu alegi regulile, ceilalți scanează codul QR
+1829|Tocmai ai câștigat 10 milioane de euro: care e primul lucru pe care îl faci?
+1830|Un singur telefon pentru toți
+1831|Vezi un joc demonstrativ
+1832|Vot: nimeni nu e eliminat.
+1833|Vot: {name} e eliminat.
+1834|Vot anonim
+1835|Voturi anonime
+1836|nedemascat
+1837|{name} cade și el.
+1838|{n} intrus recomandat
+1839|{n} intruși recomandați
+1840|E rândul tău: răspunde fără să-ți spui întrebarea.
+1841|Cum se calculează punctele
+1842|Erau necesare cel puțin 3 voturi din 4 ca să acuzi pe cineva.
+1843|Ceilalți votează în același timp cu tine. Sunt necesare cel puțin 3 voturi din 4 ca să acuzi pe cineva.
+1844|Punctele se adună de la o rundă la alta: clasamentul apare la finalul serii.
+1845|Voturile s-au împărțit: intrusul scapă.
+1846|De data asta, niciun punct
+1847|Sam a fost demascat cu 3 voturi din 4.
+1848|Vezi punctele
+1849|pentru fiecare vot corect împotriva unui intrus
+1850|pentru un intrus nedemascat
+1851|În timpul dezbaterii, întrebarea majorității e dezvăluită:
+1852|Niciun intrus!
+1853|Bine văzut: în Haos, „Niciun intrus” poate fi răspunsul corect.
+1854|Blitz: 5 secunde de fiecare ca să răspunzi. Fără timp de ezitat!
+1855|Léa e suspecta, nu eu!
+1856|Desenează-ți răspunsul fără să copiezi întrebarea. Timp: {d}.
+1857|Desenează-ți răspunsul, fără cuvinte. Când expiră timpul, telefonul trece la următorul jucător.
+1858|Desenează
+1859|Luat cu el
+1860|În modul Orb, întrebarea majorității e dezvăluită abia aici, după vot.
+1861|În modul Orb, întrebarea majorității rămâne ascunsă până la vot.
+1862|În Haos, nimeni nu știe câți intruși sunt: poate unul… poate niciunul!
+1863|Și tu n-ai zis nimic… suspect!
+1864|Câștigători
+1865|Aici îți vezi întrebarea. Ce arată cartea depinde de mod: rol secret, cronometru, desen, pachet…
+1866|Aici joci cu patru jucători imaginari.
+1867|Era în Haită!
+1868|Sunt necesare cel puțin 3 voturi din 5 ca să acuzi pe cineva.
+1869|Mai sunt 3 jucători: dacă Haita supraviețuiește acestui vot, va fi la fel de numeroasă ca voi.
+1870|Mai sunt {n} jucători.
+1871|Ziua {n}
+1872|Haita își alege victima…
+1873|Haita își cunoaște membrii… dar nu și întrebarea majorității.
+1874|Membrii Haitei se cunosc și știu că au altă întrebare. Tu știi doar câți sunt.
+1875|Punctul optim
+1876|Jucătorul cu cele mai multe voturi iese din joc și rolul lui e dezvăluit.
+1877|Se face ziuă
+1878|Expoziția
+1879|Léa era nevinovată: virusul câștigă.
+1880|Max ezită: poate tocmai a fost infectat. Dar cine e pacientul zero?
+1881|De fapt, cred că are sens.
+1882|Noaptea {n}
+1883|Deschideți ochii
+1884|Fără desen
+1885|Niciun răspuns la timp: ceilalți te găsesc suspect!
+1886|Pacientul zero, demascat!
+1887|Nimeni nu e acuzat: nimeni nu pierde vreo viață.
+1888|Pentru artiști adevărați
+1889|Cine ar trebui să iasă din joc?
+1890|Ratat: nu ia pe nimeni cu el.
+1891|Propunerea lui: „{q}”
+1892|Sam are 15 secunde să ghicească întrebarea majorității.
+1893|Sam a fost demascat cu 3 voturi din 5.
+1894|Sam pierde o viață. Următorul joc începe cu aceste vieți.
+1895|Sam tocmai și-a dat seama că era pe lângă subiect: acum blufează.
+1896|Sam era nevinovat: în Haos, „Niciun intrus” poate fi răspunsul corect.
+1897|Supraviețuitor
+1898|Noua ta întrebare
+1899|Timpul a expirat!
+1900|Atinge numele unui suspect.
+@cs
+1801|Hrát naostro
+1802|Hráči z celého světa
+1803|Smečka se hraje od 4 hráčů. Je vás {n}.
+1804|Velikost nastav posuvníkem.
+1805|Jak to proběhlo
+1806|Vetřelci
+1807|Vetřelec byl Sam.
+1808|Režim Obrázek
+1809|Počet kol
+1810|Noc: Smečka vyřadila hráče {name}.
+1811|Noc: nikdo nebyl vyřazen.
+1812|Odpověz na obrázek.
+1813|Pacient nula: {name}
+1814|Tvou kartu nikdo jiný nevidí. Nevíš, jestli jsi vetřelec: poslouchej ostatní.
+1815|Nikdo nevidí, kdo hlasoval pro koho, ani na konci.
+1816|Čím víc hráčů, tím víc kol můžete hrát.
+1817|Proč by se měly ve škole zakázat domácí úkoly?
+1818|Otázka většiny: {q}
+1819|Otázka Smečky: {q}
+1820|Kdo hlasoval pro koho
+1821|Kdo je vetřelec?
+1822|Vedle…
+1823|Připojit se k místnosti
+1824|Tvoje karta
+1825|Tvůj hlas bude odhalen na konci, pokud nehlasuješ anonymně.
+1826|Ťukni na oblast, kterou chceš vyplnit.
+1827|Kolo odpovědí
+1828|Ty určíš pravidla, ostatní naskenují QR kód
+1829|Právě jsi vyhrál 10 milionů eur: co uděláš jako první?
+1830|Jeden telefon pro všechny
+1831|Zobrazit ukázkovou hru
+1832|Hlasování: nikdo není vyřazen.
+1833|Hlasování: {name} je vyřazen(a).
+1834|Anonymní hlas
+1835|Anonymní hlasy
+1836|neodhalen
+1837|{name} padá s ním.
+1838|Doporučeno: {n} vetřelec
+1839|Doporučeno: {n} vetřelci
+1840|Jsi na řadě: odpověz, aniž bys prozradil svou otázku.
+1841|Jak se počítají body
+1842|K obvinění byly potřeba aspoň 3 hlasy ze 4.
+1843|Ostatní hlasují současně s tebou. K obvinění jsou potřeba aspoň 3 hlasy ze 4.
+1844|Body se sčítají z kola do kola: pořadí se ukáže na konci večera.
+1845|Hlasy se rozdělily: vetřelec vyvázl.
+1846|Tentokrát žádné body
+1847|Sam byl odhalen 3 hlasy ze 4.
+1848|Zobrazit body
+1849|za každý správný hlas proti vetřelci
+1850|pro neodhaleného vetřelce
+1851|Během debaty se odhalí otázka většiny:
+1852|Žádný vetřelec!
+1853|Dobrý postřeh: v Chaosu může být „Žádný vetřelec“ správná odpověď.
+1854|Blitz: každý má 5 sekund na odpověď. Žádný čas na váhání!
+1855|Podezřelá je Léa, ne já!
+1856|Nakresli svou odpověď, bez opisování otázky. Čas: {d}.
+1857|Nakresli svou odpověď, bez slov. Až vyprší čas, telefon jde dalšímu hráči.
+1858|Kreslit
+1859|Stažen s sebou
+1860|V režimu naslepo se otázka většiny odhalí až tady, po hlasování.
+1861|V režimu naslepo zůstane otázka většiny skrytá až do hlasování.
+1862|V Chaosu nikdo neví, kolik je vetřelců: možná jeden… možná žádný!
+1863|A ty jsi nic neřekl… podezřelé!
+1864|Vítězové
+1865|Tady vidíš svou otázku. Co karta ukazuje, záleží na režimu: tajná role, časovač, kresba, balíček…
+1866|Tady hraješ se čtyřmi vymyšlenými hráči.
+1867|Patřil ke Smečce!
+1868|K obvinění jsou potřeba aspoň 3 hlasy z 5.
+1869|Zbývají 3 hráči: pokud Smečka přežije toto hlasování, bude jich stejně jako vás.
+1870|Zbývá hráčů: {n}.
+1871|Den {n}
+1872|Smečka vybírá oběť…
+1873|Smečka zná své členy… ale ne otázku většiny.
+1874|Členové Smečky se znají a vědí, že mají jinou otázku. Ty víš jen, kolik jich je.
+1875|Zlatá střední cesta
+1876|Hráč s nejvíce hlasy odchází ze hry a jeho role je odhalena.
+1877|Svítá
+1878|Výstava
+1879|Léa byla nevinná: virus vyhrává.
+1880|Max váhá: možná se právě nakazil. Ale kdo je pacient nula?
+1881|Vlastně si myslím, že to dává smysl.
+1882|Noc {n}
+1883|Otevřete oči
+1884|Bez kresby
+1885|Žádná odpověď včas: ostatním připadáš podezřelý!
+1886|Pacient nula odhalen!
+1887|Nikdo není obviněn: nikdo nepřichází o život.
+1888|Pro skutečné umělce
+1889|Kdo by měl opustit hru?
+1890|Vedle: nikoho s sebou nestáhne.
+1891|Jeho tip: „{q}“
+1892|Sam má 15 sekund na uhodnutí otázky většiny.
+1893|Sam byl odhalen 3 hlasy z 5.
+1894|Sam přichází o život. Další hra začne s těmito životy.
+1895|Sam právě zjistil, že byl mimo téma: teď blafuje.
+1896|Sam byl nevinný: v Chaosu může být „Žádný vetřelec“ správná odpověď.
+1897|Přeživší
+1898|Tvoje nová otázka
+1899|Čas vypršel!
+1900|Ťukni na jméno podezřelého.
+@da
+1801|Spil for alvor
+1802|Spillere fra hele verden
+1803|Flokken spilles fra 4 spillere. I er {n}.
+1804|Justér størrelsen med skyderen.
+1805|Sådan gik det
+1806|De ubudne
+1807|Den ubudne var Sam.
+1808|Billedtilstand
+1809|Antal runder
+1810|Nat: Flokken eliminerede {name}.
+1811|Nat: ingen blev elimineret.
+1812|Svar på et billede.
+1813|Patient nul: {name}
+1814|Ingen andre ser dit kort. Du ved ikke, om du er den ubudne: lyt til de andre.
+1815|Ingen ser, hvem der stemte på hvem, heller ikke til sidst.
+1816|Jo flere spillere, jo flere runder kan I spille.
+1817|Hvorfor burde lektier forbydes i skolen?
+1818|Flertallets spørgsmål: {q}
+1819|Flokkens spørgsmål: {q}
+1820|Hvem stemte på hvem
+1821|Hvem er den ubudne?
+1822|Forbier…
+1823|Deltag i et rum
+1824|Dit kort
+1825|Din stemme afsløres til sidst, medmindre du stemmer anonymt.
+1826|Tryk på et område for at fylde det.
+1827|Svarrunde
+1828|Du vælger reglerne, de andre scanner QR-koden
+1829|Du har lige vundet 10 millioner kroner: hvad er det første, du gør?
+1830|Én telefon til alle
+1831|Se et eksempelspil
+1832|Afstemning: ingen bliver elimineret.
+1833|Afstemning: {name} er elimineret.
+1834|Anonym stemme
+1835|Anonyme stemmer
+1836|ikke afsløret
+1837|{name} ryger også ud.
+1838|{n} ubuden anbefalet
+1839|{n} ubudne anbefalet
+1840|Din tur: svar uden at afsløre dit spørgsmål.
+1841|Sådan tælles point
+1842|Der skulle mindst 3 stemmer ud af 4 til for at anklage nogen.
+1843|De andre stemmer samtidig med dig. Der skal mindst 3 stemmer ud af 4 til for at anklage nogen.
+1844|Point lægges sammen fra runde til runde: placeringen vises sidst på aftenen.
+1845|Stemmerne var delt: den ubudne slipper.
+1846|Ingen point denne gang
+1847|Sam blev afsløret med 3 stemmer ud af 4.
+1848|Se pointene
+1849|pr. rigtig stemme mod en ubuden
+1850|for en ubuden, der ikke bliver afsløret
+1851|Under debatten afsløres flertallets spørgsmål:
+1852|Ingen ubuden!
+1853|Godt set: i Kaos kan „Ingen ubuden“ være det rigtige svar.
+1854|Blitz: 5 sekunder hver til at svare. Ingen tid til at tøve!
+1855|Det er Léa, der er mistænkelig, ikke mig!
+1856|Tegn dit svar uden at kopiere dit spørgsmål. Tid: {d}.
+1857|Tegn dit svar, uden ord. Når tiden er gået, går telefonen videre til næste spiller.
+1858|Tegn
+1859|Trukket med i faldet
+1860|I Blindtilstand afsløres flertallets spørgsmål først her, efter afstemningen.
+1861|I Blindtilstand forbliver flertallets spørgsmål skjult indtil afstemningen.
+1862|I Kaos ved ingen, hvor mange ubudne der er: måske én… måske ingen!
+1863|Og du har ikke sagt noget… mistænkeligt!
+1864|Vindere
+1865|Her ser du dit spørgsmål. Hvad kortet viser, afhænger af tilstanden: hemmelig rolle, timer, tegning, pakke…
+1866|Her spiller du med fire fantasispillere.
+1867|Han var i Flokken!
+1868|Der skal mindst 3 stemmer ud af 5 til for at anklage nogen.
+1869|3 spillere tilbage: hvis Flokken overlever denne afstemning, er den lige så talstærk som jer.
+1870|{n} spillere tilbage.
+1871|Dag {n}
+1872|Flokken vælger sit offer…
+1873|Flokken kender sine medlemmer… men ikke flertallets spørgsmål.
+1874|Flokken kender hinanden og ved, at den har et andet spørgsmål. Du ved kun, hvor mange de er.
+1875|Det gyldne punkt
+1876|Spilleren med flest stemmer forlader spillet, og rollen afsløres.
+1877|Dagen gryr
+1878|Udstillingen
+1879|Léa var uskyldig: virussen vinder.
+1880|Max tøver: måske er han lige blevet smittet. Men hvem er patient nul?
+1881|Faktisk synes jeg, det giver mening.
+1882|Nat {n}
+1883|Åbn øjnene
+1884|Ingen tegning
+1885|Intet svar i tide: de andre synes, du er mistænkelig!
+1886|Patient nul afsløret!
+1887|Ingen bliver anklaget: ingen mister et liv.
+1888|For ægte kunstnere
+1889|Hvem skal forlade spillet?
+1890|Forbier: ingen ryger med ham.
+1891|Hans gæt: „{q}“
+1892|Sam har 15 sekunder til at gætte flertallets spørgsmål.
+1893|Sam blev afsløret med 3 stemmer ud af 5.
+1894|Sam mister et liv. Næste spil starter med disse liv.
+1895|Sam har lige indset, at han var ved siden af: nu bluffer han.
+1896|Sam var uskyldig: i Kaos kan „Ingen ubuden“ være det rigtige svar.
+1897|Overlever
+1898|Dit nye spørgsmål
+1899|Tiden er gået!
+1900|Tryk på en mistænkts navn.
