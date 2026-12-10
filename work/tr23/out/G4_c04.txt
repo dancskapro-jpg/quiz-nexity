@@ -1,0 +1,404 @@
+@eu
+301|Erraza
+302|Ertaina
+303|Aditua
+304|Inoiz ez
+305|Batzuetan
+306|Sarritan
+307|{title}: {value}. {hint}
+308|Mugarik gabe
+309|Doan
+310|Bikote aktibo {n}
+311|{n} bikote aktibo
+312|{n} bikote
+313|Blokeatuta
+314|Galderak eta ezarpenak
+315|Galderak
+316|Klasikoa bakarrik mantendu
+317|Hautatu guztiak
+318|Ukitu pakete bat hautatzeko. Galderak hautatutako paketeetatik ateratzen dira.
+319|Beste pakete batzuk
+320|{n} desblokeatzeko
+321|Denboraldiko bildumak
+322|Pertsonala
+323|Eztabaida-denbora
+324|Eztabaidaren iraupena
+325|Ezarpen aurreratuak
+326|{n} aldatuta
+327|{n} aldatuta
+328|Aukerakoa
+329|Ukitu lauki bat aldatzeko.
+330|Bozketa
+331|Elkarrekin
+332|Sekretua
+333|Ozen, denak batera
+334|Banan-banan, ezkutuan
+335|Abstentzioa
+336|Baimenduta
+337|Debekatuta
+338|«Inor ez» bozkatu
+339|Zure buruari bozkatu
+340|Baimenduta
+341|Debekatuta
+342|Zeure burua seinalatu
+343|Bai
+344|Ez
+345|Agerian utzitako sartzaileak galdera asmatzen du: +1
+346|Galdera ezkutuan bozketara arte
+347|Erantzuteko denbora
+348|Tenporizadore bat jokalari bakoitzeko
+349|Erantzunak idatzi
+350|Idatzizko erregistroa gorde
+351|Zailtasuna
+352|Galdera gutxi-asko antzekoak
+353|Ispilu-txandak
+354|Galderen artean hitz bakarra aldatzen da
+355|Oreka
+356|Auto
+357|Desaktibatuta
+358|Zuen taldera egokitzen da
+359|Ikusi laburpena
+360|Nola bozkatu?
+361|Denek batera seinalatzen dute. Azkar, ozen.
+362|Telefonoa eskuz esku doa, bakoitzak bakarrik bozkatzen du. Alkatearentzat beharrezkoa.
+363|Alkatea kentzen da: bozketa sekretua behar du.
+364|{n} segundo bakoitzak, gero hurrengo jokalaria.
+365|Tenporizadorerik gabe: hartu behar duzuen denbora.
+366|Galderen zailtasuna
+367|Denetarik pixka bat (gomendatua).
+368|Bi galderak nahiko desberdinak dira: sartzailea azkar harrapatzen da.
+369|Galdera antzekoak.
+370|Galdera oso antzekoak: dena xehetasunetan dago.
+371|Beti bi galdera argi eta garbi desberdin.
+372|Noizean behin, hitz bakarra aldatzen da («astegunetan» / «asteburuan»).
+373|Hitz bakarra aldatzen den txanda gehiago. Adituentzat.
+374|Pakete blokeatua
+375|Doako bilduma {window}. Urteko gainerakoan, «Desblokeatu dena» barruan dago.
+376|Pakete hau dendan desblokeatzen da.
+377|Geroago
+378|Ikusi denda
+379|Gehitu lehenik bikoteak «Nire galderak» atalean.
+380|Editatu
+381|Prest?
+382|3 bizitza
+383|Nor ari da jokatzen
+384|Zero gaixo 1 · {n} kutsatze
+385|Zero gaixo 1 · {n} kutsatze
+386|Iragarritako susmagile {n}
+387|Iragarritako {n} susmagile
+388|Susmagileak: ezezaguna ({min}–{max})
+389|Galderak
+390|Ezarpenak
+391|Eztabaida {n} s
+392|Eztabaida mugarik gabe
+393|bozketa bateratua
+394|bozketa sekretua
+395|mendekua
+396|{n} s erantzuteko
+397|orekarik gabe
+398|Zergatik?
+399|Hasi saioa
+400|Hasi partida
+@eo
+301|Facila
+302|Meza
+303|Sperta
+304|Neniam
+305|Foje
+306|Ofte
+307|{title}: {value}. {hint}
+308|Sen limo
+309|Senpaga
+310|{n} aktiva paro
+311|{n} aktivaj paroj
+312|{n} paroj
+313|Ŝlosita
+314|Demandoj kaj agordoj
+315|La demandoj
+316|Konservi nur Klasikan
+317|Elekti ĉiujn
+318|Tuŝetu pakon por elekti ĝin. La demandoj estas lotumataj el la elektitaj pakoj.
+319|Aliaj pakoj
+320|{n} malŝlosendaj
+321|Sezonaj kolektoj
+322|Persona
+323|Tempo de debato
+324|Daŭro de la debato
+325|Altnivelaj agordoj
+326|{n} ŝanĝita
+327|{n} ŝanĝitaj
+328|Nedeviga
+329|Tuŝetu kahelon por ŝanĝi ĝin.
+330|Voĉdono
+331|Kune
+332|Sekreta
+333|Laŭte, ĉiuj samtempe
+334|Unu post la alia, sekrete
+335|Sindeteno
+336|Permesata
+337|Malpermesata
+338|Voĉdoni „neniu“
+339|Voĉdoni por si mem
+340|Permesata
+341|Malpermesata
+342|Montri al si mem
+343|Jes
+344|Ne
+345|Malkaŝita, la entrudulo divenas la demandon: +1
+346|Demando kaŝita ĝis la voĉdono
+347|Tempo por respondi
+348|Tempomezurilo por ĉiu ludanto
+349|Noti la respondojn
+350|Konservi skriban registron
+351|Malfacileco
+352|Pli aŭ malpli similaj demandoj
+353|Spegulaj raŭndoj
+354|Nur unu vorto ŝanĝiĝas inter la demandoj
+355|Ekvilibrigo
+356|Aŭtomata
+357|Malŝaltita
+358|Adaptiĝas al via grupo
+359|Vidi la resumon
+360|Kiel voĉdoni?
+361|Ĉiuj montras samtempe. Rapide, laŭte.
+362|La telefono pasas de mano al mano, ĉiu voĉdonas sola. Necesa por la Urbestro.
+363|La Urbestro estas forigita: ri bezonas la sekretan voĉdonon.
+364|{n} sekundoj por ĉiu, poste la sekva ludanto.
+365|Sen tempomezurilo: ne hastu.
+366|Malfacileco de la demandoj
+367|Iom de ĉio (rekomendita).
+368|La du demandoj sufiĉe malsamas: la entrudulo rapide estas trovita.
+369|Similaj demandoj.
+370|Tre similaj demandoj: ĉio dependas de detaloj.
+371|Ĉiam du klare malsamaj demandoj.
+372|De tempo al tempo, nur unu vorto ŝanĝiĝas („dum labortagoj“ / „semajnfine“).
+373|Pli da raŭndoj, kie nur unu vorto ŝanĝiĝas. Por spertuloj.
+374|Ŝlosita pako
+375|Senpaga kolekto {window}. Dum la cetero de la jaro, ĝi estas inkluzivita en „Malŝlosi ĉion“.
+376|Ĉi tiu pako malŝlosiĝas en la butiko.
+377|Poste
+378|Vidi la butikon
+379|Unue aldonu parojn en „Miaj demandoj“.
+380|Redakti
+381|Pretaj?
+382|3 vivoj
+383|Kiu ludas
+384|1 paciento nulo · {n} infekto
+385|1 paciento nulo · {n} infektoj
+386|{n} anoncita suspektato
+387|{n} anoncitaj suspektatoj
+388|Suspektatoj: nekonata ({min} ĝis {max})
+389|Demandoj
+390|Agordoj
+391|Debato {n} s
+392|Debato sen limo
+393|komuna voĉdono
+394|sekreta voĉdono
+395|venĝo
+396|{n} s por respondi
+397|sen ekvilibrigo
+398|Kial?
+399|Komenci la serion
+400|Komenci la ludon
+@fo
+301|Lætt
+302|Miðal
+303|Serfrøðingur
+304|Ongantíð
+305|Onkuntíð
+306|Ofta
+307|{title}: {value}. {hint}
+308|Einki mark
+309|Ókeypis
+310|{n} virkið par
+311|{n} virkin pør
+312|{n} pør
+313|Læst
+314|Spurningar og stillingar
+315|Spurningarnir
+316|Halt bert Klassiskt
+317|Vel øll
+318|Trýst á ein pakka fyri at velja hann. Spurningarnir verða tiknir úr valdu pakkunum.
+319|Aðrir pakkar
+320|{n} at lata upp
+321|Árstíðarsøvn
+322|Persónligt
+323|Kjaktíð
+324|Longd á kjakinum
+325|Víðkaðar stillingar
+326|{n} broytt
+327|{n} broytt
+328|Valfrítt
+329|Trýst á ein reit fyri at broyta hann.
+330|Atkvøðugreiðsla
+331|Saman
+332|Loynilig
+333|Hart, øll í senn
+334|Ein í senn, í loyndum
+335|At hava seg aftur
+336|Loyvt
+337|Ikki loyvt
+338|Atkvøða „eingin“
+339|Atkvøða fyri sjálvum sær
+340|Loyvt
+341|Ikki loyvt
+342|Peika á seg sjálvan
+343|Ja
+344|Nei
+345|Avdúkaður gitir átrokarin spurningin: +1
+346|Spurningurin fjaldur til atkvøðugreiðsluna
+347|Svartíð
+348|Ein tíðarmátari fyri hvønn spælara
+349|Skriva svarini niður
+350|Goym eitt skrivligt yvirlit
+351|Torleiki
+352|Meira ella minni líkir spurningar
+353|Spegilsumfør
+354|Bert eitt orð broytist millum spurningarnar
+355|Javnvág
+356|Sjálvvirkandi
+357|Sløkt
+358|Lagar seg eftir tykkara bólki
+359|Sí samandráttin
+360|Hvussu atkvøða vit?
+361|Øll peika samstundis. Skjótt, hart.
+362|Telefonin gongur úr hond í hond, hvør atkvøðir einsamallur. Neyðugt fyri Borgarstjóran.
+363|Borgarstjórin verður tikin burtur: hann krevur loyniliga atkvøðugreiðslu.
+364|{n} sekund hvør, so næsti spælari.
+365|Eingin tíðarmátari: takið tykkum góða tíð.
+366|Torleiki spurninganna
+367|Eitt sindur av øllum (mælt til).
+368|Teir báðir spurningarnir eru rættiliga ólíkir: átrokarin verður skjótt funnin.
+369|Líkir spurningar.
+370|Sera líkir spurningar: alt snýr seg um smálutir.
+371|Altíð tveir greitt ólíkir spurningar.
+372|Onkuntíð broytist bert eitt orð („gerandisdagar“ / „í vikuskiftinum“).
+373|Fleiri umfør, har bert eitt orð broytist. Fyri serfrøðingar.
+374|Læstur pakki
+375|Ókeypis savn {window}. Restina av árinum er tað við í „Lat alt upp“.
+376|Hesin pakkin verður latin upp í handlinum.
+377|Seinni
+378|Sí handilin
+379|Legg fyrst pør afturat í „Mínir spurningar“.
+380|Rætta
+381|Klár?
+382|3 lív
+383|Hvør spælir
+384|1 sjúklingur null · {n} smitta
+385|1 sjúklingur null · {n} smittur
+386|{n} grunaður kunngjørdur
+387|{n} grunaðir kunngjørdir
+388|Grunaðir: ókent ({min} til {max})
+389|Spurningar
+390|Stillingar
+391|Kjak {n} s
+392|Kjak uttan mark
+393|felags atkvøðugreiðsla
+394|loynilig atkvøðugreiðsla
+395|hevnd
+396|{n} s at svara
+397|eingin javnvág
+398|Hví?
+399|Byrja røðina
+400|Byrja spælið
+@fa
+301|آسان
+302|متوسط
+303|حرفه‌ای
+304|هرگز
+305|گاهی
+306|اغلب
+307|{title}: {value}. {hint}
+308|بدون محدودیت
+309|رایگان
+310|{n} جفت فعال
+311|{n} جفت فعال
+312|{n} جفت
+313|قفل
+314|سؤال‌ها و تنظیمات
+315|سؤال‌ها
+316|فقط کلاسیک بماند
+317|انتخاب همه
+318|برای انتخاب یک بسته رویش بزن. سؤال‌ها از بسته‌های انتخاب‌شده قرعه‌کشی می‌شوند.
+319|بسته‌های دیگر
+320|{n} برای باز کردن
+321|مجموعه‌های فصلی
+322|شخصی
+323|زمان بحث
+324|مدت بحث
+325|تنظیمات پیشرفته
+326|{n} تغییر کرد
+327|{n} تغییر کرد
+328|اختیاری
+329|برای تغییر روی یک خانه بزن.
+330|رأی‌گیری
+331|با هم
+332|مخفی
+333|با صدای بلند، همه با هم
+334|یکی‌یکی، مخفیانه
+335|رأی ممتنع
+336|مجاز
+337|غیرمجاز
+338|رأی «هیچ‌کس»
+339|رأی به خودت
+340|مجاز
+341|غیرمجاز
+342|به خودت اشاره کن
+343|بله
+344|نه
+345|نفوذی افشاشده سؤال را حدس می‌زند: ‎+1
+346|سؤال تا رأی‌گیری پنهان
+347|زمان جواب دادن
+348|یک زمان‌سنج برای هر بازیکن
+349|یادداشت جواب‌ها
+350|نگه داشتن سابقهٔ نوشته‌شده
+351|سختی
+352|سؤال‌های کم‌وبیش شبیه
+353|دورهای آینه‌ای
+354|بین دو سؤال فقط یک کلمه عوض می‌شود
+355|متعادل‌سازی
+356|خودکار
+357|خاموش
+358|با گروه شما سازگار می‌شود
+359|دیدن خلاصه
+360|چطور رأی بدهیم؟
+361|همه هم‌زمان اشاره می‌کنند. سریع، با صدای بلند.
+362|گوشی دست‌به‌دست می‌شود و هر کس تنها رأی می‌دهد. برای شهردار لازم است.
+363|شهردار حذف می‌شود: به رأی مخفی نیاز دارد.
+364|هر نفر {n} ثانیه، بعد بازیکن بعدی.
+365|بدون زمان‌سنج: عجله نکنید.
+366|سختی سؤال‌ها
+367|از هر چیزی کمی (پیشنهادی).
+368|دو سؤال خیلی با هم فرق دارند: نفوذی زود لو می‌رود.
+369|سؤال‌های شبیه.
+370|سؤال‌های خیلی شبیه: همه‌چیز به جزئیات بستگی دارد.
+371|همیشه دو سؤال کاملاً متفاوت.
+372|گاه‌به‌گاه فقط یک کلمه عوض می‌شود («وسط هفته» / «آخر هفته»).
+373|دورهای بیشتری که فقط یک کلمه عوض می‌شود. برای حرفه‌ای‌ها.
+374|بستهٔ قفل
+375|مجموعهٔ رایگان {window}. بقیهٔ سال، جزو «باز کردن همه» است.
+376|این بسته در فروشگاه باز می‌شود.
+377|بعداً
+378|دیدن فروشگاه
+379|اول در «سؤال‌های من» جفت اضافه کن.
+380|ویرایش
+381|آماده‌اید؟
+382|۳ جان
+383|چه کسانی بازی می‌کنند
+384|۱ بیمار صفر · {n} آلوده‌سازی
+385|۱ بیمار صفر · {n} آلوده‌سازی
+386|{n} مظنون اعلام‌شده
+387|{n} مظنون اعلام‌شده
+388|مظنون‌ها: نامعلوم ({min} تا {max})
+389|سؤال‌ها
+390|تنظیمات
+391|بحث {n} ثانیه
+392|بحث بدون محدودیت
+393|رأی جمعی
+394|رأی مخفی
+395|انتقام
+396|{n} ثانیه برای جواب
+397|بدون متعادل‌سازی
+398|چرا؟
+399|شروع جلسه
+400|شروع بازی

@@ -1,0 +1,404 @@
+@nb
+301|Lett
+302|Middels
+303|Ekspert
+304|Aldri
+305|Av og til
+306|Ofte
+307|{title}: {value}. {hint}
+308|Ingen grense
+309|Gratis
+310|{n} aktivt par
+311|{n} aktive par
+312|{n} par
+313|Låst
+314|Spørsmål og innstillinger
+315|Spørsmålene
+316|Behold bare Klassisk
+317|Velg alle
+318|Trykk på en pakke for å velge den. Spørsmålene trekkes fra de valgte pakkene.
+319|Andre pakker
+320|{n} å låse opp
+321|Sesongsamlinger
+322|Personlig
+323|Debattid
+324|Debattens lengde
+325|Avanserte innstillinger
+326|{n} endret
+327|{n} endret
+328|Valgfritt
+329|Trykk på en rute for å endre den.
+330|Avstemning
+331|Sammen
+332|Hemmelig
+333|Høyt, alle samtidig
+334|Én om gangen, i hemmelighet
+335|Avstå
+336|Tillatt
+337|Ikke tillatt
+338|Stem «ingen»
+339|Stem på deg selv
+340|Tillatt
+341|Ikke tillatt
+342|Pek på deg selv
+343|Ja
+344|Nei
+345|Avslørt gjetter inntrengeren spørsmålet: +1
+346|Spørsmålet skjult til avstemningen
+347|Svartid
+348|En tidtaker per spiller
+349|Skriv ned svarene
+350|Ta vare på en skriftlig oversikt
+351|Vanskelighetsgrad
+352|Mer eller mindre like spørsmål
+353|Speilrunder
+354|Bare ett ord endres mellom spørsmålene
+355|Balansering
+356|Auto
+357|Av
+358|Tilpasser seg gruppen deres
+359|Se oppsummeringen
+360|Hvordan stemme?
+361|Alle peker samtidig. Raskt, høyt.
+362|Telefonen går fra hånd til hånd, alle stemmer alene. Nødvendig for Ordføreren.
+363|Ordføreren fjernes: vedkommende trenger hemmelig avstemning.
+364|{n} sekunder hver, så neste spiller.
+365|Ingen tidtaker: ta dere tid.
+366|Spørsmålenes vanskelighetsgrad
+367|Litt av alt (anbefalt).
+368|De to spørsmålene er ganske ulike: inntrengeren blir raskt avslørt.
+369|Like spørsmål.
+370|Svært like spørsmål: alt avgjøres i detaljene.
+371|Alltid to tydelig ulike spørsmål.
+372|Av og til endres bare ett ord («på hverdager» / «i helgen»).
+373|Flere runder der bare ett ord endres. For eksperter.
+374|Låst pakke
+375|Gratis samling {window}. Resten av året er den med i «Lås opp alt».
+376|Denne pakken låses opp i butikken.
+377|Senere
+378|Se butikken
+379|Legg først til par i «Mine spørsmål».
+380|Rediger
+381|Klare?
+382|3 liv
+383|Hvem spiller
+384|1 pasient null · {n} smitte
+385|1 pasient null · {n} smitter
+386|{n} mistenkt annonsert
+387|{n} mistenkte annonsert
+388|Mistenkte: ukjent ({min} til {max})
+389|Spørsmål
+390|Innstillinger
+391|Debatt {n} s
+392|Debatt uten grense
+393|felles avstemning
+394|hemmelig avstemning
+395|hevn
+396|{n} s til å svare
+397|ingen balansering
+398|Hvorfor?
+399|Start økten
+400|Start spillet
+@fi
+301|Helppo
+302|Keskitaso
+303|Asiantuntija
+304|Ei koskaan
+305|Joskus
+306|Usein
+307|{title}: {value}. {hint}
+308|Ei rajaa
+309|Ilmainen
+310|{n} aktiivinen pari
+311|{n} aktiivista paria
+312|{n} paria
+313|Lukittu
+314|Kysymykset ja asetukset
+315|Kysymykset
+316|Pidä vain Klassinen
+317|Valitse kaikki
+318|Napauta pakettia valitaksesi sen. Kysymykset arvotaan valituista paketeista.
+319|Muut paketit
+320|{n} avattavana
+321|Kausikokoelmat
+322|Henkilökohtainen
+323|Keskusteluaika
+324|Keskustelun kesto
+325|Lisäasetukset
+326|{n} muutettu
+327|{n} muutettu
+328|Valinnainen
+329|Napauta ruutua muuttaaksesi sitä.
+330|Äänestys
+331|Yhdessä
+332|Salainen
+333|Ääneen, kaikki kerralla
+334|Yksi kerrallaan, salaa
+335|Äänestämättä jättäminen
+336|Sallittu
+337|Ei sallittu
+338|Äänestä ”ei ketään”
+339|Äänestä itseäsi
+340|Sallittu
+341|Ei sallittu
+342|Osoita itseäsi
+343|Kyllä
+344|Ei
+345|Paljastunut tunkeilija arvaa kysymyksen: +1
+346|Kysymys piilossa äänestykseen asti
+347|Vastausaika
+348|Ajastin jokaiselle pelaajalle
+349|Kirjaa vastaukset
+350|Pidä kirjallinen muistiinpano
+351|Vaikeustaso
+352|Enemmän tai vähemmän samankaltaiset kysymykset
+353|Peilikierrokset
+354|Kysymysten välillä muuttuu vain yksi sana
+355|Tasapainotus
+356|Auto
+357|Pois
+358|Mukautuu ryhmäänne
+359|Näytä yhteenveto
+360|Miten äänestetään?
+361|Kaikki osoittavat samaan aikaan. Nopeasti, ääneen.
+362|Puhelin kulkee kädestä käteen, jokainen äänestää yksin. Pormestari tarvitsee tämän.
+363|Pormestari poistetaan: hän tarvitsee salaisen äänestyksen.
+364|{n} sekuntia kullekin, sitten seuraava pelaaja.
+365|Ei ajastinta: ottakaa aikaa.
+366|Kysymysten vaikeustaso
+367|Vähän kaikkea (suositus).
+368|Kysymykset ovat melko erilaiset: tunkeilija paljastuu nopeasti.
+369|Samankaltaiset kysymykset.
+370|Hyvin samankaltaiset kysymykset: kaikki ratkeaa yksityiskohdissa.
+371|Aina kaksi selvästi erilaista kysymystä.
+372|Silloin tällöin vain yksi sana muuttuu (”arkisin” / ”viikonloppuisin”).
+373|Enemmän kierroksia, joissa vain yksi sana muuttuu. Asiantuntijoille.
+374|Lukittu paketti
+375|Ilmainen kokoelma {window}. Muun vuoden se sisältyy ”Avaa kaikki” -pakettiin.
+376|Tämä paketti avataan kaupassa.
+377|Myöhemmin
+378|Näytä kauppa
+379|Lisää ensin pareja kohtaan ”Omat kysymykset”.
+380|Muokkaa
+381|Valmiina?
+382|3 elämää
+383|Ketkä pelaavat
+384|1 potilas nolla · {n} tartunta
+385|1 potilas nolla · {n} tartuntaa
+386|{n} epäilty ilmoitettu
+387|{n} epäiltyä ilmoitettu
+388|Epäillyt: tuntematon ({min}–{max})
+389|Kysymykset
+390|Asetukset
+391|Keskustelu {n} s
+392|Keskustelu ilman rajaa
+393|yhteinen äänestys
+394|salainen äänestys
+395|kosto
+396|{n} s vastata
+397|ei tasapainotusta
+398|Miksi?
+399|Aloita sarja
+400|Aloita peli
+@hu
+301|Könnyű
+302|Közepes
+303|Szakértő
+304|Soha
+305|Néha
+306|Gyakran
+307|{title}: {value}. {hint}
+308|Nincs korlát
+309|Ingyenes
+310|{n} aktív pár
+311|{n} aktív pár
+312|{n} pár
+313|Zárolva
+314|Kérdések és beállítások
+315|A kérdések
+316|Csak a Klasszikus maradjon
+317|Az összes kijelölése
+318|Koppints egy csomagra a kijelöléshez. A kérdéseket a kijelölt csomagokból sorsoljuk.
+319|Többi csomag
+320|{n} feloldható
+321|Szezonális kollekciók
+322|Személyes
+323|Vitaidő
+324|A vita hossza
+325|Haladó beállítások
+326|{n} módosítva
+327|{n} módosítva
+328|Nem kötelező
+329|Koppints egy csempére a módosításhoz.
+330|Szavazás
+331|Együtt
+332|Titkos
+333|Hangosan, egyszerre
+334|Egyenként, titokban
+335|Tartózkodás
+336|Engedélyezett
+337|Nem engedélyezett
+338|„Senki” szavazat
+339|Szavazás magadra
+340|Engedélyezett
+341|Nem engedélyezett
+342|Mutass magadra
+343|Igen
+344|Nem
+345|A leleplezett betolakodó kitalálja a kérdést: +1
+346|Kérdés rejtve a szavazásig
+347|Válaszidő
+348|Időzítő minden játékosnak
+349|Válaszok lejegyzése
+350|Írásos jegyzet megőrzése
+351|Nehézség
+352|Többé-kevésbé hasonló kérdések
+353|Tükörkörök
+354|A kérdések között csak egy szó változik
+355|Kiegyensúlyozás
+356|Auto
+357|Ki
+358|Alkalmazkodik a csoportotokhoz
+359|Összefoglaló megtekintése
+360|Hogyan szavazzunk?
+361|Mindenki egyszerre mutat. Gyorsan, hangosan.
+362|A telefon kézről kézre jár, mindenki egyedül szavaz. A Polgármesterhez kell.
+363|A Polgármester kikerül: titkos szavazás kell neki.
+364|Mindenkinek {n} másodperc, aztán jön a következő.
+365|Nincs időzítő: nyugodtan.
+366|A kérdések nehézsége
+367|Egy kicsit mindenből (ajánlott).
+368|A két kérdés elég különböző: a betolakodó hamar lebukik.
+369|Hasonló kérdések.
+370|Nagyon hasonló kérdések: minden a részleteken múlik.
+371|Mindig két egyértelműen különböző kérdés.
+372|Néha csak egy szó változik („hétköznap” / „hétvégén”).
+373|Több kör, ahol csak egy szó változik. Szakértőknek.
+374|Zárolt csomag
+375|Ingyenes kollekció {window}. Az év többi részében a „Minden feloldása” része.
+376|Ez a csomag a boltban oldható fel.
+377|Később
+378|Bolt megnyitása
+379|Előbb adj hozzá párokat a „Saját kérdéseim” részhez.
+380|Szerkesztés
+381|Készen álltok?
+382|3 élet
+383|Ki játszik
+384|1 nulladik páciens · {n} fertőzés
+385|1 nulladik páciens · {n} fertőzés
+386|{n} bejelentett gyanúsított
+387|{n} bejelentett gyanúsított
+388|Gyanúsítottak: ismeretlen ({min}–{max})
+389|Kérdések
+390|Beállítások
+391|Vita {n} mp
+392|Vita korlát nélkül
+393|közös szavazás
+394|titkos szavazás
+395|visszavágó
+396|{n} mp a válaszra
+397|kiegyensúlyozás nélkül
+398|Miért?
+399|Sorozat indítása
+400|Játék indítása
+@el
+301|Εύκολο
+302|Μέτριο
+303|Ειδικός
+304|Ποτέ
+305|Μερικές φορές
+306|Συχνά
+307|{title}: {value}. {hint}
+308|Χωρίς όριο
+309|Δωρεάν
+310|{n} ενεργό ζευγάρι
+311|{n} ενεργά ζευγάρια
+312|{n} ζευγάρια
+313|Κλειδωμένο
+314|Ερωτήσεις και ρυθμίσεις
+315|Οι ερωτήσεις
+316|Κράτα μόνο το Κλασικό
+317|Επιλογή όλων
+318|Πάτα ένα πακέτο για να το επιλέξεις. Οι ερωτήσεις κληρώνονται από τα επιλεγμένα πακέτα.
+319|Άλλα πακέτα
+320|{n} για ξεκλείδωμα
+321|Εποχικές συλλογές
+322|Προσωπικό
+323|Χρόνος συζήτησης
+324|Διάρκεια συζήτησης
+325|Ρυθμίσεις για προχωρημένους
+326|{n} άλλαξε
+327|{n} άλλαξαν
+328|Προαιρετικό
+329|Πάτα ένα πλακίδιο για να το αλλάξεις.
+330|Ψηφοφορία
+331|Μαζί
+332|Μυστική
+333|Δυνατά, όλοι μαζί
+334|Ένας ένας, κρυφά
+335|Αποχή
+336|Επιτρέπεται
+337|Δεν επιτρέπεται
+338|Ψήφος «κανένας»
+339|Ψήφος στον εαυτό σου
+340|Επιτρέπεται
+341|Δεν επιτρέπεται
+342|Δείξε τον εαυτό σου
+343|Ναι
+344|Όχι
+345|Ο παρείσακτος που αποκαλύφθηκε μαντεύει την ερώτηση: +1
+346|Ερώτηση κρυφή μέχρι την ψηφοφορία
+347|Χρόνος απάντησης
+348|Χρονόμετρο για κάθε παίκτη
+349|Σημείωσε τις απαντήσεις
+350|Κράτα γραπτό αρχείο
+351|Δυσκολία
+352|Πιο ή λιγότερο παρόμοιες ερωτήσεις
+353|Γύροι καθρέφτης
+354|Μόνο μία λέξη αλλάζει ανάμεσα στις ερωτήσεις
+355|Εξισορρόπηση
+356|Αυτόματη
+357|Ανενεργή
+358|Προσαρμόζεται στην παρέα σας
+359|Δες τη σύνοψη
+360|Πώς ψηφίζουμε;
+361|Όλοι δείχνουν ταυτόχρονα. Γρήγορα, δυνατά.
+362|Το κινητό περνά από χέρι σε χέρι, ο καθένας ψηφίζει μόνος. Απαραίτητο για τον Δήμαρχο.
+363|Ο Δήμαρχος αφαιρείται: χρειάζεται μυστική ψηφοφορία.
+364|{n} δευτερόλεπτα ο καθένας, μετά ο επόμενος παίκτης.
+365|Χωρίς χρονόμετρο: πάρτε τον χρόνο σας.
+366|Δυσκολία ερωτήσεων
+367|Λίγο απ’ όλα (προτείνεται).
+368|Οι δύο ερωτήσεις διαφέρουν αρκετά: ο παρείσακτος εντοπίζεται γρήγορα.
+369|Παρόμοιες ερωτήσεις.
+370|Πολύ παρόμοιες ερωτήσεις: όλα κρίνονται στις λεπτομέρειες.
+371|Πάντα δύο σαφώς διαφορετικές ερωτήσεις.
+372|Πού και πού αλλάζει μόνο μία λέξη («καθημερινές» / «το Σαββατοκύριακο»).
+373|Περισσότεροι γύροι όπου αλλάζει μόνο μία λέξη. Για ειδικούς.
+374|Κλειδωμένο πακέτο
+375|Δωρεάν συλλογή {window}. Τον υπόλοιπο χρόνο περιλαμβάνεται στο «Ξεκλείδωμα όλων».
+376|Αυτό το πακέτο ξεκλειδώνεται στο κατάστημα.
+377|Αργότερα
+378|Δες το κατάστημα
+379|Πρόσθεσε πρώτα ζευγάρια στις «Οι ερωτήσεις μου».
+380|Επεξεργασία
+381|Έτοιμοι;
+382|3 ζωές
+383|Ποιοι παίζουν
+384|1 ασθενής μηδέν · {n} μόλυνση
+385|1 ασθενής μηδέν · {n} μολύνσεις
+386|{n} ύποπτος ανακοινώθηκε
+387|{n} ύποπτοι ανακοινώθηκαν
+388|Ύποπτοι: άγνωστο ({min} έως {max})
+389|Ερωτήσεις
+390|Ρυθμίσεις
+391|Συζήτηση {n} δλ
+392|Συζήτηση χωρίς όριο
+393|κοινή ψηφοφορία
+394|μυστική ψηφοφορία
+395|εκδίκηση
+396|{n} δλ για απάντηση
+397|χωρίς εξισορρόπηση
+398|Γιατί;
+399|Ξεκίνα τη σειρά
+400|Ξεκίνα το παιχνίδι

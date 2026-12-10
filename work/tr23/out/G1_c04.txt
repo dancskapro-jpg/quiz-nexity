@@ -1,0 +1,404 @@
+@ca
+301|Fàcil
+302|Mitjà
+303|Expert
+304|Mai
+305|De vegades
+306|Sovint
+307|{title}: {value}. {hint}
+308|Sense límit
+309|Gratis
+310|{n} parella activa
+311|{n} parelles actives
+312|{n} parelles
+313|Bloquejat
+314|Preguntes i ajustos
+315|Les preguntes
+316|Quedar-se només amb Clàssic
+317|Seleccionar-ho tot
+318|Toca un pack per seleccionar-lo. Les preguntes surten dels packs seleccionats.
+319|Altres packs
+320|{n} per desbloquejar
+321|Col·leccions de temporada
+322|Personal
+323|Temps de debat
+324|Durada del debat
+325|Ajustos avançats
+326|{n} canviat
+327|{n} canviats
+328|Opcional
+329|Toca una casella per canviar-la.
+330|Votació
+331|Junts
+332|Secret
+333|En veu alta, tots alhora
+334|Un per un, en secret
+335|Abstenció
+336|Permesa
+337|No permesa
+338|Votar «ningú»
+339|Votar-se a si mateix
+340|Permès
+341|No permès
+342|Assenyalar-se a si mateix
+343|Sí
+344|No
+345|Desemmascarat, l’intrús endevina la pregunta: +1
+346|Pregunta amagada fins a la votació
+347|Temps per respondre
+348|Un temporitzador per jugador
+349|Anotar les respostes
+350|Guardar-ne un registre escrit
+351|Dificultat
+352|Preguntes més o menys semblants
+353|Rondes mirall
+354|Només canvia una paraula entre les preguntes
+355|Equilibri
+356|Auto
+357|Desactivat
+358|S’adapta al vostre grup
+359|Veure el resum
+360|Com votar?
+361|Tothom assenyala alhora. Ràpid, en veu alta.
+362|El mòbil passa de mà en mà, cadascú vota sol. Necessari per a l’Alcalde.
+363|Es treu l’Alcalde: necessita el vot secret.
+364|{n} segons cadascú i després el següent jugador.
+365|Sense temporitzador: preneu-vos el temps.
+366|Dificultat de les preguntes
+367|Una mica de tot (recomanat).
+368|Les dues preguntes són força diferents: l’intrús es descobreix de pressa.
+369|Preguntes semblants.
+370|Preguntes molt semblants: tot es juga en els detalls.
+371|Sempre dues preguntes clarament diferents.
+372|De tant en tant, només canvia una paraula («entre setmana» / «el cap de setmana»).
+373|Més rondes on només canvia una paraula. Per a experts.
+374|Pack bloquejat
+375|Col·lecció gratuïta {window}. La resta de l’any, està inclosa a «Desbloquejar-ho tot».
+376|Aquest pack es desbloqueja a la botiga.
+377|Més tard
+378|Veure la botiga
+379|Primer afegeix parelles a «Les meves preguntes».
+380|Editar
+381|A punt?
+382|3 vides
+383|Qui juga
+384|1 pacient zero · {n} contagi
+385|1 pacient zero · {n} contagis
+386|{n} sospitós anunciat
+387|{n} sospitosos anunciats
+388|Sospitosos: desconegut ({min} a {max})
+389|Preguntes
+390|Ajustos
+391|Debat {n} s
+392|Debat sense límit
+393|vot conjunt
+394|vot secret
+395|revenja
+396|{n} s per respondre
+397|sense equilibri
+398|Per què?
+399|Començar la sessió
+400|Començar la partida
+@ro
+301|Ușor
+302|Mediu
+303|Expert
+304|Niciodată
+305|Uneori
+306|Des
+307|{title}: {value}. {hint}
+308|Fără limită
+309|Gratuit
+310|{n} pereche activă
+311|{n} perechi active
+312|{n} perechi
+313|Blocat
+314|Întrebări și setări
+315|Întrebările
+316|Păstrează doar Clasic
+317|Selectează tot
+318|Atinge un pachet ca să-l selectezi. Întrebările sunt trase din pachetele selectate.
+319|Alte pachete
+320|{n} de deblocat
+321|Colecții de sezon
+322|Personal
+323|Timp de dezbatere
+324|Durata dezbaterii
+325|Setări avansate
+326|{n} modificat
+327|{n} modificate
+328|Opțional
+329|Atinge o căsuță ca s-o schimbi.
+330|Vot
+331|Împreună
+332|Secret
+333|Cu voce tare, toți odată
+334|Pe rând, în secret
+335|Abținere
+336|Permisă
+337|Nepermisă
+338|Vot „nimeni”
+339|Votează-te pe tine
+340|Permis
+341|Nepermis
+342|Arată spre tine
+343|Da
+344|Nu
+345|Demascat, intrusul ghicește întrebarea: +1
+346|Întrebare ascunsă până la vot
+347|Timp de răspuns
+348|Un cronometru per jucător
+349|Notează răspunsurile
+350|Păstrează o evidență scrisă
+351|Dificultate
+352|Întrebări mai mult sau mai puțin asemănătoare
+353|Runde oglindă
+354|Între întrebări se schimbă un singur cuvânt
+355|Echilibrare
+356|Auto
+357|Oprit
+358|Se adaptează grupului vostru
+359|Vezi rezumatul
+360|Cum votăm?
+361|Toți arată în același timp. Rapid, cu voce tare.
+362|Telefonul trece din mână în mână, fiecare votează singur. Necesar pentru Primar.
+363|Primarul e eliminat: are nevoie de votul secret.
+364|Câte {n} secunde, apoi următorul jucător.
+365|Fără cronometru: luați-vă timp.
+366|Dificultatea întrebărilor
+367|Câte puțin din toate (recomandat).
+368|Cele două întrebări sunt destul de diferite: intrusul e prins repede.
+369|Întrebări asemănătoare.
+370|Întrebări foarte asemănătoare: totul se joacă pe detalii.
+371|Mereu două întrebări clar diferite.
+372|Din când în când, se schimbă un singur cuvânt („în timpul săptămânii” / „în weekend”).
+373|Mai multe runde în care se schimbă un singur cuvânt. Pentru experți.
+374|Pachet blocat
+375|Colecție gratuită {window}. În restul anului, e inclusă în „Deblochează tot”.
+376|Acest pachet se deblochează în magazin.
+377|Mai târziu
+378|Vezi magazinul
+379|Adaugă mai întâi perechi în „Întrebările mele”.
+380|Editează
+381|Gata?
+382|3 vieți
+383|Cine joacă
+384|1 pacient zero · {n} infectare
+385|1 pacient zero · {n} infectări
+386|{n} suspect anunțat
+387|{n} suspecți anunțați
+388|Suspecți: necunoscut ({min} – {max})
+389|Întrebări
+390|Setări
+391|Dezbatere {n} s
+392|Dezbatere fără limită
+393|vot împreună
+394|vot secret
+395|revanșă
+396|{n} s pentru răspuns
+397|fără echilibrare
+398|De ce?
+399|Începe sesiunea
+400|Începe jocul
+@cs
+301|Snadné
+302|Střední
+303|Expert
+304|Nikdy
+305|Občas
+306|Často
+307|{title}: {value}. {hint}
+308|Bez limitu
+309|Zdarma
+310|{n} aktivní dvojice
+311|{n} aktivních dvojic
+312|{n} dvojic
+313|Zamčeno
+314|Otázky a nastavení
+315|Otázky
+316|Ponechat jen Klasiku
+317|Vybrat vše
+318|Klepnutím balíček vybereš. Otázky se losují z vybraných balíčků.
+319|Další balíčky
+320|{n} k odemčení
+321|Sezónní kolekce
+322|Osobní
+323|Čas na debatu
+324|Délka debaty
+325|Pokročilé nastavení
+326|{n} změněno
+327|{n} změněno
+328|Volitelné
+329|Klepnutím na dlaždici ji změníš.
+330|Hlasování
+331|Společně
+332|Tajně
+333|Nahlas, všichni naráz
+334|Jeden po druhém, tajně
+335|Zdržení se
+336|Povoleno
+337|Nepovoleno
+338|Hlasovat „nikdo“
+339|Hlasovat pro sebe
+340|Povoleno
+341|Nepovoleno
+342|Ukázat na sebe
+343|Ano
+344|Ne
+345|Odhalený vetřelec uhodne otázku: +1
+346|Otázka skrytá do hlasování
+347|Čas na odpověď
+348|Časovač pro každého hráče
+349|Zapisovat odpovědi
+350|Uchovat písemný záznam
+351|Obtížnost
+352|Více či méně podobné otázky
+353|Zrcadlová kola
+354|Mezi otázkami se mění jen jedno slovo
+355|Vyvážení
+356|Auto
+357|Vypnuto
+358|Přizpůsobí se vaší skupině
+359|Zobrazit shrnutí
+360|Jak hlasovat?
+361|Všichni ukážou současně. Rychle, nahlas.
+362|Telefon jde z ruky do ruky, každý hlasuje sám. Nutné pro Starostu.
+363|Starosta se odebírá: potřebuje tajné hlasování.
+364|{n} sekund na každého, pak další hráč.
+365|Bez časovače: nespěchejte.
+366|Obtížnost otázek
+367|Od všeho trochu (doporučeno).
+368|Obě otázky jsou dost odlišné: vetřelec je rychle odhalen.
+369|Podobné otázky.
+370|Velmi podobné otázky: rozhodují detaily.
+371|Vždy dvě jasně odlišné otázky.
+372|Občas se změní jen jedno slovo („ve všední dny“ / „o víkendu“).
+373|Víc kol, kde se mění jen jedno slovo. Pro experty.
+374|Zamčený balíček
+375|Kolekce zdarma {window}. Zbytek roku je součástí „Odemknout vše“.
+376|Tento balíček se odemyká v obchodě.
+377|Později
+378|Do obchodu
+379|Nejdřív přidej dvojice do „Moje otázky“.
+380|Upravit
+381|Připraveni?
+382|3 životy
+383|Kdo hraje
+384|1 pacient nula · {n} nákaza
+385|1 pacient nula · {n} nákaz
+386|{n} ohlášený podezřelý
+387|{n} ohlášení podezřelí
+388|Podezřelí: neznámý počet ({min} až {max})
+389|Otázky
+390|Nastavení
+391|Debata {n} s
+392|Debata bez limitu
+393|společné hlasování
+394|tajné hlasování
+395|odveta
+396|{n} s na odpověď
+397|bez vyvážení
+398|Proč?
+399|Spustit sérii
+400|Spustit hru
+@da
+301|Let
+302|Mellem
+303|Ekspert
+304|Aldrig
+305|Nogle gange
+306|Ofte
+307|{title}: {value}. {hint}
+308|Ingen grænse
+309|Gratis
+310|{n} aktivt par
+311|{n} aktive par
+312|{n} par
+313|Låst
+314|Spørgsmål og indstillinger
+315|Spørgsmålene
+316|Behold kun Klassisk
+317|Vælg alle
+318|Tryk på en pakke for at vælge den. Spørgsmålene trækkes fra de valgte pakker.
+319|Andre pakker
+320|{n} at låse op
+321|Sæsonsamlinger
+322|Personligt
+323|Debattid
+324|Debattens længde
+325|Avancerede indstillinger
+326|{n} ændret
+327|{n} ændret
+328|Valgfrit
+329|Tryk på et felt for at ændre det.
+330|Afstemning
+331|Sammen
+332|Hemmelig
+333|Højt, alle på én gang
+334|Én ad gangen, i hemmelighed
+335|Undlade at stemme
+336|Tilladt
+337|Ikke tilladt
+338|Stem „ingen“
+339|Stem på dig selv
+340|Tilladt
+341|Ikke tilladt
+342|Peg på dig selv
+343|Ja
+344|Nej
+345|Afsløret gætter den ubudne spørgsmålet: +1
+346|Spørgsmålet skjult indtil afstemningen
+347|Svartid
+348|En timer pr. spiller
+349|Skriv svarene ned
+350|Gem en skriftlig oversigt
+351|Sværhedsgrad
+352|Mere eller mindre ens spørgsmål
+353|Spejlrunder
+354|Kun ét ord ændres mellem spørgsmålene
+355|Balance
+356|Auto
+357|Fra
+358|Tilpasser sig jeres gruppe
+359|Se oversigten
+360|Hvordan stemmer vi?
+361|Alle peger samtidig. Hurtigt, højt.
+362|Telefonen går fra hånd til hånd, alle stemmer alene. Nødvendigt for Borgmesteren.
+363|Borgmesteren fjernes: vedkommende kræver hemmelig afstemning.
+364|{n} sekunder hver, så næste spiller.
+365|Ingen timer: tag jer god tid.
+366|Spørgsmålenes sværhedsgrad
+367|Lidt af hvert (anbefalet).
+368|De to spørgsmål er ret forskellige: den ubudne bliver hurtigt opdaget.
+369|Ens spørgsmål.
+370|Meget ens spørgsmål: det handler om detaljerne.
+371|Altid to tydeligt forskellige spørgsmål.
+372|Af og til ændres kun ét ord („på hverdage“ / „i weekenden“).
+373|Flere runder, hvor kun ét ord ændres. For eksperter.
+374|Låst pakke
+375|Gratis samling {window}. Resten af året er den med i „Lås alt op“.
+376|Denne pakke låses op i butikken.
+377|Senere
+378|Se butikken
+379|Tilføj først par i „Mine spørgsmål“.
+380|Rediger
+381|Klar?
+382|3 liv
+383|Hvem spiller
+384|1 patient nul · {n} smitte
+385|1 patient nul · {n} smitter
+386|{n} mistænkt annonceret
+387|{n} mistænkte annonceret
+388|Mistænkte: ukendt ({min} til {max})
+389|Spørgsmål
+390|Indstillinger
+391|Debat {n} s
+392|Debat uden grænse
+393|fælles afstemning
+394|hemmelig afstemning
+395|hævn
+396|{n} s til at svare
+397|ingen balance
+398|Hvorfor?
+399|Start sessionen
+400|Start spillet

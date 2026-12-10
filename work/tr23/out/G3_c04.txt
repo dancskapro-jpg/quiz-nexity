@@ -1,0 +1,404 @@
+@bg
+301|Лесно
+302|Средно
+303|Експерт
+304|Никога
+305|Понякога
+306|Често
+307|{title}: {value}. {hint}
+308|Без ограничение
+309|Безплатно
+310|{n} активна двойка
+311|{n} активни двойки
+312|{n} двойки
+313|Заключено
+314|Въпроси и настройки
+315|Въпросите
+316|Остави само Класика
+317|Избери всички
+318|Докосни пакет, за да го избереш. Въпросите се теглят от избраните пакети.
+319|Други пакети
+320|{n} за отключване
+321|Сезонни колекции
+322|Лично
+323|Време за дебат
+324|Продължителност на дебата
+325|Разширени настройки
+326|{n} променена
+327|{n} променени
+328|По желание
+329|Докосни плочка, за да я промениш.
+330|Гласуване
+331|Заедно
+332|Тайно
+333|На глас, всички едновременно
+334|Един по един, тайно
+335|Въздържане
+336|Разрешено
+337|Неразрешено
+338|Глас „никой“
+339|Глас за себе си
+340|Разрешено
+341|Неразрешено
+342|Посочи себе си
+343|Да
+344|Не
+345|Разкрит, натрапникът познава въпроса: +1
+346|Въпросът е скрит до гласуването
+347|Време за отговор
+348|Таймер за всеки играч
+349|Записвай отговорите
+350|Пази писмен запис
+351|Трудност
+352|Повече или по-малко сходни въпроси
+353|Огледални рундове
+354|Между въпросите се сменя само една дума
+355|Балансиране
+356|Авто
+357|Изключено
+358|Нагажда се към групата ви
+359|Виж обобщението
+360|Как да гласуваме?
+361|Всички сочат едновременно. Бързо, на глас.
+362|Телефонът минава от ръка на ръка, всеки гласува сам. Нужно за Кмета.
+363|Кметът се премахва: нужно му е тайно гласуване.
+364|По {n} секунди на всеки, после следващият играч.
+365|Без таймер: не бързайте.
+366|Трудност на въпросите
+367|По малко от всичко (препоръчително).
+368|Двата въпроса са доста различни: натрапникът бързо се издава.
+369|Сходни въпроси.
+370|Много сходни въпроси: всичко е в детайлите.
+371|Винаги два ясно различни въпроса.
+372|От време на време се сменя само една дума („през седмицата“ / „през уикенда“).
+373|Повече рундове, в които се сменя само една дума. За експерти.
+374|Заключен пакет
+375|Безплатна колекция {window}. През останалата част от годината е включена в „Отключи всичко“.
+376|Този пакет се отключва в магазина.
+377|По-късно
+378|Към магазина
+379|Първо добави двойки в „Моите въпроси“.
+380|Редактирай
+381|Готови ли сте?
+382|3 живота
+383|Кой играе
+384|1 нулев пациент · {n} заразяване
+385|1 нулев пациент · {n} заразявания
+386|{n} обявен заподозрян
+387|{n} обявени заподозрени
+388|Заподозрени: неизвестно ({min} до {max})
+389|Въпроси
+390|Настройки
+391|Дебат {n} с
+392|Дебат без ограничение
+393|общо гласуване
+394|тайно гласуване
+395|реванш
+396|{n} с за отговор
+397|без балансиране
+398|Защо?
+399|Започни поредицата
+400|Започни играта
+@he
+301|קל
+302|בינוני
+303|מומחה
+304|אף פעם
+305|לפעמים
+306|לעיתים קרובות
+307|{title}: {value}. {hint}
+308|בלי הגבלה
+309|חינם
+310|זוג פעיל {n}
+311|{n} זוגות פעילים
+312|{n} זוגות
+313|נעול
+314|שאלות והגדרות
+315|השאלות
+316|להשאיר רק את קלאסי
+317|לבחור הכול
+318|הקישו על חבילה כדי לבחור אותה. השאלות מוגרלות מהחבילות שנבחרו.
+319|חבילות נוספות
+320|{n} לפתיחה
+321|אוספים עונתיים
+322|אישי
+323|זמן דיון
+324|משך הדיון
+325|הגדרות מתקדמות
+326|{n} שונה
+327|{n} שונו
+328|רשות
+329|הקישו על משבצת כדי לשנות אותה.
+330|הצבעה
+331|ביחד
+332|סודית
+333|בקול, כולם יחד
+334|אחד אחד, בסוד
+335|הימנעות
+336|מותרת
+337|אסורה
+338|להצביע „אף אחד“
+339|להצביע לעצמך
+340|מותר
+341|אסור
+342|להצביע על עצמך
+343|כן
+344|לא
+345|הפולש שנחשף מנחש את השאלה: ‎+1
+346|שאלה מוסתרת עד ההצבעה
+347|זמן לתשובה
+348|טיימר לכל שחקן
+349|לרשום את התשובות
+350|לשמור תיעוד כתוב
+351|רמת קושי
+352|שאלות דומות יותר או פחות
+353|סיבובי מראה
+354|רק מילה אחת משתנה בין השאלות
+355|איזון
+356|אוטומטי
+357|כבוי
+358|מתאים את עצמו לקבוצה שלכם
+359|לסיכום
+360|איך מצביעים?
+361|כולם מצביעים בבת אחת. מהר, בקול.
+362|הטלפון עובר מיד ליד, כל אחד מצביע לבד. נחוץ לראש העיר.
+363|ראש העיר מוסר: הוא צריך הצבעה סודית.
+364|{n} שניות לכל אחד, ואז השחקן הבא.
+365|בלי טיימר: קחו את הזמן.
+366|רמת הקושי של השאלות
+367|קצת מהכול (מומלץ).
+368|שתי השאלות שונות למדי: הפולש מתגלה מהר.
+369|שאלות דומות.
+370|שאלות דומות מאוד: הכול בפרטים.
+371|תמיד שתי שאלות שונות בבירור.
+372|מדי פעם, רק מילה אחת משתנה („באמצע השבוע“ / „בסוף השבוע“).
+373|יותר סיבובים שבהם רק מילה אחת משתנה. למומחים.
+374|חבילה נעולה
+375|אוסף חינמי {window}. בשאר השנה הוא כלול ב„לפתוח הכול“.
+376|החבילה הזו נפתחת בחנות.
+377|אחר כך
+378|לחנות
+379|קודם הוסיפו זוגות ב„השאלות שלי“.
+380|עריכה
+381|מוכנים?
+382|3 חיים
+383|מי משחק
+384|חולה אפס 1 · הדבקה {n}
+385|חולה אפס 1 · {n} הדבקות
+386|חשוד {n} הוכרז
+387|{n} חשודים הוכרזו
+388|חשודים: לא ידוע ({min} עד {max})
+389|שאלות
+390|הגדרות
+391|דיון {n} שנ׳
+392|דיון בלי הגבלה
+393|הצבעה משותפת
+394|הצבעה סודית
+395|נקמה
+396|{n} שנ׳ לתשובה
+397|בלי איזון
+398|למה?
+399|להתחיל את הסדרה
+400|להתחיל את המשחק
+@sq
+301|E lehtë
+302|Mesatare
+303|Ekspert
+304|Kurrë
+305|Ndonjëherë
+306|Shpesh
+307|{title}: {value}. {hint}
+308|Pa kufi
+309|Falas
+310|{n} çift aktiv
+311|{n} çifte aktive
+312|{n} çifte
+313|E kyçur
+314|Pyetje dhe cilësime
+315|Pyetjet
+316|Mbaj vetëm Klasiken
+317|Zgjidh të gjitha
+318|Prek një paketë për ta zgjedhur. Pyetjet hidhen në short nga paketat e zgjedhura.
+319|Paketa të tjera
+320|{n} për t’u zhbllokuar
+321|Koleksione sezonale
+322|Personale
+323|Koha e debatit
+324|Kohëzgjatja e debatit
+325|Cilësime të avancuara
+326|{n} i ndryshuar
+327|{n} të ndryshuara
+328|Opsionale
+329|Prek një kuti për ta ndryshuar.
+330|Votimi
+331|Së bashku
+332|Sekret
+333|Me zë, të gjithë njëherësh
+334|Një nga një, fshehurazi
+335|Abstenim
+336|I lejuar
+337|I palejuar
+338|Votë „askush“
+339|Voto për veten
+340|E lejuar
+341|E palejuar
+342|Trego veten
+343|Po
+344|Jo
+345|I demaskuar, ndërhyrësi gjen pyetjen: +1
+346|Pyetja e fshehur deri te votimi
+347|Koha për t’u përgjigjur
+348|Një kohëmatës për çdo lojtar
+349|Shkruaj përgjigjet
+350|Mbaj një shënim me shkrim
+351|Vështirësia
+352|Pyetje pak a shumë të ngjashme
+353|Raunde pasqyrë
+354|Mes pyetjeve ndryshon vetëm një fjalë
+355|Balancimi
+356|Auto
+357|Fikur
+358|Përshtatet me grupin tuaj
+359|Shiko përmbledhjen
+360|Si të votojmë?
+361|Të gjithë tregojnë njëkohësisht. Shpejt, me zë.
+362|Telefoni kalon dorë më dorë, secili voton vetëm. I nevojshëm për Kryetarin.
+363|Kryetari hiqet: i duhet votimi sekret.
+364|Nga {n} sekonda secili, pastaj lojtari tjetër.
+365|Pa kohëmatës: merreni me qetësi.
+366|Vështirësia e pyetjeve
+367|Nga pak prej gjithçkaje (rekomandohet).
+368|Dy pyetjet janë mjaft të ndryshme: ndërhyrësi zbulohet shpejt.
+369|Pyetje të ngjashme.
+370|Pyetje shumë të ngjashme: gjithçka luhet te detajet.
+371|Gjithmonë dy pyetje qartësisht të ndryshme.
+372|Herë pas here ndryshon vetëm një fjalë („gjatë javës“ / „në fundjavë“).
+373|Më shumë raunde ku ndryshon vetëm një fjalë. Për ekspertë.
+374|Paketë e kyçur
+375|Koleksion falas {window}. Pjesën tjetër të vitit përfshihet te „Zhblloko gjithçka“.
+376|Kjo paketë zhbllokohet në dyqan.
+377|Më vonë
+378|Shiko dyqanin
+379|Shto fillimisht çifte te „Pyetjet e mia“.
+380|Ndrysho
+381|Gati?
+382|3 jetë
+383|Kush luan
+384|1 pacient zero · {n} infektim
+385|1 pacient zero · {n} infektime
+386|{n} i dyshuar i shpallur
+387|{n} të dyshuar të shpallur
+388|Të dyshuarit: i panjohur ({min} deri {max})
+389|Pyetjet
+390|Cilësimet
+391|Debat {n} s
+392|Debat pa kufi
+393|votim i përbashkët
+394|votim sekret
+395|hakmarrje
+396|{n} s për përgjigje
+397|pa balancim
+398|Pse?
+399|Nis seancën
+400|Nis lojën
+@bs
+301|Lako
+302|Srednje
+303|Stručno
+304|Nikad
+305|Ponekad
+306|Često
+307|{title}: {value}. {hint}
+308|Bez ograničenja
+309|Besplatno
+310|{n} aktivan par
+311|{n} aktivnih parova
+312|{n} parova
+313|Zaključano
+314|Pitanja i postavke
+315|Pitanja
+316|Zadrži samo Klasično
+317|Odaberi sve
+318|Dodirni paket da ga odabereš. Pitanja se izvlače iz odabranih paketa.
+319|Ostali paketi
+320|{n} za otključavanje
+321|Sezonske kolekcije
+322|Lično
+323|Vrijeme za raspravu
+324|Trajanje rasprave
+325|Napredne postavke
+326|{n} promijenjeno
+327|{n} promijenjeno
+328|Neobavezno
+329|Dodirni pločicu da je promijeniš.
+330|Glasanje
+331|Zajedno
+332|Tajno
+333|Naglas, svi odjednom
+334|Jedan po jedan, tajno
+335|Suzdržavanje
+336|Dozvoljeno
+337|Nije dozvoljeno
+338|Glas „niko“
+339|Glasaj za sebe
+340|Dozvoljeno
+341|Nije dozvoljeno
+342|Pokaži na sebe
+343|Da
+344|Ne
+345|Razotkriveni uljez pogađa pitanje: +1
+346|Pitanje skriveno do glasanja
+347|Vrijeme za odgovor
+348|Tajmer za svakog igrača
+349|Zapisuj odgovore
+350|Čuvaj pisani zapis
+351|Težina
+352|Manje ili više slična pitanja
+353|Runde ogledala
+354|Između pitanja mijenja se samo jedna riječ
+355|Uravnoteženje
+356|Auto
+357|Isključeno
+358|Prilagođava se vašoj grupi
+359|Pogledaj sažetak
+360|Kako glasati?
+361|Svi pokazuju u isto vrijeme. Brzo, naglas.
+362|Telefon ide iz ruke u ruku, svako glasa sam. Potrebno za Gradonačelnika.
+363|Gradonačelnik se uklanja: treba mu tajno glasanje.
+364|Po {n} sekundi svakome, pa sljedeći igrač.
+365|Bez tajmera: ne žurite.
+366|Težina pitanja
+367|Pomalo svega (preporučeno).
+368|Dva pitanja su prilično različita: uljez se brzo otkrije.
+369|Slična pitanja.
+370|Vrlo slična pitanja: sve je u detaljima.
+371|Uvijek dva jasno različita pitanja.
+372|S vremena na vrijeme mijenja se samo jedna riječ („radnim danima“ / „vikendom“).
+373|Više rundi u kojima se mijenja samo jedna riječ. Za stručnjake.
+374|Zaključan paket
+375|Besplatna kolekcija {window}. Ostatak godine je uključena u „Otključaj sve“.
+376|Ovaj paket se otključava u prodavnici.
+377|Kasnije
+378|Pogledaj prodavnicu
+379|Prvo dodaj parove u „Moja pitanja“.
+380|Uredi
+381|Spremni?
+382|3 života
+383|Ko igra
+384|1 nulti pacijent · {n} zaraza
+385|1 nulti pacijent · {n} zaraza
+386|{n} najavljeni osumnjičeni
+387|{n} najavljenih osumnjičenih
+388|Osumnjičeni: nepoznato ({min} do {max})
+389|Pitanja
+390|Postavke
+391|Rasprava {n} s
+392|Rasprava bez ograničenja
+393|zajedničko glasanje
+394|tajno glasanje
+395|osveta
+396|{n} s za odgovor
+397|bez uravnoteženja
+398|Zašto?
+399|Pokreni seriju
+400|Pokreni igru

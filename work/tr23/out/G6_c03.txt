@@ -1,0 +1,303 @@
+@kk
+201|рөлі бар бөгделер: {list}
+202|жалғыз рөл: {list}
+203|жалғыз рөлдер: {list}
+204|тергеуші: {list}
+205|тергеушілер: {list}
+206|{n} Хамелеон
+207|{n} Хамелеон
+208|Көпшілік, рөлсіз
+209|{name} (тергеуші, көпшілік)
+210|Көпшілік немесе бөгде (жасырын жеребе)
+211|Бөгде
+212|{name} (рөлі бар бөгде)
+213|{name} (жалғыз рөл)
+214|{name} (жақ таңдайды)
+215|Көпшілікте <strong>{n}</strong>
+216|соның ішінде {list}
+217|0-ден {max}-ға дейін
+218|<strong>{range}</strong> бөгде
+219|<strong>{n}</strong> бөгде
+220|<strong>{count}</strong> бөгде
+221|оны білмейді
+222|оны білмейді
+223|<strong>{n}</strong> рөлі бар бөгде
+224|<strong>{count}</strong> рөлі бар бөгде
+225|<strong>{n}</strong> жалғыз
+226|<strong>{n}</strong> Хамелеон
+227|<strong>{n}</strong> Хамелеон
+228|жақ таңдайды
+229|Кімдер бар
+230|{n} ойыншы
+231|Бір нүкте = бір ойыншы. Кімге не тиетіні басында жеребемен анықталады.
+232|Автоматты теңестіру
+233|Ешбір қарапайым өзгеріс жетпейді: рөлдердің басқа қоспасын немесе басқа режимді байқап көр.
+234|10-нан {n}
+235|Ойынды теңестіру
+236|Көпшілік шамамен <strong>{before}</strong> ойында жеңер еді. Осы өзгеріспен: <strong>{after}</strong>.
+237|Көпшілік шамамен <strong>{before}</strong> ойында жеңер еді. Осы өзгерістермен: <strong>{after}</strong>.
+238|Ойыншылар, пакеттер және режим өзгермейді.
+239|Баптауымды сақтау
+240|Қолдану
+241|Баптау теңестірілді.
+242|Ойын барысында жұқтырады
+243|Көпшілік
+244|Вирус
+245|Құрам
+246|1 нөлдік науқас және {n} жұқтыру
+247|1 нөлдік науқас және {n} жұқтыру
+248|<strong>1</strong> нөлдік науқас <span class="muted">бөгделердің сұрағы соның қолында және ол мұны біледі</span>
+249|<strong>{n}</strong> жұқтыру <span class="muted">әр раунд арасында біреуден</span>
+250|<strong>{n}</strong> жұқтыру <span class="muted">әр раунд арасында біреуден</span>
+251|<strong>{n}</strong> сау қалады
+252|<strong>{count}</strong> сау қалады
+253|Ойын барысы
+254|<strong>Тарату.</strong> Нөлдік науқас бөгделердің сұрағын алады, қалғандардың бәрі көпшіліктің сұрағын алады.
+255|<strong>{n} раунд жауап.</strong> Әр раундта әркім жаңа жауап береді.
+256|<strong>Жұқтыру.</strong> Екі раунд арасында бәрі көзін жұмады; нөлдік науқас телефонды алып, бір ойыншыға жұқтырады. Сосын бәрі картасын қайта көреді: жұқтырған адам жаңа сұрағын біледі.
+257|<strong>Дауыс беру.</strong> {n} жұқтырғанды әшкерелеу керек. Екі раунд арасында бағытын өзгерткен жауап — айғақ!
+258|6 ойыншыға дейін 1 жұқтыру, 10-ға дейін 2, одан көп болса 3. Бұл режимде арнайы рөлдер жоқ.
+259|Мақсат:
+260|Мысал
+261|Қабілет
+262|Жеңіс
+263|Білген жөн
+264|Алып тастау
+265|Қосу
+266|Әкімге жасырын дауыс беру керек: оның дауысы ешкім білмей екі есе есептеледі.
+267|Жасырын дауыс беруге ауысу
+268|Жасырын дауыс беру қосулы.
+269|Көріпкел бөгделер санын біледі: бұл сан құпия болғанда ғана пайдалы (Хаос режимі немесе ойында Хамелеон).
+270|Көріпкел де алынып тасталады: Хамелеонсыз бөгделер саны белгілі.
+271|{players} ойыншымен ең көбі {n} рөл: алдымен біреуін алып таста.
+272|{players} ойыншымен ең көбі {n} рөл: алдымен біреуін алып таста.
+273|Бұл баптаумен рөлдерді жеребеге салу мүмкін емес: ойыншы қос немесе бөгделер санын өзгерт.
+274|жоқ
+275|Неше бөгде?
+276|Әр ойында 0 мен {max} аралығында жеребемен анықталады. Нешеу екенін ешкім білмейді.
+277|Хаоста неше бөгде
+278|Бағандар 0, 1, 2… бөгденің ықтималдығын көрсетеді.
+279|Олар басқа сұрақ алады… өздері білмей.
+280|Бөгделер саны
+281|{n} бөгде (ұсынылады)
+282|{count} бөгде (ұсынылады)
+283|ұсынылады
+284|{name} қалай ойнайды?
+285|Біреуге кем
+286|Біреуге көп
+287|Рөлді қосу үшін бас, қалай ойналатынын көру үшін <strong>?</strong> бас.
+288|Кездейсоқ таңдалған рөлдер
+289|{n} ойыншыға теңестірілген. Қалай ойналатынын көру үшін рөлді бас.
+290|Қайта жеребе
+291|Теңестіру
+292|Кім кімге қарсы ойнайды?
+293|Қалай ойнау керек
+294|Қарапайым
+295|Бөгделер, қабілетсіз.
+296|Рөлдермен
+297|Өзің таңда.
+298|Тосынсый
+299|Кездейсоқ рөлдер.
+300|Барлығы
+@uz
+201|rolli begonalar: {list}
+202|yakka rol: {list}
+203|yakka rollar: {list}
+204|tergovchi: {list}
+205|tergovchilar: {list}
+206|{n} Xameleon
+207|{n} Xameleon
+208|Koʻpchilik, rolsiz
+209|{name} (tergovchi, koʻpchilik)
+210|Koʻpchilik yoki begona (yashirin qur’a)
+211|Begona
+212|{name} (rolli begona)
+213|{name} (yakka rol)
+214|{name} (tomon tanlaydi)
+215|Koʻpchilikda <strong>{n}</strong>
+216|shu jumladan {list}
+217|0 dan {max} gacha
+218|<strong>{range}</strong> begona
+219|<strong>{n}</strong> begona
+220|<strong>{count}</strong> begona
+221|buni bilmaydi
+222|buni bilishmaydi
+223|<strong>{n}</strong> rolli begona
+224|<strong>{count}</strong> rolli begona
+225|<strong>{n}</strong> yakka
+226|<strong>{n}</strong> Xameleon
+227|<strong>{n}</strong> Xameleon
+228|tomon tanlaydi
+229|Kimlar bor
+230|{n} oʻyinchi
+231|Bir nuqta = bir oʻyinchi. Kimga nima tushishi boshida qur’a bilan aniqlanadi.
+232|Avtomatik muvozanatlash
+233|Hech bir oddiy oʻzgarish yetmaydi: boshqa rollar aralashmasini yoki boshqa rejimni sinab koʻr.
+234|10 tadan {n}
+235|Oʻyinni muvozanatlash
+236|Koʻpchilik taxminan <strong>{before}</strong> oʻyinda gʻolib boʻlardi. Bu oʻzgarish bilan: <strong>{after}</strong>.
+237|Koʻpchilik taxminan <strong>{before}</strong> oʻyinda gʻolib boʻlardi. Bu oʻzgarishlar bilan: <strong>{after}</strong>.
+238|Oʻyinchilar, toʻplamlar va rejim oʻzgarmaydi.
+239|Sozlamamni saqlash
+240|Qoʻllash
+241|Sozlama muvozanatlandi.
+242|Oʻyin davomida yuqtiradi
+243|Koʻpchilik
+244|Virus
+245|Tarkib
+246|1 nolinchi bemor va {n} ta yuqtirish
+247|1 nolinchi bemor va {n} ta yuqtirish
+248|<strong>1</strong> nolinchi bemor <span class="muted">begonalar savoli unda va u buni biladi</span>
+249|<strong>{n}</strong> ta yuqtirish <span class="muted">har raund orasida bittadan</span>
+250|<strong>{n}</strong> ta yuqtirish <span class="muted">har raund orasida bittadan</span>
+251|<strong>{n}</strong> sogʻlom qoladi
+252|<strong>{count}</strong> sogʻlom qoladi
+253|Qanday kechadi
+254|<strong>Tarqatish.</strong> Nolinchi bemor begonalar savolini oladi, qolganlarning hammasi koʻpchilik savolini oladi.
+255|<strong>{n} raund javob.</strong> Har raundda hamma yangi javob beradi.
+256|<strong>Yuqtirish.</strong> Ikki raund orasida hamma koʻzini yumadi; nolinchi bemor telefonni olib bitta oʻyinchiga yuqtiradi. Keyin hamma kartasini yana koʻradi: yuqtirgan oʻyinchi yangi savolini bilib oladi.
+257|<strong>Ovoz berish.</strong> {n} ta yuqtirganni fosh qilishingiz kerak. Ikki raund orasida yoʻnalishini oʻzgartirgan javob — bu iz!
+258|6 oʻyinchigacha 1 yuqtirish, 10 gacha 2, undan koʻp boʻlsa 3. Bu rejimda maxsus rollar yoʻq.
+259|Maqsad:
+260|Misol
+261|Qobiliyat
+262|Gʻalaba
+263|Bilish foydali
+264|Olib tashlash
+265|Qoʻshish
+266|Hokimga yashirin ovoz berish kerak: uning ovozi hech kim bilmagan holda ikki barobar hisoblanadi.
+267|Yashirin ovoz berishga oʻtish
+268|Yashirin ovoz berish yoqildi.
+269|Koʻruvchi begonalar sonini biladi: bu son sir boʻlsagina foydali (Xaos rejimi yoki oʻyinda Xameleon).
+270|Koʻruvchi ham olib tashlanadi: Xameleonsiz begonalar soni maʼlum.
+271|{players} oʻyinchi bilan koʻpi bilan {n} rol: avval bittasini olib tashla.
+272|{players} oʻyinchi bilan koʻpi bilan {n} rol: avval bittasini olib tashla.
+273|Bu sozlama bilan rollarni qur’a qilib boʻlmaydi: oʻyinchi qoʻsh yoki begonalar sonini oʻzgartir.
+274|yoʻq
+275|Nechta begona?
+276|Har oʻyinda 0 dan {max} gacha qur’a bilan aniqlanadi. Nechtaligini hech kim bilmaydi.
+277|Xaosda nechta begona
+278|Ustunlar 0, 1, 2… begona ehtimolini koʻrsatadi.
+279|Ular boshqa savol oladi… bilmagan holda.
+280|Begonalar soni
+281|{n} begona (tavsiya etiladi)
+282|{count} begona (tavsiya etiladi)
+283|tavsiya etiladi
+284|{name} qanday oʻynaydi?
+285|Bittaga kam
+286|Bittaga koʻp
+287|Rolni qoʻshish uchun bos, qanday oʻynalishini koʻrish uchun <strong>?</strong> ni bos.
+288|Tasodifiy tanlangan rollar
+289|{n} oʻyinchi uchun muvozanatlangan. Qanday oʻynalishini koʻrish uchun rolni bos.
+290|Qayta qur’a
+291|Muvozanatlash
+292|Kim kimga qarshi oʻynaydi?
+293|Qanday oʻynash
+294|Oddiy
+295|Begonalar, qobiliyatsiz.
+296|Rollar bilan
+297|Oʻzing tanla.
+298|Syurpriz
+299|Tasodifiy rollar.
+300|Hammasi
+@mn
+201|дүртэй халдагчид: {list}
+202|ганцаарчилсан дүр: {list}
+203|ганцаарчилсан дүрүүд: {list}
+204|мөрдөгч: {list}
+205|мөрдөгчид: {list}
+206|{n} Хамелеон
+207|{n} Хамелеон
+208|Олонхи, дүргүй
+209|{name} (мөрдөгч, олонхи)
+210|Олонхи эсвэл халдагч (нууц сугалаа)
+211|Халдагч
+212|{name} (дүртэй халдагч)
+213|{name} (ганцаарчилсан дүр)
+214|{name} (тал сонгоно)
+215|Олонхид <strong>{n}</strong>
+216|үүнд {list}
+217|0-ээс {max} хүртэл
+218|<strong>{range}</strong> халдагч
+219|<strong>{n}</strong> халдагч
+220|<strong>{count}</strong> халдагч
+221|үүнийгээ мэдэхгүй
+222|үүнийгээ мэдэхгүй
+223|<strong>{n}</strong> дүртэй халдагч
+224|<strong>{count}</strong> дүртэй халдагч
+225|<strong>{n}</strong> ганцаарчин
+226|<strong>{n}</strong> Хамелеон
+227|<strong>{n}</strong> Хамелеон
+228|тал сонгоно
+229|Хэн оролцож байна
+230|{n} тоглогч
+231|Нэг цэг = нэг тоглогч. Хэнд юу ногдохыг эхэнд сугалаагаар шийднэ.
+232|Автоматаар тэнцвэржүүлэх
+233|Ямар ч энгийн өөрчлөлт хангалтгүй: өөр дүрийн хослол эсвэл өөр горим туршаад үз.
+234|10-аас {n}
+235|Тоглоомыг тэнцвэржүүлэх
+236|Олонхи ойролцоогоор <strong>{before}</strong> тоглоомд ялах байлаа. Энэ өөрчлөлтөөр: <strong>{after}</strong>.
+237|Олонхи ойролцоогоор <strong>{before}</strong> тоглоомд ялах байлаа. Эдгээр өөрчлөлтөөр: <strong>{after}</strong>.
+238|Тоглогчид, багцууд, горим өөрчлөгдөхгүй.
+239|Тохиргоогоо хадгалах
+240|Хэрэгжүүлэх
+241|Тохиргоо тэнцвэржлээ.
+242|Тоглоомын явцад халдвар авна
+243|Олонхи
+244|Вирус
+245|Бүрэлдэхүүн
+246|1 тэг дэх өвчтөн, {n} халдварлалт
+247|1 тэг дэх өвчтөн, {n} халдварлалт
+248|<strong>1</strong> тэг дэх өвчтөн <span class="muted">халдагчдын асуулт түүнд байгаа бөгөөд тэр үүнийгээ мэднэ</span>
+249|<strong>{n}</strong> халдварлалт <span class="muted">үе бүрийн хооронд нэг</span>
+250|<strong>{n}</strong> халдварлалт <span class="muted">үе бүрийн хооронд нэг</span>
+251|<strong>{n}</strong> эрүүл үлдэнэ
+252|<strong>{count}</strong> эрүүл үлдэнэ
+253|Хэрхэн явагдах вэ
+254|<strong>Тараалт.</strong> Тэг дэх өвчтөн халдагчдын асуултыг, бусад нь олонхийн асуултыг авна.
+255|<strong>{n} үе хариулт.</strong> Үе бүрт хүн бүр шинэ хариулт өгнө.
+256|<strong>Халдварлалт.</strong> Хоёр үеийн хооронд бүгд нүдээ анина; тэг дэх өвчтөн утсаа аваад нэг тоглогчийг халдварлана. Дараа нь бүгд картаа дахин харна: халдвар авсан тоглогч шинэ асуултаа олж мэднэ.
+257|<strong>Санал хураалт.</strong> {n} халдвартныг илрүүлэх ёстой. Хоёр үеийн хооронд чиглэлээ өөрчилсөн хариулт бол сэжүүр!
+258|6 тоглогч хүртэл 1 халдварлалт, 10 хүртэл 2, түүнээс дээш 3. Энэ горимд тусгай дүр байхгүй.
+259|Зорилго:
+260|Жишээ
+261|Чадвар
+262|Ялалт
+263|Мэдэхэд илүүдэхгүй
+264|Хасах
+265|Нэмэх
+266|Хотын даргад нууц санал хураалт хэрэгтэй: түүний санал хэнд ч мэдэгдэлгүй хоёр дахин тооцогдоно.
+267|Нууц санал хураалт руу шилжих
+268|Нууц санал хураалт идэвхтэй.
+269|Үзмэрч халдагчдын тоог мэднэ: энэ тоо нууц үед л хэрэгтэй (Эмх замбараагүй горим эсвэл тоглоомд Хамелеон).
+270|Үзмэрчийг бас хасна: Хамелеонгүй бол халдагчдын тоо мэдэгдэж байна.
+271|{players} тоглогчтой бол хамгийн ихдээ {n} дүр: эхлээд нэгийг хас.
+272|{players} тоглогчтой бол хамгийн ихдээ {n} дүр: эхлээд нэгийг хас.
+273|Энэ тохиргоогоор дүр сугалах боломжгүй: тоглогч нэм эсвэл халдагчдын тоог өөрчил.
+274|байхгүй
+275|Хэдэн халдагч вэ?
+276|Тоглоом бүрт 0-ээс {max} хүртэл сугалаагаар. Хэд байгааг хэн ч мэдэхгүй.
+277|Эмх замбараагүйд хэдэн халдагч
+278|Баганууд 0, 1, 2… халдагчийн магадлалыг харуулна.
+279|Тэд өөр асуулт авна… өөрсдөө мэдэлгүй.
+280|Халдагчдын тоо
+281|{n} халдагч (зөвлөмж)
+282|{count} халдагч (зөвлөмж)
+283|зөвлөмж
+284|{name} хэрхэн тоглодог вэ?
+285|Нэгээр цөөн
+286|Нэгээр олон
+287|Дүр нэмэхийн тулд товш, хэрхэн тоглодгийг харахын тулд <strong>?</strong> дар.
+288|Санамсаргүй сугалсан дүрүүд
+289|{n} тоглогчид тэнцвэржүүлсэн. Хэрхэн тоглодгийг харахын тулд дүр дээр товш.
+290|Дахин сугалах
+291|Тэнцвэржүүлэх
+292|Хэн хэний эсрэг тоглох вэ?
+293|Хэрхэн тоглох вэ
+294|Энгийн
+295|Халдагчид, чадваргүй.
+296|Дүртэй
+297|Чи сонго.
+298|Гэнэтийн бэлэг
+299|Санамсаргүй дүрүүд.
+300|Бүгд
