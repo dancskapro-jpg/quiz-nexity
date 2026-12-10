@@ -1307,7 +1307,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.4"')
+sub('sl="6.3"', 'sl="10.5"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1344,6 +1344,11 @@ assert _h0 > 0 and _h1 > _h0, 'accueil introuvable'
 src = src[:_h0] + '<div class="home-actions">${hsHomeActions(s)}</div>' + src[_h1:]
 src = src.replace("version {v} (web, test)", "version {v} (web, test)")
 sub('${a(t("Mode"),', '${a(t("Mode de jeu"),')  # « Mode » = aussi le pack Mode (vêtements)
+# v10.5 : dates « jour mois » sûres pour les langues où le navigateur n'a pas toujours les noms de mois
+assert src.count('o.toLocaleDateString(Ee(),{day:"numeric",month:"long"}):')==1
+src = src.replace('o.toLocaleDateString(Ee(),{day:"numeric",month:"long"}):', 'hsLD(o):')
+assert src.count('new Date(e).toLocaleDateString(Ee(),{day:"numeric",month:"long",year:"numeric"})')==1
+src = src.replace('new Date(e).toLocaleDateString(Ee(),{day:"numeric",month:"long",year:"numeric"})', 'hsLD(new Date(e),1)')
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
 
