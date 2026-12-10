@@ -1,0 +1,404 @@
+@eu
+901|Orakulua
+902|Galderarik ez. Hiru arrasto.
+903|Bere hiru arrastoak: «7:00», «8:30», «9:00». Esnatzeaz ari direla asmatzen du eta seguru hasten da: «8:00».
+904|Errugabeen artean nahastea identifikatua izan gabe.
+905|Ez du galderarik jasotzen, baina gehiengoaren galderaren hiru erantzun posible ikusten ditu. Berari dagokio gaia asmatzea eta erantzun sinesgarri bat asmatzea.
+906|Iruzurgilea ez bezala, lehena erantzun dezake.
+907|Ahalmenik ez erantzun ondoren.
+908|Erantzun-adibideak dituzten galderak behar ditu (Klasikoa paketea).
+909|ORAKULUA ZARA
+910|Ez dakizu galdera.
+911|Baina hiru arrasto dituzu.
+912|Bufoia
+913|Susmagarria izan. Estiloz.
+914|Dutxari buruzko galdera bati «3 ordu» erantzuten dio, zalantza egiten du, bere buruari kontra egiten dio… Taldeak salatzen badu, irabazten du.
+915|Salatua izatea.
+916|Gehiengoaren galdera du eta bere alde bakarrik jokatzen du.
+917|Bozketa bateratua: aukeratua izatea. Bozketa sekretua: emandako botoen erdia baino gehiago lortzea. Lortuz gero: +3.
+918|Ez da susmagiletzat hartzen: bera salatzea akatsa da gehiengoarentzat.
+919|BUFOIA ZARA
+920|Zure helburua ez da sartzailea aurkitzea.
+921|Zure helburua zu zarela sinestaraztea da.
+922|Jokalaria (erretiratua)
+923|Irabazlearen alde apustu egiten du.
+924|Rola jokotik kendu da.
+925|Zein aldek irabaziko duen asmatzea.
+926|Bozketa baino lehen, isilpean apustu egiten du gehiengoaren edo sartzaileen garaipenaren alde.
+927|Apustu zuzena: +3. Gehiengoaren garaipen partziala: +1 apustua edozein dela ere. Apustu okerra: 0.
+928|Sekretua gordetzeko, denek egiten dute iragarpen bat: Jokalariarena bakarrik zenbatzen da.
+929|Ez da susmagiletzat hartzen.
+930|JOKALARIA ZARA
+931|Gehiengoaren galdera duzu, baina zure alde jokatzen duzu.
+932|Bozketa baino lehen, isilpean apustu egingo duzu alde irabazlearen alde.
+933|Txotxongiloa
+934|Erantzun inposatua. Susmorik ez.
+935|Aplikazioak «aterki bat» inposatzen dio. Den bezala esaten du, eta gero justifikatzen: «Bai ba, beti daramat bat, badaezpada!» Ez dute salatu? Irabazi du.
+936|Erantzun inposatua esatea… salatua izan gabe.
+937|Gehiengoaren galdera eta aplikazioak inposatutako erantzun bat jasotzen ditu, gaiz kanpo entzuteko aukeratua. Hitzez hitz esan behar du, eta gero denak konbentzitu sartzailea ez dela.
+938|Salatu gabe: +3. Salatua: 0, eta gehiengoak salaketa bat alferrik galdu du errugabe batekin.
+939|Erantzun inposatua zehatz-mehatz esan behar du.
+940|TXOTXONGILOA ZARA
+941|Aplikazioak tiratzen ditu hariak.
+942|Zure txanda iristean, esan zehatz-mehatz erantzun hau… eta gero bilatu salatua ez izateko modua.
+943|Kameleoia
+944|Aukeratu zure aldea. Isilpean.
+945|Bere galdera ikusi aurretik, «sartzailea» aukeratzen du: sartzaileen galdera jasotzen du eta haiekin irabazten du agerian geratzen ez bada.
+946|Aukeratutako aldearekin irabaztea.
+947|Isilpean aukeratzen du sartzaileekin edo gehiengoarekin bat egin, eta gero aukeratutako aldearen galdera jasotzen du.
+948|Aukeratutako aldearen garaipena. Sartzaileen aldean, agerian utzi beharreko susmagilea da.
+949|Aukera behin betikoa da.
+950|Ez ditu inoiz bi galderak ikusten.
+951|KAMELEOIA ZARA
+952|Aukeratu zure aldea. Inork ez du jakingo zein.
+953|Zero gaixoa
+954|Dena berarekin hasten da.
+955|«Zenbat minutu itxaron dezakezu autobus bat?» du. Bi txandaren artean, denek begiak itxita dituztela, Léa kutsatzen du, eta hark galdera bera jasotzen du.
+956|Jokalariak kutsatzea harrapatua izan gabe.
+957|Erantzun-txanda biren artean, denek begiak ixten dituzten bitartean, jokalari bat kutsatzen du; honek bere galdera jasotzen du eta bere aldera pasatzen da.
+958|+2 salatzen ez badute, +1 agerian geratu ez den kutsatu bakoitzeko.
+959|Birus moduan bakarrik.
+960|ZERO GAIXOA ZARA
+961|Txanden artean, beste jokalari batzuk kutsatuko dituzu.
+962|Kutsatua
+963|Beste aldera pasatu da.
+964|Léak «10 minutu» erantzuten zuen dutxaren galderari. Kutsatu ondoren, autobusarena jasotzen du: hurrengo txandan «15 minutu» aldera lerratu behar du bere burua salatu gabe.
+965|Partida erdian zero gaixoaren galdera jasotzen du eta orain birusaren alde jokatzen du.
+966|Sartzaile bat bezala: +2 salatzen ez badute.
+967|KUTSATUA ZAUDE
+968|Zure galdera aldatu berri da.
+969|Orain birusaren alde jokatzen duzu.
+970|leku bat
+971|zenbaki bat
+972|iraupen bat edo ordu bat
+973|jateko edo edateko zerbait
+974|objektu bat
+975|jarduera bat
+976|animalia bat
+977|kolore bat
+978|marka bat edo aplikazio bat
+979|izen bat
+980|film, telesail edo joko baten izenburua
+981|musikarekin lotutako zerbait (abestia, artista, instrumentua…)
+982|lanbide bat
+983|hitz bat edo esaldi labur bat
+984|erantzun labur bat
+985|Gehienetan 1 edo 2 sartzaile (gehiago talde handietan), batzuetan bat ere ez.
+986|Pikantea
+987|Sartzaile bat baino gehiagoko partida gehiago.
+988|Ezustekoa
+989|Kopuru guztiek aukera bera dute.
+990|Gutxienez {n} jokalari behar dira.
+991|Gehienez {n} jokalari.
+992|{n}. jokalariak ez du izenik.
+993|«{name}…» {n} karaktere baino luzeagoa da.
+994|Bi jokalarik dute «{name}» izena. Gehitu inizial bat bereizteko.
+995|Birus modua {n} jokalaritik aurrera jokatzen da: kutsatzeko adina jende behar da.
+996|Kopuru baliogabea: {role}.
+997|{role}: gehienez {n}.
+998|Rol berezi gehiago jokalari baino.
+999|{players} jokalarirekin, gehienez {n} rol berezi partida argia izan dadin ({chosen} aukeratuta).
+1000|{players} jokalarirekin, gehienez {n} rol berezi partida argia izan dadin ({chosen} aukeratuta).
+@eo
+901|La Orakolo
+902|Sen demando. Tri indicoj.
+903|Liaj tri indicoj: «7:00», «8:30», «9:00». Li divenas, ke temas pri vekiĝo, kaj memfide komencas per «8:00».
+904|Kunfandiĝi kun la senkulpuloj sen esti identigita.
+905|Ricevas neniun demandon, sed vidas tri eblajn respondojn al la demando de la plimulto. Estas lia tasko diveni la temon kaj elpensi kredindan respondon.
+906|Male al la Trompanto, li povas respondi unua.
+907|Neniu povo post la respondo.
+908|Bezonas demandojn kun ekzemplaj respondoj (pako Klasika).
+909|VI ESTAS LA ORAKOLO
+910|Vi ne konas la demandon.
+911|Sed vi havas tri indicojn.
+912|La Bufono
+913|Esti suspektinda. Kun stilo.
+914|Li respondas «3 horojn» al demando pri duŝo, hezitas, kontraŭdiras sin… Se la grupo akuzas lin, li gajnas.
+915|Esti akuzita.
+916|Havas la demandon de la plimulto kaj ludas nur por si.
+917|Komuna voĉdono: esti elektita. Sekreta voĉdono: ricevi pli ol duonon de la donitaj voĉoj. Sukceso: +3.
+918|Ne kalkuliĝas kiel suspektato: akuzi lin estas eraro por la plimulto.
+919|VI ESTAS LA BUFONO
+920|Via celo ne estas trovi la entrudulon.
+921|Via celo estas igi ilin kredi, ke temas pri vi.
+922|La Vetanto (eksigita)
+923|Vetas pri la venkonto.
+924|Rolo forigita el la ludo.
+925|Diveni, kiu flanko venkos.
+926|Antaŭ la voĉdono, li sekrete vetas pri la venko de la plimulto aŭ de la entruduloj.
+927|Ĝusta veto: +3. Parta venko de la plimulto: +1 kia ajn la veto. Malĝusta veto: 0.
+928|Por konservi la sekreton, ĉiuj faras prognozon: nur tiu de la Vetanto kalkuliĝas.
+929|Ne kalkuliĝas kiel suspektato.
+930|VI ESTAS LA VETANTO
+931|Vi havas la demandon de la plimulto, sed vi ludas por vi mem.
+932|Antaŭ la voĉdono, vi sekrete vetos pri la venkonta flanko.
+933|La Marioneto
+934|Trudita respondo. Nul suspekto.
+935|La apo trudas al li «ombrelon». Li diras ĝin tiel, kiel ĝi estas, kaj poste pravigas: «Nu jes, mi ĉiam kunportas unu, por ĉiu okazo!» Ne akuzita? Li gajnas.
+936|Diri la truditan respondon… sen esti akuzita.
+937|Ricevas la demandon de la plimulto kaj respondon truditan de la apo, elektitan por soni ekster la temo. Li devas diri ĝin vorton post vorto, poste konvinki ĉiujn, ke li ne estas entrudulo.
+938|Ne akuzita: +3. Akuzita: 0, kaj la plimulto malŝparis akuzon kontraŭ senkulpulo.
+939|Devas diri ĝuste la truditan respondon.
+940|VI ESTAS LA MARIONETO
+941|La apo tiras la fadenojn.
+942|Kiam venos via vico, diru ĝuste ĉi tiun respondon… poste trovu manieron ne esti akuzita.
+943|La Kameleono
+944|Elektu vian flankon. Sekrete.
+945|Antaŭ ol vidi sian demandon, li elektas «entrudulo»: li ricevas la demandon de la entruduloj kaj gajnas kun ili, se li ne estas malkaŝita.
+946|Venki kun la elektita flanko.
+947|Sekrete elektas aliĝi al la entruduloj aŭ al la plimulto, poste ricevas la demandon de la elektita flanko.
+948|La venko de la elektita flanko. Ĉe la entruduloj, li estas malkaŝenda suspektato.
+949|La elekto estas definitiva.
+950|Neniam vidas ambaŭ demandojn.
+951|VI ESTAS LA KAMELEONO
+952|Elektu vian flankon. Neniu scios kiun.
+953|La paciento nulo
+954|Ĉio komenciĝas per li.
+955|Li havas «Kiom da minutoj vi povas atendi buson?». Inter du raŭndoj, dum ĉiuj havas fermitajn okulojn, li infektas Léa, kiu ricevas la saman demandon.
+956|Infekti ludantojn sen esti rimarkita.
+957|Inter du raŭndoj de respondoj, dum ĉiuj fermas la okulojn, li infektas ludanton, kiu ricevas lian demandon kaj aliĝas al lia flanko.
+958|+2 se ne akuzita, +1 por ĉiu infektito ne malkaŝita.
+959|Nur en Virusa reĝimo.
+960|VI ESTAS LA PACIENTO NULO
+961|Inter la raŭndoj, vi infektos aliajn ludantojn.
+962|Infektita
+963|Transiris al la alia flanko.
+964|Léa respondis «10 minutojn» al la demando pri duŝo. Infektite, ŝi ricevas tiun pri buso: en la sekva raŭndo ŝi devas gliti al «15 minutoj» sen perfidi sin.
+965|Ricevas la demandon de la paciento nulo meze de la ludo kaj nun ludas por la viruso.
+966|Kiel entrudulo: +2 se ne akuzita.
+967|VI ESTAS INFEKTITA
+968|Via demando ĵus ŝanĝiĝis.
+969|Nun vi ludas por la viruso.
+970|loko
+971|nombro
+972|daŭro aŭ horo
+973|io por manĝi aŭ trinki
+974|objekto
+975|agado
+976|besto
+977|koloro
+978|marko aŭ apo
+979|nomo
+980|titolo de filmo, serio aŭ ludo
+981|io muzika (kanto, artisto, instrumento…)
+982|profesio
+983|vorto aŭ mallonga esprimo
+984|mallonga respondo
+985|Plej ofte 1 aŭ 2 entruduloj (pli en grandaj grupoj), foje neniu.
+986|Pikanta
+987|Pli da ludoj kun pluraj entruduloj.
+988|Neantaŭvidebla
+989|Ĉiu nombro havas la saman ŝancon.
+990|Necesas almenaŭ {n} ludantoj.
+991|Maksimume {n} ludantoj.
+992|Ludanto {n} ne havas nomon.
+993|«{name}…» estas pli longa ol {n} signoj.
+994|Du ludantoj nomiĝas «{name}». Aldonu inicialon por distingi ilin.
+995|La Virusa reĝimo ludiĝas ekde {n} ludantoj: necesas sufiĉe da homoj por infekti.
+996|Nevalida nombro por {role}.
+997|{role}: maksimume {n}.
+998|Pli da specialaj roloj ol ludantoj.
+999|Kun {players} ludantoj, maksimume {n} speciala rolo por ke la ludo restu klara ({chosen} elektitaj).
+1000|Kun {players} ludantoj, maksimume {n} specialaj roloj por ke la ludo restu klara ({chosen} elektitaj).
+@fo
+901|Orakkulið
+902|Eingin spurningur. Trý ábendingar.
+903|Tær trý ábendingarnar: „kl. 7“, „8.30“, „kl. 9“. Tað gitir, at tað snýr seg um at vakna, og byrjar sjálvsikurt við „kl. 8“.
+904|Blanda seg við tey sakleysu uttan at verða kent aftur.
+905|Fær ongan spurning, men sær trý møgulig svar uppá spurning meirilutans. Tað skal sjálvt gita evnið og finna upp á eitt trúligt svar.
+906|Øvugt Falskaranum kann tað svara fyrst.
+907|Einki evni eftir svarið.
+908|Krevur spurningar við dømum um svar (pakkin Klassiskt).
+909|TÚ ERT ORAKKULIÐ
+910|Tú veitst ikki spurningin.
+911|Men tú hevur trý ábendingar.
+912|Narrurin
+913|Vera grunsamur. Við stíli.
+914|Hann svarar „3 tímar“ uppá ein spurning um brúsu, ivast, sigur seg sjálvan ímóti… Um bólkurin skuldsetir hann, vinnur hann.
+915|Verða skuldsettur.
+916|Hevur spurning meirilutans og spælir bert fyri seg sjálvan.
+917|Felags atkvøðugreiðsla: verða útpeikaður. Loynilig atkvøðugreiðsla: fáa meira enn helvtina av greiddu atkvøðunum. Eydnast: +3.
+918|Telur ikki sum grunaður: at skuldseta hann er ein feilur hjá meirilutanum.
+919|TÚ ERT NARRURIN
+920|Málið hjá tær er ikki at finna átrokaran.
+921|Málið hjá tær er at fáa tey at halda, at tað er tú.
+922|Veddarin (tikin úr spælinum)
+923|Veddar uppá vinnaran.
+924|Leikluturin er tikin úr spælinum.
+925|Gita, hvør liðurin vinnur.
+926|Áðrenn atkvøðugreiðsluna veddar hann loyniliga uppá sigur hjá meirilutanum ella átrokarunum.
+927|Rætt veddingur: +3. Partssigur hjá meirilutanum: +1 óansæð veddingina. Skeivt veddingur: 0.
+928|Fyri at goyma loyndarmálið gita øll: bert gitingin hjá Veddaranum telur.
+929|Telur ikki sum grunaður.
+930|TÚ ERT VEDDARIN
+931|Tú hevur spurning meirilutans, men tú spælir fyri teg sjálvan.
+932|Áðrenn atkvøðugreiðsluna veddar tú loyniliga uppá liðið, sum vinnur.
+933|Marionettin
+934|Eitt álagt svar. Null grunur.
+935|Appin leggur honum á „ein regnskjól“. Hann sigur tað, sum tað er, og greiðir síðan frá: „Ja, eg havi altíð ein við, um so er!“ Ikki skuldsettur? Hann vinnur.
+936|Siga álagda svarið… uttan at verða skuldsettur.
+937|Fær spurning meirilutans og eitt svar, sum appin leggur á, valt fyri at ljóða burturvið. Hann skal siga tað orð fyri orð og síðan sannføra øll um, at hann ikki er átrokari.
+938|Ikki skuldsettur: +3. Skuldsettur: 0, og meirilutin hevur spilt eina skuldseting uppá ein sakleysan.
+939|Skal siga álagda svarið neyvt.
+940|TÚ ERT MARIONETTIN
+941|Appin togar í tráðirnar.
+942|Tá ið tað er tín tørn, sig júst hetta svarið… og finn so ein hátt at sleppa undan skuldseting.
+943|Kamelónin
+944|Vel lið. Loyniliga.
+945|Áðrenn hon sær sín spurning, velur hon „átrokari“: hon fær spurning átrokaranna og vinnur við teimum, um hon ikki verður avdúkað.
+946|Vinna við valda liðnum.
+947|Velur loyniliga at fara saman við átrokarunum ella meirilutanum og fær síðan spurningin hjá valda liðnum.
+948|Sigur valda liðsins. Hjá átrokarunum er hon ein grunaður, ið skal avdúkast.
+949|Valið er endaligt.
+950|Sær ongantíð báðar spurningarnar.
+951|TÚ ERT KAMELÓNIN
+952|Vel lið. Eingin fær at vita hvørt.
+953|Sjúklingur null
+954|Alt byrjar hjá honum.
+955|Hann hevur „Hvussu nógvar minuttir kanst tú bíða eftir einum bussi?“. Millum tvey umfør, meðan øll hava eyguni afturlatin, smittar hann Léa, sum fær sama spurning.
+956|Smitta spælarar uttan at verða varnaður.
+957|Millum tvey svarumfør, meðan øll lata eyguni aftur, smittar hann ein spælara, sum fær hansara spurning og fer yvir á hansara lið.
+958|+2 um ikki skuldsettur, +1 fyri hvønn smittaðan, sum ikki verður avdúkaður.
+959|Bert í Virus-hátti.
+960|TÚ ERT SJÚKLINGUR NULL
+961|Millum umførini fert tú at smitta aðrar spælarar.
+962|Smittaður
+963|Farin yvir á hitt liðið.
+964|Léa svaraði „10 minuttir“ uppá brúsuspurningin. Tá ið hon er smittað, fær hon bussspurningin: í næsta umfari má hon glíða ímóti „15 minuttum“ uttan at koma upp um seg.
+965|Fær spurningin hjá sjúklingi null mitt í spælinum og spælir nú fyri virusið.
+966|Sum ein átrokari: +2 um ikki skuldsettur.
+967|TÚ ERT SMITTAÐUR
+968|Spurningur tín er júst broyttur.
+969|Nú spælir tú fyri virusið.
+970|eitt stað
+971|eitt tal
+972|eitt tíðarbil ella eitt klokkuslag
+973|okkurt at eta ella drekka
+974|ein lutur
+975|eitt virksemi
+976|eitt djór
+977|ein litur
+978|eitt merki ella ein app
+979|eitt navn
+980|heiti á filmi, røð ella spæli
+981|okkurt við tónleiki (sangur, listafólk, ljóðfæri…)
+982|eitt starv
+983|eitt orð ella ein stuttur orðingur
+984|eitt stutt svar
+985|Oftast 1 ella 2 átrokarar (fleiri í stórum bólkum), stundum eingin.
+986|Kryddað
+987|Fleiri spøl við fleiri átrokarum.
+988|Óútrokniligt
+989|Øll tøl hava somu møguleika.
+990|Tað krevst í minsta lagi {n} spælarar.
+991|Í mesta lagi {n} spælarar.
+992|Spælari {n} hevur einki navn.
+993|„{name}…“ er longri enn {n} tekn.
+994|Tveir spælarar eita „{name}“. Legg ein forbókstav afturat fyri at skilja teir sundur.
+995|Virus-háttur verður spældur frá {n} spælarum: tað mugu vera nóg mong at smitta.
+996|Ógyldugt tal fyri {role}.
+997|{role}: í mesta lagi {n}.
+998|Fleiri serligir leiklutir enn spælarar.
+999|Við {players} spælarum í mesta lagi {n} serligur leiklutur, so spælið verður greitt ({chosen} valdir).
+1000|Við {players} spælarum í mesta lagi {n} serligir leiklutir, so spælið verður greitt ({chosen} valdir).
+@fa
+901|هاتف
+902|بی‌سؤال. سه سرنخ.
+903|سه سرنخش: «۷ صبح»، «۸:۳۰»، «۹ صبح». حدس می‌زند موضوع بیدار شدن است و با اطمینان با «۸ صبح» شروع می‌کند.
+904|قاطی بی‌گناهان شدن بدون اینکه شناسایی شود.
+905|سؤالی نمی‌گیرد، اما سه جواب ممکن برای سؤال اکثریت را می‌بیند. خودش باید موضوع را حدس بزند و جوابی باورپذیر بسازد.
+906|برخلاف شیاد، می‌تواند اول جواب بدهد.
+907|بعد از جواب دادن هیچ قدرتی ندارد.
+908|به سؤال‌هایی با جواب‌های نمونه نیاز دارد (بستهٔ کلاسیک).
+909|تو هاتف هستی
+910|سؤال را نمی‌دانی.
+911|اما سه سرنخ داری.
+912|دلقک
+913|مشکوک باش. با سبک.
+914|به سؤالی دربارهٔ دوش جواب می‌دهد «۳ ساعت»، مکث می‌کند، حرف خودش را نقض می‌کند… اگر گروه متهمش کند، می‌برد.
+915|متهم شدن.
+916|سؤال اکثریت را دارد و فقط برای خودش بازی می‌کند.
+917|رأی‌گیری جمعی: انتخاب شدن. رأی‌گیری مخفی: گرفتن بیش از نیمی از رأی‌ها. موفقیت: +۳.
+918|مظنون حساب نمی‌شود: متهم کردنش برای اکثریت اشتباه است.
+919|تو دلقک هستی
+920|هدفت پیدا کردن نفوذی نیست.
+921|هدفت این است که فکر کنند خود تویی.
+922|قمارباز (کنارگذاشته‌شده)
+923|روی برنده شرط می‌بندد.
+924|این نقش از بازی حذف شده است.
+925|حدس زدن اینکه کدام گروه می‌برد.
+926|قبل از رأی‌گیری، مخفیانه روی پیروزی اکثریت یا نفوذی‌ها شرط می‌بندد.
+927|شرط درست: +۳. پیروزی نسبی اکثریت: +۱ هر شرطی که باشد. شرط اشتباه: ۰.
+928|برای حفظ راز، همه پیش‌بینی می‌کنند: فقط پیش‌بینی قمارباز حساب می‌شود.
+929|مظنون حساب نمی‌شود.
+930|تو قمارباز هستی
+931|سؤال اکثریت را داری، اما برای خودت بازی می‌کنی.
+932|قبل از رأی‌گیری، مخفیانه روی گروه برنده شرط می‌بندی.
+933|عروسک خیمه‌شب‌بازی
+934|جوابی تحمیلی. صفر شک.
+935|برنامه «یک چتر» را به او تحمیل می‌کند. همان را می‌گوید و بعد توجیه می‌کند: «خب آره، همیشه یکی همراهم است، محض احتیاط!» متهم نشد؟ برد.
+936|گفتن جواب تحمیلی… بدون متهم شدن.
+937|سؤال اکثریت و جوابی را که برنامه تحمیل می‌کند می‌گیرد؛ جوابی که طوری انتخاب شده که بی‌ربط به نظر برسد. باید کلمه به کلمه بگویدش و بعد همه را قانع کند که نفوذی نیست.
+938|متهم نشده: +۳. متهم شده: ۰، و اکثریت یک اتهام را روی یک بی‌گناه هدر داده است.
+939|باید دقیقاً جواب تحمیلی را بگوید.
+940|تو عروسک خیمه‌شب‌بازی هستی
+941|برنامه نخ‌ها را می‌کشد.
+942|وقتی نوبتت شد، دقیقاً همین جواب را بگو… بعد راهی پیدا کن که متهم نشوی.
+943|آفتاب‌پرست
+944|گروهت را انتخاب کن. مخفیانه.
+945|قبل از دیدن سؤالش، «نفوذی» را انتخاب می‌کند: سؤال نفوذی‌ها را می‌گیرد و اگر افشا نشود، همراه آن‌ها می‌برد.
+946|بردن با گروهی که انتخاب کرده.
+947|مخفیانه انتخاب می‌کند که به نفوذی‌ها بپیوندد یا به اکثریت، و بعد سؤال گروه انتخاب‌شده را می‌گیرد.
+948|پیروزی گروه انتخاب‌شده. در طرف نفوذی‌ها، مظنونی است که باید افشا شود.
+949|انتخاب قطعی است.
+950|هیچ‌وقت هر دو سؤال را نمی‌بیند.
+951|تو آفتاب‌پرست هستی
+952|گروهت را انتخاب کن. هیچ‌کس نمی‌فهمد کدام.
+953|بیمار صفر
+954|همه‌چیز از او شروع می‌شود.
+955|سؤالش این است: «چند دقیقه می‌توانی منتظر اتوبوس بمانی؟». بین دو دور، وقتی چشم همه بسته است، لئا را آلوده می‌کند و لئا همان سؤال را می‌گیرد.
+956|آلوده کردن بازیکن‌ها بدون اینکه لو برود.
+957|بین دو دور جواب، وقتی همه چشم‌هایشان را می‌بندند، یک بازیکن را آلوده می‌کند که سؤال او را می‌گیرد و به گروهش می‌پیوندد.
+958|+۲ اگر متهم نشود، +۱ برای هر آلوده‌ای که افشا نشود.
+959|فقط در حالت ویروس.
+960|تو بیمار صفر هستی
+961|بین دورها، بازیکن‌های دیگر را آلوده می‌کنی.
+962|آلوده
+963|به طرف دیگر رفته.
+964|لئا به سؤال دوش جواب می‌داد «۱۰ دقیقه». وقتی آلوده شد، سؤال اتوبوس را می‌گیرد: در دور بعد باید آرام‌آرام به سمت «۱۵ دقیقه» برود بی‌آنکه لو برود.
+965|وسط بازی سؤال بیمار صفر را می‌گیرد و حالا برای ویروس بازی می‌کند.
+966|مثل یک نفوذی: +۲ اگر متهم نشود.
+967|تو آلوده شده‌ای
+968|سؤالت همین الان عوض شد.
+969|حالا برای ویروس بازی می‌کنی.
+970|یک مکان
+971|یک عدد
+972|یک مدت یا یک ساعت
+973|چیزی برای خوردن یا نوشیدن
+974|یک شیء
+975|یک فعالیت
+976|یک حیوان
+977|یک رنگ
+978|یک برند یا یک اپ
+979|یک اسم
+980|نام یک فیلم، سریال یا بازی
+981|چیزی مربوط به موسیقی (آهنگ، خواننده، ساز…)
+982|یک شغل
+983|یک کلمه یا یک عبارت کوتاه
+984|یک جواب کوتاه
+985|معمولاً ۱ یا ۲ نفوذی (در گروه‌های بزرگ بیشتر)، گاهی هیچ.
+986|تند و تیز
+987|بازی‌های بیشتر با چند نفوذی.
+988|غیرقابل پیش‌بینی
+989|همهٔ تعدادها شانس برابر دارند.
+990|دست‌کم {n} بازیکن لازم است.
+991|حداکثر {n} بازیکن.
+992|بازیکن {n} اسم ندارد.
+993|«{name}…» بیشتر از {n} نویسه است.
+994|دو بازیکن اسمشان «{name}» است. یک حرف اول اضافه کنید تا از هم جدا شوند.
+995|حالت ویروس از {n} بازیکن به بالا بازی می‌شود: باید آدم کافی برای آلوده شدن باشد.
+996|تعداد نامعتبر برای {role}.
+997|{role}: حداکثر {n}.
+998|نقش‌های ویژه بیشتر از بازیکن‌هاست.
+999|با {players} بازیکن، حداکثر {n} نقش ویژه تا بازی روشن بماند ({chosen} انتخاب‌شده).
+1000|با {players} بازیکن، حداکثر {n} نقش ویژه تا بازی روشن بماند ({chosen} انتخاب‌شده).

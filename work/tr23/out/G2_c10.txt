@@ -1,0 +1,404 @@
+@nb
+901|Orakelet
+902|Ikke noe spørsmål. Tre spor.
+903|De tre sporene: «kl. 7», «8.30», «kl. 9». Orakelet gjetter at det handler om å stå opp, og åpner selvsikkert med «kl. 8».
+904|Gli inn blant de uskyldige uten å bli identifisert.
+905|Får ikke noe spørsmål, men ser tre mulige svar på flertallets spørsmål. Opp til Orakelet å gjette temaet og finne på et troverdig svar.
+906|I motsetning til Bedrageren kan Orakelet svare først.
+907|Ingen evne etter svaret.
+908|Krever spørsmål med eksempelsvar (pakken Klassisk).
+909|DU ER ORAKELET
+910|Du vet ikke spørsmålet.
+911|Men du har tre spor.
+912|Narren
+913|Vær mistenkelig. Med stil.
+914|Svarer «3 timer» på et dusjspørsmål, nøler, motsier seg selv … Hvis gruppen anklager Narren, vinner den.
+915|Bli anklaget.
+916|Har flertallets spørsmål og spiller bare for seg selv.
+917|Felles avstemning: bli pekt ut. Hemmelig avstemning: få mer enn halvparten av de avgitte stemmene. Lykkes: +3.
+918|Teller ikke som mistenkt: å anklage Narren er en feil for flertallet.
+919|DU ER NARREN
+920|Målet ditt er ikke å finne inntrengeren.
+921|Målet ditt er å få dem til å tro at det er deg.
+922|Spilleren (pensjonert)
+923|Satser på vinneren.
+924|Rollen er fjernet fra spillet.
+925|Gjette hvilken side som vinner.
+926|Før avstemningen satser Spilleren i hemmelighet på at flertallet eller inntrengerne vinner.
+927|Riktig veddemål: +3. Delvis seier for flertallet: +1 uansett veddemål. Feil veddemål: 0.
+928|For å bevare hemmeligheten tipper alle: bare Spillerens tips teller.
+929|Teller ikke som mistenkt.
+930|DU ER SPILLEREN
+931|Du har flertallets spørsmål, men du spiller for deg selv.
+932|Før avstemningen satser du i hemmelighet på den vinnende siden.
+933|Marionetten
+934|Et påtvunget svar. Null mistanke.
+935|Appen påtvinger «en paraply». Marionetten sier det som det er og forklarer: «Ja, jeg har alltid med meg en, for sikkerhets skyld!» Ikke anklaget? Seier.
+936|Si det påtvungne svaret … uten å bli anklaget.
+937|Får flertallets spørsmål og et svar påtvunget av appen, valgt for å høres malplassert ut. Det må sies ord for ord, og så må alle overbevises om at man ikke er inntrenger.
+938|Ikke anklaget: +3. Anklaget: 0, og flertallet har kastet bort en anklage på en uskyldig.
+939|Må si nøyaktig det påtvungne svaret.
+940|DU ER MARIONETTEN
+941|Appen trekker i trådene.
+942|Når det er din tur, si nøyaktig dette svaret … og finn så en måte å unngå å bli anklaget på.
+943|Kameleonen
+944|Velg side. I hemmelighet.
+945|Før den ser spørsmålet sitt, velger den «inntrenger»: den får inntrengernes spørsmål og vinner med dem hvis den ikke blir avslørt.
+946|Vinne med den valgte siden.
+947|Velger i hemmelighet å bli med inntrengerne eller flertallet, og får så den valgte sidens spørsmål.
+948|Den valgte sidens seier. På inntrengernes side er den en mistenkt som skal avsløres.
+949|Valget er endelig.
+950|Ser aldri begge spørsmålene.
+951|DU ER KAMELEONEN
+952|Velg side. Ingen vil vite hvilken.
+953|Pasient null
+954|Alt starter med pasient null.
+955|Har «Hvor mange minutter kan du vente på en buss?». Mellom to runder, mens alle har øynene lukket, smitter pasient null Léa, som får det samme spørsmålet.
+956|Smitte spillere uten å bli oppdaget.
+957|Mellom to svarrunder, mens alle lukker øynene, smittes en spiller, som får samme spørsmål og går over på samme side.
+958|+2 hvis ikke anklaget, +1 per smittet som ikke blir avslørt.
+959|Bare i Virusmodus.
+960|DU ER PASIENT NULL
+961|Mellom rundene skal du smitte andre spillere.
+962|Smittet
+963|Gått over til den andre siden.
+964|Léa svarte «10 minutter» på dusjspørsmålet. Når hun er smittet, får hun bussspørsmålet: neste runde må hun gli over mot «15 minutter» uten å avsløre seg.
+965|Får pasient nulls spørsmål midt i spillet og spiller nå for viruset.
+966|Som en inntrenger: +2 hvis ikke anklaget.
+967|DU ER SMITTET
+968|Spørsmålet ditt har nettopp endret seg.
+969|Nå spiller du for viruset.
+970|et sted
+971|et tall
+972|en varighet eller et klokkeslett
+973|noe å spise eller drikke
+974|en gjenstand
+975|en aktivitet
+976|et dyr
+977|en farge
+978|et merke eller en app
+979|et navn
+980|en tittel på en film, serie eller et spill
+981|noe med musikk (sang, artist, instrument …)
+982|et yrke
+983|et ord eller et kort uttrykk
+984|et kort svar
+985|Som regel 1 eller 2 inntrengere (flere i store grupper), noen ganger ingen.
+986|Krydret
+987|Flere spill med flere inntrengere.
+988|Uforutsigbart
+989|Alle antall har like stor sjanse.
+990|Det trengs minst {n} spillere.
+991|Maks {n} spillere.
+992|Spiller {n} har ikke noe navn.
+993|«{name} …» er lengre enn {n} tegn.
+994|To spillere heter «{name}». Legg til en forbokstav for å skille dem.
+995|Virusmodus krever minst {n} spillere: det må være nok folk å smitte.
+996|Ugyldig antall for {role}.
+997|{role}: maks {n}.
+998|Flere spesialroller enn spillere.
+999|Med {players} spillere maks {n} spesialrolle for at spillet skal være oversiktlig ({chosen} valgt).
+1000|Med {players} spillere maks {n} spesialroller for at spillet skal være oversiktlig ({chosen} valgt).
+@fi
+901|Oraakkeli
+902|Ei kysymystä. Kolme vihjettä.
+903|Sen kolme vihjettä: ”klo 7”, ”8.30”, ”klo 9”. Se arvaa aiheen olevan heräämisestä ja aloittaa itsevarmasti: ”klo 8”.
+904|Sulautua viattomien joukkoon tulematta tunnistetuksi.
+905|Ei saa kysymystä, mutta näkee kolme mahdollista vastausta enemmistön kysymykseen. Sen tehtävä on arvata aihe ja keksiä uskottava vastaus.
+906|Toisin kuin Huijari, se voi vastata ensimmäisenä.
+907|Ei kykyä vastaamisen jälkeen.
+908|Tarvitsee kysymyksiä, joissa on esimerkkivastaukset (Klassinen-paketti).
+909|OLET ORAAKKELI
+910|Et tiedä kysymystä.
+911|Mutta sinulla on kolme vihjettä.
+912|Narri
+913|Ole epäilyttävä. Tyylillä.
+914|Hän vastaa suihkukysymykseen ”3 tuntia”, epäröi, sotkeutuu omiin sanoihinsa… Jos ryhmä syyttää häntä, hän voittaa.
+915|Joutua syytetyksi.
+916|Hänellä on enemmistön kysymys ja hän pelaa vain itselleen.
+917|Yhteinen äänestys: tulla valituksi. Salainen äänestys: saada yli puolet annetuista äänistä. Onnistuminen: +3.
+918|Ei lasketa epäillyksi: hänen syyttämisensä on enemmistön virhe.
+919|OLET NARRI
+920|Tavoitteesi ei ole löytää tunkeilijaa.
+921|Tavoitteesi on saada muut uskomaan, että se olet sinä.
+922|Pelaaja (poistettu)
+923|Lyö vetoa voittajasta.
+924|Rooli poistettu pelistä.
+925|Arvata, kumpi puoli voittaa.
+926|Ennen äänestystä hän lyö salaa vetoa enemmistön tai tunkeilijoiden voitosta.
+927|Oikea veto: +3. Enemmistön osittainen voitto: +1 vedosta riippumatta. Väärä veto: 0.
+928|Salaisuuden säilyttämiseksi kaikki veikkaavat: vain Pelaajan veikkaus lasketaan.
+929|Ei lasketa epäillyksi.
+930|OLET PELAAJA
+931|Sinulla on enemmistön kysymys, mutta pelaat itsellesi.
+932|Ennen äänestystä lyöt salaa vetoa voittavasta puolesta.
+933|Marionetti
+934|Pakotettu vastaus. Nolla epäilyä.
+935|Sovellus pakottaa hänelle ”sateenvarjon”. Hän sanoo sen sellaisenaan ja perustelee: ”No joo, minulla on aina yksi mukana varmuuden vuoksi!” Ei syytetty? Voitto.
+936|Sanoa pakotettu vastaus… joutumatta syytetyksi.
+937|Saa enemmistön kysymyksen ja sovelluksen pakottaman vastauksen, joka on valittu kuulostamaan aiheen ohi menevältä. Se on sanottava sanasta sanaan ja vakuutettava sitten kaikki, ettei ole tunkeilija.
+938|Ei syytetty: +3. Syytetty: 0, ja enemmistö tuhlasi syytöksen viattomaan.
+939|Pakotettu vastaus on sanottava tarkalleen.
+940|OLET MARIONETTI
+941|Sovellus vetelee naruista.
+942|Vuorollasi sano tarkalleen tämä vastaus… ja keksi sitten, miten vältät syytökset.
+943|Kameleontti
+944|Valitse puolesi. Salaa.
+945|Ennen kuin se näkee kysymyksensä, se valitsee ”tunkeilija”: se saa tunkeilijoiden kysymyksen ja voittaa heidän kanssaan, jos sitä ei paljasteta.
+946|Voittaa valitsemansa puolen kanssa.
+947|Valitsee salaa, liittyykö tunkeilijoihin vai enemmistöön, ja saa sitten valitun puolen kysymyksen.
+948|Valitun puolen voitto. Tunkeilijoiden puolella se on paljastettava epäilty.
+949|Valinta on lopullinen.
+950|Ei koskaan näe molempia kysymyksiä.
+951|OLET KAMELEONTTI
+952|Valitse puolesi. Kukaan ei saa tietää kumman.
+953|Potilas nolla
+954|Kaikki alkaa hänestä.
+955|Hänellä on ”Montako minuuttia jaksat odottaa bussia?”. Kahden kierroksen välissä, kun kaikilla on silmät kiinni, hän tartuttaa Léan, joka saa saman kysymyksen.
+956|Tartuttaa pelaajia jäämättä kiinni.
+957|Kahden vastauskierroksen välissä, kun kaikki sulkevat silmänsä, hän tartuttaa pelaajan, joka saa hänen kysymyksensä ja siirtyy hänen puolelleen.
+958|+2 jos ei syytetä, +1 jokaisesta paljastumattomasta tartunnan saaneesta.
+959|Vain Virus-tilassa.
+960|OLET POTILAS NOLLA
+961|Kierrosten välissä tartutat muita pelaajia.
+962|Tartunnan saanut
+963|Siirtynyt toiselle puolelle.
+964|Léa vastasi suihkukysymykseen ”10 minuuttia”. Tartunnan jälkeen hän saa bussikysymyksen: seuraavalla kierroksella hänen on liu’uttava kohti ”15 minuuttia” paljastamatta itseään.
+965|Saa potilas nollan kysymyksen kesken pelin ja pelaa nyt viruksen puolella.
+966|Kuten tunkeilija: +2 jos ei syytetä.
+967|OLET SAANUT TARTUNNAN
+968|Kysymyksesi vaihtui juuri.
+969|Pelaat nyt viruksen puolella.
+970|paikka
+971|luku
+972|kesto tai kellonaika
+973|jotain syötävää tai juotavaa
+974|esine
+975|toiminta
+976|eläin
+977|väri
+978|merkki tai sovellus
+979|nimi
+980|elokuvan, sarjan tai pelin nimi
+981|jotain musiikkiin liittyvää (kappale, artisti, soitin…)
+982|ammatti
+983|sana tai lyhyt ilmaus
+984|lyhyt vastaus
+985|Yleensä 1–2 tunkeilijaa (isoissa ryhmissä enemmän), joskus ei yhtään.
+986|Tulinen
+987|Enemmän pelejä, joissa on useita tunkeilijoita.
+988|Arvaamaton
+989|Jokaisella määrällä on sama todennäköisyys.
+990|Tarvitaan vähintään {n} pelaajaa.
+991|Enintään {n} pelaajaa.
+992|Pelaajalla {n} ei ole nimeä.
+993|”{name}…” on pidempi kuin {n} merkkiä.
+994|Kahden pelaajan nimi on ”{name}”. Lisää alkukirjain erottaaksesi heidät.
+995|Virus-tila vaatii vähintään {n} pelaajaa: tartutettavia on oltava tarpeeksi.
+996|Virheellinen määrä: {role}.
+997|{role}: enintään {n}.
+998|Enemmän erikoisrooleja kuin pelaajia.
+999|{players} pelaajalla enintään {n} erikoisrooli, jotta peli pysyy selkeänä ({chosen} valittu).
+1000|{players} pelaajalla enintään {n} erikoisroolia, jotta peli pysyy selkeänä ({chosen} valittu).
+@hu
+901|Az Orákulum
+902|Nincs kérdés. Három nyom.
+903|A három nyoma: „7:00”, „8:30”, „9:00”. Kitalálja, hogy az ébredésről van szó, és magabiztosan kezd: „8:00”.
+904|Beolvadni az ártatlanok közé anélkül, hogy felismernék.
+905|Nem kap kérdést, de lát három lehetséges választ a többség kérdésére. Neki kell kitalálnia a témát és egy hihető választ.
+906|A Szélhámossal ellentétben válaszolhat elsőként.
+907|A válasz után nincs képessége.
+908|Mintaválaszos kérdések kellenek hozzá (Klasszikus csomag).
+909|TE VAGY AZ ORÁKULUM
+910|Nem ismered a kérdést.
+911|De van három nyomod.
+912|A Bolond
+913|Legyél gyanús. Stílusosan.
+914|Egy zuhanyzós kérdésre azt feleli, „3 óra”, habozik, ellentmond magának… Ha a csoport megvádolja, nyer.
+915|Hogy megvádolják.
+916|A többség kérdését kapja, és csak magának játszik.
+917|Közös szavazás: őt jelöljék ki. Titkos szavazás: kapja meg a leadott szavazatok több mint felét. Siker: +3.
+918|Nem számít gyanúsítottnak: ha megvádolják, a többség hibázik.
+919|TE VAGY A BOLOND
+920|Nem az a célod, hogy megtaláld a betolakodót.
+921|Az a célod, hogy azt higgyék, te vagy az.
+922|A Fogadó (kivezetve)
+923|A győztesre fogad.
+924|A szerep kikerült a játékból.
+925|Kitalálni, melyik oldal nyer.
+926|A szavazás előtt titokban fogad a többség vagy a betolakodók győzelmére.
+927|Jó tipp: +3. A többség részleges győzelme: +1 a tipptől függetlenül. Rossz tipp: 0.
+928|A titok megőrzéséhez mindenki tippel: csak a Fogadó tippje számít.
+929|Nem számít gyanúsítottnak.
+930|TE VAGY A FOGADÓ
+931|A többség kérdése a tiéd, de magadnak játszol.
+932|A szavazás előtt titokban fogadsz a győztes oldalra.
+933|A Báb
+934|Kötelező válasz. Nulla gyanú.
+935|Az app rákényszeríti: „egy esernyő”. Kimondja, ahogy van, majd megmagyarázza: „Hát igen, mindig van nálam egy, biztos, ami biztos!” Nem vádolják meg? Nyer.
+936|Kimondani a kötelező választ… úgy, hogy ne vádolják meg.
+937|A többség kérdését kapja, és egy, az app által előírt választ, amelyet úgy választottak, hogy témán kívülinek hangozzon. Szóról szóra ki kell mondania, aztán meggyőzni mindenkit, hogy nem betolakodó.
+938|Nem vádolták meg: +3. Megvádolták: 0, és a többség elpazarolt egy vádat egy ártatlanra.
+939|Pontosan a kötelező választ kell mondania.
+940|TE VAGY A BÁB
+941|Az app mozgatja a szálakat.
+942|Amikor rád kerül a sor, pontosan ezt a választ mondd… aztán találd ki, hogyan kerülheted el a vádat.
+943|A Kaméleon
+944|Válassz oldalt. Titokban.
+945|Mielőtt meglátná a kérdését, a „betolakodó” lehetőséget választja: megkapja a betolakodók kérdését, és velük nyer, ha nem leplezik le.
+946|A választott oldallal nyerni.
+947|Titokban eldönti, hogy a betolakodókhoz vagy a többséghez csatlakozik, majd megkapja a választott oldal kérdését.
+948|A választott oldal győzelme. A betolakodók oldalán leleplezendő gyanúsított.
+949|A választás végleges.
+950|Soha nem látja mindkét kérdést.
+951|TE VAGY A KAMÉLEON
+952|Válassz oldalt. Senki sem fogja tudni, melyiket.
+953|A nulladik páciens
+954|Minden vele kezdődik.
+955|Az ő kérdése: „Hány percet tudsz várni egy buszra?”. Két kör között, amikor mindenkinek csukva a szeme, megfertőzi Léát, aki ugyanezt a kérdést kapja.
+956|Fertőzni a játékosokat úgy, hogy ne bukjon le.
+957|Két válaszkör között, amíg mindenki becsukja a szemét, megfertőz egy játékost, aki megkapja a kérdését, és átáll az oldalára.
+958|+2, ha nem vádolják meg, +1 minden le nem leplezett fertőzöttért.
+959|Csak Vírus módban.
+960|TE VAGY A NULLADIK PÁCIENS
+961|A körök között más játékosokat fogsz megfertőzni.
+962|Fertőzött
+963|Átállt a másik oldalra.
+964|Léa „10 perccel” válaszolt a zuhanyzós kérdésre. Fertőzés után a buszos kérdést kapja: a következő körben a „15 perc” felé kell csúsznia anélkül, hogy lebukna.
+965|Játék közben megkapja a nulladik páciens kérdését, és mostantól a vírusnak játszik.
+966|Mint egy betolakodó: +2, ha nem vádolják meg.
+967|FERTŐZÖTT LETTÉL
+968|A kérdésed épp megváltozott.
+969|Mostantól a vírusnak játszol.
+970|egy hely
+971|egy szám
+972|egy időtartam vagy egy időpont
+973|valami ennivaló vagy innivaló
+974|egy tárgy
+975|egy tevékenység
+976|egy állat
+977|egy szín
+978|egy márka vagy egy app
+979|egy név
+980|egy film, sorozat vagy játék címe
+981|valami zenei (dal, előadó, hangszer…)
+982|egy foglalkozás
+983|egy szó vagy egy rövid kifejezés
+984|egy rövid válasz
+985|Általában 1–2 betolakodó (nagy csoportban több), néha egy sem.
+986|Fűszeres
+987|Több játék több betolakodóval.
+988|Kiszámíthatatlan
+989|Minden szám ugyanakkora eséllyel jön.
+990|Legalább {n} játékos kell.
+991|Legfeljebb {n} játékos.
+992|A(z) {n}. játékosnak nincs neve.
+993|„{name}…” hosszabb, mint {n} karakter.
+994|Két játékos neve „{name}”. Adjatok hozzá egy kezdőbetűt, hogy megkülönböztessétek őket.
+995|A Vírus módhoz legalább {n} játékos kell: elég embernek kell lennie a fertőzéshez.
+996|Érvénytelen szám: {role}.
+997|{role}: legfeljebb {n}.
+998|Több a különleges szerep, mint a játékos.
+999|{players} játékosnál legfeljebb {n} különleges szerep, hogy a játék áttekinthető maradjon ({chosen} kiválasztva).
+1000|{players} játékosnál legfeljebb {n} különleges szerep, hogy a játék áttekinthető maradjon ({chosen} kiválasztva).
+@el
+901|Το Μαντείο
+902|Καμία ερώτηση. Τρία στοιχεία.
+903|Τα τρία στοιχεία του: «7 π.μ.», «8:30», «9 π.μ.». Μαντεύει ότι πρόκειται για το ξύπνημα και ξεκινά με σιγουριά: «8 π.μ.».
+904|Να χαθεί ανάμεσα στους αθώους χωρίς να εντοπιστεί.
+905|Δεν παίρνει ερώτηση, αλλά βλέπει τρεις πιθανές απαντήσεις στην ερώτηση της πλειοψηφίας. Πρέπει να μαντέψει το θέμα και να σκεφτεί μια πειστική απάντηση.
+906|Σε αντίθεση με τον Απατεώνα, μπορεί να απαντήσει πρώτο.
+907|Καμία δύναμη μετά την απάντηση.
+908|Χρειάζεται ερωτήσεις με παραδείγματα απαντήσεων (πακέτο Κλασικό).
+909|ΕΙΣΑΙ ΤΟ ΜΑΝΤΕΙΟ
+910|Δεν ξέρεις την ερώτηση.
+911|Έχεις όμως τρία στοιχεία.
+912|Ο Γελωτοποιός
+913|Να είναι ύποπτος. Με στιλ.
+914|Απαντά «3 ώρες» σε μια ερώτηση για το ντους, διστάζει, αντιφάσκει… Αν η ομάδα τον κατηγορήσει, κερδίζει.
+915|Να κατηγορηθεί.
+916|Έχει την ερώτηση της πλειοψηφίας και παίζει μόνο για τον εαυτό του.
+917|Κοινή ψηφοφορία: να επιλεγεί. Μυστική ψηφοφορία: να πάρει πάνω από τις μισές ψήφους. Επιτυχία: +3.
+918|Δεν μετράει ως ύποπτος: αν τον κατηγορήσουν, η πλειοψηφία κάνει λάθος.
+919|ΕΙΣΑΙ Ο ΓΕΛΩΤΟΠΟΙΟΣ
+920|Ο στόχος σου δεν είναι να βρεις τον παρείσακτο.
+921|Ο στόχος σου είναι να τους κάνεις να πιστέψουν ότι είσαι εσύ.
+922|Ο Παίκτης (αποσύρθηκε)
+923|Ποντάρει στον νικητή.
+924|Ο ρόλος αφαιρέθηκε από το παιχνίδι.
+925|Να μαντέψει ποια πλευρά θα κερδίσει.
+926|Πριν από την ψηφοφορία, ποντάρει κρυφά στη νίκη της πλειοψηφίας ή των παρείσακτων.
+927|Σωστό στοίχημα: +3. Μερική νίκη της πλειοψηφίας: +1 όποιο κι αν είναι το στοίχημα. Λάθος στοίχημα: 0.
+928|Για να μείνει το μυστικό, όλοι κάνουν πρόβλεψη: μετράει μόνο του Παίκτη.
+929|Δεν μετράει ως ύποπτος.
+930|ΕΙΣΑΙ Ο ΠΑΙΚΤΗΣ
+931|Έχεις την ερώτηση της πλειοψηφίας, αλλά παίζεις για τον εαυτό σου.
+932|Πριν από την ψηφοφορία, θα ποντάρεις κρυφά στην πλευρά που θα κερδίσει.
+933|Η Μαριονέτα
+934|Επιβεβλημένη απάντηση. Μηδέν υποψίες.
+935|Η εφαρμογή της επιβάλλει «μια ομπρέλα». Το λέει όπως είναι και μετά το δικαιολογεί: «Ε ναι, πάντα έχω μία μαζί μου, για καλό και για κακό!» Δεν κατηγορήθηκε; Κερδίζει.
+936|Να πει την επιβεβλημένη απάντηση… χωρίς να κατηγορηθεί.
+937|Παίρνει την ερώτηση της πλειοψηφίας και μια απάντηση που επιβάλλει η εφαρμογή, διαλεγμένη ώστε να ακούγεται άσχετη. Πρέπει να την πει λέξη προς λέξη και μετά να πείσει όλους ότι δεν είναι παρείσακτη.
+938|Δεν κατηγορήθηκε: +3. Κατηγορήθηκε: 0, και η πλειοψηφία σπατάλησε μια κατηγορία σε αθώο.
+939|Πρέπει να πει ακριβώς την επιβεβλημένη απάντηση.
+940|ΕΙΣΑΙ Η ΜΑΡΙΟΝΕΤΑ
+941|Η εφαρμογή κινεί τα νήματα.
+942|Όταν έρθει η σειρά σου, πες ακριβώς αυτή την απάντηση… και μετά βρες τρόπο να μην κατηγορηθείς.
+943|Ο Χαμαιλέων
+944|Διάλεξε πλευρά. Κρυφά.
+945|Πριν δει την ερώτησή του, διαλέγει «παρείσακτος»: παίρνει την ερώτηση των παρείσακτων και κερδίζει μαζί τους αν δεν αποκαλυφθεί.
+946|Να κερδίσει με την πλευρά που διάλεξε.
+947|Διαλέγει κρυφά αν θα πάει με τους παρείσακτους ή την πλειοψηφία και μετά παίρνει την ερώτηση της πλευράς που διάλεξε.
+948|Η νίκη της πλευράς που διάλεξε. Με τους παρείσακτους, είναι ύποπτος προς αποκάλυψη.
+949|Η επιλογή είναι οριστική.
+950|Δεν βλέπει ποτέ και τις δύο ερωτήσεις.
+951|ΕΙΣΑΙ Ο ΧΑΜΑΙΛΕΩΝ
+952|Διάλεξε πλευρά. Κανείς δεν θα ξέρει ποια.
+953|Ο ασθενής μηδέν
+954|Όλα ξεκινούν από αυτόν.
+955|Έχει «Πόσα λεπτά μπορείς να περιμένεις ένα λεωφορείο;». Ανάμεσα σε δύο γύρους, με όλους με κλειστά μάτια, μολύνει τη Léa, που παίρνει την ίδια ερώτηση.
+956|Να μολύνει παίκτες χωρίς να τον εντοπίσουν.
+957|Ανάμεσα σε δύο γύρους απαντήσεων, ενώ όλοι κλείνουν τα μάτια, μολύνει έναν παίκτη, που παίρνει την ερώτησή του και περνά στην πλευρά του.
+958|+2 αν δεν κατηγορηθεί, +1 για κάθε μολυσμένο που δεν αποκαλύφθηκε.
+959|Μόνο στη λειτουργία Ιός.
+960|ΕΙΣΑΙ Ο ΑΣΘΕΝΗΣ ΜΗΔΕΝ
+961|Ανάμεσα στους γύρους, θα μολύνεις άλλους παίκτες.
+962|Μολυσμένος
+963|Πέρασε στην άλλη πλευρά.
+964|Η Léa απαντούσε «10 λεπτά» στην ερώτηση για το ντους. Μόλις μολυνθεί, παίρνει την ερώτηση για το λεωφορείο: στον επόμενο γύρο πρέπει να γλιστρήσει προς τα «15 λεπτά» χωρίς να προδοθεί.
+965|Παίρνει την ερώτηση του ασθενούς μηδέν στη μέση του παιχνιδιού και τώρα παίζει για τον ιό.
+966|Όπως ένας παρείσακτος: +2 αν δεν κατηγορηθεί.
+967|ΕΙΣΑΙ ΜΟΛΥΣΜΕΝΟΣ
+968|Η ερώτησή σου μόλις άλλαξε.
+969|Τώρα παίζεις για τον ιό.
+970|ένα μέρος
+971|ένας αριθμός
+972|μια διάρκεια ή μια ώρα
+973|κάτι για φαγητό ή ποτό
+974|ένα αντικείμενο
+975|μια δραστηριότητα
+976|ένα ζώο
+977|ένα χρώμα
+978|μια μάρκα ή μια εφαρμογή
+979|ένα όνομα
+980|ένας τίτλος ταινίας, σειράς ή παιχνιδιού
+981|κάτι σχετικό με μουσική (τραγούδι, καλλιτέχνης, όργανο…)
+982|ένα επάγγελμα
+983|μια λέξη ή μια σύντομη φράση
+984|μια σύντομη απάντηση
+985|Συνήθως 1 ή 2 παρείσακτοι (περισσότεροι σε μεγάλες ομάδες), μερικές φορές κανένας.
+986|Πικάντικο
+987|Περισσότερα παιχνίδια με πολλούς παρείσακτους.
+988|Απρόβλεπτο
+989|Κάθε αριθμός έχει την ίδια πιθανότητα.
+990|Χρειάζονται τουλάχιστον {n} παίκτες.
+991|Έως {n} παίκτες.
+992|Ο παίκτης {n} δεν έχει όνομα.
+993|Το «{name}…» ξεπερνά τους {n} χαρακτήρες.
+994|Δύο παίκτες λέγονται «{name}». Προσθέστε ένα αρχικό για να τους ξεχωρίζετε.
+995|Η λειτουργία Ιός παίζεται από {n} παίκτες και πάνω: χρειάζονται αρκετοί για να μολυνθούν.
+996|Μη έγκυρος αριθμός για {role}.
+997|{role}: έως {n}.
+998|Περισσότεροι ειδικοί ρόλοι από παίκτες.
+999|Με {players} παίκτες, έως {n} ειδικός ρόλος για να μένει το παιχνίδι ευανάγνωστο ({chosen} επιλέχθηκαν).
+1000|Με {players} παίκτες, έως {n} ειδικοί ρόλοι για να μένει το παιχνίδι ευανάγνωστο ({chosen} επιλέχθηκαν).

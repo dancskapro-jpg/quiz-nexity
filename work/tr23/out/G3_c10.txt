@@ -1,0 +1,404 @@
+@bg
+901|Оракулът
+902|Без въпрос. Три улики.
+903|Трите му улики: „7 ч.“, „8:30“, „9 ч.“. Предполага, че става дума за ставане от сън, и уверено започва с „8 ч.“.
+904|Да се слее с невинните, без да бъде разпознат.
+905|Не получава въпрос, но вижда три възможни отговора на въпроса на мнозинството. Негова работа е да отгатне темата и да измисли правдоподобен отговор.
+906|За разлика от Самозванеца, може да отговаря пръв.
+907|Няма сила, след като е отговорил.
+908|Нужни са въпроси с примерни отговори (пакет „Класика“).
+909|ТИ СИ ОРАКУЛЪТ
+910|Не знаеш въпроса.
+911|Но имаш три улики.
+912|Шутът
+913|Да е подозрителен. Със стил.
+914|Отговаря „3 часа“ на въпрос за душа, колебае се, противоречи си… Ако групата го обвини, печели.
+915|Да бъде обвинен.
+916|Има въпроса на мнозинството и играе само за себе си.
+917|Общо гласуване: да бъде посочен. Тайно гласуване: да получи над половината от подадените гласове. Успех: +3.
+918|Не се брои за заподозрян: да го обвиниш е грешка за мнозинството.
+919|ТИ СИ ШУТЪТ
+920|Целта ти не е да откриеш натрапника.
+921|Целта ти е да ги накараш да повярват, че си ти.
+922|Комарджията (оттеглен)
+923|Залага на победителя.
+924|Ролята е премахната от играта.
+925|Да познае кой лагер ще спечели.
+926|Преди гласуването тайно залага на победа на мнозинството или на натрапниците.
+927|Познат залог: +3. Частична победа на мнозинството: +1, независимо от залога. Грешен залог: 0.
+928|За да се запази тайната, всеки дава прогноза: брои се само тази на Комарджията.
+929|Не се брои за заподозрян.
+930|ТИ СИ КОМАРДЖИЯТА
+931|Имаш въпроса на мнозинството, но играеш за себе си.
+932|Преди гласуването ще заложиш тайно на печелившия лагер.
+933|Марионетката
+934|Наложен отговор. Нула подозрения.
+935|Приложението ѝ налага „чадър“. Тя го казва както е и после обяснява: „Ами да, винаги нося един, за всеки случай!“ Не е обвинена? Печели.
+936|Да каже наложения отговор… без да бъде обвинена.
+937|Получава въпроса на мнозинството и отговор, наложен от приложението, избран да звучи не на място. Трябва да го каже дума по дума и после да убеди всички, че не е натрапник.
+938|Необвинена: +3. Обвинена: 0, а мнозинството е пропиляло обвинение срещу невинен.
+939|Трябва да каже точно наложения отговор.
+940|ТИ СИ МАРИОНЕТКАТА
+941|Приложението дърпа конците.
+942|Когато дойде редът ти, кажи точно този отговор… и после измисли как да не те обвинят.
+943|Хамелеонът
+944|Избери си лагер. Тайно.
+945|Преди да види въпроса си, избира „натрапник“: получава въпроса на натрапниците и печели с тях, ако не бъде разкрит.
+946|Да спечели с избрания лагер.
+947|Тайно избира да се присъедини към натрапниците или към мнозинството и после получава въпроса на избрания лагер.
+948|Победата на избрания лагер. На страната на натрапниците е заподозрян, който трябва да бъде разкрит.
+949|Изборът е окончателен.
+950|Никога не вижда и двата въпроса.
+951|ТИ СИ ХАМЕЛЕОНЪТ
+952|Избери си лагер. Никой няма да разбере кой.
+953|Нулевият пациент
+954|Всичко започва от него.
+955|Има „Колко минути можеш да чакаш автобус?“. Между два рунда, докато всички са със затворени очи, заразява Леа, която получава същия въпрос.
+956|Да заразява играчи, без да бъде забелязан.
+957|Между два рунда с отговори, докато всички затварят очи, заразява играч, който получава неговия въпрос и минава на негова страна.
+958|+2, ако не бъде обвинен, +1 за всеки неразкрит заразен.
+959|Само в режим „Вирус“.
+960|ТИ СИ НУЛЕВИЯТ ПАЦИЕНТ
+961|Между рундовете ще заразяваш други играчи.
+962|Заразен
+963|Минал на другата страна.
+964|Леа отговаряше „10 минути“ на въпроса за душа. Щом е заразена, получава въпроса за автобуса: в следващия рунд трябва да се плъзне към „15 минути“, без да се издаде.
+965|Получава въпроса на нулевия пациент по средата на играта и вече играе за вируса.
+966|Като натрапник: +2, ако не бъде обвинен.
+967|ТИ СИ ЗАРАЗЕН
+968|Въпросът ти току-що се смени.
+969|Вече играеш за вируса.
+970|място
+971|число
+972|продължителност или час
+973|нещо за ядене или пиене
+974|предмет
+975|занимание
+976|животно
+977|цвят
+978|марка или приложение
+979|име
+980|заглавие на филм, сериал или игра
+981|нещо, свързано с музика (песен, изпълнител, инструмент…)
+982|професия
+983|дума или кратък израз
+984|кратък отговор
+985|Най-често 1 или 2 натрапници (повече в големи групи), понякога нито един.
+986|Пикантно
+987|Повече игри с няколко натрапници.
+988|Непредвидимо
+989|Всеки брой има еднакъв шанс.
+990|Нужни са поне {n} играчи.
+991|Най-много {n} играчи.
+992|Играч {n} няма име.
+993|„{name}…“ е по-дълго от {n} знака.
+994|Двама играчи се казват „{name}“. Добавете инициал, за да ги различавате.
+995|Режим „Вирус“ се играе от {n} играчи нагоре: трябват достатъчно хора за заразяване.
+996|Невалиден брой за {role}.
+997|{role}: най-много {n}.
+998|Повече специални роли, отколкото играчи.
+999|С {players} играчи – най-много {n} специална роля, за да е ясна играта (избрани: {chosen}).
+1000|С {players} играчи – най-много {n} специални роли, за да е ясна играта (избрани: {chosen}).
+@he
+901|האורקל
+902|בלי שאלה. שלושה רמזים.
+903|שלושת הרמזים שלו: „7:00”, „8:30”, „9:00”. הוא מנחש שמדובר בהשכמה ופותח בביטחון עם „8:00”.
+904|להיטמע בין החפים מפשע בלי להיות מזוהה.
+905|לא מקבל שאלה, אבל רואה שלוש תשובות אפשריות לשאלה של הרוב. עליו לנחש את הנושא ולהמציא תשובה אמינה.
+906|בניגוד למתחזה, יכול לענות ראשון.
+907|אין כוח אחרי שענה.
+908|דורש שאלות עם תשובות לדוגמה (חבילת קלאסי).
+909|אתה האורקל
+910|אתה לא יודע את השאלה.
+911|אבל יש לך שלושה רמזים.
+912|הליצן
+913|להיות חשוד. עם סטייל.
+914|עונה „3 שעות” על שאלה על מקלחת, מהסס, סותר את עצמו… אם הקבוצה מאשימה אותו, הוא מנצח.
+915|להיות מואשם.
+916|יש לו את השאלה של הרוב והוא משחק רק בשביל עצמו.
+917|הצבעה משותפת: להיבחר. הצבעה סודית: לקבל יותר ממחצית הקולות. הצלחה: +3.
+918|לא נחשב כחשוד: להאשים אותו זו טעות של הרוב.
+919|אתה הליצן
+920|המטרה שלך היא לא למצוא את הפולש.
+921|המטרה שלך היא לגרום להם לחשוב שזה אתה.
+922|המהמר (הוצא)
+923|מהמר על המנצח.
+924|התפקיד הוסר מהמשחק.
+925|לנחש איזה צד ינצח.
+926|לפני ההצבעה, מהמר בסוד על ניצחון הרוב או הפולשים.
+927|הימור נכון: +3. ניצחון חלקי של הרוב: +1 בלי קשר להימור. הימור שגוי: 0.
+928|כדי לשמור על הסוד, כולם עושים תחזית: רק זו של המהמר נחשבת.
+929|לא נחשב כחשוד.
+930|אתה המהמר
+931|יש לך את השאלה של הרוב, אבל אתה משחק בשביל עצמך.
+932|לפני ההצבעה, תהמר בסוד על הצד המנצח.
+933|הבובה
+934|תשובה כפויה. אפס חשד.
+935|האפליקציה כופה עליו „מטרייה”. הוא אומר את זה כמו שזה ואז מסביר: „נו כן, תמיד יש לי אחת, ליתר ביטחון!” לא הואשם? ניצח.
+936|לומר את התשובה הכפויה… בלי להיות מואשם.
+937|מקבל את השאלה של הרוב ותשובה שהאפליקציה כופה, שנבחרה כדי להישמע לא קשורה. עליו לומר אותה מילה במילה ואז לשכנע את כולם שהוא לא פולש.
+938|לא הואשם: +3. הואשם: 0, והרוב בזבז האשמה על חף מפשע.
+939|חייב לומר בדיוק את התשובה הכפויה.
+940|אתה הבובה
+941|האפליקציה מושכת בחוטים.
+942|כשמגיע תורך, אמור בדיוק את התשובה הזאת… ואז מצא דרך לא להיות מואשם.
+943|הזיקית
+944|בחר צד. בסוד.
+945|לפני שהיא רואה את השאלה שלה, היא בוחרת „פולש”: מקבלת את השאלה של הפולשים ומנצחת איתם אם לא נחשפה.
+946|לנצח עם הצד שבחרה.
+947|בוחרת בסוד להצטרף לפולשים או לרוב, ואז מקבלת את השאלה של הצד שבחרה.
+948|הניצחון של הצד שנבחר. בצד הפולשים, היא חשודה שיש לחשוף.
+949|הבחירה סופית.
+950|אף פעם לא רואה את שתי השאלות.
+951|אתה הזיקית
+952|בחר צד. אף אחד לא יידע איזה.
+953|חולה אפס
+954|הכול מתחיל ממנו.
+955|יש לו „כמה דקות אתה מסוגל לחכות לאוטובוס?”. בין שני סיבובים, כשכולם בעיניים עצומות, הוא מדביק את לאה, שמקבלת את אותה שאלה.
+956|להדביק שחקנים בלי להתגלות.
+957|בין שני סיבובי תשובות, בזמן שכולם עוצמים עיניים, הוא מדביק שחקן, שמקבל את השאלה שלו ועובר לצד שלו.
+958|+2 אם לא הואשם, +1 לכל נדבק שלא נחשף.
+959|רק במצב וירוס.
+960|אתה חולה אפס
+961|בין הסיבובים, תדביק שחקנים אחרים.
+962|נדבק
+963|עבר לצד השני.
+964|לאה ענתה „10 דקות” על שאלת המקלחת. אחרי שנדבקה, היא מקבלת את שאלת האוטובוס: בסיבוב הבא היא צריכה לגלוש לכיוון „15 דקות” בלי להסגיר את עצמה.
+965|מקבל את השאלה של חולה אפס באמצע המשחק ומעכשיו משחק בשביל הנגיף.
+966|כמו פולש: +2 אם לא הואשם.
+967|נדבקת
+968|השאלה שלך השתנתה עכשיו.
+969|מעכשיו אתה משחק בשביל הנגיף.
+970|מקום
+971|מספר
+972|משך זמן או שעה
+973|משהו לאכול או לשתות
+974|חפץ
+975|פעילות
+976|חיה
+977|צבע
+978|מותג או אפליקציה
+979|שם
+980|שם של סרט, סדרה או משחק
+981|משהו שקשור למוזיקה (שיר, אמן, כלי נגינה…)
+982|מקצוע
+983|מילה או ביטוי קצר
+984|תשובה קצרה
+985|לרוב 1 או 2 פולשים (יותר בקבוצות גדולות), לפעמים אף אחד.
+986|פיקנטי
+987|יותר משחקים עם כמה פולשים.
+988|בלתי צפוי
+989|לכל מספר יש אותו סיכוי.
+990|צריך לפחות {n} שחקנים.
+991|לכל היותר {n} שחקנים.
+992|לשחקן {n} אין שם.
+993|„{name}…” ארוך מ־{n} תווים.
+994|לשני שחקנים קוראים „{name}”. הוסיפו אות ראשונה כדי להבדיל ביניהם.
+995|מצב וירוס משוחק מ־{n} שחקנים ומעלה: צריך מספיק אנשים להדביק.
+996|מספר לא תקין עבור {role}.
+997|{role}: לכל היותר {n}.
+998|יותר תפקידים מיוחדים משחקנים.
+999|עם {players} שחקנים, לכל היותר {n} תפקיד מיוחד כדי שהמשחק יישאר ברור ({chosen} נבחרו).
+1000|עם {players} שחקנים, לכל היותר {n} תפקידים מיוחדים כדי שהמשחק יישאר ברור ({chosen} נבחרו).
+@sq
+901|Orakulli
+902|Pa pyetje. Tri të dhëna.
+903|Tri të dhënat e tij: „ora 7”, „8:30”, „ora 9”. Merr me mend që bëhet fjalë për zgjimin dhe nis plot siguri me „ora 8”.
+904|Të shkrihet mes të pafajshmëve pa u identifikuar.
+905|Nuk merr pyetje, por sheh tri përgjigje të mundshme për pyetjen e shumicës. I takon atij të gjejë temën dhe të shpikë një përgjigje të besueshme.
+906|Ndryshe nga Mashtruesi, mund të përgjigjet i pari.
+907|Asnjë fuqi pasi përgjigjet.
+908|Kërkon pyetje me shembuj përgjigjesh (paketa Klasike).
+909|TI JE ORAKULLI
+910|Nuk e di pyetjen.
+911|Por ke tri të dhëna.
+912|Gazmori
+913|Të duket i dyshimtë. Me stil.
+914|Përgjigjet „3 orë” në një pyetje për dushin, heziton, kundërshton veten… Nëse grupi e akuzon, fiton.
+915|Të akuzohet.
+916|Ka pyetjen e shumicës dhe luan vetëm për veten.
+917|Votim i përbashkët: të caktohet. Votim i fshehtë: të marrë më shumë se gjysmën e votave të hedhura. Sukses: +3.
+918|Nuk llogaritet si i dyshuar: ta akuzosh është gabim për shumicën.
+919|TI JE GAZMORI
+920|Qëllimi yt nuk është të gjesh ndërhyrësin.
+921|Qëllimi yt është t’i bësh të besojnë se je ti.
+922|Bastvënësi (i tërhequr)
+923|Vë bast për fituesin.
+924|Rol i hequr nga loja.
+925|Të gjejë cili kamp do të fitojë.
+926|Para votimit, vë bast fshehurazi për fitoren e shumicës ose të ndërhyrësve.
+927|Bast i saktë: +3. Fitore e pjesshme e shumicës: +1 cilido qoftë basti. Bast i gabuar: 0.
+928|Për ta ruajtur sekretin, të gjithë bëjnë një parashikim: vlen vetëm ai i Bastvënësit.
+929|Nuk llogaritet si i dyshuar.
+930|TI JE BASTVËNËSI
+931|Ke pyetjen e shumicës, por luan për veten.
+932|Para votimit, do të vësh bast fshehurazi për kampin fitues.
+933|Kukulla
+934|Një përgjigje e imponuar. Zero dyshime.
+935|Aplikacioni i imponon „një çadër”. E thotë ashtu siç është, pastaj shpjegon: „Po, gjithmonë kam një me vete, për çdo rast!” Nuk akuzohet? Fiton.
+936|Të thotë përgjigjen e imponuar… pa u akuzuar.
+937|Merr pyetjen e shumicës dhe një përgjigje të imponuar nga aplikacioni, të zgjedhur që të tingëllojë jashtë teme. Duhet ta thotë fjalë për fjalë, pastaj t’i bindë të gjithë që nuk është ndërhyrës.
+938|I pa akuzuar: +3. I akuzuar: 0, dhe shumica ka harxhuar një akuzë për një të pafajshëm.
+939|Duhet të thotë saktësisht përgjigjen e imponuar.
+940|TI JE KUKULLA
+941|Aplikacioni tërheq fijet.
+942|Kur të vijë radha jote, thuaj saktësisht këtë përgjigje… pastaj gjej një mënyrë që të mos akuzohesh.
+943|Kameleoni
+944|Zgjidh kampin. Fshehurazi.
+945|Para se të shohë pyetjen e tij, zgjedh „ndërhyrës”: merr pyetjen e ndërhyrësve dhe fiton me ta nëse nuk demaskohet.
+946|Të fitojë me kampin e zgjedhur.
+947|Zgjedh fshehurazi t’u bashkohet ndërhyrësve ose shumicës, pastaj merr pyetjen e kampit të zgjedhur.
+948|Fitorja e kampit të zgjedhur. Në anën e ndërhyrësve, është i dyshuar për t’u demaskuar.
+949|Zgjedhja është përfundimtare.
+950|Nuk i sheh kurrë të dyja pyetjet.
+951|TI JE KAMELEONI
+952|Zgjidh kampin. Askush nuk do ta dijë cilin.
+953|Pacienti zero
+954|Gjithçka nis prej tij.
+955|Ka „Sa minuta mund të presësh një autobus?”. Midis dy raundeve, me sytë e të gjithëve mbyllur, infekton Léan, e cila merr të njëjtën pyetje.
+956|Të infektojë lojtarë pa u diktuar.
+957|Midis dy raundeve përgjigjesh, ndërsa të gjithë mbyllin sytë, infekton një lojtar, i cili merr pyetjen e tij dhe kalon në kampin e tij.
+958|+2 nëse nuk akuzohet, +1 për çdo të infektuar të pademaskuar.
+959|Vetëm në modalitetin Virus.
+960|TI JE PACIENTI ZERO
+961|Midis raundeve, do të infektosh lojtarë të tjerë.
+962|I infektuar
+963|Ka kaluar në kampin tjetër.
+964|Léa përgjigjej „10 minuta” për pyetjen e dushit. Pasi infektohet, merr pyetjen e autobusit: në raundin tjetër duhet të rrëshqasë drejt „15 minuta” pa e zbuluar veten.
+965|Merr pyetjen e pacientit zero në mes të lojës dhe tani luan për virusin.
+966|Si ndërhyrës: +2 nëse nuk akuzohet.
+967|JE I INFEKTUAR
+968|Pyetja jote sapo ndryshoi.
+969|Tani luan për virusin.
+970|një vend
+971|një numër
+972|një kohëzgjatje ose një orë
+973|diçka për të ngrënë ose për të pirë
+974|një objekt
+975|një aktivitet
+976|një kafshë
+977|një ngjyrë
+978|një markë ose një aplikacion
+979|një emër
+980|titull filmi, seriali ose loje
+981|diçka me muzikë (këngë, artist, instrument…)
+982|një profesion
+983|një fjalë ose një shprehje e shkurtër
+984|një përgjigje e shkurtër
+985|Zakonisht 1 ose 2 ndërhyrës (më shumë në grupe të mëdha), ndonjëherë asnjë.
+986|Pikante
+987|Më shumë lojëra me disa ndërhyrës.
+988|E paparashikueshme
+989|Çdo numër ka të njëjtin shans.
+990|Duhen të paktën {n} lojtarë.
+991|Maksimumi {n} lojtarë.
+992|Lojtari {n} nuk ka emër.
+993|„{name}…” është më i gjatë se {n} karaktere.
+994|Dy lojtarë quhen „{name}”. Shtoni një inicial për t’i dalluar.
+995|Modaliteti Virus luhet nga {n} lojtarë e lart: duhen mjaft njerëz për t’u infektuar.
+996|Numër i pavlefshëm për {role}.
+997|{role}: maksimumi {n}.
+998|Më shumë role të veçanta se lojtarë.
+999|Me {players} lojtarë, maksimumi {n} rol i veçantë që loja të mbetet e qartë ({chosen} të zgjedhura).
+1000|Me {players} lojtarë, maksimumi {n} role të veçanta që loja të mbetet e qartë ({chosen} të zgjedhura).
+@bs
+901|Proročište
+902|Bez pitanja. Tri traga.
+903|Njegova tri traga: „7 h“, „8:30“, „9 h“. Pogodi da je riječ o buđenju i samouvjereno počne sa „8 h“.
+904|Stopiti se s nevinima, a ne biti prepoznat.
+905|Ne dobija pitanje, ali vidi tri moguća odgovora na pitanje većine. Na njemu je da pogodi temu i smisli uvjerljiv odgovor.
+906|Za razliku od Varalice, može odgovoriti prvi.
+907|Nema moć nakon odgovora.
+908|Potrebna su pitanja s primjerima odgovora (paket Klasično).
+909|TI SI PROROČIŠTE
+910|Ne znaš pitanje.
+911|Ali imaš tri traga.
+912|Dvorska luda
+913|Biti sumnjiv. Sa stilom.
+914|Na pitanje o tuširanju odgovori „3 sata“, okleva, proturječi sebi… Ako ga grupa optuži, pobjeđuje.
+915|Biti optužen.
+916|Ima pitanje većine i igra samo za sebe.
+917|Zajedničko glasanje: biti izabran. Tajno glasanje: dobiti više od polovine datih glasova. Uspjeh: +3.
+918|Ne računa se kao osumnjičeni: optužiti ga je greška za većinu.
+919|TI SI DVORSKA LUDA
+920|Tvoj cilj nije pronaći uljeza.
+921|Tvoj cilj je da povjeruju da si to ti.
+922|Kockar (povučen)
+923|Kladi se na pobjednika.
+924|Uloga je uklonjena iz igre.
+925|Pogoditi koja će strana pobijediti.
+926|Prije glasanja tajno se kladi na pobjedu većine ili uljeza.
+927|Pogođena oklada: +3. Djelimična pobjeda većine: +1 bez obzira na okladu. Promašena oklada: 0.
+928|Da bi tajna ostala sačuvana, svi daju prognozu: računa se samo Kockareva.
+929|Ne računa se kao osumnjičeni.
+930|TI SI KOCKAR
+931|Imaš pitanje većine, ali igraš za sebe.
+932|Prije glasanja tajno ćeš se kladiti na pobjedničku stranu.
+933|Marioneta
+934|Nametnut odgovor. Nula sumnje.
+935|Aplikacija joj nameće „kišobran“. Kaže to tako kako jeste, a onda objasni: „Pa da, uvijek nosim jedan, za svaki slučaj!“ Nije optužena? Pobjeđuje.
+936|Reći nametnuti odgovor… a ne biti optužen.
+937|Dobija pitanje većine i odgovor koji nameće aplikacija, odabran da zvuči mimo teme. Mora ga reći riječ po riječ, a onda uvjeriti sve da nije uljez.
+938|Neoptužen: +3. Optužen: 0, a većina je potrošila optužbu na nevinog.
+939|Mora reći tačno nametnuti odgovor.
+940|TI SI MARIONETA
+941|Aplikacija vuče konce.
+942|Kad dođeš na red, reci tačno ovaj odgovor… a onda nađi način da te ne optuže.
+943|Kameleon
+944|Izaberi stranu. Tajno.
+945|Prije nego što vidi svoje pitanje, bira „uljez“: dobija pitanje uljeza i pobjeđuje s njima ako ne bude razotkriven.
+946|Pobijediti s izabranom stranom.
+947|Tajno bira hoće li se pridružiti uljezima ili većini, a onda dobija pitanje izabrane strane.
+948|Pobjeda izabrane strane. Na strani uljeza je osumnjičeni kojeg treba razotkriti.
+949|Izbor je konačan.
+950|Nikad ne vidi oba pitanja.
+951|TI SI KAMELEON
+952|Izaberi stranu. Niko neće znati koju.
+953|Nulti pacijent
+954|Sve počinje od njega.
+955|Ima „Koliko minuta možeš čekati autobus?“. Između dvije runde, dok svi imaju zatvorene oči, zarazi Léu, koja dobija isto pitanje.
+956|Zaraziti igrače, a ne biti primijećen.
+957|Između dvije runde odgovora, dok svi zatvore oči, zarazi igrača, koji dobija njegovo pitanje i prelazi na njegovu stranu.
+958|+2 ako nije optužen, +1 za svakog nerazotkrivenog zaraženog.
+959|Samo u načinu Virus.
+960|TI SI NULTI PACIJENT
+961|Između rundi zarazit ćeš druge igrače.
+962|Zaražen
+963|Prešao na drugu stranu.
+964|Léa je na pitanje o tuširanju odgovarala „10 minuta“. Kad je zaražena, dobija pitanje o autobusu: u sljedećoj rundi mora skliznuti prema „15 minuta“, a da se ne oda.
+965|Usred igre dobija pitanje nultog pacijenta i sada igra za virus.
+966|Kao uljez: +2 ako nije optužen.
+967|ZARAŽEN SI
+968|Tvoje pitanje se upravo promijenilo.
+969|Sada igraš za virus.
+970|mjesto
+971|broj
+972|trajanje ili vrijeme
+973|nešto za jelo ili piće
+974|predmet
+975|aktivnost
+976|životinja
+977|boja
+978|marka ili aplikacija
+979|ime
+980|naslov filma, serije ili igre
+981|nešto vezano za muziku (pjesma, izvođač, instrument…)
+982|zanimanje
+983|riječ ili kratak izraz
+984|kratak odgovor
+985|Najčešće 1 do 2 uljeza (više u velikim grupama), ponekad nijedan.
+986|Začinjeno
+987|Više partija s više uljeza.
+988|Nepredvidivo
+989|Svaki broj ima istu šansu.
+990|Potrebno je najmanje {n} igrača.
+991|Najviše {n} igrača.
+992|Igrač {n} nema ime.
+993|„{name}…“ ima više od {n} znakova.
+994|Dva igrača se zovu „{name}“. Dodajte inicijal da ih razlikujete.
+995|Način Virus igra se od {n} igrača: mora biti dovoljno ljudi za zarazu.
+996|Neispravan broj za {role}.
+997|{role}: najviše {n}.
+998|Više posebnih uloga nego igrača.
+999|Sa {players} igrača najviše {n} posebna uloga, da igra ostane pregledna (izabrano: {chosen}).
+1000|Sa {players} igrača najviše {n} posebnih uloga, da igra ostane pregledna (izabrano: {chosen}).
