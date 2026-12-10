@@ -1,0 +1,303 @@
+@kk
+701|{n} ойыншы
+702|Тастау
+703|Аман қалу сессиясы жүріп жатыр
+704|{n} аман қалған
+705|{n} аман қалған
+706|Аяқтау
+707|Деректер қалпына келтірілді
+708|Жергілікті деректердің бір бөлігі оқылмады, сондықтан қалпына келтірілді.
+709|Маусымдық коллекция
+710|Тегін {dates}.
+711|Ойнау
+712|Сол топ, сол ережелер
+713|Мәзір
+714|Ойынды тастау керек пе?
+715|Ол ұпайға да, статистикаға да есептелмейді.
+716|Аман қалу сессиясын аяқтау керек пе?
+717|Қазіргі өмірлер өшіріледі. Ойналған ойындар статистикада қалады.
+718|тарату
+719|жауаптар
+720|талқылау
+721|дауыс беру
+722|нәтижелер
+723|Бір ғана телефон
+724|Ол қолдан-қолға өтеді. Әркім картасын жасырын қарап, сосын жасырады.
+725|Дерлік бірдей сұрақ
+726|Дерлік бәрі бірдей сұрақ алады. Бір немесе бірнеше ойыншы басқа, өте ұқсас сұрақ алады. Олар мұны білмейді.
+727|Дауыстап жауап бер
+728|Әркім сұрағын ешқашан оқымай жауап береді. Оғаш жауап кінәсіз болуы мүмкін.
+729|Талқылаңдар, дауыс беріңдер
+730|Кім тақырыптан тыс болғанын анықтаңдар. Сосын бәрі ашылады: рөлдер, сұрақтар, ұпайлар. Бір ойын = бір раунд.
+731|Слайд {i} / {n}
+732|Артқа
+733|Бастадық
+734|Дайын
+735|Келесі
+736|Мақсат
+737|Идея
+738|Көпшілік жасырын түрде сұрақ алады. Бір немесе бірнеше <strong>бөгде</strong> басқа, өте ұқсас сұрақ алады, өздері білмей. Бәрі сұрағын айтпай дауыстап жауап береді. Топ талқылап, тақырыптан тыс болғандарды әшкерелеу үшін дауыс береді.
+739|<strong>3-тен 16-ға дейін ойыншы, бір ғана телефон. Бір ойын = бір ғана раунд.</strong> Сосын: қайта ойнау, ережелерді өзгерту немесе тоқтату.
+740|Сұрағыңды ұмыттың ба? Жауаптар мен талқылау кезінде «Сұрағымды қайта көру» ойыншыға картасын тарату кезіндегідей жалғыз тексеруге мүмкіндік береді. Бұл кезде талқылау таймері тоқтайды.
+741|Режимдер
+742|Бөгделер саны жарияланады.
+743|Әдепкі режим. Қарапайым бөгделер бөгде екенін білмейді.
+744|Нөл, бір немесе бірнеше бөгде. Ешкім білмейді.
+745|Бөгделер саны жеребемен анықталады және ешқашан жарияланбайды. Дауыс беруде «Бөгде жоқ» дұрыс жауап: дұрыс тапса, көпшілік жеңеді.
+746|Жауапқа 5 секунд, талқылауға 20.
+747|Әр ойыншының жауап беруге таймері бар; уақыт біткенде келесінің кезегі. Ұзақтықтар ойын алдында белгіленеді.
+748|3 өмір, бірнеше ойын, бір аман қалған.
+749|Аман қалу сессиясы тәуелсіз ойындарды тізбектейді. Бәрі 3 өмірмен бастайды.
+750|Күдікті әшкереленді: −1 өмір.
+751|Қателесіп айыпталған кінәсіз: −1 өмір.
+752|Айыпталған Сайқымазақ ештеңе жоғалтпайды: мақсаты сол еді.
+753|0 өмірмен көрерменге айналасың: тыңдайсың, бірақ енді дауыс бермейсің.
+754|3-тен аз ойыншы қалғанда сессия аяқталады. Өмірі ең көп ойыншы жеңеді; тең болса, ең аз айыпталғаны, сосын ұпайы ең көбі. Толық теңдік: ортақ жеңіс.
+755|Дауыс беруге дейін ешбір сұрақ көрсетілмейді.
+756|Қалыпты режим сияқты, бірақ көпшіліктің сұрағы дауыс беруге дейін ешқашан ашылмайды. Сондықтан бөгделер ешқашан бөгде екенін білмейді: бәрі тек жауаптар мен талқылауға сүйенеді. Айыптау әлдеқайда қиын.
+757|Бұл үшін реванш қажет емес. Қосулы болса, қосылады: әшкереленген күдіктілер бәрібір сұрақты табуға тырысады.
+758|Соқыр нұсқаны басқа режимдердің (Хаос, Блиц, Аман қалу) кеңейтілген баптауларында да қосуға болады.
+759|Бөгде басқаларға жұқтырады.
+760|5 ойыншыдан бастап. Басында бөгделердің сұрағы тек бір ойыншыда: <strong>нөлдік науқаста</strong>, ол мұны біледі.
+761|Ойында бірнеше жауап раунды бар: әр раундта әркім жаңа жауап береді.
+762|Раундтар арасында бәрі көзін жұмады; нөлдік науқас телефонды алып, бір ойыншыға жұқтырады. Сосын бәрі картасын қайта тексереді: жұқтырған жаңа сұрағын біліп, енді вирус үшін ойнайды.
+763|Әр раундтың соңында (соңғысынан басқа) <strong>тексеру</strong>: топ нөлдік науқас деп ойлайтын адамды атай алады немесе өткізіп жібере алады. Табылды: індет тоқтайды, жұқтыру жоқ, тек жұқтырғандарды әшкерелеу қалады. Қате: нөлдік науқас +1 алады.
+764|Ешкімге екі рет жұқпайды: нөлдік науқас әрдайым сау ойыншыны таңдайды.
+765|6 ойыншыға дейін 1 жұқтыру, 10-ға дейін 2, одан көп болса 3. Әшкерелейтін жұқтырғандар саны жарияланады.
+766|Ұпайлар: бөгделердегідей (әшкереленбеген әр жұқтырған үшін +2), және ешқашан әшкереленбеген әр жұқтырған үшін нөлдік науқасқа +{pts}.
+767|Құнды айғақ: бір раундтан келесіге бағытын өзгерткен жауап.
+768|Рөлдер (міндетті емес)
+769|Әдепкіде өшірулі. Үш отбасындағы он рөл, әрқайсысының өз түсі бар. Хамелеон тарату кезінде отбасын таңдайды, оның картасы таңдалған жақтың түсін алады.
+770|{n} ойыншыда {max}
+771|Ойын түсінікті болуы үшін рөлдер саны топ көлеміне қарай шектеледі: {list} ойыншы. «Теңгерімді рөлдер жинау» батырмасы осы шектегі теңгерім аймағында қалатын құрамды жеребеге салады.
+772|Дауыс беру
+773|<strong>Бірге дауыс беру</strong> (әдепкі): топ келісіп, күдіктілерді телефонда таңдайды.
+774|<strong>Жасырын дауыс беру</strong>: телефон қолдан-қолға өтеді.
+775|Жарияланған күдіктілер саны (K): ең көп дауыс алған K ойыншы айыпталады. Шекте теңдік болса: теңдерге күмәннің пайдасы беріледі.
+776|Белгісіз сан: дауыс бергендердің жартысынан көбі атаған кез келген ойыншы айыпталады.
+777|Қалыс қалғандар есептелмейді. Әдепкіде өзіңе дауыс бере алмайсың.
+778|Ойында Әкім: оның дауысы екі есе есептеледі, автоматты түрде және кім екенін ашпай.
+779|Реванш
+780|Міндетті емес. Сонда көпшіліктің сұрағы дауыс беру аяқталғанша жасырын қалады. Әр әшкереленген күдікті (Алаяқ пен Хамелеонды қоса) оны табуға тырысады; топ жеткілікті жақын ба, шешеді. Сәтті: +{pts} ұпай.
+781|Реваншсыз көпшіліктің сұрағы талқылау кезінде көрсетіледі.
+782|Ұпайлар
+783|Әр әшкереленген күдікті: көпшіліктің әр мүшесіне +{pts} (жасырын дауыс: өзің атаған әр күдікті үшін +1).
+784|Бөгдесіз ойын, дұрыс анықталса: көпшілікке +{pts}.
+785|Әшкереленбеген күдікті: +{pts}.
+786|Сәтті реванш: +{pts}.
+787|Айыпталған Сайқымазақ: +{bouffon}. Айыпталмаған Қуыршақ: +{pantin}.
+788|Опасыз: айыпталмаса +{pts}, қателесіп айыпталған әр кінәсіз үшін +{per} (ең көбі {max}). Реванш жоқ: ол сұрақты бұрыннан білген.
+789|Қате айыптау: 0. Тасталған ойын: ұпай жоқ.
+790|Ақылды теңестіру
+791|Әдепкіде қосулы, кеңейтілген баптауларда өшіруге болады. Ол ережелерді ешқашан өзгертпейді және ештеңе ашпайды.
+792|Ойыншылар санына қарай <strong>ұсынылатын баптау</strong>: 6-ға дейін 1 бөгде, 11-ге дейін 2, одан көп болса 3 (топ деңгейіне бейімделген).
+793|<strong>Теңгерім көрсеткіші</strong>: таңдалған баптаумен көпшіліктің мүмкіндігінің бағасы, теңестіру кеңестерімен. Мақсатты аймақ: көпшілік ойындардың 45–70%-ын жеңеді.
+794|<strong>Автоматты теңестіру</strong>: аймақтан тыс болса, батырма ойынды аймаққа қайтаратын ең кіші өзгерісті (бір-үш баптау: бөгделер, рөл, күрделілік, нұсқа…) ұсынады. Келісіміңсіз ештеңе қолданылмайды; ойыншылар, пакеттер мен режим өзгермейді.
+795|<strong>Бейімделетін күрделілік</strong>: тобыңыз бөгделерді әрдайым дерлік әшкерелесе, нәзігірек жұптар жиі шығады; жиі алданса, қарапайымдары.
+796|<strong>Әділ үлестіру</strong>: жаңа ғана бөгде болған немесе рөл алған ойыншыға оның бірден қайта түсуі ықтималдығы төмен. Жеребе бәрібір кездейсоқ.
+797|Маусымдық коллекциялар
+798|Хэллоуин, Рождество, жаз, оқу басталуы, қысқы және көктемгі демалыстың әрқайсысының өз сұрақ коллекциясы бар, маусымында тегін (құрылғы күні бойынша) және жыл бойы «Бәрін ашу» ішінде. Маусымда басты экранның көрінісі өзгереді; тақырыпты Баптауларда өшіруге болады.
+799|Айна раундтар
+800|Кейбір жұптар тек бір ұсақ-түйекпен ерекшеленеді («жұмыс күндері» / «демалыста»). Олар тек ашылғанда белгіленеді. Жиілігі кеңейтілген баптауларда белгіленеді.
+@uz
+701|{n} oʻyinchi
+702|Tark etish
+703|Omon qolish sessiyasi davom etmoqda
+704|{n} omon qolgan
+705|{n} omon qolgan
+706|Tugatish
+707|Maʼlumotlar tiklandi
+708|Mahalliy maʼlumotlarning bir qismi oʻqilmadi va qayta oʻrnatildi.
+709|Mavsumiy kolleksiya
+710|Bepul {dates}.
+711|Oʻynash
+712|Oʻsha guruh, oʻsha qoidalar
+713|Menyu
+714|Oʻyin tark etilsinmi?
+715|U ochko yoki statistikaga hisoblanmaydi.
+716|Omon qolish sessiyasi tugatilsinmi?
+717|Hozirgi jonlar oʻchiriladi. Oʻynalgan oʻyinlar statistikada qoladi.
+718|tarqatish
+719|javoblar
+720|muhokama
+721|ovoz berish
+722|natijalar
+723|Faqat bitta telefon
+724|U qoʻldan-qoʻlga oʻtadi. Har kim kartasiga yashirincha qarab, keyin yashiradi.
+725|Deyarli bir xil savol
+726|Deyarli hamma bir xil savol oladi. Bir yoki bir necha oʻyinchi boshqa, juda oʻxshash savol oladi. Ular buni bilmaydi.
+727|Ovoz chiqarib javob ber
+728|Har kim savolini hech qachon oʻqimasdan javob beradi. Gʻalati javob begunoh boʻlishi mumkin.
+729|Muhokama qiling, ovoz bering
+730|Kim mavzudan tashqarida boʻlganini aniqlang. Keyin hammasi ochiladi: rollar, savollar, ochkolar. Bir oʻyin = bir raund.
+731|Slayd {i} / {n}
+732|Orqaga
+733|Boshladik
+734|Tayyor
+735|Keyingi
+736|Maqsad
+737|Gʻoya
+738|Koʻpchilik yashirincha bitta savol oladi. Bir yoki bir necha <strong>begona</strong> boshqa, juda oʻxshash savol oladi, bilmagan holda. Hamma savolini aytmasdan ovoz chiqarib javob beradi. Guruh muhokama qiladi, keyin mavzudan tashqaridagilarni fosh qilish uchun ovoz beradi.
+739|<strong>3 dan 16 gacha oʻyinchi, faqat bitta telefon. Bir oʻyin = bitta raund.</strong> Keyin: yana oʻynang, qoidalarni oʻzgartiring yoki toʻxtating.
+740|Savolingni unutdingmi? Javoblar va muhokama paytida «Savolimni qayta koʻrish» oʻyinchiga kartasini tarqatishdagidek yolgʻiz tekshirish imkonini beradi. Bu vaqtda muhokama taymeri toʻxtaydi.
+741|Rejimlar
+742|Begonalar soni eʼlon qilinadi.
+743|Standart rejim. Oddiy begonalar begona ekanini bilmaydi.
+744|Nol, bitta yoki bir nechta begona. Hech kim bilmaydi.
+745|Begonalar soni qurʼa bilan aniqlanadi va hech qachon eʼlon qilinmaydi. Ovoz berishda «Begona yoʻq» toʻgʻri javob: toʻgʻri topsa, koʻpchilik yutadi.
+746|Javobga 5 soniya, muhokamaga 20.
+747|Har bir oʻyinchining javob uchun taymeri bor; vaqt tugasa, keyingisining navbati. Davomiyliklar oʻyindan oldin belgilanadi.
+748|3 ta jon, bir necha oʻyin, bitta omon qolgan.
+749|Omon qolish sessiyasi mustaqil oʻyinlarni ketma-ket bogʻlaydi. Hamma 3 ta jon bilan boshlaydi.
+750|Gumondor fosh boʻldi: −1 jon.
+751|Xato ayblangan begunoh: −1 jon.
+752|Ayblangan Masxaraboz hech narsa yoʻqotmaydi: maqsadi shu edi.
+753|0 jon bilan tomoshabinga aylanasan: tinglaysan, lekin endi ovoz bermaysan.
+754|3 tadan kam oʻyinchi qolganda sessiya tugaydi. Eng koʻp joni borlar yutadi; teng boʻlsa, eng kam ayblangan, keyin eng koʻp ochkolisi. Toʻliq tenglik: umumiy gʻalaba.
+755|Ovoz berishdan oldin hech qanday savol koʻrsatilmaydi.
+756|Oddiy rejim kabi, lekin koʻpchilik savoli ovoz berishdan oldin hech qachon ochilmaydi. Shuning uchun begonalar begona ekanini hech qachon bilmaydi: hamma faqat javoblar va muhokamaga tayanadi. Ayblash ancha qiyin.
+757|Buning uchun qasos kerak emas. Yoqilgan boʻlsa, qoʻshiladi: fosh boʻlgan gumondorlar baribir savolni topishga urinadi.
+758|Koʻr variantini boshqa rejimlarning (Xaos, Blits, Omon qolish) kengaytirilgan sozlamalarida ham yoqish mumkin.
+759|Begona boshqalarga yuqtiradi.
+760|5 oʻyinchidan. Boshida begonalar savoli faqat bitta oʻyinchida: <strong>nolinchi bemorda</strong>, u buni biladi.
+761|Oʻyinda bir necha javob raundi bor: har raundda hamma yangi javob beradi.
+762|Raundlar orasida hamma koʻzini yumadi; nolinchi bemor telefonni olib bitta oʻyinchiga yuqtiradi. Keyin hamma kartasini qayta tekshiradi: yuqtirgan yangi savolini bilib, endi virus uchun oʻynaydi.
+763|Har raund oxirida (oxirgisidan tashqari) <strong>tekshiruv</strong>: guruh nolinchi bemor deb oʻylagan odamni aytishi yoki oʻtkazib yuborishi mumkin. Topildi: epidemiya toʻxtaydi, yuqtirish yoʻq, faqat yuqtirganlarni fosh qilish qoladi. Xato: nolinchi bemor +1 oladi.
+764|Hech kimga ikki marta yuqmaydi: nolinchi bemor doim sogʻlom oʻyinchini tanlaydi.
+765|6 oʻyinchigacha 1 yuqtirish, 10 gacha 2, undan koʻp boʻlsa 3. Fosh qilinadigan yuqtirganlar soni eʼlon qilinadi.
+766|Ochkolar: begonalardagi kabi (fosh boʻlmagan har bir yuqtirgan uchun +2), va hech qachon fosh boʻlmagan har bir yuqtirgan uchun nolinchi bemorga +{pts}.
+767|Qimmatli iz: bir raunddan keyingisiga yoʻnalishini oʻzgartirgan javob.
+768|Rollar (ixtiyoriy)
+769|Standart holatda oʻchiq. Uch oiladagi oʻnta rol, har birining oʻz rangi bor. Xameleon tarqatish paytida oilani tanlaydi va uning kartasi tanlangan tomon rangini oladi.
+770|{n} kishida {max}
+771|Oʻyin tushunarli boʻlishi uchun rollar soni guruh hajmiga qarab cheklanadi: {list} oʻyinchi. «Muvozanatli rollarni tuzish» tugmasi shu chegaradagi muvozanat zonasida qoladigan tarkibni qurʼa qiladi.
+772|Ovoz berish
+773|<strong>Birgalikda ovoz</strong> (standart): guruh kelishib, gumondorlarni telefonda tanlaydi.
+774|<strong>Yashirin ovoz</strong>: telefon qoʻldan-qoʻlga oʻtadi.
+775|Eʼlon qilingan gumondorlar soni (K): eng koʻp ovoz olgan K oʻyinchi ayblanadi. Chegarada tenglik: tenglarga shubha foydasi beriladi.
+776|Nomaʼlum son: ovoz berganlarning yarmidan koʻpi atagan har qanday oʻyinchi ayblanadi.
+777|Betaraflar hisoblanmaydi. Standart holatda oʻzingga ovoz berolmaysan.
+778|Oʻyinda Hokim: uning ovozi ikki barobar hisoblanadi, avtomatik va kimligini oshkor qilmasdan.
+779|Qasos
+780|Ixtiyoriy. Bunda koʻpchilik savoli ovoz berish tugaguncha yashirin qoladi. Har bir fosh boʻlgan gumondor (Firibgar va Xameleon ham) uni topishga urinadi; guruh yetarlicha yaqinmi, hal qiladi. Muvaffaqiyat: +{pts} ochko.
+781|Qasossiz koʻpchilik savoli muhokama paytida koʻrsatiladi.
+782|Ochkolar
+783|Har bir fosh boʻlgan gumondor: koʻpchilikning har bir aʼzosiga +{pts} (yashirin ovoz: siz atagan har bir gumondor uchun +1).
+784|Begonasiz oʻyin, toʻgʻri aniqlansa: koʻpchilikka +{pts}.
+785|Fosh boʻlmagan gumondor: +{pts}.
+786|Muvaffaqiyatli qasos: +{pts}.
+787|Ayblangan Masxaraboz: +{bouffon}. Ayblanmagan Qoʻgʻirchoq: +{pantin}.
+788|Xoin: ayblanmasa +{pts}, xato ayblangan har bir begunoh uchun +{per} (koʻpi bilan {max}). Qasos yoʻq: u savolni oldindan bilardi.
+789|Xato ayblov: 0. Tark etilgan oʻyin: ochko yoʻq.
+790|Aqlli muvozanat
+791|Standart holatda yoqilgan, kengaytirilgan sozlamalarda oʻchirish mumkin. U hech qachon qoidalarni oʻzgartirmaydi va hech narsani oshkor qilmaydi.
+792|Oʻyinchilar soniga qarab <strong>tavsiya etilgan sozlama</strong>: 6 gacha 1 begona, 11 gacha 2, undan koʻp boʻlsa 3 (guruh darajasiga moslangan).
+793|<strong>Muvozanat koʻrsatkichi</strong>: tanlangan sozlama bilan koʻpchilik imkoniyatlarining bahosi, muvozanatlash maslahatlari bilan. Maqsadli zona: koʻpchilik oʻyinlarning 45–70% ini yutadi.
+794|<strong>Avtomatik muvozanatlash</strong>: zonadan tashqarida tugma oʻyinni zonaga qaytaradigan eng kichik oʻzgarishni (bir-uch sozlama: begonalar, rol, qiyinlik, variant…) taklif qiladi. Roziligingizsiz hech narsa qoʻllanilmaydi; oʻyinchilar, toʻplamlar va rejim oʻzgarmaydi.
+795|<strong>Moslashuvchan qiyinlik</strong>: guruhingiz begonalarni deyarli doim fosh qilsa, nozikroq juftliklar tez-tez chiqadi; tez-tez aldansa, soddaroqlari.
+796|<strong>Adolatli taqsimot</strong>: hozirgina begona boʻlgan yoki rol olgan oʻyinchiga u darhol yana tushishi ehtimoli kamroq. Qurʼa baribir tasodifiy.
+797|Mavsumiy kolleksiyalar
+798|Xellouin, Rojdestvo, yoz, oʻqish boshlanishi, qishki va bahorgi taʼtilning har birining oʻz savollar kolleksiyasi bor, oʻz mavsumida bepul (qurilma sanasi boʻyicha) va yil boʻyi «Hammasini ochish»ga kiradi. Mavsumda bosh ekran koʻrinishi oʻzgaradi; mavzuni Sozlamalarda oʻchirish mumkin.
+799|Oyna raundlar
+800|Baʼzi juftliklar faqat bitta tafsilotda farq qiladi («ish kunlari» / «dam olish kunlari»). Ular faqat ochilganda belgilanadi. Ularning chastotasi kengaytirilgan sozlamalarda belgilanadi.
+@mn
+701|{n} тоглогч
+702|Орхих
+703|Амьд үлдэх цуврал явагдаж байна
+704|{n} амьд үлдсэн
+705|{n} амьд үлдсэн
+706|Дуусгах
+707|Өгөгдлийг засварлалаа
+708|Дотоод өгөгдлийн нэг хэсэг уншигдахгүй байсан тул дахин тохирууллаа.
+709|Улирлын цуглуулга
+710|Үнэгүй {dates}.
+711|Тоглох
+712|Ижил бүлэг, ижил дүрэм
+713|Цэс
+714|Тоглоомыг орхих уу?
+715|Энэ оноо, статистикт тооцогдохгүй.
+716|Амьд үлдэх цувралыг дуусгах уу?
+717|Одоогийн амь устна. Тоглосон тоглоомууд статистикт үлдэнэ.
+718|тараалт
+719|хариултууд
+720|хэлэлцүүлэг
+721|санал хураалт
+722|үр дүн
+723|Ганцхан утас
+724|Тэр гараас гарт дамжина. Хүн бүр картаа нууцаар хараад нууна.
+725|Бараг ижил асуулт
+726|Бараг бүгд ижил асуулт авна. Нэг буюу хэд хэдэн тоглогч өөр, маш төстэй асуулт авна. Тэд үүнийг мэдэхгүй.
+727|Чангаар хариул
+728|Хүн бүр асуултаа хэзээ ч уншилгүйгээр хариулна. Хачин хариулт гэм зэмгүй байж болно.
+729|Хэлэлцэж, санал өг
+730|Хэн сэдвээс гадуур байсныг олоорой. Дараа нь бүгд илчлэгдэнэ: дүр, асуулт, оноо. Нэг тоглоом = нэг үе.
+731|Слайд {i} / {n}
+732|Буцах
+733|Эхэлцгээе
+734|Болсон
+735|Дараах
+736|Зорилго
+737|Санаа
+738|Олонхи нууцаар асуулт авна. Нэг буюу хэд хэдэн <strong>халдагч</strong> өөр, маш төстэй асуулт авна, өөрсдөө мэдэлгүй. Бүгд асуултаа хэлэлгүй чангаар хариулна. Бүлэг хэлэлцэж, сэдвээс гадуур байсныг илрүүлэхээр санал өгнө.
+739|<strong>3-аас 16 тоглогч, ганцхан утас. Нэг тоглоом = ганц үе.</strong> Дараа нь: дахин тоглох, дүрэм өөрчлөх эсвэл дуусгах.
+740|Асуултаа мартсан уу? Хариулт, хэлэлцүүлгийн үеэр «Асуултаа дахин харах» нь тоглогчид тараалтын үеийнх шиг картаа ганцаараа шалгах боломж олгоно. Энэ хооронд хэлэлцүүлгийн таймер зогсоно.
+741|Горимууд
+742|Халдагчдын тоог зарлана.
+743|Анхдагч горим. Энгийн халдагчид өөрсдийгөө халдагч гэдгийг мэдэхгүй.
+744|Тэг, нэг эсвэл хэд хэдэн халдагч. Хэн ч мэдэхгүй.
+745|Халдагчдын тоог сугалж, хэзээ ч зарлахгүй. Санал хураалтад «Халдагч байхгүй» хүчинтэй хариулт: зөв таавал олонхи ялна.
+746|Хариулахад 5 секунд, хэлэлцэхэд 20.
+747|Тоглогч бүр хариулах таймертай; хугацаа дуусахад дараагийнх нь ээлж. Хугацааг тоглоомын өмнө тохируулна.
+748|3 амь, хэд хэдэн тоглоом, нэг амьд үлдэгч.
+749|Амьд үлдэх цуврал бие даасан тоглоомуудыг холбоно. Бүгд 3 амьтай эхэлнэ.
+750|Сэжигтэн илэрвэл: −1 амь.
+751|Андуурч буруутгагдсан гэмгүй хүн: −1 амь.
+752|Буруутгагдсан Алиалагч юу ч алдахгүй: түүний зорилго тэр байсан.
+753|0 амьтай бол үзэгч болно: сонсоно, гэхдээ санал өгөхгүй.
+754|3-аас цөөн тоглогч үлдэхэд цуврал дуусна. Хамгийн олон амьтай нь ялна; тэнцвэл хамгийн цөөн буруутгагдсан, дараа нь хамгийн олон оноотой нь. Бүрэн тэнцвэл: хуваалцсан ялалт.
+755|Санал хураалтаас өмнө ямар ч асуулт харагдахгүй.
+756|Энгийн горим шиг, гэхдээ олонхийн асуулт санал хураалтаас өмнө хэзээ ч илчлэгдэхгүй. Тиймээс халдагчид өөрсдийгөө халдагч гэдгийг хэзээ ч мэдэхгүй: бүгд зөвхөн хариулт, хэлэлцүүлэгт найдна. Буруутгах нь хамаагүй хэцүү.
+757|Үүнд хариу өшөө хэрэггүй. Идэвхтэй бол нэмэгдэнэ: илэрсэн сэжигтнүүд асуултыг таахыг оролдсоор байна.
+758|Сохор хувилбарыг бусад горимын (Эмх замбараагүй, Блиц, Амьд үлдэх) нарийвчилсан тохиргоонд ч асааж болно.
+759|Халдагч бусдыг халдварлана.
+760|5 тоглогчоос. Эхэндээ халдагчдын асуулт зөвхөн нэг тоглогчид байна: <strong>тэг дэх өвчтөн</strong>, тэр үүнийгээ мэднэ.
+761|Тоглоомд хэд хэдэн хариултын үе бий: үе бүрт хүн бүр шинэ хариулт өгнө.
+762|Үе хооронд бүгд нүдээ анина; тэг дэх өвчтөн утсаа аваад нэг тоглогчийг халдварлана. Дараа нь бүгд картаа дахин шалгана: халдвартсан хүн шинэ асуултаа мэдэж, цаашид вирусын төлөө тоглоно.
+763|Үе бүрийн төгсгөлд (сүүлийнхээс бусад) <strong>шинжилгээ</strong>: бүлэг тэг дэх өвчтөн гэж бодсон хүнээ нэрлэж эсвэл алгасаж болно. Олдвол: тахал зогсож, халдварлалт байхгүй болж, зөвхөн халдвартнуудыг илрүүлэх үлдэнэ. Алдвал: тэг дэх өвчтөн +1 авна.
+764|Хэн ч хоёр удаа халдвар авахгүй: тэг дэх өвчтөн үргэлж эрүүл тоглогч сонгоно.
+765|6 тоглогч хүртэл 1 халдварлалт, 10 хүртэл 2, түүнээс дээш 3. Илрүүлэх халдвартнуудын тоог зарлана.
+766|Оноо: халдагчидтай адил (илрээгүй халдвартан бүрт +2), мөн хэзээ ч илрээгүй халдвартан бүрт тэг дэх өвчтөнд +{pts}.
+767|Үнэтэй сэжүүр: нэг үеэс нөгөөд чиглэлээ өөрчилсөн хариулт.
+768|Дүрүүд (заавал биш)
+769|Анхдагчаар унтраалттай. Гурван гэр бүлд арван дүр, тус бүр өөрийн өнгөтэй. Хамелеон тараалтын үед гэр бүл сонгох бөгөөд түүний карт сонгосон талын өнгийг авна.
+770|{n} хүнд {max}
+771|Тоглоом ойлгомжтой байхын тулд дүрийн тоог бүлгийн хэмжээгээр хязгаарлана: {list} тоглогч. «Тэнцвэртэй дүр бүрдүүлэх» товч энэ хязгаар дотор тэнцвэрийн бүсэд үлдэх хослолыг сугална.
+772|Санал хураалт
+773|<strong>Хамтын санал</strong> (анхдагч): бүлэг тохиролцож, утсан дээр сэжигтнүүдээ сонгоно.
+774|<strong>Нууц санал</strong>: утас гараас гарт дамжина.
+775|Зарласан сэжигтний тоо (K): хамгийн олон санал авсан K тоглогч буруутгагдана. Хязгаар дээр тэнцвэл: тэнцсэн хүмүүс эргэлзээний ашгийг хүртэнэ.
+776|Тодорхойгүй тоо: санал өгсөн хүмүүсийн талаас илүү нь нэрлэсэн тоглогч бүр буруутгагдана.
+777|Түдгэлзсэн нь тооцогдохгүй. Анхдагчаар өөртөө санал өгч болохгүй.
+778|Тоглоомд Хотын дарга: түүний санал хоёр дахин тооцогдоно, автоматаар, хэн болохыг нь илчлэхгүйгээр.
+779|Хариу өшөө
+780|Заавал биш. Тэгвэл олонхийн асуулт санал хураалт дуустал нуугдана. Илэрсэн сэжигтэн бүр (Луйварчин, Хамелеон орно) түүнийг таахыг оролдоно; бүлэг хангалттай ойр эсэхийг шийднэ. Амжилт: +{pts} оноо.
+781|Хариу өшөөгүй бол олонхийн асуулт хэлэлцүүлгийн үеэр харагдана.
+782|Оноо
+783|Илэрсэн сэжигтэн бүр: олонхийн гишүүн бүрт +{pts} (нууц санал: таны нэрлэсэн сэжигтэн бүрт +1).
+784|Халдагчгүй тоглоом, зөв олсон бол: олонхид +{pts}.
+785|Илрээгүй сэжигтэн: +{pts}.
+786|Амжилттай хариу өшөө: +{pts}.
+787|Буруутгагдсан Алиалагч: +{bouffon}. Буруутгагдаагүй Хүүхэлдэй: +{pantin}.
+788|Урвагч: буруутгагдаагүй бол +{pts}, андуурч буруутгагдсан гэмгүй хүн бүрт +{per} (хамгийн ихдээ {max}). Хариу өшөөгүй: тэр асуултыг аль хэдийн мэдэж байсан.
+789|Буруу буруутгалт: 0. Орхисон тоглоом: оноогүй.
+790|Ухаалаг тэнцвэржүүлэлт
+791|Анхдагчаар идэвхтэй, нарийвчилсан тохиргоонд унтрааж болно. Тэр хэзээ ч дүрмийг өөрчлөхгүй, юу ч илчлэхгүй.
+792|Тоглогчдын тоогоор <strong>зөвлөсөн тохиргоо</strong>: 6 хүртэл 1 халдагч, 11 хүртэл 2, түүнээс дээш 3 (бүлгийн түвшинд тохируулсан).
+793|<strong>Тэнцвэрийн хэмжигч</strong>: сонгосон тохиргоогоор олонхийн боломжийн тооцоо, тэнцвэржүүлэх зөвлөгөөтэй. Зорилтот бүс: олонхи тоглоомын 45–70%-д ялна.
+794|<strong>Автомат тэнцвэржүүлэлт</strong>: бүсээс гадуур бол товч тоглоомыг бүсэд эргүүлэх хамгийн бага өөрчлөлтийг (нэгээс гурван тохиргоо: халдагч, дүр, хүндрэл, хувилбар…) санал болгоно. Таны зөвшөөрөлгүйгээр юу ч хэрэгжихгүй; тоглогч, багц, горим өөрчлөгдөхгүй.
+795|<strong>Дасан зохицох хүндрэл</strong>: танай бүлэг халдагчдыг бараг үргэлж илрүүлдэг бол илүү нарийн хосууд олон гарна; байнга хууртдаг бол илүү энгийн нь.
+796|<strong>Шударга хуваарилалт</strong>: дөнгөж халдагч болсон эсвэл дүр авсан тоглогчид тэр нь шууд дахин ногдох магадлал бага. Сугалаа санамсаргүй хэвээр.
+797|Улирлын цуглуулгууд
+798|Хэллоуин, Зул сарын баяр, зун, хичээлийн шинэ жил, өвлийн болон хаврын амралт тус бүр өөрийн асуултын цуглуулгатай, улиралдаа үнэгүй (төхөөрөмжийн огноогоор) бөгөөд жилийн турш «Бүгдийг нээх»-д багтана. Улирлын үеэр нүүр дэлгэцийн төрх өөрчлөгдөнө; загварыг Тохиргоонд унтрааж болно.
+799|Толин үеүд
+800|Зарим хос зөвхөн нэг нарийн ширийнээр ялгаатай («ажлын өдрүүдэд» / «амралтын өдрүүдэд»). Тэдгээрийг зөвхөн илчлэх үед тэмдэглэнэ. Давтамжийг нарийвчилсан тохиргоонд тохируулна.
