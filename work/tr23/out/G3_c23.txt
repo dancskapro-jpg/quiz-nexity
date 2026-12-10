@@ -1,0 +1,260 @@
+@bg
+2201|Въдица
+2202|Пелерина на супергерой
+2203|Вратовръзка
+2204|Пуйка с кестени
+2205|Тонколона за купон
+2206|Фенерче
+2207|Часовник
+2208|Елегантен часовник
+2209|Неонова перука
+2210|Подходяща кърпичка за джоба
+2211|Вечерна рокля
+2212|Дълга рокля
+2213|Палатка
+2214|Несесер
+2215|Яке с пайети
+2216|Виж края
+2217|Да летя
+2218|Гласувай и ти: кого обвиняваш, за да отклониш подозренията?
+2219|Нямате въображение!
+2220|Ветеринар
+2221|твоята рисунка
+2222|торта
+2223|{name} откри въпроса ти, когато отново погледна картата си. Слушай отговора…
+2224|{name} е заразен(а)! Ще открие въпроса ти, когато отново погледне картата си.
+2225|{n} гласа срещу теб: мнозинството те хвана.
+2226|„{answer}“? Странно, нали?
+2227|„{answer}“? Интересна идея…
+2228|„{answer}“? Това няма нищо общо!
+2229|„{answer}“, Инес? За какво?
+2230|„{answer}“, Макс? За празник?
+2231|Твой ред е да се защитиш:
+2232|На тъпа шега
+2233|Да съм пожарникар
+2234|Посветените
+2235|Здравите
+2236|Натрапникът
+2237|Натрапниците
+2238|Играй отново от другата страна
+2239|{n} член на Глутницата се крие сред вас.
+2240|{n} членове на Глутницата се крият сред вас.
+2241|Съвет за Глутницата: дай отговор, който пасва и на двата въпроса.
+2242|Макс гласува срещу Сам, за да изглежда невинен. Остава 1 член на Глутницата.
+2243|Всички докосват екрана поред, включително Глутницата: невъзможно е да се познае кой е в нея.
+2244|Вие сте 2 в Глутницата от 3 играчи: Глутницата е колкото Посветените!
+2245|Глутница от {n}
+2246|{n} член на Глутницата в играта
+2247|{n} членове на Глутницата в играта
+2248|Победилата страна: 3 точки на оцелял, 1 на елиминиран. +1 за всеки верен глас срещу член на Глутницата. +2 за успешен Последен Дъх.
+2249|Глутницата вече е колкото Посветените.
+2250|Глутницата играе срещу Посветените в няколко рунда. Денем всички гласуват; нощем Глутницата напада. От 4 играчи.
+2251|Членовете на Глутницата се познават. Посветените знаят само колко са.
+2252|Елиминиран член на Глутницата получава Последен Дъх: 15 секунди да познае въпроса на мнозинството. Ако успее, отнася със себе си един играч.
+2253|Колко играчи в Глутницата?
+2254|Посветените знаят само колко членове на Глутницата се крият сред тях.
+2255|Календарът на сезоните
+2256|{n} наличен сезон
+2257|{n} налични сезона
+2258|{n} скоро
+2259|Безплатно през сезона
+2260|По реда на календара
+2261|Най-добра оферта
+2262|Включено и в „Отключи всичко“
+2263|Скоро в тази колекция
+2264|Всичките 6 режима (Нормален, Хаос, Блиц, Оцеляване, Наслепо, Вирус), до 16 играчи, 11-те роли, балансиране и пребалансиране, тайното гласуване, Реваншът, паспортите, обобщението на вечерта, 244-те двойки от пакета Класика и колекцията на текущия сезон.
+@he
+2201|חכה לדיג
+2202|גלימה של גיבור־על
+2203|עניבה
+2204|הודו עם ערמונים
+2205|רמקול למסיבה
+2206|פנס
+2207|שעון
+2208|שעון אלגנטי
+2209|פאת ניאון
+2210|ממחטת כיס תואמת
+2211|שמלת ערב
+2212|שמלה ארוכה
+2213|אוהל
+2214|תיק רחצה
+2215|ז׳קט עם פאייטים
+2216|לצפייה בסיום
+2217|לעוף
+2218|גם אתה מצביע: את מי אתה מאשים כדי להסיט את החשד?
+2219|חסר לכם דמיון!
+2220|וטרינר
+2221|הציור שלך
+2222|עוגה
+2223|{name} גילה את השאלה שלך כשהסתכל שוב בקלף. הקשב לתשובה…
+2224|{name} נדבק/ה! יגלה את השאלה שלך כשיסתכל שוב בקלף.
+2225|{n} קולות נגדך: הרוב תפס אותך.
+2226|„{answer}”? מוזר, לא?
+2227|„{answer}”? רעיון מצחיק…
+2228|„{answer}”? זה לא קשור בכלל!
+2229|„{answer}”, אינס? בשביל מה?
+2230|„{answer}”, מקס? לחגיגה?
+2231|תורך להתגונן:
+2232|מבדיחה גרועה
+2233|להיות כבאי
+2234|היודעים
+2235|הבריאים
+2236|הפולש
+2237|הפולשים
+2238|לשחק שוב בצד השני
+2239|{n} חבר להקה מסתתר ביניכם.
+2240|{n} חברי להקה מסתתרים ביניכם.
+2241|טיפ ללהקה: תנו תשובה שמתאימה לשתי השאלות.
+2242|מקס הצביע נגד סאם כדי להיראות חף מפשע. נשאר חבר להקה אחד.
+2243|כולם מקישים על המסך בתורם, גם הלהקה: אי אפשר לנחש מי בה.
+2244|אתם 2 בלהקה מתוך 3 שחקנים: הלהקה גדולה כמו היודעים!
+2245|להקה של {n}
+2246|{n} חבר להקה במשחק
+2247|{n} חברי להקה במשחק
+2248|הצד המנצח: 3 נקודות לכל שורד, 1 לכל מודח. ‎+1 על כל הצבעה נכונה נגד חבר להקה. ‎+2 על נשימה אחרונה מוצלחת.
+2249|הלהקה עכשיו גדולה כמו היודעים.
+2250|הלהקה משחקת נגד היודעים לאורך כמה סיבובים. ביום כולם מצביעים; בלילה הלהקה תוקפת. מ־4 שחקנים.
+2251|חברי הלהקה מכירים זה את זה. היודעים יודעים רק כמה הם.
+2252|חבר להקה שהודח מקבל נשימה אחרונה: 15 שניות לנחש את שאלת הרוב. אם הוא מצליח, הוא לוקח איתו שחקן.
+2253|כמה שחקנים בלהקה?
+2254|היודעים יודעים רק כמה חברי להקה מסתתרים ביניהם.
+2255|לוח העונות
+2256|{n} עונה זמינה
+2257|{n} עונות זמינות
+2258|{n} בקרוב
+2259|בחינם בעונה
+2260|לפי סדר הלוח
+2261|המבצע הכי משתלם
+2262|כלול גם ב„לפתוח הכול”
+2263|בקרוב באוסף הזה
+2264|כל 6 המצבים (רגיל, כאוס, בליץ, הישרדות, עיוור, נגיף), עד 16 שחקנים, 11 התפקידים, האיזון והאיזון מחדש, ההצבעה הסודית, הנקמה, הדרכונים, סיכום הערב, 244 הזוגות של חבילת הקלאסי והאוסף של העונה הנוכחית.
+@sq
+2201|Një kallam peshkimi
+2202|Një pelerinë superheroi
+2203|Një kravatë
+2204|Gjel deti me gështenja
+2205|Një altoparlant për festë
+2206|Një elektrik dore
+2207|Një orë dore
+2208|Një orë elegante
+2209|Një parukë neoni
+2210|Një shami xhepi që shkon
+2211|Një fustan mbrëmjeje
+2212|Një fustan i gjatë
+2213|Një tendë
+2214|Një çantë tualeti
+2215|Një xhaketë me xixa
+2216|Shiko fundin
+2217|Të fluturoj
+2218|Voto edhe ti: kë akuzon për të shmangur dyshimet?
+2219|Ju mungon imagjinata!
+2220|Veteriner
+2221|vizatimi yt
+2222|një tortë
+2223|{name} e zbuloi pyetjen tënde kur e pa sërish kartën. Dëgjoje përgjigjen…
+2224|{name} u infektua! Do ta zbulojë pyetjen tënde kur ta shohë sërish kartën.
+2225|{n} vota kundër teje: shumica të kapi.
+2226|«{answer}»? E çuditshme, apo jo?
+2227|«{answer}»? Ide qesharake…
+2228|«{answer}»? S’ka të bëjë fare!
+2229|«{answer}», Inès? Për çfarë?
+2230|«{answer}», Max? Për një festë?
+2231|Radha jote të mbrohesh:
+2232|Me një shaka të keqe
+2233|Të jem zjarrfikës
+2234|Të Iniciuarit
+2235|Të Shëndetshmit
+2236|Ndërhyrësi
+2237|Ndërhyrësit
+2238|Luaj sërish në anën tjetër
+2239|{n} anëtar i Tufës fshihet mes jush.
+2240|{n} anëtarë të Tufës fshihen mes jush.
+2241|Këshillë për Tufën: jep një përgjigje që u përshtatet të dyja pyetjeve.
+2242|Max votoi kundër Samit që të dukej i pafajshëm. Ka mbetur 1 anëtar i Tufës.
+2243|Të gjithë prekin ekranin me radhë, edhe Tufa: e pamundur të gjesh kush është në të.
+2244|Jeni 2 në Tufë nga 3 lojtarë: Tufa është po aq e madhe sa Të Iniciuarit!
+2245|Tufë me {n}
+2246|{n} anëtar i Tufës në lojë
+2247|{n} anëtarë të Tufës në lojë
+2248|Ana fituese: 3 pikë për çdo të mbijetuar, 1 për çdo të eliminuar. +1 për çdo votë të saktë kundër një anëtari të Tufës. +2 për një Frymë të Fundit të suksesshme.
+2249|Tufa tani është po aq e madhe sa Të Iniciuarit.
+2250|Tufa luan kundër Të Iniciuarve gjatë disa raundeve. Ditën votojnë të gjithë; natën sulmon Tufa. Nga 4 lojtarë.
+2251|Anëtarët e Tufës njihen mes tyre. Të Iniciuarit dinë vetëm sa janë.
+2252|Një anëtar i eliminuar i Tufës merr një Frymë të Fundit: 15 sekonda për të gjetur pyetjen e shumicës. Nëse ia del, merr një lojtar me vete.
+2253|Sa lojtarë në Tufë?
+2254|Të Iniciuarit dinë vetëm sa anëtarë të Tufës fshihen mes tyre.
+2255|Kalendari i sezoneve
+2256|{n} sezon i disponueshëm
+2257|{n} sezone të disponueshme
+2258|{n} së shpejti
+2259|Falas gjatë sezonit
+2260|Sipas rendit të kalendarit
+2261|Oferta më e mirë
+2262|Përfshirë edhe në «Zhblloko gjithçka»
+2263|Së shpejti në këtë koleksion
+2264|Të 6 modalitetet (Normal, Kaos, Blitz, Mbijetesë, Verbërisht, Virus), deri në 16 lojtarë, 11 rolet, balancimi dhe ribalancimi, votimi i fshehtë, Hakmarrja, pasaportat, përmbledhja e mbrëmjes, 244 çiftet e paketës Klasike dhe koleksioni i sezonit aktual.
+@bs
+2201|Štap za pecanje
+2202|Pelerina superheroja
+2203|Kravata
+2204|Ćuretina s kestenima
+2205|Zvučnik za žurku
+2206|Baterijska lampa
+2207|Sat
+2208|Elegantan sat
+2209|Neonska perika
+2210|Usklađena maramica za džep
+2211|Večernja haljina
+2212|Duga haljina
+2213|Šator
+2214|Toaletna torbica
+2215|Jakna sa šljokicama
+2216|Pogledaj kraj
+2217|Letjeti
+2218|Glasaj i ti: koga optužuješ da odvratiš sumnju?
+2219|Nemate mašte!
+2220|Veterinar
+2221|tvoj crtež
+2222|torta
+2223|{name} je otkrio/la tvoje pitanje kad je ponovo pogledao/la svoju kartu. Slušaj odgovor…
+2224|{name} je zaražen(a)! Otkrit će tvoje pitanje kad ponovo pogleda svoju kartu.
+2225|{n} glasova protiv tebe: većina te je uhvatila.
+2226|„{answer}“? Čudno, zar ne?
+2227|„{answer}“? Zanimljiva ideja…
+2228|„{answer}“? To nema veze s tim!
+2229|„{answer}“, Inès? Za šta?
+2230|„{answer}“, Max? Za proslavu?
+2231|Tvoj red da se braniš:
+2232|Na loš vic
+2233|Biti vatrogasac
+2234|Upućeni
+2235|Zdravi
+2236|Uljez
+2237|Uljezi
+2238|Igraj ponovo na drugoj strani
+2239|{n} član Čopora krije se među vama.
+2240|Članova Čopora koji se kriju među vama: {n}.
+2241|Savjet za Čopor: daj odgovor koji odgovara na oba pitanja.
+2242|Max je glasao protiv Sama da bi izgledao nevino. Ostao je 1 član Čopora.
+2243|Svi redom dodiruju ekran, uključujući Čopor: nemoguće je pogoditi ko je u njemu.
+2244|Vas 2 ste u Čoporu od 3 igrača: Čopor je brojan koliko i Upućeni!
+2245|Čopor od {n}
+2246|{n} član Čopora u igri
+2247|Članova Čopora u igri: {n}
+2248|Pobjednička strana: 3 boda po preživjelom, 1 po eliminisanom. +1 za svaki tačan glas protiv člana Čopora. +2 za uspješan Posljednji Dah.
+2249|Čopor je sada brojan koliko i Upućeni.
+2250|Čopor igra protiv Upućenih kroz nekoliko rundi. Danju svi glasaju; noću Čopor napada. Od 4 igrača.
+2251|Članovi Čopora se međusobno poznaju. Upućeni znaju samo koliko ih je.
+2252|Eliminisani član Čopora dobija Posljednji Dah: 15 sekundi da pogodi pitanje većine. Ako uspije, povlači jednog igrača sa sobom.
+2253|Koliko igrača u Čoporu?
+2254|Upućeni znaju samo koliko se članova Čopora krije među njima.
+2255|Kalendar sezona
+2256|{n} dostupna sezona
+2257|Dostupnih sezona: {n}
+2258|{n} uskoro
+2259|Besplatno tokom sezone
+2260|Po redu kalendara
+2261|Najbolja ponuda
+2262|Uključeno i u „Otključaj sve“
+2263|Uskoro u ovoj kolekciji
+2264|Svih 6 načina (Normalno, Haos, Blitz, Preživljavanje, Naslijepo, Virus), do 16 igrača, 11 uloga, balansiranje i ponovno balansiranje, tajno glasanje, Osveta, pasoši, sažetak večeri, 244 para paketa Klasično i kolekcija aktuelne sezone.

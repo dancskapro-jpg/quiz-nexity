@@ -1,0 +1,260 @@
+@nb
+2201|En fiskestang
+2202|En superheltkappe
+2203|Et slips
+2204|Kalkun med kastanjer
+2205|En høyttaler til fest
+2206|En lommelykt
+2207|En klokke
+2208|En elegant klokke
+2209|En neonparykk
+2210|Et matchende brystlommetørkle
+2211|En aftenkjole
+2212|En lang kjole
+2213|Et telt
+2214|En toalettmappe
+2215|En paljettjakke
+2216|Se slutten
+2217|Å fly
+2218|Stem du også: hvem anklager du for å avlede mistanken?
+2219|Dere mangler fantasi!
+2220|Veterinær
+2221|tegningen din
+2222|en kake
+2223|{name} oppdaget spørsmålet ditt da vedkommende så på kortet sitt igjen. Lytt til svaret …
+2224|{name} er smittet! Vedkommende oppdager spørsmålet ditt ved å se på kortet sitt igjen.
+2225|{n} stemmer mot deg: flertallet tok deg.
+2226|«{answer}»? Rart, ikke sant?
+2227|«{answer}»? Morsom idé …
+2228|«{answer}»? Det har ingenting med saken å gjøre!
+2229|«{answer}», Inès? Til hva da?
+2230|«{answer}», Max? Til en feiring?
+2231|Din tur til å forsvare deg:
+2232|Av en dårlig vits
+2233|Å være brannmann
+2234|De innvidde
+2235|De friske
+2236|Inntrengeren
+2237|Inntrengerne
+2238|Spill igjen på den andre siden
+2239|{n} medlem av Flokken gjemmer seg blant dere.
+2240|{n} medlemmer av Flokken gjemmer seg blant dere.
+2241|Tips til Flokken: gi et svar som passer til begge spørsmålene.
+2242|Max stemte mot Sam for å virke uskyldig. Det er 1 medlem av Flokken igjen.
+2243|Alle trykker på skjermen etter tur, Flokken også: umulig å gjette hvem som er med.
+2244|Dere er 2 i Flokken av 3 spillere: Flokken er like stor som De innvidde!
+2245|Flokk på {n}
+2246|{n} medlem av Flokken i spill
+2247|{n} medlemmer av Flokken i spill
+2248|Vinnerlaget: 3 poeng per overlevende, 1 per eliminert. +1 per riktig stemme mot et medlem av Flokken. +2 for et vellykket Siste Åndedrag.
+2249|Flokken er nå like stor som De innvidde.
+2250|Flokken spiller mot De innvidde over flere runder. Om dagen stemmer alle; om natten slår Flokken til. Fra 4 spillere.
+2251|Medlemmene av Flokken kjenner hverandre. De innvidde vet bare hvor mange de er.
+2252|Et eliminert medlem av Flokken får et Siste Åndedrag: 15 sekunder på å gjette flertallets spørsmål. Treffer vedkommende, tas en spiller med i fallet.
+2253|Hvor mange spillere i Flokken?
+2254|De innvidde vet bare hvor mange medlemmer av Flokken som gjemmer seg blant dem.
+2255|Sesongkalenderen
+2256|{n} sesong tilgjengelig
+2257|{n} sesonger tilgjengelig
+2258|{n} kommer snart
+2259|Gratis i sesongen
+2260|I kalenderrekkefølge
+2261|Beste tilbud
+2262|Også inkludert i «Lås opp alt»
+2263|Kommer snart i denne samlingen
+2264|Alle de 6 modusene (Normal, Kaos, Blitz, Overlevelse, Blind, Virus), opptil 16 spillere, de 11 rollene, balansering og rebalansering, den hemmelige avstemningen, Hevn, pass, kveldens oppsummering, de 244 parene i Klassisk-pakken og samlingen for inneværende sesong.
+@fi
+2201|Onkivapa
+2202|Supersankarin viitta
+2203|Solmio
+2204|Kalkkunaa ja kastanjoita
+2205|Kaiutin juhliin
+2206|Taskulamppu
+2207|Rannekello
+2208|Tyylikäs rannekello
+2209|Neonperuukki
+2210|Sopiva taskuliina
+2211|Iltapuku
+2212|Pitkä mekko
+2213|Teltta
+2214|Toilettilaukku
+2215|Paljettitakki
+2216|Katso loppu
+2217|Lentää
+2218|Äänestä sinäkin: ketä syytät kääntääksesi epäilykset muualle?
+2219|Teiltä puuttuu mielikuvitusta!
+2220|Eläinlääkäri
+2221|piirroksesi
+2222|kakku
+2223|{name} löysi kysymyksesi katsoessaan korttiaan uudelleen. Kuuntele hänen vastaustaan…
+2224|{name} on saanut tartunnan! Hän löytää kysymyksesi katsoessaan korttiaan uudelleen.
+2225|{n} ääntä sinua vastaan: enemmistö sai sinut kiinni.
+2226|”{answer}”? Outoa, eikö?
+2227|”{answer}”? Hauska idea…
+2228|”{answer}”? Ei liity asiaan mitenkään!
+2229|”{answer}”, Inès? Mihin?
+2230|”{answer}”, Max? Juhliin?
+2231|Sinun vuorosi puolustautua:
+2232|Huonolle vitsille
+2233|Olla palomies
+2234|Vihityt
+2235|Terveet
+2236|Tunkeilija
+2237|Tunkeilijat
+2238|Pelaa uudelleen toisella puolella
+2239|Joukossanne piileskelee {n} Lauman jäsen.
+2240|Joukossanne piileskelee {n} Lauman jäsentä.
+2241|Lauman vinkki: anna vastaus, joka sopii molempiin kysymyksiin.
+2242|Max äänesti Samia vastaan näyttääkseen viattomalta. Lauman jäseniä on jäljellä 1.
+2243|Kaikki napauttavat näyttöä vuorollaan, myös Lauma: mahdotonta arvata, kuka siihen kuuluu.
+2244|Olette 2 Laumassa 3 pelaajasta: Lauma on yhtä suuri kuin Vihityt!
+2245|{n} hengen Lauma
+2246|{n} Lauman jäsen pelissä
+2247|{n} Lauman jäsentä pelissä
+2248|Voittava puoli: 3 pistettä per selviytyjä, 1 per pudotettu. +1 jokaisesta oikeasta äänestä Lauman jäsentä vastaan. +2 onnistuneesta Viimeisestä Henkäyksestä.
+2249|Lauma on nyt yhtä suuri kuin Vihityt.
+2250|Lauma pelaa Vihittyjä vastaan useamman kierroksen ajan. Päivällä kaikki äänestävät; yöllä Lauma iskee. Vähintään 4 pelaajaa.
+2251|Lauman jäsenet tuntevat toisensa. Vihityt tietävät vain, montako heitä on.
+2252|Pudotettu Lauman jäsen saa Viimeisen Henkäyksen: 15 sekuntia aikaa arvata enemmistön kysymys. Jos hän onnistuu, hän vie yhden pelaajan mukanaan.
+2253|Montako pelaajaa Laumassa?
+2254|Vihityt tietävät vain, montako Lauman jäsentä heidän joukossaan piileskelee.
+2255|Kausikalenteri
+2256|{n} kausi saatavilla
+2257|{n} kautta saatavilla
+2258|{n} tulossa pian
+2259|Ilmainen kauden aikana
+2260|Kalenterijärjestyksessä
+2261|Paras tarjous
+2262|Sisältyy myös kohtaan ”Avaa kaikki”
+2263|Tulossa pian tähän kokoelmaan
+2264|Kaikki 6 tilaa (Normaali, Kaaos, Blitz, Selviytyminen, Sokkona, Virus), jopa 16 pelaajaa, 11 roolia, tasapainotus ja uudelleentasapainotus, salainen äänestys, Kosto, passit, illan yhteenveto, Klassinen-paketin 244 paria ja kuluvan kauden kokoelma.
+@hu
+2201|Egy horgászbot
+2202|Egy szuperhős-köpeny
+2203|Egy nyakkendő
+2204|Pulyka gesztenyével
+2205|Egy hangszóró a bulihoz
+2206|Egy zseblámpa
+2207|Egy karóra
+2208|Egy elegáns karóra
+2209|Egy neonparóka
+2210|Egy hozzáillő díszzsebkendő
+2211|Egy estélyi ruha
+2212|Egy hosszú ruha
+2213|Egy sátor
+2214|Egy neszesszer
+2215|Egy flitteres dzseki
+2216|A befejezés megtekintése
+2217|Repülni
+2218|Szavazz te is: kit vádolsz meg, hogy eltereld a gyanút?
+2219|Nincs fantáziátok!
+2220|Állatorvos
+2221|a rajzod
+2222|egy torta
+2223|{name} felfedezte a kérdésedet, amikor újra megnézte a kártyáját. Figyelj a válaszára…
+2224|{name} megfertőződött! Felfedezi a kérdésedet, amikor újra megnézi a kártyáját.
+2225|{n} szavazat ellened: a többség elkapott.
+2226|„{answer}”? Furcsa, nem?
+2227|„{answer}”? Vicces ötlet…
+2228|„{answer}”? Ennek semmi köze hozzá!
+2229|„{answer}”, Inès? Minek?
+2230|„{answer}”, Max? Egy ünnepségre?
+2231|Most te védekezz:
+2232|Egy rossz viccen
+2233|Tűzoltónak lenni
+2234|A Beavatottak
+2235|Az Egészségesek
+2236|A Betolakodó
+2237|A Betolakodók
+2238|Újrajátszás a másik oldalon
+2239|{n} Falkatag rejtőzik köztetek.
+2240|{n} Falkatag rejtőzik köztetek.
+2241|Tipp a Falkának: adj olyan választ, ami mindkét kérdésre illik.
+2242|Max Sam ellen szavazott, hogy ártatlannak tűnjön. 1 Falkatag maradt.
+2243|Mindenki sorban megérinti a képernyőt, a Falka is: lehetetlen kitalálni, ki tartozik hozzá.
+2244|Ketten vagytok a Falkában 3 játékosból: a Falka ugyanakkora, mint a Beavatottak!
+2245|{n} fős Falka
+2246|{n} Falkatag játékban
+2247|{n} Falkatag játékban
+2248|Győztes oldal: 3 pont túlélőnként, 1 kiesettenként. +1 minden helyes szavazatért egy Falkatag ellen. +2 egy sikeres Utolsó Leheletért.
+2249|A Falka most ugyanakkora, mint a Beavatottak.
+2250|A Falka több körön át játszik a Beavatottak ellen. Nappal mindenki szavaz; éjjel a Falka lecsap. 4 játékostól.
+2251|A Falka tagjai ismerik egymást. A Beavatottak csak azt tudják, hányan vannak.
+2252|A kiesett Falkatag kap egy Utolsó Leheletet: 15 másodperc, hogy kitalálja a többség kérdését. Ha sikerül, magával visz egy játékost.
+2253|Hány játékos legyen a Falkában?
+2254|A Beavatottak csak azt tudják, hány Falkatag rejtőzik köztük.
+2255|A szezonnaptár
+2256|{n} szezon elérhető
+2257|{n} szezon elérhető
+2258|{n} hamarosan
+2259|Ingyenes a szezonban
+2260|Naptári sorrendben
+2261|Legjobb ajánlat
+2262|A „Minden feloldása” csomagban is benne van
+2263|Hamarosan ebben a kollekcióban
+2264|Mind a 6 mód (Normál, Káosz, Blitz, Túlélés, Vakon, Vírus), legfeljebb 16 játékos, a 11 szerep, kiegyensúlyozás és újrakiegyensúlyozás, a titkos szavazás, a Visszavágó, az útlevelek, az esti összefoglaló, a Klasszikus csomag 244 párja és az aktuális szezon kollekciója.
+@el
+2201|Ένα καλάμι ψαρέματος
+2202|Μια κάπα υπερήρωα
+2203|Μια γραβάτα
+2204|Γαλοπούλα με κάστανα
+2205|Ένα ηχείο για πάρτι
+2206|Ένας φακός
+2207|Ένα ρολόι
+2208|Ένα κομψό ρολόι
+2209|Μια περούκα νέον
+2210|Ένα ασορτί μαντιλάκι τσέπης
+2211|Ένα βραδινό φόρεμα
+2212|Ένα μακρύ φόρεμα
+2213|Μια σκηνή
+2214|Ένα νεσεσέρ
+2215|Ένα σακάκι με πούλιες
+2216|Δες το τέλος
+2217|Να πετάω
+2218|Ψήφισε κι εσύ: ποιον κατηγορείς για να στρέψεις αλλού τις υποψίες;
+2219|Σας λείπει φαντασία!
+2220|Κτηνίατρος
+2221|η ζωγραφιά σου
+2222|ένα κέικ
+2223|Ο/Η {name} ανακάλυψε την ερώτησή σου όταν ξανακοίταξε την κάρτα του/της. Άκου την απάντησή του/της…
+2224|Ο/Η {name} μολύνθηκε! Θα ανακαλύψει την ερώτησή σου όταν ξανακοιτάξει την κάρτα του/της.
+2225|{n} ψήφοι εναντίον σου: η πλειοψηφία σε έπιασε.
+2226|«{answer}»; Περίεργο, έτσι;
+2227|«{answer}»; Αστεία ιδέα…
+2228|«{answer}»; Δεν έχει καμία σχέση!
+2229|«{answer}», Inès; Για ποιο λόγο;
+2230|«{answer}», Max; Για γιορτή;
+2231|Σειρά σου να υπερασπιστείς τον εαυτό σου:
+2232|Σε ένα κακό αστείο
+2233|Να γίνω πυροσβέστης
+2234|Οι Μυημένοι
+2235|Οι Υγιείς
+2236|Ο Παρείσακτος
+2237|Οι Παρείσακτοι
+2238|Παίξε ξανά με την άλλη πλευρά
+2239|{n} μέλος της Αγέλης κρύβεται ανάμεσά σας.
+2240|{n} μέλη της Αγέλης κρύβονται ανάμεσά σας.
+2241|Συμβουλή για την Αγέλη: δώσε μια απάντηση που ταιριάζει και στις δύο ερωτήσεις.
+2242|Ο Max ψήφισε εναντίον του Sam για να φανεί αθώος. Απομένει 1 μέλος της Αγέλης.
+2243|Όλοι πατάνε την οθόνη με τη σειρά, και η Αγέλη: αδύνατον να μαντέψεις ποιος ανήκει σε αυτήν.
+2244|Είστε 2 στην Αγέλη σε σύνολο 3 παικτών: η Αγέλη είναι όσο μεγάλη και οι Μυημένοι!
+2245|Αγέλη {n} ατόμων
+2246|{n} μέλος της Αγέλης στο παιχνίδι
+2247|{n} μέλη της Αγέλης στο παιχνίδι
+2248|Νικήτρια πλευρά: 3 πόντοι ανά επιζώντα, 1 ανά αποκλεισμένο. +1 για κάθε σωστή ψήφο εναντίον μέλους της Αγέλης. +2 για μια πετυχημένη Τελευταία Πνοή.
+2249|Η Αγέλη είναι τώρα όσο μεγάλη και οι Μυημένοι.
+2250|Η Αγέλη παίζει εναντίον των Μυημένων για αρκετούς γύρους. Τη μέρα ψηφίζουν όλοι· τη νύχτα χτυπά η Αγέλη. Από 4 παίκτες.
+2251|Τα μέλη της Αγέλης γνωρίζονται. Οι Μυημένοι ξέρουν μόνο πόσα είναι.
+2252|Ένα αποκλεισμένο μέλος της Αγέλης παίρνει μια Τελευταία Πνοή: 15 δευτερόλεπτα για να μαντέψει την ερώτηση της πλειοψηφίας. Αν τη βρει, παίρνει μαζί του έναν παίκτη.
+2253|Πόσοι παίκτες στην Αγέλη;
+2254|Οι Μυημένοι ξέρουν μόνο πόσα μέλη της Αγέλης κρύβονται ανάμεσά τους.
+2255|Το ημερολόγιο των εποχών
+2256|{n} εποχή διαθέσιμη
+2257|{n} εποχές διαθέσιμες
+2258|{n} σύντομα
+2259|Δωρεάν στην εποχή της
+2260|Με σειρά ημερολογίου
+2261|Καλύτερη προσφορά
+2262|Περιλαμβάνεται και στο «Ξεκλείδωμα όλων»
+2263|Σύντομα σε αυτή τη συλλογή
+2264|Και οι 6 λειτουργίες (Κανονικό, Χάος, Blitz, Επιβίωση, Στα τυφλά, Ιός), έως 16 παίκτες, οι 11 ρόλοι, εξισορρόπηση και επανεξισορρόπηση, η μυστική ψηφοφορία, η Εκδίκηση, τα διαβατήρια, η σύνοψη της βραδιάς, τα 244 ζευγάρια του πακέτου Κλασικό και η συλλογή της τρέχουσας εποχής.
