@@ -1,0 +1,404 @@
+@nb
+801|Noe gikk galt.
+802|Oi, skjermen er utilgjengelig
+803|Ukjent feil
+804|Dataene dine er ikke tapt. Gå tilbake til startskjermen for å fortsette.
+805|Tilbake til start
+806|Tilbake
+807|Trinn {i} av {n}
+808|Færre
+809|Flere
+810|{n} liv
+811|{n} liv
+812|Anslått balanse
+813|Flertallet ville vunnet rundt {pct} % av spillene
+814|Fordel inntrengere
+815|Balansert
+816|Fordel flertallet
+817|Flertallet ville vunnet rundt <strong>{n} av 10 spill</strong>
+818|{n} mistenkt i snitt
+819|{n} mistenkte i snitt
+820|For å balansere:
+821|Anslag fra spilldesignet, finjustert etter gruppens resultater.
+822|Etterforsker og får spor.
+823|Motstandere
+824|Bløffer, gjemmer seg, avleder anklager.
+825|Nøytrale
+826|Spiller for seg selv.
+827|Velger familie mens kortene deles ut.
+828|Ingen rolle
+829|Svar. Lytt. Mistenk.
+830|Du får «Hvor mange minutter bruker du i dusjen?» og svarer «10 minutter». Hvis noen sier «45 minutter», hadde de kanskje et annet spørsmål.
+831|Finne dem som ikke svarer på samme spørsmål som deg.
+832|Ingen.
+833|Din side avslører de mistenkte.
+834|Seeren
+835|Vet hvor mange. Ikke hvem.
+836|På kortet til Seeren står det: 2 mistenkte. Gruppen har funnet én? Seeren insisterer: «Det er én til, let videre!»
+837|Hjelpe flertallet uten å avsløre seg.
+838|Vet det nøyaktige antallet mistenkte (inntrengere, Bedragere, Forrædere, Illusjonister, Orakler og Kameleoner som gikk over til inntrengerne).
+839|Flertallets seier, uten ekstra bonus.
+840|Bare tilgjengelig når antallet mistenkte er ukjent (Kaosmodus eller en Kameleon i spill).
+841|DU ER SEEREN
+842|Du kjenner en hemmelighet ingen andre har.
+843|Ordføreren
+844|Stemmen teller dobbelt.
+845|Dan er Ordfører og stemmer mot Hugo. Hugo får 4 stemmer i stedet for 3 og blir anklaget, uten at noen vet hvem sin stemme talte dobbelt.
+846|Overbevise de andre … og ikke ta feil.
+847|Ved hemmelig avstemning teller stemmen dobbelt. Appen bruker det uten å avsløre hvem det er.
+848|Krever hemmelig avstemning: ved felles avstemning kunne evnen ikke brukes.
+849|En Ordfører som er overbevist om feil person, kan snu spillet.
+850|DU ER ORDFØREREN
+851|I avstemningen teller stemmen din dobbelt.
+852|Ingen vil vite det.
+853|Spåmannen
+854|Skimter det andre spørsmålet.
+855|Sporet: «Tema: badet. Forventet svar: en varighet.» Når Emma sier «20 minutter» litt keitete, mistenker Spåmannen henne.
+856|Bruke sporet til å styre debatten.
+857|Får et spor om inntrengernes spørsmål: temaet og forventet svartype. Vet ikke hvor mange inntrengere det er.
+858|Sporet er verdifullt, men ikke nok til å finne inntrengerne med en gang.
+859|DU ER SPÅMANNEN
+860|Du skimter inntrengernes spørsmål.
+861|Alkymisten
+862|Ett ord. Bare ett ord.
+863|Nøkkelordet: «vente». Når Lucas svarer «20 minutter, det gjør meg gal», skjønner Alkymisten at Lucas snakket om å vente.
+864|Bruke nøkkelordet uten selv å virke som en inntrenger.
+865|Får et nøkkelord fra inntrengernes spørsmål, valgt så det ikke avslører det direkte.
+866|Overdriver man, blir man selv mistenkt.
+867|DU ER ALKYMISTEN
+868|Et ord fra det andre spørsmålet har falt ned i gryta di.
+869|Bedrageren
+870|Ingen spørsmål. Bare frekkhet.
+871|Har ikke noe spørsmål. De andre sier «10 min», «et kvarter» … Bedrageren svarer «12 minutter» uten å vite hva det gjelder.
+872|Unngå å bli avslørt.
+873|Vet fra starten at man er mistenkt.
+874|Vinner hvis ikke anklaget (+2). Hvis avslørt, kan man prøve Hevn.
+875|Svarer aldri først.
+876|Teller som mistenkt som skal avsløres.
+877|DU ER BEDRAGEREN
+878|Du har ikke noe spørsmål.
+879|Lytt til de andre.
+880|Finn på et troverdig svar.
+881|Ikke bli avslørt.
+882|Forræderen
+883|Riktig spørsmål. Feil side.
+884|Har flertallets spørsmål og svarer helt naturlig. I debatten anklager Forræderen Sarah, som er uskyldig, for å beskytte den ekte inntrengeren.
+885|Beskytte inntrengerne og lede anklagene mot uskyldige.
+886|Får flertallets spørsmål, så svarene er helt troverdige. Vet ikke hvem de andre inntrengerne er.
+887|Ikke avslørt: +2. Hver uskyldig anklaget ved en feil: +1 (maks 2).
+888|Ingen Hevn: kjenner allerede flertallets spørsmål.
+889|DU ER FORRÆDEREN
+890|Du har samme spørsmål som flertallet …
+891|… men du spiller for inntrengerne. Du vet ikke hvem de er.
+892|Beskytt dem: led mistanken mot uskyldige.
+893|Illusjonisten
+894|Glir inn i bakgrunnen.
+895|Har inntrengernes spørsmål, men vet at flertallet svarer med en varighet, så Illusjonisten sier «15 minutter» i stedet for «på kjøkkenet».
+896|Får inntrengernes spørsmål og et begrenset spor om flertallets: forventet svartype.
+897|Som en inntrenger: +2 hvis ikke anklaget. Hvis avslørt, kan man prøve Hevn.
+898|Sporet hjelper med å gli inn, men er ingen full beskyttelse.
+899|DU ER ILLUSJONISTEN
+900|Du er en inntrenger, og du vet det.
+@fi
+801|Jokin meni pieleen.
+802|Hups, näkymä ei ole saatavilla
+803|Tuntematon virhe
+804|Tietosi eivät ole kadonneet. Palaa alkunäyttöön jatkaaksesi.
+805|Takaisin alkuun
+806|Takaisin
+807|Vaihe {i}/{n}
+808|Vähemmän
+809|Enemmän
+810|{n} elämä
+811|{n} elämää
+812|Arvioitu tasapaino
+813|Enemmistö voittaisi noin {pct} % peleistä
+814|Tunkeilijoiden etu
+815|Tasapainoinen
+816|Enemmistön etu
+817|Enemmistö voittaisi noin <strong>{n} peliä 10:stä</strong>
+818|Keskimäärin {n} epäilty
+819|Keskimäärin {n} epäiltyä
+820|Tasapainottamiseksi:
+821|Pelisuunnittelun arvio, tarkennettu ryhmänne tuloksilla.
+822|Tutkivat ja saavat vihjeitä.
+823|Vastapuoli
+824|Bluffaavat, piileskelevät, kääntävät syytöksiä.
+825|Neutraalit
+826|Pelaavat omaan pussiinsa.
+827|Valitsee perheen korttien jaon aikana.
+828|Ei roolia
+829|Vastaa. Kuuntele. Epäile.
+830|Saat kysymyksen ”Montako minuuttia vietät suihkussa?” ja vastaat ”10 minuuttia”. Jos joku sanoo ”45 minuuttia”, hänellä oli ehkä eri kysymys.
+831|Löytää ne, jotka eivät vastaa samaan kysymykseen kuin sinä.
+832|Ei mitään.
+833|Puolesi paljastaa epäillyt.
+834|Näkijä
+835|Tietää montako. Ei ketkä.
+836|Näkijän kortissa lukee: 2 epäiltyä. Ryhmä löysi yhden? Näkijä intää: ”Yksi on vielä, jatkakaa etsimistä!”
+837|Auttaa enemmistöä paljastamatta itseään.
+838|Tietää epäiltyjen tarkan määrän (tunkeilijat, Huijarit, Petturit, Illusionistit, Oraakkelit ja tunkeilijoihin liittyneet Kameleontit).
+839|Enemmistön voitto, ilman lisäbonusta.
+840|Käytettävissä vain, kun epäiltyjen määrä on tuntematon (Kaaostila tai Kameleontti pelissä).
+841|OLET NÄKIJÄ
+842|Tiedät salaisuuden, jota kenelläkään muulla ei ole.
+843|Pormestari
+844|Hänen äänensä lasketaan kahdesti.
+845|Dan on Pormestari ja äänestää Hugoa. Hugo saa 4 ääntä 3:n sijaan ja joutuu syytetyksi, eikä kukaan tiedä, kenen ääni laskettiin kahdesti.
+846|Vakuuttaa muut… eikä erehtyä.
+847|Salaisessa äänestyksessä hänen äänensä lasketaan kahdesti. Sovellus hoitaa sen paljastamatta, kuka hän on.
+848|Vaatii salaisen äänestyksen: yhteisessä äänestyksessä kykyä ei voisi käyttää.
+849|Väärästä henkilöstä vakuuttunut Pormestari voi kääntää pelin.
+850|OLET PORMESTARI
+851|Äänestyksessä äänesi lasketaan kahdesti.
+852|Kukaan ei saa tietää.
+853|Ennustaja
+854|Aavistaa toisen kysymyksen.
+855|Vihje: ”Aihe: kylpyhuone. Odotettu vastaus: kesto.” Kun Emma sanoo hieman kiusaantuneena ”20 minuuttia”, Ennustaja epäilee häntä.
+856|Käyttää vihjettä keskustelun ohjaamiseen.
+857|Saa vihjeen tunkeilijoiden kysymyksestä: aiheen ja odotetun vastaustyypin. Ei tiedä tunkeilijoiden määrää.
+858|Vihje on arvokas, mutta ei riitä tunkeilijoiden löytämiseen heti.
+859|OLET ENNUSTAJA
+860|Aavistat tunkeilijoiden kysymyksen.
+861|Alkemisti
+862|Yksi sana. Vain yksi sana.
+863|Avainsana: ”odottaa”. Kun Lucas vastaa ”20 minuuttia, se saa minut hulluksi”, Alkemisti tajuaa Lucaksen puhuneen odottamisesta.
+864|Käyttää avainsanaa näyttämättä itse tunkeilijalta.
+865|Saa avainsanan tunkeilijoiden kysymyksestä, valittuna niin, ettei se paljasta kysymystä suoraan.
+866|Jos liioittelee, epäillyksi joutuu itse.
+867|OLET ALKEMISTI
+868|Sana toisesta kysymyksestä putosi kattilaasi.
+869|Huijari
+870|Ei kysymystä. Pelkkää pokkaa.
+871|Hänellä ei ole kysymystä. Muut sanovat ”10 min”, ”vartti”… Hän vastaa ”12 minuuttia” tietämättä, mistä on kyse.
+872|Välttää paljastuminen.
+873|Tietää alusta asti olevansa epäilty.
+874|Voittaa, jos häntä ei syytetä (+2). Jos hänet paljastetaan, hän voi yrittää Kostoa.
+875|Ei koskaan vastaa ensimmäisenä.
+876|Lasketaan paljastettavaksi epäillyksi.
+877|OLET HUIJARI
+878|Sinulla ei ole kysymystä.
+879|Kuuntele muita.
+880|Keksi uskottava vastaus.
+881|Älä paljastu.
+882|Petturi
+883|Oikea kysymys. Väärä puoli.
+884|Hänellä on enemmistön kysymys ja hän vastaa luontevasti. Keskustelussa hän syyttää viatonta Sarahia suojellakseen oikeaa tunkeilijaa.
+885|Suojella tunkeilijoita ja ohjata syytökset viattomiin.
+886|Saa enemmistön kysymyksen, joten hänen vastauksensa ovat täysin uskottavia. Ei tiedä, ketkä muut ovat tunkeilijoita.
+887|Paljastumatta: +2. Jokainen virheellisesti syytetty viaton: +1 (enintään 2).
+888|Ei Kostoa: hän tietää jo enemmistön kysymyksen.
+889|OLET PETTURI
+890|Sinulla on sama kysymys kuin enemmistöllä…
+891|… mutta pelaat tunkeilijoiden puolella. Et tiedä, keitä he ovat.
+892|Suojele heitä: ohjaa epäilyt viattomiin.
+893|Illusionisti
+894|Sulautuu taustaan.
+895|Hänellä on tunkeilijoiden kysymys, mutta hän tietää enemmistön vastaavan kestolla, joten hän sanoo ”15 minuuttia” eikä ”keittiössä”.
+896|Saa tunkeilijoiden kysymyksen ja rajallisen vihjeen enemmistön kysymyksestä: odotetun vastaustyypin.
+897|Kuten tunkeilija: +2 jos ei syytetä. Jos hänet paljastetaan, hän voi yrittää Kostoa.
+898|Vihje auttaa sulautumaan, mutta ei ole täydellinen suoja.
+899|OLET ILLUSIONISTI
+900|Olet tunkeilija ja tiedät sen.
+@hu
+801|Valami hiba történt.
+802|Hoppá, a képernyő nem érhető el
+803|Ismeretlen hiba
+804|Az adataid nem vesztek el. Lépj vissza a kezdőképernyőre a folytatáshoz.
+805|Vissza a kezdőlapra
+806|Vissza
+807|{i}. lépés / {n}
+808|Kevesebb
+809|Több
+810|{n} élet
+811|{n} élet
+812|Becsült egyensúly
+813|A többség a játékok kb. {pct}%-át nyerné meg
+814|A betolakodók előnye
+815|Kiegyensúlyozott
+816|A többség előnye
+817|A többség nagyjából <strong>10-ből {n} játékot</strong> nyerne meg
+818|Átlagosan {n} gyanúsított
+819|Átlagosan {n} gyanúsított
+820|Az újrakiegyensúlyozáshoz:
+821|Játéktervezési becslés, a csoportotok eredményeivel finomítva.
+822|Nyomoznak és nyomokat kapnak.
+823|Ellenfelek
+824|Blöffölnek, rejtőznek, elterelik a vádakat.
+825|Semlegesek
+826|A saját javukra játszanak.
+827|A kártyák kiosztásakor családot választ.
+828|Szerep nélkül
+829|Válaszolj. Figyelj. Gyanakodj.
+830|Azt kapod: „Hány percet töltesz a zuhany alatt?”, és azt mondod: „10 percet”. Ha valaki azt mondja, „45 percet”, talán más kérdést kapott.
+831|Kiszúrni azokat, akik nem ugyanarra a kérdésre válaszolnak, mint te.
+832|Nincs.
+833|Az oldalad leleplezi a gyanúsítottakat.
+834|A Látó
+835|Tudja, hányan. Azt nem, kik.
+836|A Látó kártyáján ez áll: 2 gyanúsított. A csoport megtalált egyet? Kitart: „Van még egy, keressétek tovább!”
+837|Segíteni a többséget anélkül, hogy lebukna.
+838|Tudja a gyanúsítottak pontos számát (betolakodók, Szélhámosok, Árulók, Illuzionisták, Orákulumok és a betolakodókhoz átállt Kaméleonok).
+839|A többség győzelme, extra bónusz nélkül.
+840|Csak akkor érhető el, ha a gyanúsítottak száma ismeretlen (Káosz mód vagy Kaméleon a játékban).
+841|TE VAGY A LÁTÓ
+842|Olyan titkot tudsz, amit senki más.
+843|A Polgármester
+844|A szavazata duplán számít.
+845|Dan a Polgármester, és Hugóra szavaz. Hugó 3 helyett 4 szavazatot kap, és megvádolják, anélkül hogy bárki tudná, kinek a szavazata számított duplán.
+846|Meggyőzni a többieket… és nem tévedni.
+847|Titkos szavazásnál a szavazata duplán számít. Az app ezt úgy érvényesíti, hogy nem derül ki, ki ő.
+848|Titkos szavazás kell hozzá: közös szavazásnál a képesség nem érvényesülhetne.
+849|Ha a Polgármester rossz emberről van meggyőződve, megfordíthatja a játékot.
+850|TE VAGY A POLGÁRMESTER
+851|A szavazáskor a szavazatod duplán számít.
+852|Senki sem fogja tudni.
+853|A Jós
+854|Megsejti a másik kérdést.
+855|A nyoma: „Téma: fürdőszoba. Várt válasz: időtartam.” Amikor Emma kissé zavartan azt mondja, „20 percet”, gyanakodni kezd rá.
+856|A nyommal terelni a vitát.
+857|Nyomot kap a betolakodók kérdéséről: a témát és a várt választ. Nem tudja, hány betolakodó van.
+858|A nyom értékes, de nem elég ahhoz, hogy azonnal megtalálja a betolakodókat.
+859|TE VAGY A JÓS
+860|Megsejted a betolakodók kérdését.
+861|Az Alkimista
+862|Egy szó. Csak egy szó.
+863|A kulcsszava: „várni”. Amikor Lucas azt feleli, „20 percet, megőrjít”, rájön, hogy Lucas a várakozásról beszélt.
+864|Használni a kulcsszót anélkül, hogy ő maga betolakodónak tűnne.
+865|Kap egy kulcsszót a betolakodók kérdéséből, úgy kiválasztva, hogy ne árulja el közvetlenül.
+866|Ha túlzásba viszi, őt fogják gyanúsítani.
+867|TE VAGY AZ ALKIMISTA
+868|A másik kérdés egy szava beleesett az üstödbe.
+869|A Szélhámos
+870|Nincs kérdés. Csak arc.
+871|Nincs kérdése. A többiek azt mondják, „10 perc”, „negyed óra”… Ő azt feleli, „12 perc”, fogalma sincs, miről van szó.
+872|Elkerülni a lelepleződést.
+873|Kezdettől tudja, hogy gyanúsított.
+874|Nyer, ha nem vádolják meg (+2). Ha leleplezik, próbálkozhat a Visszavágóval.
+875|Soha nem válaszol elsőként.
+876|Leleplezendő gyanúsítottnak számít.
+877|TE VAGY A SZÉLHÁMOS
+878|Nincs kérdésed.
+879|Figyelj a többiekre.
+880|Találj ki egy hihető választ.
+881|Ne lepleződj le.
+882|Az Áruló
+883|Jó kérdés. Rossz oldal.
+884|A többség kérdését kapja, és természetesen válaszol. A vitában az ártatlan Sarah-t vádolja, hogy megvédje az igazi betolakodót.
+885|Megvédeni a betolakodókat, és ártatlanokra terelni a vádakat.
+886|A többség kérdését kapja, így a válaszai teljesen hihetők. Nem tudja, kik a többi betolakodó.
+887|Nem leplezték le: +2. Minden tévesen megvádolt ártatlan: +1 (legfeljebb 2).
+888|Nincs Visszavágó: már ismeri a többség kérdését.
+889|TE VAGY AZ ÁRULÓ
+890|Ugyanaz a kérdésed, mint a többségnek…
+891|… de a betolakodóknak játszol. Nem tudod, kik ők.
+892|Védd meg őket: tereld a gyanút ártatlanokra.
+893|Az Illuzionista
+894|Beleolvad a háttérbe.
+895|A betolakodók kérdését kapja, de tudja, hogy a többség időtartamot mond, ezért „15 percet” mond a „konyhában” helyett.
+896|A betolakodók kérdését kapja, és korlátozott nyomot a többségéről: a várt választ.
+897|Mint egy betolakodó: +2, ha nem vádolják meg. Ha leleplezik, próbálkozhat a Visszavágóval.
+898|A nyom segít beolvadni, de nem nyújt teljes védelmet.
+899|TE VAGY AZ ILLUZIONISTA
+900|Betolakodó vagy, és tudod.
+@el
+801|Κάτι πήγε στραβά.
+802|Ουπς, η οθόνη δεν είναι διαθέσιμη
+803|Άγνωστο σφάλμα
+804|Τα δεδομένα σου δεν χάθηκαν. Γύρνα στην αρχική οθόνη για να συνεχίσεις.
+805|Πίσω στην αρχική
+806|Πίσω
+807|Βήμα {i} από {n}
+808|Λιγότερα
+809|Περισσότερα
+810|{n} ζωή
+811|{n} ζωές
+812|Εκτιμώμενη ισορροπία
+813|Η πλειοψηφία θα κέρδιζε περίπου το {pct}% των παιχνιδιών
+814|Πλεονέκτημα παρείσακτων
+815|Ισορροπημένο
+816|Πλεονέκτημα πλειοψηφίας
+817|Η πλειοψηφία θα κέρδιζε περίπου <strong>{n} στα 10 παιχνίδια</strong>
+818|{n} ύποπτος κατά μέσο όρο
+819|{n} ύποπτοι κατά μέσο όρο
+820|Για επανεξισορρόπηση:
+821|Εκτίμηση του σχεδιασμού του παιχνιδιού, βελτιωμένη με τα αποτελέσματα της παρέας σας.
+822|Ερευνούν και παίρνουν στοιχεία.
+823|Αντίπαλοι
+824|Μπλοφάρουν, κρύβονται, εκτρέπουν τις κατηγορίες.
+825|Ουδέτεροι
+826|Παίζουν για τον εαυτό τους.
+827|Διαλέγει οικογένεια κατά το μοίρασμα των καρτών.
+828|Χωρίς ρόλο
+829|Απάντα. Άκου. Υποψιάσου.
+830|Έχεις «Πόσα λεπτά περνάς στο ντους;» και απαντάς «10 λεπτά». Αν κάποιος πει «45 λεπτά», ίσως είχε άλλη ερώτηση.
+831|Να εντοπίσεις όσους δεν απαντούν στην ίδια ερώτηση με σένα.
+832|Καμία.
+833|Η πλευρά σου αποκαλύπτει τους υπόπτους.
+834|Ο Οραματιστής
+835|Ξέρει πόσοι. Όχι ποιοι.
+836|Η κάρτα του Οραματιστή γράφει: 2 ύποπτοι. Η ομάδα βρήκε τον έναν; Επιμένει: «Υπάρχει κι άλλος, συνεχίστε να ψάχνετε!»
+837|Να βοηθήσει την πλειοψηφία χωρίς να προδοθεί.
+838|Ξέρει τον ακριβή αριθμό υπόπτων (παρείσακτοι, Απατεώνες, Προδότες, Ταχυδακτυλουργοί, Μαντεία και Χαμαιλέοντες που πέρασαν στους παρείσακτους).
+839|Η νίκη της πλειοψηφίας, χωρίς επιπλέον μπόνους.
+840|Διαθέσιμος μόνο όταν ο αριθμός υπόπτων είναι άγνωστος (λειτουργία Χάος ή Χαμαιλέων στο παιχνίδι).
+841|ΕΙΣΑΙ Ο ΟΡΑΜΑΤΙΣΤΗΣ
+842|Ξέρεις ένα μυστικό που δεν έχει κανείς άλλος.
+843|Ο Δήμαρχος
+844|Η ψήφος του μετράει διπλά.
+845|Ο Dan είναι Δήμαρχος και ψηφίζει τον Hugo. Ο Hugo παίρνει 4 ψήφους αντί για 3 και κατηγορείται, χωρίς να ξέρει κανείς ποια ψήφος μέτρησε διπλά.
+846|Να πείσει τους άλλους… και να μην κάνει λάθος.
+847|Στη μυστική ψηφοφορία, η ψήφος του μετράει διπλά. Η εφαρμογή το εφαρμόζει χωρίς να αποκαλύπτει ποιος είναι.
+848|Απαιτεί μυστική ψηφοφορία: στην κοινή ψηφοφορία η δύναμη δεν θα μπορούσε να εφαρμοστεί.
+849|Ένας Δήμαρχος πεπεισμένος για λάθος άτομο μπορεί να γυρίσει το παιχνίδι.
+850|ΕΙΣΑΙ Ο ΔΗΜΑΡΧΟΣ
+851|Στην ψηφοφορία, η ψήφος σου θα μετρήσει διπλά.
+852|Κανείς δεν θα το μάθει.
+853|Ο Μάντης
+854|Διακρίνει την άλλη ερώτηση.
+855|Το στοιχείο του: «Θέμα: μπάνιο. Αναμενόμενη απάντηση: διάρκεια.» Όταν η Emma λέει λίγο αμήχανα «20 λεπτά», την υποψιάζεται.
+856|Να χρησιμοποιήσει το στοιχείο για να κατευθύνει τη συζήτηση.
+857|Παίρνει ένα στοιχείο για την ερώτηση των παρείσακτων: το θέμα και το είδος της αναμενόμενης απάντησης. Δεν ξέρει πόσοι είναι οι παρείσακτοι.
+858|Το στοιχείο είναι πολύτιμο, αλλά δεν αρκεί για να βρει αμέσως τους παρείσακτους.
+859|ΕΙΣΑΙ Ο ΜΑΝΤΗΣ
+860|Διακρίνεις την ερώτηση των παρείσακτων.
+861|Ο Αλχημιστής
+862|Μία λέξη. Μόνο μία λέξη.
+863|Η λέξη-κλειδί του: «περιμένω». Όταν ο Lucas απαντά «20 λεπτά, με τρελαίνει», καταλαβαίνει ότι ο Lucas μιλούσε για αναμονή.
+864|Να χρησιμοποιήσει τη λέξη-κλειδί χωρίς να μοιάσει ο ίδιος με παρείσακτο.
+865|Παίρνει μια λέξη-κλειδί από την ερώτηση των παρείσακτων, επιλεγμένη ώστε να μην την προδίδει άμεσα.
+866|Αν το παρακάνει, ύποπτος θα γίνει ο ίδιος.
+867|ΕΙΣΑΙ Ο ΑΛΧΗΜΙΣΤΗΣ
+868|Μια λέξη από την άλλη ερώτηση έπεσε στο καζάνι σου.
+869|Ο Απατεώνας
+870|Καμία ερώτηση. Μόνο θράσος.
+871|Δεν έχει ερώτηση. Οι άλλοι λένε «10 λεπτά», «ένα τέταρτο»… Εκείνος απαντά «12 λεπτά» χωρίς να ξέρει για τι πρόκειται.
+872|Να αποφύγει την αποκάλυψη.
+873|Ξέρει από την αρχή ότι είναι ύποπτος.
+874|Κερδίζει αν δεν κατηγορηθεί (+2). Αν αποκαλυφθεί, μπορεί να επιχειρήσει Εκδίκηση.
+875|Δεν απαντά ποτέ πρώτος.
+876|Μετράει ως ύποπτος για αποκάλυψη.
+877|ΕΙΣΑΙ Ο ΑΠΑΤΕΩΝΑΣ
+878|Δεν έχεις ερώτηση.
+879|Άκου τους άλλους.
+880|Σκέψου μια πειστική απάντηση.
+881|Μην αποκαλυφθείς.
+882|Ο Προδότης
+883|Σωστή ερώτηση. Λάθος πλευρά.
+884|Έχει την ερώτηση της πλειοψηφίας και απαντά φυσικά. Στη συζήτηση κατηγορεί τη Sarah, που είναι αθώα, για να προστατέψει τον πραγματικό παρείσακτο.
+885|Να προστατέψει τους παρείσακτους και να στρέψει τις κατηγορίες σε αθώους.
+886|Παίρνει την ερώτηση της πλειοψηφίας, οπότε οι απαντήσεις του είναι απόλυτα πειστικές. Δεν ξέρει ποιοι είναι οι άλλοι παρείσακτοι.
+887|Δεν αποκαλύφθηκε: +2. Κάθε αθώος που κατηγορήθηκε άδικα: +1 (έως 2).
+888|Χωρίς Εκδίκηση: ξέρει ήδη την ερώτηση της πλειοψηφίας.
+889|ΕΙΣΑΙ Ο ΠΡΟΔΟΤΗΣ
+890|Έχεις την ίδια ερώτηση με την πλειοψηφία…
+891|… αλλά παίζεις για τους παρείσακτους. Δεν ξέρεις ποιοι είναι.
+892|Προστάτεψέ τους: στρέψε τις υποψίες σε αθώους.
+893|Ο Ταχυδακτυλουργός
+894|Χάνεται μέσα στο σκηνικό.
+895|Έχει την ερώτηση των παρείσακτων αλλά ξέρει ότι η πλειοψηφία δίνει διάρκεια, οπότε λέει «15 λεπτά» αντί για «στην κουζίνα».
+896|Παίρνει την ερώτηση των παρείσακτων και ένα περιορισμένο στοιχείο για της πλειοψηφίας: το είδος της αναμενόμενης απάντησης.
+897|Όπως ένας παρείσακτος: +2 αν δεν κατηγορηθεί. Αν αποκαλυφθεί, μπορεί να επιχειρήσει Εκδίκηση.
+898|Το στοιχείο τον βοηθά να χωθεί ανάμεσα στους άλλους, αλλά δεν είναι πλήρης προστασία.
+899|ΕΙΣΑΙ Ο ΤΑΧΥΔΑΚΤΥΛΟΥΡΓΟΣ
+900|Είσαι παρείσακτος και το ξέρεις.

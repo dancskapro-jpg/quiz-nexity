@@ -1,0 +1,404 @@
+@ca
+801|Alguna cosa ha fallat.
+802|Ups, pantalla no disponible
+803|Error desconegut
+804|No has perdut les dades. Torna a l’inici per continuar.
+805|Tornar a l’inici
+806|Enrere
+807|Pas {i} de {n}
+808|Menys
+809|Més
+810|{n} vida
+811|{n} vides
+812|Equilibri estimat
+813|La majoria guanyaria aproximadament el {pct}% de les partides
+814|Avantatge intrusos
+815|Equilibrat
+816|Avantatge majoria
+817|La majoria guanyaria aproximadament <strong>{n} partides de cada 10</strong>
+818|{n} sospitós de mitjana
+819|{n} sospitosos de mitjana
+820|Per reequilibrar:
+821|Estimació de disseny de joc, afinada amb els resultats del vostre grup.
+822|Investiguen i reben pistes.
+823|Adversaris
+824|Fan farols, s’amaguen, desvien les acusacions.
+825|Neutrals
+826|Juguen per a ells mateixos.
+827|Tria una família durant el repartiment de cartes.
+828|Sense rol
+829|Respon. Escolta. Sospita.
+830|Tens «Quants minuts passes a la dutxa?» i respons «10 minuts». Si algú diu «45 minuts», potser tenia una altra pregunta.
+831|Detectar els que no responen a la mateixa pregunta que tu.
+832|Cap.
+833|El teu bàndol desemmascara els sospitosos.
+834|El Vident
+835|Sap quants. No qui.
+836|La carta del Vident diu: 2 sospitosos. El grup n’ha trobat un? Insisteix: «N’hi ha un altre, seguiu buscant!»
+837|Ajudar la majoria sense delatar-se.
+838|Sap el nombre exacte de sospitosos (intrusos, Impostors, Traïdors, Il·lusionistes, Oracles i Camaleons passats als intrusos).
+839|La victòria de la majoria, sense bonificació extra.
+840|Només disponible si el nombre de sospitosos és desconegut (mode Caos, o un Camaleó en joc).
+841|ETS EL VIDENT
+842|Saps un secret que ningú més no té.
+843|L’Alcalde
+844|El seu vot compta doble.
+845|En Dan és l’Alcalde i vota contra l’Hugo. L’Hugo rep 4 vots en lloc de 3 i queda acusat, sense que ningú sàpiga quin vot ha comptat doble.
+846|Convèncer els altres… i no equivocar-se.
+847|En el vot secret, el seu vot compta doble. L’aplicació ho aplica sense revelar qui és.
+848|Requereix el vot secret: en el vot conjunt, el poder no es podria aplicar.
+849|Un Alcalde convençut de la persona equivocada pot fer canviar la partida.
+850|ETS L’ALCALDE
+851|A la votació, el teu vot comptarà doble.
+852|Ningú no ho sabrà.
+853|L’Endeví
+854|Entreveu l’altra pregunta.
+855|La seva pista: «Tema: el bany. Resposta esperada: una durada.» Quan l’Emma diu «20 minuts» una mica incòmoda, sospita d’ella.
+856|Fer servir la pista per orientar el debat.
+857|Rep una pista sobre la pregunta dels intrusos: el tema i el tipus de resposta esperat. No sap quants intrusos hi ha.
+858|La pista és valuosa, però no n’hi ha prou per trobar els intrusos de seguida.
+859|ETS L’ENDEVÍ
+860|Entreveus la pregunta dels intrusos.
+861|L’Alquimista
+862|Una paraula. Només una paraula.
+863|La seva paraula clau: «esperar». Quan en Lucas respon «20 minuts, em fa tornar boig», entén que en Lucas parlava d’esperar.
+864|Fer servir la paraula clau sense semblar un intrús.
+865|Rep una paraula clau treta de la pregunta dels intrusos, triada perquè no la reveli directament.
+866|Si s’hi passa, el sospitós serà ell.
+867|ETS L’ALQUIMISTA
+868|Una paraula de l’altra pregunta ha caigut a la teva olla.
+869|L’Impostor
+870|Sense pregunta. Pura barra.
+871|No té cap pregunta. Els altres diuen «10 min», «un quart d’hora»… Ell respon «12 minuts» sense saber de què es parla.
+872|Evitar ser desemmascarat.
+873|Sap des del principi que és un sospitós.
+874|Guanya si no l’acusen (+2). Si el desemmascaren, pot intentar la Revenja.
+875|Mai no respon el primer.
+876|Compta com a sospitós per desemmascarar.
+877|ETS L’IMPOSTOR
+878|No tens cap pregunta.
+879|Escolta els altres.
+880|Inventa una resposta creïble.
+881|Que no et desemmascarin.
+882|El Traïdor
+883|Bona pregunta. Mal bàndol.
+884|Té la pregunta de la majoria i hi respon amb naturalitat. Al debat, acusa la Sarah, innocent, per protegir el veritable intrús.
+885|Protegir els intrusos i desviar les acusacions cap a innocents.
+886|Rep la pregunta de la majoria, així que les seves respostes són perfectament creïbles. No sap qui són els altres intrusos.
+887|No desemmascarat: +2. Cada innocent acusat per error: +1 (2 màx.).
+888|Sense Revenja: ja coneix la pregunta de la majoria.
+889|ETS EL TRAÏDOR
+890|Tens la mateixa pregunta que la majoria…
+891|… però jugues per als intrusos. No saps qui són.
+892|Protegeix-los: desvia les sospites cap a innocents.
+893|L’Il·lusionista
+894|Es confon amb el decorat.
+895|Té la pregunta dels intrusos però sap que la majoria dona una durada, així que diu «15 minuts» en lloc de «a la cuina».
+896|Rep la pregunta dels intrusos i una pista limitada sobre la de la majoria: el tipus de resposta esperat.
+897|Com un intrús: +2 si no l’acusen. Si el desemmascaren, pot intentar la Revenja.
+898|La pista l’ajuda a dissimular, però no és una protecció total.
+899|ETS L’IL·LUSIONISTA
+900|Ets un intrús i ho saps.
+@ro
+801|Ceva n-a mers bine.
+802|Hopa, ecran indisponibil
+803|Eroare necunoscută
+804|Datele tale nu s-au pierdut. Revino la ecranul principal ca să continui.
+805|Înapoi acasă
+806|Înapoi
+807|Pasul {i} din {n}
+808|Mai puțin
+809|Mai mult
+810|{n} viață
+811|{n} vieți
+812|Echilibru estimat
+813|Majoritatea ar câștiga cam {pct}% din jocuri
+814|Avantaj intruși
+815|Echilibrat
+816|Avantaj majoritate
+817|Majoritatea ar câștiga cam <strong>{n} jocuri din 10</strong>
+818|{n} suspect în medie
+819|{n} suspecți în medie
+820|Pentru reechilibrare:
+821|Estimare de game design, rafinată după rezultatele grupului vostru.
+822|Anchetează și primesc indicii.
+823|Adversari
+824|Blufează, se ascund, deviază acuzațiile.
+825|Neutri
+826|Joacă pentru ei înșiși.
+827|Își alege o familie la împărțirea cărților.
+828|Fără rol
+829|Răspunde. Ascultă. Suspectează.
+830|Ai „Câte minute stai la duș?” și răspunzi „10 minute”. Dacă cineva spune „45 de minute”, poate avea altă întrebare.
+831|Să-i depistezi pe cei care nu răspund la aceeași întrebare ca tine.
+832|Niciuna.
+833|Tabăra ta îi demască pe suspecți.
+834|Văzătorul
+835|Știe câți. Nu cine.
+836|Pe cartea Văzătorului scrie: 2 suspecți. Grupul a găsit unul? Insistă: „Mai e unul, căutați în continuare!”
+837|Să ajute majoritatea fără să se dea de gol.
+838|Știe numărul exact de suspecți (intruși, Impostori, Trădători, Iluzioniști, Oracole și Cameleoni trecuți la intruși).
+839|Victoria majorității, fără bonus suplimentar.
+840|Disponibil doar când numărul de suspecți e necunoscut (modul Haos sau un Cameleon în joc).
+841|EȘTI VĂZĂTORUL
+842|Știi un secret pe care nu-l are nimeni altcineva.
+843|Primarul
+844|Votul lui contează dublu.
+845|Dan e Primar și votează împotriva lui Hugo. Hugo primește 4 voturi în loc de 3 și e acuzat, fără ca cineva să știe al cui vot a contat dublu.
+846|Să-i convingă pe ceilalți… și să nu greșească.
+847|La votul secret, votul lui contează dublu. Aplicația aplică asta fără să dezvăluie cine e.
+848|Necesită votul secret: la votul împreună, puterea nu s-ar putea aplica.
+849|Un Primar convins de persoana greșită poate întoarce jocul.
+850|EȘTI PRIMARUL
+851|La vot, votul tău va conta dublu.
+852|Nimeni nu va ști.
+853|Ghicitorul
+854|Întrevede cealaltă întrebare.
+855|Indiciul lui: „Temă: baia. Răspuns așteptat: o durată.” Când Emma spune „20 de minute” cam stingherită, o suspectează.
+856|Să folosească indiciul ca să orienteze dezbaterea.
+857|Primește un indiciu despre întrebarea intrușilor: tema și tipul de răspuns așteptat. Nu știe câți intruși sunt.
+858|Indiciul e prețios, dar nu ajunge ca să-i găsească imediat pe intruși.
+859|EȘTI GHICITORUL
+860|Întrevezi întrebarea intrușilor.
+861|Alchimistul
+862|Un cuvânt. Doar un cuvânt.
+863|Cuvântul lui cheie: „așteptare”. Când Lucas răspunde „20 de minute, mă scoate din minți”, înțelege că Lucas vorbea despre așteptare.
+864|Să folosească cuvântul cheie fără să pară el însuși intrus.
+865|Primește un cuvânt cheie din întrebarea intrușilor, ales astfel încât să n-o dea de gol direct.
+866|Dacă exagerează, el va fi suspectat.
+867|EȘTI ALCHIMISTUL
+868|Un cuvânt din cealaltă întrebare ți-a căzut în ceaun.
+869|Impostorul
+870|Fără întrebare. Doar tupeu.
+871|N-are nicio întrebare. Ceilalți spun „10 min”, „un sfert de oră”… El răspunde „12 minute” fără să știe despre ce e vorba.
+872|Să evite demascarea.
+873|Știe de la început că e suspect.
+874|Câștigă dacă nu e acuzat (+2). Dacă e demascat, poate încerca Revanșa.
+875|Nu răspunde niciodată primul.
+876|Contează ca suspect de demascat.
+877|EȘTI IMPOSTORUL
+878|N-ai nicio întrebare.
+879|Ascultă-i pe ceilalți.
+880|Inventează un răspuns credibil.
+881|Nu te lăsa demascat.
+882|Trădătorul
+883|Întrebarea bună. Tabăra greșită.
+884|Are întrebarea majorității și răspunde firesc. La dezbatere o acuză pe Sarah, nevinovată, ca să-l protejeze pe adevăratul intrus.
+885|Să-i protejeze pe intruși și să devieze acuzațiile spre nevinovați.
+886|Primește întrebarea majorității, așa că răspunsurile lui sunt perfect credibile. Nu știe cine sunt ceilalți intruși.
+887|Nedemascat: +2. Fiecare nevinovat acuzat pe nedrept: +1 (max. 2).
+888|Fără Revanșă: știe deja întrebarea majorității.
+889|EȘTI TRĂDĂTORUL
+890|Ai aceeași întrebare ca majoritatea…
+891|… dar joci pentru intruși. Nu știi cine sunt.
+892|Protejează-i: îndreaptă bănuielile spre nevinovați.
+893|Iluzionistul
+894|Se pierde în decor.
+895|Are întrebarea intrușilor, dar știe că majoritatea dă o durată, așa că spune „15 minute” în loc de „în bucătărie”.
+896|Primește întrebarea intrușilor și un indiciu limitat despre cea a majorității: tipul de răspuns așteptat.
+897|Ca un intrus: +2 dacă nu e acuzat. Dacă e demascat, poate încerca Revanșa.
+898|Indiciul îl ajută să se camufleze, dar nu e o protecție totală.
+899|EȘTI ILUZIONISTUL
+900|Ești intrus și știi asta.
+@cs
+801|Něco se pokazilo.
+802|Jejda, obrazovka není dostupná
+803|Neznámá chyba
+804|Tvoje data se neztratila. Vrať se na úvodní obrazovku a pokračuj.
+805|Zpět na úvod
+806|Zpět
+807|Krok {i} z {n}
+808|Méně
+809|Více
+810|{n} život
+811|{n} životy
+812|Odhadovaná vyváženost
+813|Většina by vyhrála zhruba {pct} % her
+814|Výhoda vetřelců
+815|Vyvážené
+816|Výhoda většiny
+817|Většina by vyhrála zhruba <strong>{n} her z 10</strong>
+818|V průměru {n} podezřelý
+819|V průměru {n} podezřelí
+820|Pro vyvážení:
+821|Odhad herního designu, zpřesněný výsledky vaší skupiny.
+822|Vyšetřují a dostávají stopy.
+823|Protivníci
+824|Blafují, skrývají se, odvracejí obvinění.
+825|Neutrální
+826|Hrají sami za sebe.
+827|Při rozdávání karet si vybere rodinu.
+828|Bez role
+829|Odpověz. Poslouchej. Podezírej.
+830|Máš „Kolik minut strávíš ve sprše?“ a odpovíš „10 minut“. Když někdo řekne „45 minut“, možná měl jinou otázku.
+831|Odhalit ty, kdo neodpovídají na stejnou otázku jako ty.
+832|Žádná.
+833|Tvoje strana odhalí podezřelé.
+834|Vidoucí
+835|Ví kolik. Ne kdo.
+836|Na kartě Vidoucího stojí: 2 podezřelí. Skupina jednoho našla? Trvá na svém: „Je tu ještě jeden, hledejte dál!“
+837|Pomoct většině a neprozradit se.
+838|Zná přesný počet podezřelých (vetřelci, Podvodníci, Zrádci, Iluzionisté, Orákula a Chameleoni na straně vetřelců).
+839|Vítězství většiny, bez bonusu navíc.
+840|Dostupné jen tehdy, když je počet podezřelých neznámý (režim Chaos nebo Chameleon ve hře).
+841|JSI VIDOUCÍ
+842|Znáš tajemství, které nikdo jiný nemá.
+843|Starosta
+844|Jeho hlas se počítá dvakrát.
+845|Dan je Starosta a hlasuje proti Hugovi. Hugo dostane 4 hlasy místo 3 a je obviněn, aniž by kdo věděl, čí hlas se počítal dvakrát.
+846|Přesvědčit ostatní… a nesplést se.
+847|Při tajném hlasování se jeho hlas počítá dvakrát. Aplikace to uplatní, aniž by prozradila, kdo to je.
+848|Vyžaduje tajné hlasování: při společném hlasování by se schopnost nedala uplatnit.
+849|Starosta přesvědčený o nesprávné osobě může hru zvrátit.
+850|JSI STAROSTA
+851|Při hlasování se tvůj hlas počítá dvakrát.
+852|Nikdo se to nedozví.
+853|Věštec
+854|Zahlédne druhou otázku.
+855|Jeho stopa: „Téma: koupelna. Očekávaná odpověď: doba trvání.“ Když Emma trochu rozpačitě řekne „20 minut“, podezírá ji.
+856|Využít stopu k usměrnění debaty.
+857|Dostane stopu k otázce vetřelců: téma a typ očekávané odpovědi. Neví, kolik je vetřelců.
+858|Stopa je cenná, ale nestačí k okamžitému nalezení vetřelců.
+859|JSI VĚŠTEC
+860|Zahlédneš otázku vetřelců.
+861|Alchymista
+862|Jedno slovo. Jen jedno slovo.
+863|Jeho klíčové slovo: „čekat“. Když Lucas odpoví „20 minut, to mě šílí“, pochopí, že Lucas mluvil o čekání.
+864|Využít klíčové slovo a nevypadat sám jako vetřelec.
+865|Dostane klíčové slovo z otázky vetřelců, vybrané tak, aby ji přímo neprozradilo.
+866|Když to přežene, podezřelý bude on.
+867|JSI ALCHYMISTA
+868|Do tvého kotlíku spadlo slovo z druhé otázky.
+869|Podvodník
+870|Žádná otázka. Čistá drzost.
+871|Nemá žádnou otázku. Ostatní říkají „10 min“, „čtvrt hodiny“… On odpoví „12 minut“, aniž by věděl, o co jde.
+872|Vyhnout se odhalení.
+873|Od začátku ví, že je podezřelý.
+874|Vyhrává, pokud není obviněn (+2). Je-li odhalen, může zkusit Odvetu.
+875|Nikdy neodpovídá první.
+876|Počítá se jako podezřelý k odhalení.
+877|JSI PODVODNÍK
+878|Nemáš žádnou otázku.
+879|Poslouchej ostatní.
+880|Vymysli věrohodnou odpověď.
+881|Nenech se odhalit.
+882|Zrádce
+883|Správná otázka. Špatná strana.
+884|Má otázku většiny a odpovídá přirozeně. V debatě obviní nevinnou Sarah, aby ochránil skutečného vetřelce.
+885|Chránit vetřelce a svádět obvinění na nevinné.
+886|Dostane otázku většiny, takže jeho odpovědi jsou dokonale věrohodné. Neví, kdo jsou ostatní vetřelci.
+887|Neodhalen: +2. Každý neprávem obviněný nevinný: +1 (max. 2).
+888|Bez Odvety: otázku většiny už zná.
+889|JSI ZRÁDCE
+890|Máš stejnou otázku jako většina…
+891|… ale hraješ za vetřelce. Nevíš, kdo to je.
+892|Chraň je: odveď podezření na nevinné.
+893|Iluzionista
+894|Splyne s pozadím.
+895|Má otázku vetřelců, ale ví, že většina uvádí dobu, a tak řekne „15 minut“ místo „v kuchyni“.
+896|Dostane otázku vetřelců a omezenou stopu k otázce většiny: typ očekávané odpovědi.
+897|Jako vetřelec: +2, pokud není obviněn. Je-li odhalen, může zkusit Odvetu.
+898|Stopa mu pomáhá splynout, ale není to úplná ochrana.
+899|JSI ILUZIONISTA
+900|Jsi vetřelec a víš to.
+@da
+801|Noget gik galt.
+802|Ups, skærmen er ikke tilgængelig
+803|Ukendt fejl
+804|Dine data er ikke tabt. Gå tilbage til startskærmen for at fortsætte.
+805|Tilbage til start
+806|Tilbage
+807|Trin {i} af {n}
+808|Færre
+809|Flere
+810|{n} liv
+811|{n} liv
+812|Anslået balance
+813|Flertallet ville vinde omkring {pct} % af spillene
+814|Fordel til de ubudne
+815|Balanceret
+816|Fordel til flertallet
+817|Flertallet ville vinde omkring <strong>{n} spil ud af 10</strong>
+818|{n} mistænkt i gennemsnit
+819|{n} mistænkte i gennemsnit
+820|For at genbalancere:
+821|Skøn fra spildesignet, finjusteret efter jeres gruppes resultater.
+822|Efterforsker og får spor.
+823|Modstandere
+824|Bluffer, gemmer sig, afleder anklager.
+825|Neutrale
+826|Spiller for sig selv.
+827|Vælger en familie, mens kortene deles ud.
+828|Ingen rolle
+829|Svar. Lyt. Mistænk.
+830|Du får „Hvor mange minutter bruger du i bad?“ og svarer „10 minutter“. Hvis nogen siger „45 minutter“, havde de måske et andet spørgsmål.
+831|Find dem, der ikke svarer på det samme spørgsmål som dig.
+832|Ingen.
+833|Din side afslører de mistænkte.
+834|Seeren
+835|Ved hvor mange. Ikke hvem.
+836|På Seerens kort står der: 2 mistænkte. Gruppen har fundet én? Seeren insisterer: „Der er én til, led videre!“
+837|Hjælpe flertallet uden at afsløre sig selv.
+838|Kender det præcise antal mistænkte (ubudne, Bedragere, Forrædere, Illusionister, Orakler og Kamæleoner, der er gået over til de ubudne).
+839|Flertallets sejr, uden ekstra bonus.
+840|Kun tilgængelig, når antallet af mistænkte er ukendt (Kaostilstand eller en Kamæleon i spil).
+841|DU ER SEEREN
+842|Du kender en hemmelighed, som ingen andre har.
+843|Borgmesteren
+844|Stemmen tæller dobbelt.
+845|Dan er Borgmester og stemmer på Hugo. Hugo får 4 stemmer i stedet for 3 og bliver anklaget, uden at nogen ved, hvis stemme talte dobbelt.
+846|Overbevise de andre… og ikke tage fejl.
+847|Ved hemmelig afstemning tæller stemmen dobbelt. Appen anvender det uden at afsløre, hvem det er.
+848|Kræver hemmelig afstemning: ved fælles afstemning kunne evnen ikke anvendes.
+849|En Borgmester, der er overbevist om den forkerte, kan vende spillet.
+850|DU ER BORGMESTEREN
+851|Ved afstemningen tæller din stemme dobbelt.
+852|Ingen vil vide det.
+853|Spåmanden
+854|Aner det andet spørgsmål.
+855|Sporet: „Tema: badeværelset. Forventet svar: en varighed.“ Da Emma lidt akavet siger „20 minutter“, mistænker Spåmanden hende.
+856|Bruge sporet til at styre debatten.
+857|Får et spor om de ubudnes spørgsmål: temaet og den forventede svartype. Ved ikke, hvor mange ubudne der er.
+858|Sporet er værdifuldt, men ikke nok til at finde de ubudne med det samme.
+859|DU ER SPÅMANDEN
+860|Du aner de ubudnes spørgsmål.
+861|Alkymisten
+862|Ét ord. Kun ét ord.
+863|Nøgleordet: „vente“. Da Lucas svarer „20 minutter, det gør mig skør“, forstår Alkymisten, at Lucas talte om at vente.
+864|Bruge nøgleordet uden selv at ligne en ubuden.
+865|Får et nøgleord fra de ubudnes spørgsmål, valgt så det ikke afslører det direkte.
+866|Overdriver man, er det en selv, der bliver mistænkt.
+867|DU ER ALKYMISTEN
+868|Et ord fra det andet spørgsmål er faldet ned i din gryde.
+869|Bedrageren
+870|Intet spørgsmål. Kun frækhed.
+871|Har intet spørgsmål. De andre siger „10 min“, „et kvarter“… Bedrageren svarer „12 minutter“ uden at vide, hvad det handler om.
+872|Undgå at blive afsløret.
+873|Ved fra starten, at man er mistænkt.
+874|Vinder, hvis ikke anklaget (+2). Hvis afsløret, kan man prøve Hævn.
+875|Svarer aldrig først.
+876|Tæller som en mistænkt, der skal afsløres.
+877|DU ER BEDRAGEREN
+878|Du har intet spørgsmål.
+879|Lyt til de andre.
+880|Find på et troværdigt svar.
+881|Lad dig ikke afsløre.
+882|Forræderen
+883|Rigtigt spørgsmål. Forkert side.
+884|Har flertallets spørgsmål og svarer helt naturligt. I debatten anklager Forræderen Sarah, som er uskyldig, for at beskytte den rigtige ubudne.
+885|Beskytte de ubudne og lede anklagerne mod uskyldige.
+886|Får flertallets spørgsmål, så svarene er helt troværdige. Ved ikke, hvem de andre ubudne er.
+887|Ikke afsløret: +2. Hver uskyldig anklaget ved en fejl: +1 (maks. 2).
+888|Ingen Hævn: kender allerede flertallets spørgsmål.
+889|DU ER FORRÆDEREN
+890|Du har det samme spørgsmål som flertallet…
+891|… men du spiller for de ubudne. Du ved ikke, hvem de er.
+892|Beskyt dem: led mistanken mod uskyldige.
+893|Illusionisten
+894|Smelter ind i baggrunden.
+895|Har de ubudnes spørgsmål, men ved, at flertallet svarer med en varighed, så Illusionisten siger „15 minutter“ i stedet for „i køkkenet“.
+896|Får de ubudnes spørgsmål og et begrænset spor om flertallets: den forventede svartype.
+897|Som en ubuden: +2, hvis ikke anklaget. Hvis afsløret, kan man prøve Hævn.
+898|Sporet hjælper med at falde i ét med mængden, men er ingen fuld beskyttelse.
+899|DU ER ILLUSIONISTEN
+900|Du er ubuden, og du ved det.

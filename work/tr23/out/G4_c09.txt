@@ -1,0 +1,404 @@
+@eu
+801|Zerbait gaizki atera da.
+802|Ai, pantaila ez dago erabilgarri
+803|Errore ezezaguna
+804|Zure datuak ez dira galdu. Itzuli hasierako pantailara jarraitzeko.
+805|Itzuli hasierara
+806|Atzera
+807|{i}. urratsa / {n}
+808|Gutxiago
+809|Gehiago
+810|Bizitza {n}
+811|{n} bizitza
+812|Oreka zenbatetsia
+813|Gehiengoak partiden % {pct} inguru irabaziko lituzke
+814|Sartzaileen abantaila
+815|Orekatua
+816|Gehiengoaren abantaila
+817|Gehiengoak <strong>10etik {n} partida</strong> inguru irabaziko lituzke
+818|Batez beste susmagile {n}
+819|Batez beste {n} susmagile
+820|Berriz orekatzeko:
+821|Joko-diseinuaren estimazioa, zuen taldearen emaitzekin doitua.
+822|Ikertzen dute eta arrastoak jasotzen.
+823|Aurkariak
+824|Faroleatzen dute, ezkutatzen dira, salaketak desbideratzen dituzte.
+825|Neutralak
+826|Beren alde jokatzen dute.
+827|Familia bat aukeratzen du kartak banatzean.
+828|Rolik gabe
+829|Erantzun. Entzun. Susmatu.
+830|«Zenbat minutu ematen dituzu dutxan?» duzu eta «10 minutu» erantzuten duzu. Norbaitek «45 minutu» esaten badu, agian beste galdera bat zuen.
+831|Zure galdera berari erantzuten ez diotenak harrapatzea.
+832|Bat ere ez.
+833|Zure aldeak susmagileak agerian uzten ditu.
+834|Ikuslea
+835|Badaki zenbat. Ez nor.
+836|Ikuslearen kartak dio: 2 susmagile. Taldeak bat aurkitu du? Tematu egiten da: «Beste bat dago, jarraitu bilatzen!»
+837|Gehiengoari laguntzea bere burua salatu gabe.
+838|Susmagileen kopuru zehatza daki (sartzaileak, Iruzurgileak, Traidoreak, Ilusionistak, Orakuluak eta sartzaileengana pasatutako Kameleoiak).
+839|Gehiengoaren garaipena, bonus gehigarririk gabe.
+840|Susmagile kopurua ezezaguna denean bakarrik erabilgarri (Kaos modua, edo Kameleoi bat jokoan).
+841|IKUSLEA ZARA
+842|Beste inork ez duen sekretu bat dakizu.
+843|Alkatea
+844|Bere botoak bikoitza balio du.
+845|Dan Alkatea da eta Hugoren aurka bozkatzen du. Hugok 4 boto jasotzen ditu 3ren ordez eta salatua da, inork jakin gabe zein botok balio izan duen bikoitza.
+846|Besteak konbentzitzea… eta ez oker egotea.
+847|Bozketa sekretuan, bere botoak bikoitza balio du. Aplikazioak aplikatzen du nor den agerian utzi gabe.
+848|Bozketa sekretua behar du: bozketa bateratuan ahalmena ezin litzateke aplikatu.
+849|Pertsona okerrez konbentzitutako Alkate batek partida irauli dezake.
+850|ALKATEA ZARA
+851|Bozketan, zure botoak bikoitza balioko du.
+852|Inork ez du jakingo.
+853|Igarlea
+854|Beste galdera usaintzen du.
+855|Bere arrastoa: «Gaia: bainugela. Espero den erantzuna: iraupen bat.» Emmak apur bat deseroso «20 minutu» esaten duenean, harengan susmatzen du.
+856|Arrastoa erabiltzea eztabaida bideratzeko.
+857|Sartzaileen galderari buruzko arrasto bat jasotzen du: gaia eta espero den erantzun mota. Ez daki zenbat sartzaile dauden.
+858|Arrastoa baliotsua da, baina ez da nahikoa sartzaileak berehala aurkitzeko.
+859|IGARLEA ZARA
+860|Sartzaileen galdera usaintzen duzu.
+861|Alkimista
+862|Hitz bat. Hitz bakarra.
+863|Bere gako-hitza: «itxaron». Lucasek «20 minutu, zoratu egiten nau» erantzuten duenean, ulertzen du Lucas itxaroteaz ari zela.
+864|Gako-hitza erabiltzea bera sartzailea dirudien gabe.
+865|Sartzaileen galderako gako-hitz bat jasotzen du, zuzenean ez salatzeko moduan aukeratua.
+866|Gehiegi eginez gero, susmagarria bera izango da.
+867|ALKIMISTA ZARA
+868|Beste galderako hitz bat zure eltzera erori da.
+869|Iruzurgilea
+870|Galderarik gabe. Aurpegi hutsa.
+871|Ez du galderarik. Besteek «10 min», «ordu laurden bat»… diote. Berak «12 minutu» erantzuten du, zertaz ari diren jakin gabe.
+872|Agerian ez geratzea.
+873|Hasieratik daki susmagilea dela.
+874|Irabazten du salatzen ez badute (+2). Agerian geratzen bada, Mendekua saia dezake.
+875|Ez du inoiz lehena erantzuten.
+876|Agerian utzi beharreko susmagiletzat hartzen da.
+877|IRUZURGILEA ZARA
+878|Ez duzu galderarik.
+879|Entzun besteei.
+880|Asmatu erantzun sinesgarri bat.
+881|Ez zaitez agerian geratu.
+882|Traidorea
+883|Galdera ona. Alde okerra.
+884|Gehiengoaren galdera du eta naturaltasunez erantzuten du. Eztabaidan Sarah salatzen du, errugabea, benetako sartzailea babesteko.
+885|Sartzaileak babestea eta salaketak errugabeengana bideratzea.
+886|Gehiengoaren galdera jasotzen du, beraz bere erantzunak guztiz sinesgarriak dira. Ez daki nortzuk diren beste sartzaileak.
+887|Agerian geratu gabe: +2. Oker salatutako errugabe bakoitzeko: +1 (gehienez 2).
+888|Mendekurik ez: badaki gehiengoaren galdera.
+889|TRAIDOREA ZARA
+890|Gehiengoaren galdera bera duzu…
+891|… baina sartzaileen alde jokatzen duzu. Ez dakizu nortzuk diren.
+892|Babestu itzazu: bideratu susmoak errugabeengana.
+893|Ilusionista
+894|Paisaian urtzen da.
+895|Sartzaileen galdera du, baina badaki gehiengoak iraupen bat ematen duela; beraz, «15 minutu» dio «sukaldean» esan beharrean.
+896|Sartzaileen galdera jasotzen du eta gehiengoaren galderari buruzko arrasto mugatu bat: espero den erantzun mota.
+897|Sartzaile bat bezala: +2 salatzen ez badute. Agerian geratzen bada, Mendekua saia dezake.
+898|Arrastoak nahasten laguntzen dio, baina ez da babes osoa.
+899|ILUSIONISTA ZARA
+900|Sartzailea zara, eta badakizu.
+@eo
+801|Io misfunkciis.
+802|Ups, ekrano ne disponebla
+803|Nekonata eraro
+804|Viaj datumoj ne perdiĝis. Revenu al la hejma ekrano por daŭrigi.
+805|Reen al la hejmo
+806|Reen
+807|Paŝo {i} el {n}
+808|Malpli
+809|Pli
+810|{n} vivo
+811|{n} vivoj
+812|Taksita ekvilibro
+813|La plimulto gajnus ĉirkaŭ {pct}% de la ludoj
+814|Avantaĝo por la entruduloj
+815|Ekvilibra
+816|Avantaĝo por la plimulto
+817|La plimulto gajnus ĉirkaŭ <strong>{n} ludojn el 10</strong>
+818|Averaĝe {n} suspektato
+819|Averaĝe {n} suspektatoj
+820|Por reekvilibrigi:
+821|Takso de la luddezajno, precizigita per la rezultoj de via grupo.
+822|Esploras kaj ricevas indicojn.
+823|Kontraŭuloj
+824|Blufas, kaŝiĝas, deturnas akuzojn.
+825|Neŭtraluloj
+826|Ludas por si mem.
+827|Elektas familion dum la disdonado de kartoj.
+828|Sen rolo
+829|Respondu. Aŭskultu. Suspektu.
+830|Vi havas «Kiom da minutoj vi pasigas sub la duŝo?» kaj respondas «10 minutojn». Se iu diras «45 minutojn», eble tiu havis alian demandon.
+831|Trovi tiujn, kiuj ne respondas al la sama demando kiel vi.
+832|Neniu.
+833|Via flanko malkaŝas la suspektatojn.
+834|La Viziulo
+835|Scias kiom. Ne kiuj.
+836|Sur la karto de la Viziulo estas: 2 suspektatoj. La grupo trovis unu? Li insistas: «Estas ankoraŭ unu, plu serĉu!»
+837|Helpi la plimulton sen perfidi sin.
+838|Scias la ĝustan nombron de suspektatoj (entruduloj, Trompantoj, Perfiduloj, Iluziistoj, Orakoloj kaj Kameleonoj transirintaj al la entruduloj).
+839|La venko de la plimulto, sen aldona bonuso.
+840|Disponebla nur kiam la nombro de suspektatoj estas nekonata (Kaosa reĝimo, aŭ Kameleono en la ludo).
+841|VI ESTAS LA VIZIULO
+842|Vi scias sekreton, kiun neniu alia havas.
+843|La Urbestro
+844|Lia voĉdono valoras duoble.
+845|Dan estas la Urbestro kaj voĉdonas kontraŭ Hugo. Hugo ricevas 4 voĉojn anstataŭ 3 kaj estas akuzita, sen ke iu scias, kies voĉdono valoris duoble.
+846|Konvinki la aliajn… kaj ne erari.
+847|Ĉe la sekreta voĉdono, lia voĉdono valoras duoble. La apo aplikas tion sen malkaŝi, kiu li estas.
+848|Postulas sekretan voĉdonon: ĉe komuna voĉdono la povo ne povus esti aplikata.
+849|Urbestro konvinkita pri la malĝusta persono povas renversi la ludon.
+850|VI ESTAS LA URBESTRO
+851|Ĉe la voĉdonado, via voĉdono valoros duoble.
+852|Neniu scios.
+853|La Aŭguristo
+854|Ekvidas la alian demandon.
+855|Lia indico: «Temo: la banĉambro. Atendata respondo: daŭro.» Kiam Emma iom embarasite diras «20 minutojn», li suspektas ŝin.
+856|Uzi la indicon por direkti la debaton.
+857|Ricevas indicon pri la demando de la entruduloj: la temon kaj la tipon de atendata respondo. Ne scias, kiom da entruduloj estas.
+858|La indico estas valora, sed ne sufiĉas por tuj trovi la entrudulojn.
+859|VI ESTAS LA AŬGURISTO
+860|Vi ekvidas la demandon de la entruduloj.
+861|La Alkemiisto
+862|Unu vorto. Nur unu vorto.
+863|Lia ŝlosilvorto: «atendi». Kiam Lucas respondas «20 minutojn, tio frenezigas min», li komprenas, ke Lucas parolis pri atendado.
+864|Uzi la ŝlosilvorton sen mem aspekti kiel entrudulo.
+865|Ricevas ŝlosilvorton el la demando de la entruduloj, elektitan por ne rekte malkaŝi ĝin.
+866|Se li troigas, la suspektato estos li.
+867|VI ESTAS LA ALKEMIISTO
+868|Vorto el la alia demando falis en vian kaldronon.
+869|La Trompanto
+870|Sen demando. Nur aplombo.
+871|Li ne havas demandon. La aliaj diras «10 min», «kvaronhoron»… Li respondas «12 minutojn» sen scii, pri kio temas.
+872|Eviti esti malkaŝita.
+873|Scias de la komenco, ke li estas suspektato.
+874|Gajnas, se ne akuzita (+2). Se malkaŝita, li povas provi la Venĝon.
+875|Neniam respondas unua.
+876|Kalkuliĝas kiel malkaŝenda suspektato.
+877|VI ESTAS LA TROMPANTO
+878|Vi ne havas demandon.
+879|Aŭskultu la aliajn.
+880|Elpensu kredindan respondon.
+881|Ne lasu vin malkaŝi.
+882|La Perfidulo
+883|Ĝusta demando. Malĝusta flanko.
+884|Li havas la demandon de la plimulto kaj respondas nature. En la debato li akuzas Sarah, kiu estas senkulpa, por protekti la veran entrudulon.
+885|Protekti la entrudulojn kaj deturni la akuzojn al senkulpuloj.
+886|Ricevas la demandon de la plimulto, do liaj respondoj estas perfekte kredindaj. Ne scias, kiuj estas la aliaj entruduloj.
+887|Ne malkaŝita: +2. Ĉiu senkulpulo erare akuzita: +1 (maks. 2).
+888|Sen Venĝo: li jam konas la demandon de la plimulto.
+889|VI ESTAS LA PERFIDULO
+890|Vi havas la saman demandon kiel la plimulto…
+891|… sed vi ludas por la entruduloj. Vi ne scias, kiuj ili estas.
+892|Protektu ilin: deturnu la suspektojn al senkulpuloj.
+893|La Iluziisto
+894|Kunfandiĝas kun la fono.
+895|Li havas la demandon de la entruduloj, sed scias, ke la plimulto donas daŭron, do li diras «15 minutojn» anstataŭ «en la kuirejo».
+896|Ricevas la demandon de la entruduloj kaj limigitan indicon pri tiu de la plimulto: la tipon de atendata respondo.
+897|Kiel entrudulo: +2 se ne akuzita. Se malkaŝita, li povas provi la Venĝon.
+898|La indico helpas lin kunfandiĝi, sed ĝi ne estas plena protekto.
+899|VI ESTAS LA ILUZIISTO
+900|Vi estas entrudulo, kaj vi scias tion.
+@fo
+801|Okkurt gekk galið.
+802|Ups, skíggjamyndin er ikki tøk
+803|Ókend villa
+804|Dátur tínar eru ikki farnar. Far aftur á heimaskíggjan fyri at halda fram.
+805|Aftur til byrjan
+806|Aftur
+807|Stig {i} av {n}
+808|Færri
+809|Fleiri
+810|{n} lív
+811|{n} lív
+812|Mett javnvág
+813|Meirilutin vildi vunnið umleið {pct} % av spælunum
+814|Fyrimunur hjá átrokarum
+815|Javnvigað
+816|Fyrimunur hjá meirilutanum
+817|Meirilutin vildi vunnið umleið <strong>{n} av 10 spælum</strong>
+818|{n} grunaður í miðal
+819|{n} grunaðir í miðal
+820|Fyri at javnviga aftur:
+821|Meting frá spælsniðgevingini, fínstillað eftir úrslitunum hjá tykkara bólki.
+822|Kanna og fáa ábendingar.
+823|Mótstøðufólk
+824|Blaffa, fjala seg, venda skuldsetingum burtur.
+825|Hjáleypin
+826|Spæla fyri seg sjálvi.
+827|Velur eina familju meðan kortini verða býtt út.
+828|Einki leiklutur
+829|Svara. Lurta. Gruna.
+830|Tú hevur „Hvussu nógvar minuttir ert tú í brúsuni?“ og svarar „10 minuttir“. Um onkur sigur „45 minuttir“, hevði hann kanska ein annan spurning.
+831|Finna tey, sum ikki svara sama spurningi sum tú.
+832|Einki.
+833|Tín liður avdúkar tey grunaðu.
+834|Sjáarin
+835|Veit hvussu nógv. Ikki hvør.
+836|Á korti Sjáarans stendur: 2 grunaðir. Bólkurin hevur funnið ein? Hann heldur fast: „Ein er afturat, leitið víðari!“
+837|Hjálpa meirilutanum uttan at koma upp um seg.
+838|Veit neyva talið av grunaðum (átrokarar, Falskarar, Svikarar, Sjónhvarvarar, Orakkul og Kamelónir, sum eru farnar yvir til átrokararnar).
+839|Sigur meirilutans, uttan eyka bonus.
+840|Bert tøkur, tá ið talið av grunaðum er ókent (Kaos-háttur, ella ein Kamelón í spælinum).
+841|TÚ ERT SJÁARIN
+842|Tú veitst eitt loyndarmál, sum eingin annar hevur.
+843|Borgarstjórin
+844|Atkvøða hansara telur tvífalt.
+845|Dan er Borgarstjóri og atkvøður ímóti Hugo. Hugo fær 4 atkvøður í staðin fyri 3 og verður skuldsettur, uttan at nakar veit, hvørs atkvøða taldi tvífalt.
+846|Sannføra hini… og ikki taka feil.
+847|Við loyniligari atkvøðugreiðslu telur atkvøða hansara tvífalt. Appin ger tað uttan at avdúka, hvør hann er.
+848|Krevur loyniliga atkvøðugreiðslu: við felags atkvøðugreiðslu kundi evnið ikki verið nýtt.
+849|Ein Borgarstjóri, sum er sannførdur um skeiva persónin, kann venda spælinum.
+850|TÚ ERT BORGARSTJÓRIN
+851|Við atkvøðugreiðsluna telur atkvøða tín tvífalt.
+852|Eingin fær tað at vita.
+853|Spámaðurin
+854|Skimar hin spurningin.
+855|Ábending hansara: „Evni: baðirúmið. Væntað svar: ein tíðarbil.“ Tá ið Emma sigur „20 minuttir“ eitt sindur órógvað, grunar hann hana.
+856|Nýta ábendingina til at stýra kjakinum.
+857|Fær eina ábending um spurning átrokaranna: evnið og hvat slag av svari verður væntað. Veit ikki, hvussu nógvir átrokarar eru.
+858|Ábendingin er virðismikil, men ikki nóg mikið til at finna átrokararnar beinanvegin.
+859|TÚ ERT SPÁMAÐURIN
+860|Tú skimar spurning átrokaranna.
+861|Alkymistin
+862|Eitt orð. Bert eitt orð.
+863|Lyklaorð hansara: „bíða“. Tá ið Lucas svarar „20 minuttir, tað ger meg óðan“, skilir hann, at Lucas tosaði um at bíða.
+864|Nýta lyklaorðið uttan sjálvur at líkjast einum átrokara.
+865|Fær eitt lyklaorð úr spurningi átrokaranna, valt soleiðis at tað ikki avdúkar hann beinleiðis.
+866|Ger hann ov nógv burtur úr, er tað hann, sum verður grunaður.
+867|TÚ ERT ALKYMISTIN
+868|Eitt orð úr hinum spurninginum er dottið niður í grytuna hjá tær.
+869|Falskarin
+870|Eingin spurningur. Bara frekleiki.
+871|Hann hevur ongan spurning. Hini siga „10 min“, „ein kvartur“… Hann svarar „12 minuttir“ uttan at vita, hvat tað snýr seg um.
+872|Sleppa undan at verða avdúkaður.
+873|Veit frá byrjan, at hann er grunaður.
+874|Vinnur, um hann ikki verður skuldsettur (+2). Verður hann avdúkaður, kann hann royna Hevnd.
+875|Svarar ongantíð fyrstur.
+876|Telur sum ein grunaður, ið skal avdúkast.
+877|TÚ ERT FALSKARIN
+878|Tú hevur ongan spurning.
+879|Lurta eftir hinum.
+880|Finn upp á eitt trúliga svar.
+881|Lat teg ikki avdúka.
+882|Svikarin
+883|Rætti spurningurin. Skeivi liðurin.
+884|Hann hevur spurning meirilutans og svarar natúrliga. Í kjakinum skuldsetir hann Sarah, sum er sakleys, fyri at verja veruliga átrokaran.
+885|Verja átrokararnar og venda skuldsetingunum yvir á sakleys.
+886|Fær spurning meirilutans, so svar hansara eru heilt trúlig. Veit ikki, hvør hinir átrokararnir eru.
+887|Ikki avdúkaður: +2. Hvør sakleysur, ið verður skuldsettur av misgáum: +1 (í mesta lagi 2).
+888|Eingin Hevnd: hann kennir longu spurning meirilutans.
+889|TÚ ERT SVIKARIN
+890|Tú hevur sama spurning sum meirilutin…
+891|… men tú spælir fyri átrokararnar. Tú veitst ikki, hvør teir eru.
+892|Verja teir: vend grunanum yvir á sakleys.
+893|Sjónhvarvarin
+894|Hvørvur inn í bakgrundina.
+895|Hann hevur spurning átrokaranna, men veit, at meirilutin svarar við einum tíðarbili, so hann sigur „15 minuttir“ heldur enn „í køkinum“.
+896|Fær spurning átrokaranna og eina avmarkaða ábending um spurning meirilutans: hvat slag av svari verður væntað.
+897|Sum ein átrokari: +2 um ikki skuldsettur. Verður hann avdúkaður, kann hann royna Hevnd.
+898|Ábendingin hjálpir honum at blanda seg, men er ikki full verja.
+899|TÚ ERT SJÓNHVARVARIN
+900|Tú ert ein átrokari, og tú veitst tað.
+@fa
+801|مشکلی پیش آمد.
+802|اوه، صفحه در دسترس نیست
+803|خطای ناشناخته
+804|داده‌هایت از بین نرفته‌اند. برای ادامه به صفحهٔ اصلی برگرد.
+805|بازگشت به خانه
+806|بازگشت
+807|مرحلهٔ {i} از {n}
+808|کمتر
+809|بیشتر
+810|{n} جان
+811|{n} جان
+812|تعادل تخمینی
+813|اکثریت حدود {pct}٪ بازی‌ها را می‌برد
+814|برتری نفوذی‌ها
+815|متعادل
+816|برتری اکثریت
+817|اکثریت حدود <strong>{n} بازی از ۱۰</strong> را می‌برد
+818|به‌طور میانگین {n} مظنون
+819|به‌طور میانگین {n} مظنون
+820|برای متعادل کردن دوباره:
+821|تخمینِ طراحی بازی، که با نتایج گروه شما دقیق‌تر شده است.
+822|تحقیق می‌کنند و سرنخ می‌گیرند.
+823|رقبا
+824|بلوف می‌زنند، پنهان می‌شوند، اتهام‌ها را منحرف می‌کنند.
+825|بی‌طرف‌ها
+826|برای خودشان بازی می‌کنند.
+827|هنگام پخش کارت‌ها یک خانواده انتخاب می‌کند.
+828|بدون نقش
+829|جواب بده. گوش کن. شک کن.
+830|سؤالت این است: «چند دقیقه زیر دوش می‌مانی؟» و جواب می‌دهی «۱۰ دقیقه». اگر کسی بگوید «۴۵ دقیقه»، شاید سؤال دیگری داشته.
+831|پیدا کردن کسانی که به همان سؤال تو جواب نمی‌دهند.
+832|هیچ.
+833|گروه تو مظنون‌ها را افشا می‌کند.
+834|بینا
+835|می‌داند چند نفر. نه چه کسانی.
+836|روی کارت بینا نوشته: ۲ مظنون. گروه یکی را پیدا کرده؟ اصرار می‌کند: «یکی دیگر هم هست، به گشتن ادامه بدهید!»
+837|کمک به اکثریت بدون لو دادن خودش.
+838|تعداد دقیق مظنون‌ها را می‌داند (نفوذی‌ها، شیادها، خائن‌ها، شعبده‌بازها، هاتف‌ها و آفتاب‌پرست‌هایی که به نفوذی‌ها پیوسته‌اند).
+839|پیروزی اکثریت، بدون امتیاز اضافه.
+840|فقط وقتی در دسترس است که تعداد مظنون‌ها نامعلوم باشد (حالت آشوب یا وجود یک آفتاب‌پرست در بازی).
+841|تو بینا هستی
+842|رازی را می‌دانی که هیچ‌کس دیگر ندارد.
+843|شهردار
+844|رأی‌اش دو برابر حساب می‌شود.
+845|دن شهردار است و علیه هوگو رأی می‌دهد. هوگو به‌جای ۳ رأی، ۴ رأی می‌گیرد و متهم می‌شود، بی‌آنکه کسی بداند رأی چه کسی دو برابر حساب شد.
+846|قانع کردن بقیه… و اشتباه نکردن.
+847|در رأی‌گیری مخفی، رأی‌اش دو برابر حساب می‌شود. برنامه این را اعمال می‌کند بی‌آنکه فاش کند او کیست.
+848|به رأی‌گیری مخفی نیاز دارد: در رأی‌گیری جمعی این قدرت قابل اعمال نیست.
+849|شهرداری که دربارهٔ آدم اشتباهی مطمئن شده، می‌تواند بازی را برگرداند.
+850|تو شهردار هستی
+851|در رأی‌گیری، رأی‌ات دو برابر حساب می‌شود.
+852|هیچ‌کس نخواهد فهمید.
+853|پیشگو
+854|سؤال دیگر را حدس می‌زند.
+855|سرنخش: «موضوع: حمام. جواب مورد انتظار: یک مدت زمان.» وقتی اِما کمی معذب می‌گوید «۲۰ دقیقه»، به او شک می‌کند.
+856|استفاده از سرنخ برای جهت دادن به بحث.
+857|سرنخی دربارهٔ سؤال نفوذی‌ها می‌گیرد: موضوع و نوع جواب مورد انتظار. نمی‌داند چند نفوذی هست.
+858|سرنخ ارزشمند است، اما برای پیدا کردن فوری نفوذی‌ها کافی نیست.
+859|تو پیشگو هستی
+860|سؤال نفوذی‌ها را حدس می‌زنی.
+861|کیمیاگر
+862|یک کلمه. فقط یک کلمه.
+863|کلمهٔ کلیدی‌اش: «منتظر ماندن». وقتی لوکاس جواب می‌دهد «۲۰ دقیقه، دیوانه‌ام می‌کند»، می‌فهمد که لوکاس دربارهٔ انتظار حرف می‌زده.
+864|استفاده از کلمهٔ کلیدی بدون اینکه خودش شبیه نفوذی شود.
+865|یک کلمهٔ کلیدی از سؤال نفوذی‌ها می‌گیرد، طوری انتخاب‌شده که مستقیماً آن را لو ندهد.
+866|اگر زیاده‌روی کند، مظنون خودش می‌شود.
+867|تو کیمیاگر هستی
+868|کلمه‌ای از سؤال دیگر در دیگت افتاده است.
+869|شیاد
+870|بی‌سؤال. فقط رو.
+871|هیچ سؤالی ندارد. بقیه می‌گویند «۱۰ دقیقه»، «یک ربع»… او جواب می‌دهد «۱۲ دقیقه» بی‌آنکه بداند موضوع چیست.
+872|افشا نشدن.
+873|از اول می‌داند که مظنون است.
+874|اگر متهم نشود می‌برد (+۲). اگر افشا شود، می‌تواند انتقام را امتحان کند.
+875|هیچ‌وقت اول جواب نمی‌دهد.
+876|مظنونی به حساب می‌آید که باید افشا شود.
+877|تو شیاد هستی
+878|هیچ سؤالی نداری.
+879|به بقیه گوش کن.
+880|یک جواب باورپذیر بساز.
+881|نگذار افشا شوی.
+882|خائن
+883|سؤال درست. گروه اشتباه.
+884|سؤال اکثریت را دارد و طبیعی جواب می‌دهد. در بحث، سارا را که بی‌گناه است متهم می‌کند تا از نفوذی واقعی محافظت کند.
+885|محافظت از نفوذی‌ها و کشاندن اتهام‌ها به سمت بی‌گناهان.
+886|سؤال اکثریت را می‌گیرد، پس جواب‌هایش کاملاً باورپذیرند. نمی‌داند نفوذی‌های دیگر چه کسانی‌اند.
+887|افشا نشده: +۲. هر بی‌گناهی که اشتباهی متهم شود: +۱ (حداکثر ۲).
+888|بدون انتقام: سؤال اکثریت را از قبل می‌داند.
+889|تو خائن هستی
+890|همان سؤال اکثریت را داری…
+891|… اما برای نفوذی‌ها بازی می‌کنی. نمی‌دانی چه کسانی‌اند.
+892|از آن‌ها محافظت کن: شک‌ها را به سمت بی‌گناهان ببر.
+893|شعبده‌باز
+894|در پس‌زمینه محو می‌شود.
+895|سؤال نفوذی‌ها را دارد اما می‌داند اکثریت یک مدت زمان می‌گوید، پس به‌جای «در آشپزخانه» می‌گوید «۱۵ دقیقه».
+896|سؤال نفوذی‌ها را می‌گیرد و سرنخی محدود دربارهٔ سؤال اکثریت: نوع جواب مورد انتظار.
+897|مثل یک نفوذی: +۲ اگر متهم نشود. اگر افشا شود، می‌تواند انتقام را امتحان کند.
+898|سرنخ کمکش می‌کند همرنگ جماعت شود، اما محافظت کامل نیست.
+899|تو شعبده‌باز هستی
+900|تو نفوذی هستی و خودت می‌دانی.

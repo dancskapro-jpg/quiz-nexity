@@ -1,0 +1,404 @@
+@bg
+801|Нещо се обърка.
+802|Опа, екранът не е достъпен
+803|Неизвестна грешка
+804|Данните ти не са загубени. Върни се на началния екран, за да продължиш.
+805|Към началото
+806|Назад
+807|Стъпка {i} от {n}
+808|По-малко
+809|Повече
+810|{n} живот
+811|{n} живота
+812|Очакван баланс
+813|Мнозинството би спечелило около {pct}% от игрите
+814|Предимство за натрапниците
+815|Балансирано
+816|Предимство за мнозинството
+817|Мнозинството би спечелило около <strong>{n} от 10 игри</strong>
+818|Средно {n} заподозрян
+819|Средно {n} заподозрени
+820|За да балансирате:
+821|Оценка от гейм дизайна, прецизирана с резултатите на вашата група.
+822|Разследват и получават улики.
+823|Противници
+824|Блъфират, крият се, отклоняват обвиненията.
+825|Неутрални
+826|Играят за себе си.
+827|Избира семейство при раздаването на картите.
+828|Без роля
+829|Отговаряй. Слушай. Подозирай.
+830|Имаш „Колко минути прекарваш под душа?“ и отговаряш „10 минути“. Ако някой каже „45 минути“, може би е имал друг въпрос.
+831|Да откриеш онези, които не отговарят на същия въпрос като теб.
+832|Няма.
+833|Твоят лагер разкрива заподозрените.
+834|Ясновидецът
+835|Знае колко. Не знае кои.
+836|На картата на Ясновидеца пише: 2 заподозрени. Групата е открила един? Настоява: „Има още един, продължавайте да търсите!“
+837|Да помага на мнозинството, без да се издаде.
+838|Знае точния брой заподозрени (натрапници, Самозванци, Предатели, Илюзионисти, Оракули и Хамелеони, минали при натрапниците).
+839|Победата на мнозинството, без допълнителен бонус.
+840|Достъпен само когато броят на заподозрените е неизвестен (режим „Хаос“ или Хамелеон в играта).
+841|ТИ СИ ЯСНОВИДЕЦЪТ
+842|Знаеш тайна, която никой друг не знае.
+843|Кметът
+844|Гласът му се брои двойно.
+845|Дан е Кмет и гласува срещу Юго. Юго получава 4 гласа вместо 3 и е обвинен, без никой да знае чий глас се е броил двойно.
+846|Да убеди останалите… и да не сгреши.
+847|При тайното гласуване гласът му се брои двойно. Приложението го прилага, без да разкрива кой е.
+848|Изисква тайно гласуване: при общо гласуване силата не може да се приложи.
+849|Кмет, убеден в грешния човек, може да обърне играта.
+850|ТИ СИ КМЕТЪТ
+851|При гласуването гласът ти ще се брои двойно.
+852|Никой няма да разбере.
+853|Гадателят
+854|Зърва другия въпрос.
+855|Уликата му: „Тема: банята. Очакван отговор: продължителност.“ Когато Ема казва малко неловко „20 минути“, той я подозира.
+856|Да използва уликата, за да насочи спора.
+857|Получава улика за въпроса на натрапниците: темата и вида на очаквания отговор. Не знае колко са натрапниците.
+858|Уликата е ценна, но не стига, за да открие натрапниците веднага.
+859|ТИ СИ ГАДАТЕЛЯТ
+860|Зърваш въпроса на натрапниците.
+861|Алхимикът
+862|Една дума. Само една дума.
+863|Ключовата му дума: „чакане“. Когато Лукас отговаря „20 минути, това ме побърква“, той разбира, че Лукас е говорел за чакане.
+864|Да използва ключовата дума, без самият той да прилича на натрапник.
+865|Получава ключова дума от въпроса на натрапниците, избрана така, че да не го издава пряко.
+866|Ако прекали, заподозрян ще е той.
+867|ТИ СИ АЛХИМИКЪТ
+868|Дума от другия въпрос е паднала в казана ти.
+869|Самозванецът
+870|Без въпрос. Само нахалство.
+871|Няма въпрос. Другите казват „10 мин“, „четвърт час“… Той отговаря „12 минути“, без да знае за какво става дума.
+872|Да не бъде разкрит.
+873|От самото начало знае, че е заподозрян.
+874|Печели, ако не бъде обвинен (+2). Ако бъде разкрит, може да опита Реванш.
+875|Никога не отговаря пръв.
+876|Брои се като заподозрян, който трябва да бъде разкрит.
+877|ТИ СИ САМОЗВАНЕЦЪТ
+878|Нямаш въпрос.
+879|Слушай другите.
+880|Измисли правдоподобен отговор.
+881|Не се оставяй да те разкрият.
+882|Предателят
+883|Правилен въпрос. Грешен лагер.
+884|Има въпроса на мнозинството и отговаря естествено. В спора обвинява Сара, която е невинна, за да защити истинския натрапник.
+885|Да пази натрапниците и да насочва обвиненията към невинни.
+886|Получава въпроса на мнозинството, така че отговорите му са напълно правдоподобни. Не знае кои са другите натрапници.
+887|Неразкрит: +2. Всеки невинен, обвинен по грешка: +1 (макс. 2).
+888|Без Реванш: вече знае въпроса на мнозинството.
+889|ТИ СИ ПРЕДАТЕЛЯТ
+890|Имаш същия въпрос като мнозинството…
+891|… но играеш за натрапниците. Не знаеш кои са.
+892|Пази ги: насочи подозренията към невинни.
+893|Илюзионистът
+894|Слива се с декора.
+895|Има въпроса на натрапниците, но знае, че мнозинството дава продължителност, затова казва „15 минути“ вместо „в кухнята“.
+896|Получава въпроса на натрапниците и ограничена улика за въпроса на мнозинството: вида на очаквания отговор.
+897|Като натрапник: +2, ако не бъде обвинен. Ако бъде разкрит, може да опита Реванш.
+898|Уликата му помага да се слее, но не е пълна защита.
+899|ТИ СИ ИЛЮЗИОНИСТЪТ
+900|Ти си натрапник и го знаеш.
+@he
+801|משהו השתבש.
+802|אופס, המסך לא זמין
+803|שגיאה לא ידועה
+804|הנתונים שלך לא אבדו. חזרו למסך הבית כדי להמשיך.
+805|חזרה לדף הבית
+806|חזרה
+807|שלב {i} מתוך {n}
+808|פחות
+809|יותר
+810|{n} חיים
+811|{n} חיים
+812|איזון משוער
+813|הרוב היה מנצח בכ־{pct}% מהמשחקים
+814|יתרון לפולשים
+815|מאוזן
+816|יתרון לרוב
+817|הרוב היה מנצח בכ־<strong>{n} משחקים מתוך 10</strong>
+818|{n} חשוד בממוצע
+819|{n} חשודים בממוצע
+820|כדי לאזן מחדש:
+821|הערכת עיצוב משחק, מכוונת לפי התוצאות של הקבוצה שלכם.
+822|חוקרים ומקבלים רמזים.
+823|יריבים
+824|מבלפים, מסתתרים, מסיטים האשמות.
+825|ניטרליים
+826|משחקים לטובת עצמם.
+827|בוחר משפחה בזמן חלוקת הקלפים.
+828|בלי תפקיד
+829|עונים. מקשיבים. חושדים.
+830|קיבלת „כמה דקות אתה במקלחת?” ועונה „10 דקות”. אם מישהו אומר „45 דקות”, אולי הייתה לו שאלה אחרת.
+831|לזהות את מי שלא עונה על אותה שאלה כמוך.
+832|אין.
+833|הצד שלך חושף את החשודים.
+834|החוזה
+835|יודע כמה. לא מי.
+836|בקלף של החוזה כתוב: 2 חשודים. הקבוצה מצאה אחד? הוא מתעקש: „יש עוד אחד, תמשיכו לחפש!”
+837|לעזור לרוב בלי להיחשף.
+838|יודע את המספר המדויק של החשודים (פולשים, מתחזים, בוגדים, קוסמים, אורקלים וזיקיות שעברו לצד הפולשים).
+839|הניצחון של הרוב, בלי בונוס נוסף.
+840|זמין רק כשמספר החשודים לא ידוע (מצב כאוס, או זיקית במשחק).
+841|אתה החוזה
+842|אתה יודע סוד שאין לאף אחד אחר.
+843|ראש העיר
+844|הקול שלו נספר פעמיים.
+845|דן הוא ראש העיר ומצביע נגד הוגו. הוגו מקבל 4 קולות במקום 3 ומואשם, בלי שאף אחד יודע איזה קול נספר פעמיים.
+846|לשכנע את האחרים… ולא לטעות.
+847|בהצבעה הסודית הקול שלו נספר פעמיים. האפליקציה מחילה את זה בלי לחשוף מי הוא.
+848|דורש הצבעה סודית: בהצבעה משותפת לא ניתן היה להפעיל את הכוח.
+849|ראש עיר שמשוכנע לגבי האדם הלא נכון יכול להפוך את המשחק.
+850|אתה ראש העיר
+851|בהצבעה, הקול שלך ייספר פעמיים.
+852|אף אחד לא יידע.
+853|המגיד
+854|מציץ בשאלה האחרת.
+855|הרמז שלו: „נושא: חדר הרחצה. תשובה צפויה: משך זמן.” כשאמה אומרת במבוכה קלה „20 דקות”, הוא חושד בה.
+856|להשתמש ברמז כדי לכוון את הדיון.
+857|מקבל רמז על השאלה של הפולשים: הנושא וסוג התשובה הצפויה. לא יודע כמה פולשים יש.
+858|הרמז יקר ערך, אבל לא מספיק כדי למצוא את הפולשים מיד.
+859|אתה המגיד
+860|אתה מציץ בשאלה של הפולשים.
+861|האלכימאי
+862|מילה אחת. רק מילה אחת.
+863|מילת המפתח שלו: „לחכות”. כשלוקאס עונה „20 דקות, זה משגע אותי”, הוא מבין שלוקאס דיבר על המתנה.
+864|להשתמש במילת המפתח בלי להיראות בעצמו כמו פולש.
+865|מקבל מילת מפתח מהשאלה של הפולשים, שנבחרה כך שלא תסגיר אותה ישירות.
+866|אם יגזים, החשוד יהיה הוא.
+867|אתה האלכימאי
+868|מילה מהשאלה האחרת נפלה לתוך הקדרה שלך.
+869|המתחזה
+870|בלי שאלה. רק חוצפה.
+871|אין לו שאלה. האחרים אומרים „10 דק׳”, „רבע שעה”… הוא עונה „12 דקות” בלי לדעת על מה מדובר.
+872|להימנע מחשיפה.
+873|יודע מההתחלה שהוא חשוד.
+874|מנצח אם לא מואשם (+2). אם נחשף, יכול לנסות נקמה.
+875|אף פעם לא עונה ראשון.
+876|נחשב כחשוד שיש לחשוף.
+877|אתה המתחזה
+878|אין לך שאלה.
+879|תקשיב לאחרים.
+880|תמציא תשובה אמינה.
+881|אל תיחשף.
+882|הבוגד
+883|השאלה הנכונה. הצד הלא נכון.
+884|יש לו את השאלה של הרוב והוא עונה בטבעיות. בדיון הוא מאשים את שרה, שהיא חפה מפשע, כדי להגן על הפולש האמיתי.
+885|להגן על הפולשים ולהסיט את ההאשמות אל חפים מפשע.
+886|מקבל את השאלה של הרוב, כך שהתשובות שלו אמינות לגמרי. לא יודע מי הפולשים האחרים.
+887|לא נחשף: +2. כל חף מפשע שהואשם בטעות: +1 (עד 2).
+888|בלי נקמה: הוא כבר יודע את השאלה של הרוב.
+889|אתה הבוגד
+890|יש לך אותה שאלה כמו לרוב…
+891|… אבל אתה משחק בשביל הפולשים. אתה לא יודע מי הם.
+892|תגן עליהם: תסיט את החשדות אל חפים מפשע.
+893|הקוסם
+894|נטמע ברקע.
+895|יש לו את השאלה של הפולשים, אבל הוא יודע שהרוב עונה במשך זמן, אז הוא אומר „15 דקות” במקום „במטבח”.
+896|מקבל את השאלה של הפולשים ורמז מוגבל על השאלה של הרוב: סוג התשובה הצפויה.
+897|כמו פולש: +2 אם לא מואשם. אם נחשף, יכול לנסות נקמה.
+898|הרמז עוזר לו להיטמע, אבל זו לא הגנה מלאה.
+899|אתה הקוסם
+900|אתה פולש ואתה יודע את זה.
+@sq
+801|Diçka shkoi keq.
+802|Oh, ekrani nuk është i disponueshëm
+803|Gabim i panjohur
+804|Të dhënat e tua nuk kanë humbur. Kthehu në ekranin kryesor për të vazhduar.
+805|Kthehu në fillim
+806|Mbrapa
+807|Hapi {i} nga {n}
+808|Më pak
+809|Më shumë
+810|{n} jetë
+811|{n} jetë
+812|Ekuilibri i vlerësuar
+813|Shumica do të fitonte rreth {pct}% të lojërave
+814|Avantazh për ndërhyrësit
+815|I ekuilibruar
+816|Avantazh për shumicën
+817|Shumica do të fitonte rreth <strong>{n} lojëra nga 10</strong>
+818|{n} i dyshuar mesatarisht
+819|{n} të dyshuar mesatarisht
+820|Për të riekuilibruar:
+821|Vlerësim i dizajnit të lojës, i përmirësuar me rezultatet e grupit tuaj.
+822|Hetojnë dhe marrin të dhëna.
+823|Kundërshtarët
+824|Blofojnë, fshihen, i largojnë akuzat.
+825|Neutralët
+826|Luajnë për veten e tyre.
+827|Zgjedh një familje gjatë shpërndarjes së letrave.
+828|Pa rol
+829|Përgjigju. Dëgjo. Dysho.
+830|Ke „Sa minuta rri nën dush?” dhe përgjigjesh „10 minuta”. Nëse dikush thotë „45 minuta”, ndoshta kishte pyetje tjetër.
+831|Të zbulosh ata që nuk i përgjigjen të njëjtës pyetje si ti.
+832|Asnjë.
+833|Kampi yt i demaskon të dyshuarit.
+834|Shikuesi
+835|E di sa. Jo kush.
+836|Në letrën e Shikuesit shkruan: 2 të dyshuar. Grupi gjeti një? Ai ngul këmbë: „Ka edhe një, vazhdoni të kërkoni!”
+837|Të ndihmojë shumicën pa e zbuluar veten.
+838|E di numrin e saktë të të dyshuarve (ndërhyrës, Mashtrues, Tradhtarë, Iluzionistë, Orakuj dhe Kameleonë që kaluan te ndërhyrësit).
+839|Fitorja e shumicës, pa bonus shtesë.
+840|I disponueshëm vetëm kur numri i të dyshuarve është i panjohur (modaliteti Kaos ose një Kameleon në lojë).
+841|TI JE SHIKUESI
+842|Di një sekret që s’e ka askush tjetër.
+843|Kryetari
+844|Vota e tij vlen dyfish.
+845|Dan është Kryetar dhe voton kundër Hugos. Hugo merr 4 vota në vend të 3 dhe akuzohet, pa e ditur askush cila votë vlejti dyfish.
+846|T’i bindë të tjerët… dhe të mos gabojë.
+847|Në votimin e fshehtë, vota e tij vlen dyfish. Aplikacioni e zbaton pa zbuluar kush është.
+848|Kërkon votim të fshehtë: në votimin e përbashkët fuqia nuk mund të zbatohej.
+849|Një Kryetar i bindur për personin e gabuar mund ta kthejë lojën.
+850|TI JE KRYETARI
+851|Në votim, vota jote do të vlejë dyfish.
+852|Askush nuk do ta dijë.
+853|Fallxhori
+854|E shikon fshehurazi pyetjen tjetër.
+855|E dhëna e tij: „Tema: banjoja. Përgjigjja e pritur: një kohëzgjatje.” Kur Emma thotë pak e sikletosur „20 minuta”, ai dyshon tek ajo.
+856|Të përdorë të dhënën për të drejtuar debatin.
+857|Merr një të dhënë për pyetjen e ndërhyrësve: temën dhe llojin e përgjigjes së pritur. Nuk e di sa ndërhyrës ka.
+858|E dhëna është e çmuar, por nuk mjafton për t’i gjetur menjëherë ndërhyrësit.
+859|TI JE FALLXHORI
+860|E shikon fshehurazi pyetjen e ndërhyrësve.
+861|Alkimisti
+862|Një fjalë. Vetëm një fjalë.
+863|Fjala e tij kyçe: „pritje”. Kur Lucas përgjigjet „20 minuta, më çmend”, ai kupton që Lucas fliste për pritjen.
+864|Të përdorë fjalën kyçe pa u dukur vetë si ndërhyrës.
+865|Merr një fjalë kyçe nga pyetja e ndërhyrësve, të zgjedhur që të mos e zbulojë drejtpërdrejt.
+866|Nëse e tepron, i dyshuari do të jetë ai.
+867|TI JE ALKIMISTI
+868|Një fjalë nga pyetja tjetër ra në kazanin tënd.
+869|Mashtruesi
+870|Pa pyetje. Vetëm guxim.
+871|Nuk ka asnjë pyetje. Të tjerët thonë „10 min”, „një çerek ore”… Ai përgjigjet „12 minuta” pa ditur për çfarë bëhet fjalë.
+872|Të shmangë demaskimin.
+873|E di që në fillim që është i dyshuar.
+874|Fiton nëse nuk akuzohet (+2). Nëse demaskohet, mund të provojë Hakmarrjen.
+875|Nuk përgjigjet kurrë i pari.
+876|Llogaritet si i dyshuar për t’u demaskuar.
+877|TI JE MASHTRUESI
+878|Nuk ke asnjë pyetje.
+879|Dëgjoji të tjerët.
+880|Shpik një përgjigje të besueshme.
+881|Mos u demasko.
+882|Tradhtari
+883|Pyetja e duhur. Kampi i gabuar.
+884|Ka pyetjen e shumicës dhe përgjigjet natyrshëm. Në debat akuzon Sarën, e cila është e pafajshme, për të mbrojtur ndërhyrësin e vërtetë.
+885|T’i mbrojë ndërhyrësit dhe t’i drejtojë akuzat drejt të pafajshmëve.
+886|Merr pyetjen e shumicës, ndaj përgjigjet e tij janë krejt të besueshme. Nuk e di kush janë ndërhyrësit e tjerë.
+887|I pademaskuar: +2. Çdo i pafajshëm i akuzuar gabimisht: +1 (maks. 2).
+888|Pa Hakmarrje: e di tashmë pyetjen e shumicës.
+889|TI JE TRADHTARI
+890|Ke të njëjtën pyetje si shumica…
+891|… por luan për ndërhyrësit. Nuk e di kush janë.
+892|Mbroji: drejtoji dyshimet te të pafajshmit.
+893|Iluzionisti
+894|Shkrihet me dekorin.
+895|Ka pyetjen e ndërhyrësve, por e di që shumica jep një kohëzgjatje, prandaj thotë „15 minuta” në vend të „në kuzhinë”.
+896|Merr pyetjen e ndërhyrësve dhe një të dhënë të kufizuar për atë të shumicës: llojin e përgjigjes së pritur.
+897|Si ndërhyrës: +2 nëse nuk akuzohet. Nëse demaskohet, mund të provojë Hakmarrjen.
+898|E dhëna e ndihmon të shkrihet, por nuk është mbrojtje e plotë.
+899|TI JE ILUZIONISTI
+900|Je ndërhyrës dhe e di.
+@bs
+801|Nešto je pošlo po zlu.
+802|Ups, ekran nije dostupan
+803|Nepoznata greška
+804|Tvoji podaci nisu izgubljeni. Vrati se na početni ekran da nastaviš.
+805|Nazad na početak
+806|Nazad
+807|Korak {i} od {n}
+808|Manje
+809|Više
+810|{n} život
+811|{n} života
+812|Procijenjena ravnoteža
+813|Većina bi dobila otprilike {pct} % partija
+814|Prednost uljeza
+815|Uravnoteženo
+816|Prednost većine
+817|Većina bi dobila otprilike <strong>{n} partija od 10</strong>
+818|Prosječno {n} osumnjičeni
+819|Prosječno {n} osumnjičenih
+820|Za ponovno uravnoteženje:
+821|Procjena dizajna igre, dorađena prema rezultatima vaše grupe.
+822|Istražuju i dobijaju tragove.
+823|Protivnici
+824|Blefiraju, skrivaju se, skreću optužbe.
+825|Neutralni
+826|Igraju za sebe.
+827|Bira porodicu tokom dijeljenja karata.
+828|Bez uloge
+829|Odgovori. Slušaj. Sumnjaj.
+830|Dobiješ „Koliko minuta provodiš pod tušem?“ i odgovoriš „10 minuta“. Ako neko kaže „45 minuta“, možda je imao drugo pitanje.
+831|Otkriti one koji ne odgovaraju na isto pitanje kao ti.
+832|Nema.
+833|Tvoja strana razotkriva osumnjičene.
+834|Vidovnjak
+835|Zna koliko. Ne zna ko.
+836|Na karti Vidovnjaka piše: 2 osumnjičena. Grupa je našla jednog? On insistira: „Ima još jedan, tražite dalje!“
+837|Pomoći većini, a ne odati se.
+838|Zna tačan broj osumnjičenih (uljezi, Varalice, Izdajnici, Iluzionisti, Proročišta i Kameleoni koji su prešli uljezima).
+839|Pobjeda većine, bez dodatnog bonusa.
+840|Dostupan samo kad je broj osumnjičenih nepoznat (način Haos ili Kameleon u igri).
+841|TI SI VIDOVNJAK
+842|Znaš tajnu koju niko drugi nema.
+843|Gradonačelnik
+844|Njegov glas se računa dvostruko.
+845|Dan je Gradonačelnik i glasa protiv Huga. Hugo dobija 4 glasa umjesto 3 i biva optužen, a niko ne zna čiji se glas računao dvostruko.
+846|Uvjeriti ostale… i ne pogriješiti.
+847|Na tajnom glasanju njegov glas se računa dvostruko. Aplikacija to primjenjuje bez otkrivanja ko je on.
+848|Zahtijeva tajno glasanje: na zajedničkom glasanju moć se ne bi mogla primijeniti.
+849|Gradonačelnik uvjeren u pogrešnu osobu može preokrenuti igru.
+850|TI SI GRADONAČELNIK
+851|Na glasanju će se tvoj glas računati dvostruko.
+852|Niko neće znati.
+853|Gatar
+854|Naslućuje drugo pitanje.
+855|Njegov trag: „Tema: kupatilo. Očekivani odgovor: trajanje.“ Kad Emma pomalo nelagodno kaže „20 minuta“, posumnja u nju.
+856|Iskoristiti trag da usmjeri raspravu.
+857|Dobija trag o pitanju uljeza: temu i vrstu očekivanog odgovora. Ne zna koliko ima uljeza.
+858|Trag je dragocjen, ali nije dovoljan da se uljezi odmah pronađu.
+859|TI SI GATAR
+860|Naslućuješ pitanje uljeza.
+861|Alhemičar
+862|Jedna riječ. Samo jedna riječ.
+863|Njegova ključna riječ: „čekati“. Kad Lucas odgovori „20 minuta, to me izluđuje“, shvati da je Lucas pričao o čekanju.
+864|Iskoristiti ključnu riječ, a da sam ne izgleda kao uljez.
+865|Dobija ključnu riječ iz pitanja uljeza, odabranu tako da ga ne otkriva direktno.
+866|Ako pretjera, osumnjičen će biti on.
+867|TI SI ALHEMIČAR
+868|Riječ iz drugog pitanja upala ti je u kotao.
+869|Varalica
+870|Bez pitanja. Čisti obraz.
+871|Nema nikakvo pitanje. Ostali kažu „10 min“, „četvrt sata“… On odgovori „12 minuta“, a ne zna o čemu je riječ.
+872|Izbjeći razotkrivanje.
+873|Od početka zna da je osumnjičen.
+874|Pobjeđuje ako nije optužen (+2). Ako je razotkriven, može pokušati Osvetu.
+875|Nikad ne odgovara prvi.
+876|Računa se kao osumnjičeni kojeg treba razotkriti.
+877|TI SI VARALICA
+878|Nemaš pitanje.
+879|Slušaj ostale.
+880|Smisli uvjerljiv odgovor.
+881|Ne daj da te razotkriju.
+882|Izdajnik
+883|Pravo pitanje. Pogrešna strana.
+884|Ima pitanje većine i odgovara prirodno. U raspravi optuži Saru, koja je nevina, da zaštiti pravog uljeza.
+885|Štititi uljeze i skretati optužbe na nevine.
+886|Dobija pitanje većine, pa su mu odgovori savršeno uvjerljivi. Ne zna ko su ostali uljezi.
+887|Nerazotkriven: +2. Svaki greškom optuženi nevini: +1 (najviše 2).
+888|Bez Osvete: već zna pitanje većine.
+889|TI SI IZDAJNIK
+890|Imaš isto pitanje kao većina…
+891|… ali igraš za uljeze. Ne znaš ko su.
+892|Zaštiti ih: skreni sumnje na nevine.
+893|Iluzionista
+894|Stapa se s pozadinom.
+895|Ima pitanje uljeza, ali zna da većina navodi trajanje, pa kaže „15 minuta“ umjesto „u kuhinji“.
+896|Dobija pitanje uljeza i ograničen trag o pitanju većine: vrstu očekivanog odgovora.
+897|Kao uljez: +2 ako nije optužen. Ako je razotkriven, može pokušati Osvetu.
+898|Trag mu pomaže da se stopi, ali nije potpuna zaštita.
+899|TI SI ILUZIONISTA
+900|Ti si uljez i znaš to.
