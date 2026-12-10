@@ -1,0 +1,404 @@
+@nb
+701|{n} spiller
+702|Gi opp
+703|Overlevelsesøkt pågår
+704|{n} overlevende
+705|{n} overlevende
+706|Avslutt
+707|Data reparert
+708|Noe av de lokale dataene var uleselig og er tilbakestilt.
+709|Sesongsamling
+710|Gratis {dates}.
+711|Spill
+712|Samme gruppe, samme regler
+713|Meny
+714|Gi opp spillet?
+715|Det teller ikke med i poeng eller statistikk.
+716|Avslutte overlevelsesøkten?
+717|De nåværende livene slettes. Spill som allerede er spilt, blir i statistikken.
+718|utdeling
+719|svar
+720|debatt
+721|avstemning
+722|resultater
+723|Bare én telefon
+724|Den går fra hånd til hånd. Alle ser kortet sitt i hemmelighet og skjuler det så.
+725|Nesten samme spørsmål
+726|Nesten alle får samme spørsmål. Én eller flere spillere får et annet, svært likt. De vet det ikke.
+727|Svar høyt
+728|Alle gir svaret sitt uten noen gang å lese opp spørsmålet. Et rart svar kan være uskyldig.
+729|Debatter, stem
+730|Finn ut hvem som var utenfor temaet. Så avsløres alt: roller, spørsmål, poeng. Ett spill = én runde.
+731|Side {i} av {n}
+732|Tilbake
+733|Kjør
+734|Ferdig
+735|Neste
+736|Mål
+737|Ideen
+738|Flertallet får i hemmelighet et spørsmål. Én eller flere <strong>inntrengere</strong> får et annet, svært likt, uten å vite det. Alle svarer høyt uten å si spørsmålet sitt. Gruppen debatterer og stemmer for å avsløre dem som var utenfor temaet.
+739|<strong>3 til 16 spillere, bare én telefon. Ett spill = én enkelt runde.</strong> Etterpå: spill igjen, endre reglene eller slutt.
+740|Glemt spørsmålet? Under svar og debatt lar «Se spørsmålet mitt igjen» en spiller sjekke kortet sitt alene, akkurat som ved utdelingen. Debattiden stopper imens.
+741|Moduser
+742|Antall inntrengere annonseres.
+743|Standardmodus. Vanlige inntrengere vet ikke at de er inntrengere.
+744|Ingen, én eller flere inntrengere. Ingen vet.
+745|Antall inntrengere trekkes tilfeldig og annonseres aldri. I avstemningen er «Ingen inntrenger» et gyldig svar: flertallet vinner hvis det gjetter riktig.
+746|5 sekunder til å svare, 20 til å debattere.
+747|Hver spiller har en tidtaker til å svare; når tiden er ute, er det nestemanns tur. Tidene settes før spillet.
+748|3 liv, flere spill, én overlevende.
+749|En overlevelsesøkt kjeder sammen uavhengige spill. Alle starter med 3 liv.
+750|Mistenkt avslørt: −1 liv.
+751|Uskyldig anklaget ved en feil: −1 liv.
+752|En anklaget Narr mister ingenting: det var målet.
+753|Med 0 liv blir du tilskuer: du lytter, men stemmer ikke lenger.
+754|Økten slutter når det er færre enn 3 spillere igjen. Den med flest liv vinner; ved likhet den som er anklaget færrest ganger, så den med flest poeng. Helt likt: delt seier.
+755|Ingen spørsmål vises før avstemningen.
+756|Som Normal modus, men flertallets spørsmål avsløres aldri før avstemningen. Dermed oppdager inntrengerne aldri at de er inntrengere: alle kan bare stole på svarene og diskusjonen. Det er mye vanskeligere å anklage.
+757|Hevn trengs ikke. Hvis den er på, kommer den i tillegg: avslørte mistenkte prøver likevel å gjette spørsmålet.
+758|Blindvarianten kan også slås på i de avanserte innstillingene for de andre modusene (Kaos, Blitz, Overlevelse).
+759|Inntrengeren smitter de andre.
+760|Fra 5 spillere. I starten har bare én spiller inntrengernes spørsmål: <strong>pasient null</strong>, som vet det.
+761|Spillet har flere svarrunder: i hver runde gir alle et nytt svar.
+762|Mellom rundene lukker alle øynene; pasient null tar telefonen og smitter en spiller. Så sjekker alle kortet sitt igjen: den smittede oppdager sitt nye spørsmål og spiller nå for viruset.
+763|På slutten av hver runde (unntatt den siste) er det <strong>testing</strong>: gruppen kan peke ut hvem de tror er pasient null, eller stå over. Funnet: epidemien stopper, ingen flere smitter, nå gjenstår bare å avsløre de smittede. Bom: pasient null får +1.
+764|Ingen kan smittes to ganger: pasient null velger alltid en frisk spiller.
+765|1 smitte opptil 6 spillere, 2 opptil 10, 3 over det. Antall smittede som skal avsløres, annonseres.
+766|Poeng: som inntrengerne (+2 per smittet som ikke avsløres), og +{pts} til pasient null for hver smittet som aldri avsløres.
+767|Verdifullt spor: et svar som skifter retning fra én runde til den neste.
+768|Roller (valgfritt)
+769|Av som standard. Ti roller i tre familier, hver med sin farge. Kameleonen velger familie under utdelingen, og kortet får fargen til siden den valgte.
+770|{max} med {n}
+771|Antall roller begrenses av gruppestørrelsen så spillet blir oversiktlig: {list} spillere. Knappen «Sett sammen balanserte roller» trekker en tilfeldig kombinasjon innenfor grensen som holder seg i den balanserte sonen.
+772|Avstemningen
+773|<strong>Felles avstemning</strong> (standard): gruppen blir enig og velger de mistenkte på telefonen.
+774|<strong>Hemmelig avstemning</strong>: telefonen går fra hånd til hånd.
+775|Annonsert antall mistenkte (K): de K spillerne med flest stemmer anklages. Likhet ved grensen: de likestilte får tvilen i sin favør.
+776|Ukjent antall: enhver spiller som nevnes av mer enn halvparten av dem som stemmer, anklages.
+777|Blanke stemmer teller ikke. Du kan som standard ikke stemme på deg selv.
+778|Ordfører i spill: stemmen teller dobbelt, automatisk og uten å avsløre hvem det er.
+779|Hevn
+780|Valgfritt. Flertallets spørsmål holdes da skjult til etter avstemningen. Hver avslørte mistenkte (Bedrager og Kameleon inkludert) prøver å gjette det; gruppen avgjør om det er nært nok. Treff: +{pts} poeng.
+781|Uten Hevn vises flertallets spørsmål under debatten.
+782|Poeng
+783|Hver avslørt mistenkt: +{pts} til hvert medlem av flertallet (hemmelig avstemning: +1 per mistenkt du pekte ut).
+784|Spill uten inntrenger, riktig oppdaget: +{pts} til flertallet.
+785|Mistenkt ikke avslørt: +{pts}.
+786|Vellykket hevn: +{pts}.
+787|Anklaget Narr: +{bouffon}. Ikke-anklaget Marionett: +{pantin}.
+788|Forræder: +{pts} hvis ikke anklaget, +{per} per uskyldig anklaget ved en feil (maks {max}). Ingen Hevn: kjente allerede spørsmålet.
+789|Feil anklage: 0. Oppgitt spill: ingen poeng.
+790|Smart balansering
+791|På som standard, kan slås av i de avanserte innstillingene. Den endrer aldri reglene og avslører ingenting.
+792|<strong>Anbefalt oppsett</strong> etter antall spillere: 1 inntrenger opptil 6, 2 opptil 11, 3 over det (tilpasset gruppens nivå).
+793|<strong>Balansemåler</strong>: anslag over flertallets sjanser med valgt oppsett, med tips for å balansere. Målsone: flertallet vinner 45 til 70 % av spillene.
+794|<strong>Automatisk balansering</strong>: utenfor sonen foreslår en knapp den minste endringen (én til tre innstillinger: inntrengere, rolle, vanskelighetsgrad, variant …) som bringer spillet tilbake i sonen. Ingenting brukes uten din godkjenning; spillere, pakker og modus endres ikke.
+795|<strong>Tilpasset vanskelighetsgrad</strong>: hvis gruppen deres nesten alltid avslører inntrengerne, kommer mer subtile par oftere; hvis dere ofte blir lurt, kommer enklere.
+796|<strong>Rettferdig fordeling</strong>: en spiller som nettopp har vært inntrenger eller hatt en rolle, har mindre sjanse for å få det igjen med en gang. Trekningen er fortsatt tilfeldig.
+797|Sesongsamlinger
+798|Halloween, jul, sommer, skolestart, vinterferien og påskeferien har hver sin spørsmålssamling, gratis i sesongen (enhetens dato) og med hele året i «Lås opp alt». Startskjermen skifter utseende i sesongen; temaet kan slås av i Innstillinger.
+799|Speilrunder
+800|Noen par skiller seg bare med én detalj («på hverdager» / «i helgen»). De markeres først ved avsløringen. Hyppigheten stilles inn i de avanserte innstillingene.
+@fi
+701|{n} pelaaja
+702|Luovuta
+703|Selviytymissarja käynnissä
+704|{n} selviytyjä
+705|{n} selviytyjää
+706|Lopeta
+707|Tiedot korjattu
+708|Osa paikallisista tiedoista oli lukukelvottomia, ja ne on nollattu.
+709|Kausikokoelma
+710|Ilmainen {dates}.
+711|Pelaa
+712|Sama ryhmä, samat säännöt
+713|Valikko
+714|Luovutetaanko peli?
+715|Sitä ei lasketa pisteisiin eikä tilastoihin.
+716|Lopetetaanko selviytymissarja?
+717|Nykyiset elämät poistetaan. Jo pelatut pelit jäävät tilastoihin.
+718|jako
+719|vastaukset
+720|keskustelu
+721|äänestys
+722|tulokset
+723|Vain yksi puhelin
+724|Se kulkee kädestä käteen. Jokainen katsoo korttinsa salaa ja piilottaa sen.
+725|Melkein sama kysymys
+726|Melkein kaikki saavat saman kysymyksen. Yksi tai useampi pelaaja saa toisen, hyvin samankaltaisen. He eivät tiedä sitä.
+727|Vastaa ääneen
+728|Jokainen antaa vastauksensa lukematta koskaan kysymystään. Outo vastaus voi olla viaton.
+729|Keskustelkaa, äänestäkää
+730|Selvittäkää, kuka oli aiheen ohi. Sitten kaikki paljastetaan: roolit, kysymykset, pisteet. Yksi peli = yksi kierros.
+731|Dia {i}/{n}
+732|Takaisin
+733|Mennään
+734|Valmis
+735|Seuraava
+736|Tavoite
+737|Idea
+738|Enemmistö saa salaa kysymyksen. Yksi tai useampi <strong>tunkeilija</strong> saa toisen, hyvin samankaltaisen, tietämättään. Kaikki vastaavat ääneen kertomatta kysymystään. Ryhmä keskustelee ja äänestää paljastaakseen ne, jotka olivat aiheen ohi.
+739|<strong>3–16 pelaajaa, vain yksi puhelin. Yksi peli = yksi kierros.</strong> Sitten: pelatkaa uudelleen, vaihtakaa sääntöjä tai lopettakaa.
+740|Unohditko kysymyksesi? Vastausten ja keskustelun aikana ”Näytä kysymykseni uudelleen” antaa pelaajan tarkistaa korttinsa yksin, kuten jaossa. Keskustelun ajastin pysähtyy sillä aikaa.
+741|Tilat
+742|Tunkeilijoiden määrä kerrotaan.
+743|Oletustila. Tavalliset tunkeilijat eivät tiedä olevansa tunkeilijoita.
+744|Nolla, yksi tai useampi tunkeilija. Kukaan ei tiedä.
+745|Tunkeilijoiden määrä arvotaan eikä sitä koskaan kerrota. Äänestyksessä ”Ei tunkeilijaa” on kelvollinen vastaus: enemmistö voittaa, jos se arvaa oikein.
+746|5 sekuntia vastaamiseen, 20 keskusteluun.
+747|Jokaisella pelaajalla on vastausajastin; kun aika loppuu, vuoro siirtyy seuraavalle. Ajat asetetaan ennen peliä.
+748|3 elämää, useita pelejä, yksi selviytyjä.
+749|Selviytymissarja ketjuttaa itsenäisiä pelejä. Kaikki aloittavat 3 elämällä.
+750|Epäilty paljastettu: −1 elämä.
+751|Viaton syytetty virheellisesti: −1 elämä.
+752|Syytetty Narri ei menetä mitään: se oli hänen tavoitteensa.
+753|0 elämällä sinusta tulee katsoja: kuuntelet, mutta et enää äänestä.
+754|Sarja päättyy, kun jäljellä on alle 3 pelaajaa. Eniten elämiä omaava voittaa; tasapelissä vähiten syytetty, sitten eniten pisteitä saanut. Täysin tasan: jaettu voitto.
+755|Kysymystä ei näytetä ennen äänestystä.
+756|Kuten Normaali-tila, mutta enemmistön kysymystä ei koskaan paljasteta ennen äänestystä. Siksi tunkeilijat eivät koskaan huomaa olevansa tunkeilijoita: kaikki voivat luottaa vain vastauksiin ja keskusteluun. Syyttäminen on paljon vaikeampaa.
+757|Kostoa ei tarvita. Jos se on käytössä, se tulee lisäksi: paljastetut epäillyt yrittävät silti arvata kysymyksen.
+758|Sokko-muunnelman voi ottaa käyttöön myös muiden tilojen (Kaaos, Blitz, Selviytyminen) lisäasetuksista.
+759|Tunkeilija tartuttaa muut.
+760|Vähintään 5 pelaajaa. Alussa vain yhdellä pelaajalla on tunkeilijoiden kysymys: <strong>potilas nollalla</strong>, joka tietää sen.
+761|Pelissä on useita vastauskierroksia: joka kierroksella jokainen antaa uuden vastauksen.
+762|Kierrosten välissä kaikki sulkevat silmänsä; potilas nolla ottaa puhelimen ja tartuttaa yhden pelaajan. Sitten kaikki tarkistavat korttinsa uudelleen: tartunnan saanut huomaa uuden kysymyksensä ja pelaa nyt viruksen puolella.
+763|Jokaisen kierroksen lopussa (paitsi viimeisen) on <strong>testaus</strong>: ryhmä voi nimetä sen, jota se pitää potilas nollana, tai ohittaa. Löytyi: epidemia pysähtyy, ei enää tartuntoja, jäljellä on vain tartunnan saaneiden paljastaminen. Ohi: potilas nolla saa +1.
+764|Kukaan ei voi saada tartuntaa kahdesti: potilas nolla valitsee aina terveen pelaajan.
+765|1 tartunta enintään 6 pelaajalla, 2 enintään 10:llä, 3 sitä useammalla. Paljastettavien tartunnan saaneiden määrä kerrotaan.
+766|Pisteet: kuten tunkeilijoilla (+2 jokaisesta paljastumattomasta tartunnan saaneesta) ja +{pts} potilas nollalle jokaisesta tartunnan saaneesta, jota ei koskaan paljasteta.
+767|Arvokas vihje: vastaus, joka vaihtaa suuntaa kierrokselta toiselle.
+768|Roolit (valinnainen)
+769|Oletuksena pois. Kymmenen roolia kolmessa perheessä, kullakin oma värinsä. Kameleontti valitsee perheen jaon aikana, ja sen kortti saa valitun puolen värin.
+770|{max}, kun pelaajia {n}
+771|Roolien määrää rajoitetaan ryhmän koon mukaan, jotta peli pysyy selkeänä: {list} pelaajaa. Painike ”Kokoa tasapainoiset roolit” arpoo rajan sisällä yhdistelmän, joka pysyy tasapainoisella alueella.
+772|Äänestys
+773|<strong>Yhteinen äänestys</strong> (oletus): ryhmä sopii ja valitsee epäillyt puhelimeen.
+774|<strong>Salainen äänestys</strong>: puhelin kulkee kädestä käteen.
+775|Ilmoitettu epäiltyjen määrä (K): eniten ääniä saaneet K pelaajaa syytetään. Tasapeli rajalla: tasoissa olevat saavat epäilyksen edun.
+776|Tuntematon määrä: syytetään jokaista pelaajaa, jonka yli puolet äänestäjistä nimeää.
+777|Tyhjät äänet eivät lasketa. Itseään ei oletuksena voi äänestää.
+778|Pormestari pelissä: hänen äänensä lasketaan kahdesti automaattisesti paljastamatta, kuka hän on.
+779|Kosto
+780|Valinnainen. Enemmistön kysymys pysyy silloin piilossa äänestyksen jälkeen asti. Jokainen paljastettu epäilty (Huijari ja Kameleontti mukaan lukien) yrittää arvata sen; ryhmä ratkaisee, onko arvaus tarpeeksi lähellä. Onnistui: +{pts} piste.
+781|Ilman Kostoa enemmistön kysymys näytetään keskustelun aikana.
+782|Pisteet
+783|Jokainen paljastettu epäilty: +{pts} jokaiselle enemmistön jäsenelle (salainen äänestys: +1 jokaisesta nimeämästäsi epäillystä).
+784|Peli ilman tunkeilijaa, oikein havaittu: +{pts} enemmistölle.
+785|Paljastumaton epäilty: +{pts}.
+786|Onnistunut kosto: +{pts}.
+787|Syytetty Narri: +{bouffon}. Syyttämätön Marionetti: +{pantin}.
+788|Petturi: +{pts} jos häntä ei syytetä, +{per} jokaisesta virheellisesti syytetystä viattomasta (enintään {max}). Ei Kostoa: hän tiesi jo kysymyksen.
+789|Väärä syytös: 0. Luovutettu peli: ei pisteitä.
+790|Älykäs tasapainotus
+791|Oletuksena käytössä, voidaan poistaa lisäasetuksista. Se ei koskaan muuta sääntöjä eikä paljasta mitään.
+792|<strong>Suositeltu asetus</strong> pelaajamäärän mukaan: 1 tunkeilija enintään 6:lla, 2 enintään 11:llä, 3 sitä useammalla (ryhmän tason mukaan säädettynä).
+793|<strong>Tasapainomittari</strong>: arvio enemmistön mahdollisuuksista valituilla asetuksilla sekä vinkkejä tasapainottamiseen. Tavoitealue: enemmistö voittaa 45–70 % peleistä.
+794|<strong>Automaattinen tasapainotus</strong>: alueen ulkopuolella painike ehdottaa pienintä muutosta (yhdestä kolmeen asetusta: tunkeilijat, rooli, vaikeustaso, muunnelma…), joka palauttaa pelin alueelle. Mitään ei oteta käyttöön ilman hyväksyntääsi; pelaajat, paketit ja tila eivät muutu.
+795|<strong>Mukautuva vaikeustaso</strong>: jos ryhmänne paljastaa tunkeilijat melkein aina, hienovaraisempia pareja tulee useammin; jos teitä huijataan usein, tulee helpompia.
+796|<strong>Reilu jako</strong>: pelaaja, joka oli juuri tunkeilija tai sai roolin, saa sen epätodennäköisemmin heti uudelleen. Arvonta on silti satunnainen.
+797|Kausikokoelmat
+798|Halloweenilla, joululla, kesällä, koulujen alulla sekä talvi- ja kevätlomilla on kullakin oma kysymyskokoelmansa, joka on ilmainen kautensa aikana (laitteen päivämäärä) ja sisältyy ympäri vuoden ”Avaa kaikki” -pakettiin. Alkunäyttö vaihtaa ilmettä kauden aikana; teeman voi poistaa käytöstä Asetuksissa.
+799|Peilikierrokset
+800|Jotkin parit eroavat vain yhdessä yksityiskohdassa (”arkisin” / ”viikonloppuisin”). Ne merkitään vasta paljastuksessa. Niiden yleisyys asetetaan lisäasetuksissa.
+@hu
+701|{n} játékos
+702|Feladás
+703|Túlélés-sorozat folyamatban
+704|{n} túlélő
+705|{n} túlélő
+706|Befejezés
+707|Adatok javítva
+708|A helyi adatok egy része olvashatatlan volt, ezért visszaállítottuk.
+709|Szezonális kollekció
+710|Ingyenes {dates}.
+711|Játék
+712|Ugyanaz a csapat, ugyanazok a szabályok
+713|Menü
+714|Feladod a játékot?
+715|Nem számít bele a pontokba és a statisztikába.
+716|Befejezed a Túlélés-sorozatot?
+717|A jelenlegi életek törlődnek. A már lejátszott játékok a statisztikában maradnak.
+718|osztás
+719|válaszok
+720|vita
+721|szavazás
+722|eredmények
+723|Egyetlen telefon
+724|Kézről kézre jár. Mindenki titokban megnézi a kártyáját, aztán elrejti.
+725|Majdnem ugyanaz a kérdés
+726|Szinte mindenki ugyanazt a kérdést kapja. Egy vagy több játékos egy másik, nagyon hasonlót kap. Ők ezt nem tudják.
+727|Válaszolj hangosan
+728|Mindenki elmondja a válaszát anélkül, hogy valaha felolvasná a kérdését. Egy furcsa válasz is lehet ártatlan.
+729|Vita, szavazás
+730|Derítsétek ki, ki tért el a témától. Utána minden kiderül: szerepek, kérdések, pontok. Egy játék = egy kör.
+731|{i}. dia / {n}
+732|Vissza
+733|Gyerünk
+734|Kész
+735|Tovább
+736|Cél
+737|Az ötlet
+738|A többség titokban kap egy kérdést. Egy vagy több <strong>betolakodó</strong> egy másikat kap, nagyon hasonlót, anélkül hogy tudna róla. Mindenki hangosan válaszol, a kérdését nem mondja el. A csoport vitatkozik, majd szavaz, hogy leleplezze, kik tértek el a témától.
+739|<strong>3–16 játékos, egyetlen telefon. Egy játék = egyetlen kör.</strong> Utána: újra, szabálymódosítás vagy vége.
+740|Elfelejtetted a kérdésedet? A válaszok és a vita alatt a „Kérdésem újra” gombbal egy játékos egyedül megnézheti a kártyáját, mint az osztáskor. A vita időzítője közben megáll.
+741|Módok
+742|A betolakodók számát bejelentik.
+743|Alapmód. A sima betolakodók nem tudják, hogy betolakodók.
+744|Nulla, egy vagy több betolakodó. Senki sem tudja.
+745|A betolakodók számát kisorsoljuk, és sosem jelentjük be. A szavazáskor a „Nincs betolakodó” is érvényes válasz: a többség nyer, ha eltalálja.
+746|5 másodperc a válaszra, 20 a vitára.
+747|Minden játékosnak van időzítője a válaszra; ha lejár, jön a következő. Az időket a játék előtt állítjátok be.
+748|3 élet, több játék, egy túlélő.
+749|A Túlélés-sorozat független játékokat fűz egymás után. Mindenki 3 élettel indul.
+750|Leleplezett gyanúsított: −1 élet.
+751|Tévesen megvádolt ártatlan: −1 élet.
+752|A megvádolt Bolond nem veszít semmit: ez volt a célja.
+753|0 élettel néző leszel: hallgatsz, de már nem szavazol.
+754|A sorozat akkor ér véget, ha 3-nál kevesebb játékos marad. Az nyer, akinek a legtöbb élete van; holtversenynél az, akit a legkevesebbszer vádoltak, aztán akinek a legtöbb pontja van. Teljes egyenlőség: közös győzelem.
+755|A szavazás előtt nem látszik kérdés.
+756|Mint a Normál mód, de a többség kérdése sosem derül ki a szavazás előtt. Így a betolakodók sosem tudják meg, hogy betolakodók: mindenki csak a válaszokra és a vitára hagyatkozhat. Sokkal nehezebb vádolni.
+757|Ehhez nem kell Visszavágó. Ha be van kapcsolva, ráadásként jön: a leleplezett gyanúsítottak így is megpróbálják kitalálni a kérdést.
+758|A Vak változat a többi mód (Káosz, Blitz, Túlélés) haladó beállításaiban is bekapcsolható.
+759|A betolakodó megfertőzi a többieket.
+760|5 játékostól. Kezdetben csak egy játékosnál van a betolakodók kérdése: a <strong>nulladik páciensnél</strong>, aki tudja ezt.
+761|A játékban több válaszkör van: minden körben mindenki új választ ad.
+762|A körök között mindenki becsukja a szemét; a nulladik páciens elveszi a telefont, és megfertőz egy játékost. Utána mindenki újra megnézi a kártyáját: a fertőzött felfedezi az új kérdését, és mostantól a vírusnak játszik.
+763|Minden kör végén (az utolsó kivételével) <strong>tesztelés</strong>: a csoport megnevezheti, akit nulladik páciensnek gondol, vagy passzolhat. Megtalálták: a járvány megáll, nincs több fertőzés, már csak a fertőzötteket kell leleplezni. Tévedés: a nulladik páciens +1 pontot kap.
+764|Senkit sem lehet kétszer megfertőzni: a nulladik páciens mindig egészséges játékost választ.
+765|1 fertőzés 6 játékosig, 2 10-ig, 3 felette. A leleplezendő fertőzöttek számát bejelentik.
+766|Pontok: mint a betolakodóknál (+2 minden le nem leplezett fertőzöttért), plusz +{pts} a nulladik páciensnek minden fertőzöttért, akit sosem lepleznek le.
+767|Értékes nyom: egy válasz, amely körről körre irányt vált.
+768|Szerepek (nem kötelező)
+769|Alapból kikapcsolva. Tíz szerep három családban, mindegyik saját színnel. A Kaméleon az osztáskor családot választ, és a kártyája a választott oldal színét veszi fel.
+770|{max}, ha {n}
+771|A szerepek száma a csoport méretéhez igazodik, hogy a játék átlátható maradjon: {list} játékos. A „Kiegyensúlyozott szerepek” gomb ezen a határon belül sorsol egy összeállítást, amely a kiegyensúlyozott zónában marad.
+772|A szavazás
+773|<strong>Közös szavazás</strong> (alapértelmezett): a csoport megegyezik, és kijelöli a gyanúsítottakat a telefonon.
+774|<strong>Titkos szavazás</strong>: a telefon kézről kézre jár.
+775|Bejelentett gyanúsítottszám (K): a K legtöbb szavazatot kapó játékost vádolják meg. Holtverseny a határon: a holtversenyben lévők javára döntünk.
+776|Ismeretlen szám: minden játékost megvádolnak, akit a szavazók több mint fele megnevez.
+777|A tartózkodás nem számít. Magadra alapból nem szavazhatsz.
+778|Polgármester a játékban: a szavazata duplán számít, automatikusan, anélkül hogy kiderülne, ki ő.
+779|Visszavágó
+780|Nem kötelező. A többség kérdése ilyenkor a szavazás utánig rejtve marad. Minden leleplezett gyanúsított (a Szélhámost és a Kaméleont is beleértve) megpróbálja kitalálni; a csoport dönt, elég közel van-e. Siker: +{pts} pont.
+781|Visszavágó nélkül a többség kérdése a vita alatt látható.
+782|Pontok
+783|Minden leleplezett gyanúsított: +{pts} a többség minden tagjának (titkos szavazás: +1 minden általad megnevezett gyanúsítottért).
+784|Betolakodó nélküli játék, helyesen felismerve: +{pts} a többségnek.
+785|Le nem leplezett gyanúsított: +{pts}.
+786|Sikeres Visszavágó: +{pts}.
+787|Megvádolt Bolond: +{bouffon}. Meg nem vádolt Báb: +{pantin}.
+788|Áruló: +{pts}, ha nem vádolják meg, +{per} minden tévesen megvádolt ártatlanért (legfeljebb {max}). Nincs Visszavágó: már ismerte a kérdést.
+789|Téves vád: 0. Feladott játék: nincs pont.
+790|Okos kiegyensúlyozás
+791|Alapból bekapcsolva, a haladó beállításokban kikapcsolható. Sosem változtat a szabályokon, és semmit sem árul el.
+792|<strong>Ajánlott beállítás</strong> a játékosok száma szerint: 1 betolakodó 6-ig, 2 11-ig, 3 felette (a csoport szintjéhez igazítva).
+793|<strong>Egyensúlymérő</strong>: a többség esélyeinek becslése a választott beállítással, tippekkel az újrakiegyensúlyozáshoz. Célzóna: a többség a játékok 45–70%-át nyeri.
+794|<strong>Automatikus kiegyensúlyozás</strong>: a zónán kívül egy gomb a legkisebb változtatást javasolja (egy-három beállítás: betolakodók, szerep, nehézség, változat…), amely visszahozza a játékot a zónába. Semmi sem lép életbe a jóváhagyásod nélkül; a játékosok, csomagok és a mód nem változnak.
+795|<strong>Alkalmazkodó nehézség</strong>: ha a csoportotok szinte mindig leleplezi a betolakodókat, gyakrabban jönnek finomabb párok; ha gyakran átverik, egyszerűbbek.
+796|<strong>Igazságos elosztás</strong>: aki épp betolakodó volt vagy szerepet kapott, kisebb eséllyel kapja meg rögtön újra. A sorsolás továbbra is véletlenszerű.
+797|Szezonális kollekciók
+798|A Halloweennek, a karácsonynak, a nyárnak, az iskolakezdésnek, valamint a téli és tavaszi szünetnek saját kérdéskollekciója van, amely a szezonjában ingyenes (az eszköz dátuma szerint), és egész évben része a „Minden feloldása” csomagnak. A kezdőképernyő a szezonban megváltozik; a téma a Beállításokban kikapcsolható.
+799|Tükörkörök
+800|Egyes párok csak egy részletben különböznek („hétköznap” / „hétvégén”). Ezt csak a felfedéskor jelezzük. A gyakoriságuk a haladó beállításokban állítható.
+@el
+701|{n} παίκτης
+702|Εγκατάλειψη
+703|Σειρά Επιβίωσης σε εξέλιξη
+704|{n} επιζών
+705|{n} επιζώντες
+706|Τέλος
+707|Τα δεδομένα επισκευάστηκαν
+708|Μέρος των τοπικών δεδομένων δεν διαβαζόταν και επανήλθε στις αρχικές τιμές.
+709|Εποχική συλλογή
+710|Δωρεάν {dates}.
+711|Παίξε
+712|Ίδια παρέα, ίδιοι κανόνες
+713|Μενού
+714|Εγκατάλειψη του παιχνιδιού;
+715|Δεν θα μετρήσει στους πόντους ή στα στατιστικά.
+716|Τέλος της σειράς Επιβίωσης;
+717|Οι τρέχουσες ζωές θα σβηστούν. Τα παιχνίδια που παίχτηκαν μένουν στα στατιστικά.
+718|μοίρασμα
+719|απαντήσεις
+720|συζήτηση
+721|ψηφοφορία
+722|αποτελέσματα
+723|Ένα μόνο κινητό
+724|Περνά από χέρι σε χέρι. Ο καθένας βλέπει κρυφά την κάρτα του και μετά την κρύβει.
+725|Σχεδόν η ίδια ερώτηση
+726|Σχεδόν όλοι παίρνουν την ίδια ερώτηση. Ένας ή περισσότεροι παίκτες παίρνουν μια άλλη, πολύ παρόμοια. Δεν το ξέρουν.
+727|Απάντα δυνατά
+728|Ο καθένας δίνει την απάντησή του χωρίς να διαβάσει ποτέ την ερώτησή του. Μια παράξενη απάντηση μπορεί να είναι αθώα.
+729|Συζητήστε, ψηφίστε
+730|Βρείτε ποιος ήταν εκτός θέματος. Μετά αποκαλύπτονται όλα: ρόλοι, ερωτήσεις, πόντοι. Ένα παιχνίδι = ένας γύρος.
+731|Διαφάνεια {i} από {n}
+732|Πίσω
+733|Πάμε
+734|Τέλος
+735|Επόμενο
+736|Στόχος
+737|Η ιδέα
+738|Η πλειοψηφία παίρνει κρυφά μια ερώτηση. Ένας ή περισσότεροι <strong>παρείσακτοι</strong> παίρνουν μια άλλη, πολύ παρόμοια, χωρίς να το ξέρουν. Όλοι απαντούν δυνατά χωρίς να πουν την ερώτησή τους. Η ομάδα συζητά και ψηφίζει για να αποκαλύψει όσους ήταν εκτός θέματος.
+739|<strong>3 έως 16 παίκτες, ένα μόνο κινητό. Ένα παιχνίδι = ένας μόνο γύρος.</strong> Μετά: ξαναπαίζετε, αλλάζετε κανόνες ή σταματάτε.
+740|Ξέχασες την ερώτησή σου; Στις απαντήσεις και στη συζήτηση, το «Ξαναδές την ερώτησή μου» επιτρέπει σε έναν παίκτη να ελέγξει μόνος την κάρτα του, όπως στο μοίρασμα. Το χρονόμετρο της συζήτησης σταματά στο μεταξύ.
+741|Λειτουργίες
+742|Ο αριθμός των παρείσακτων ανακοινώνεται.
+743|Προεπιλεγμένη λειτουργία. Οι απλοί παρείσακτοι δεν ξέρουν ότι είναι παρείσακτοι.
+744|Κανένας, ένας ή περισσότεροι παρείσακτοι. Κανείς δεν ξέρει.
+745|Ο αριθμός των παρείσακτων κληρώνεται και δεν ανακοινώνεται ποτέ. Στην ψηφοφορία, το «Κανένας παρείσακτος» είναι έγκυρη απάντηση: η πλειοψηφία κερδίζει αν το βρει.
+746|5 δευτερόλεπτα για απάντηση, 20 για συζήτηση.
+747|Κάθε παίκτης έχει χρονόμετρο για να απαντήσει· όταν λήξει, σειρά έχει ο επόμενος. Οι χρόνοι ορίζονται πριν από το παιχνίδι.
+748|3 ζωές, πολλά παιχνίδια, ένας επιζών.
+749|Μια σειρά Επιβίωσης συνδέει ανεξάρτητα παιχνίδια. Όλοι ξεκινούν με 3 ζωές.
+750|Ύποπτος αποκαλύφθηκε: −1 ζωή.
+751|Αθώος κατηγορήθηκε άδικα: −1 ζωή.
+752|Ένας Γελωτοποιός που κατηγορείται δεν χάνει τίποτα: αυτός ήταν ο στόχος του.
+753|Με 0 ζωές γίνεσαι θεατής: ακούς, αλλά δεν ψηφίζεις πια.
+754|Η σειρά τελειώνει όταν μείνουν λιγότεροι από 3 παίκτες. Κερδίζει όποιος έχει τις περισσότερες ζωές· σε ισοβαθμία, όποιος κατηγορήθηκε λιγότερο, μετά όποιος έχει τους περισσότερους πόντους. Απόλυτη ισοπαλία: κοινή νίκη.
+755|Καμία ερώτηση δεν φαίνεται πριν από την ψηφοφορία.
+756|Όπως η Κανονική λειτουργία, αλλά η ερώτηση της πλειοψηφίας δεν αποκαλύπτεται ποτέ πριν από την ψηφοφορία. Έτσι οι παρείσακτοι δεν ανακαλύπτουν ποτέ ότι είναι παρείσακτοι: όλοι βασίζονται μόνο στις απαντήσεις και στη συζήτηση. Οι κατηγορίες είναι πολύ πιο δύσκολες.
+757|Δεν χρειάζεται Εκδίκηση για να λειτουργήσει. Αν είναι ενεργή, προστίθεται: οι ύποπτοι που αποκαλύφθηκαν προσπαθούν και πάλι να μαντέψουν την ερώτηση.
+758|Η παραλλαγή Στα τυφλά ενεργοποιείται και από τις ρυθμίσεις για προχωρημένους των άλλων λειτουργιών (Χάος, Blitz, Επιβίωση).
+759|Ο παρείσακτος μολύνει τους άλλους.
+760|Από 5 παίκτες. Στην αρχή, μόνο ένας παίκτης έχει την ερώτηση των παρείσακτων: ο <strong>ασθενής μηδέν</strong>, που το ξέρει.
+761|Το παιχνίδι έχει πολλούς γύρους απαντήσεων: σε κάθε γύρο, όλοι δίνουν νέα απάντηση.
+762|Ανάμεσα στους γύρους, όλοι κλείνουν τα μάτια· ο ασθενής μηδέν παίρνει το κινητό και μολύνει έναν παίκτη. Μετά όλοι ξαναβλέπουν την κάρτα τους: ο μολυσμένος ανακαλύπτει τη νέα του ερώτηση και παίζει πλέον για τον ιό.
+763|Στο τέλος κάθε γύρου (εκτός από τον τελευταίο), <strong>τεστ</strong>: η ομάδα μπορεί να ονομάσει όποιον πιστεύει ότι είναι ο ασθενής μηδέν ή να πάει πάσο. Βρέθηκε: η επιδημία σταματά, όχι άλλες μολύνσεις, μένει μόνο να αποκαλυφθούν οι μολυσμένοι. Λάθος: ο ασθενής μηδέν κερδίζει +1.
+764|Κανείς δεν μολύνεται δύο φορές: ο ασθενής μηδέν διαλέγει πάντα υγιή παίκτη.
+765|1 μόλυνση έως 6 παίκτες, 2 έως 10, 3 πάνω από αυτό. Ο αριθμός των μολυσμένων για αποκάλυψη ανακοινώνεται.
+766|Πόντοι: όπως οι παρείσακτοι (+2 για κάθε μολυσμένο που δεν αποκαλύφθηκε) και +{pts} στον ασθενή μηδέν για κάθε μολυσμένο που δεν αποκαλύφθηκε ποτέ.
+767|Πολύτιμο στοιχείο: μια απάντηση που αλλάζει κατεύθυνση από γύρο σε γύρο.
+768|Ρόλοι (προαιρετικοί)
+769|Ανενεργοί από προεπιλογή. Δέκα ρόλοι σε τρεις οικογένειες, η καθεμία με το χρώμα της. Ο Χαμαιλέων διαλέγει οικογένεια στο μοίρασμα και η κάρτα του παίρνει το χρώμα της πλευράς που επέλεξε.
+770|{max} με {n}
+771|Ο αριθμός των ρόλων περιορίζεται ανάλογα με το μέγεθος της παρέας, για να μένει το παιχνίδι ξεκάθαρο: {list} παίκτες. Το κουμπί «Σύνθεση ισορροπημένων ρόλων» κληρώνει έναν συνδυασμό μέσα σε αυτό το όριο που μένει στη ζώνη ισορροπίας.
+772|Η ψηφοφορία
+773|<strong>Κοινή ψηφοφορία</strong> (προεπιλογή): η ομάδα συμφωνεί και επιλέγει τους υπόπτους στο κινητό.
+774|<strong>Μυστική ψηφοφορία</strong>: το κινητό περνά από χέρι σε χέρι.
+775|Ανακοινωμένος αριθμός υπόπτων (K): κατηγορούνται οι K παίκτες με τις περισσότερες ψήφους. Ισοψηφία στο όριο: οι ισόψηφοι έχουν το ευεργέτημα της αμφιβολίας.
+776|Άγνωστος αριθμός: κατηγορείται κάθε παίκτης που ονομάζεται από περισσότερους από τους μισούς ψηφίσαντες.
+777|Οι αποχές δεν μετράνε. Από προεπιλογή δεν μπορείς να ψηφίσεις τον εαυτό σου.
+778|Δήμαρχος στο παιχνίδι: η ψήφος του μετράει διπλά, αυτόματα και χωρίς να αποκαλύπτεται ποιος είναι.
+779|Εκδίκηση
+780|Προαιρετική. Η ερώτηση της πλειοψηφίας μένει τότε κρυφή μέχρι μετά την ψηφοφορία. Κάθε ύποπτος που αποκαλύφθηκε (μαζί με τον Απατεώνα και τον Χαμαιλέοντα) προσπαθεί να τη μαντέψει· η ομάδα κρίνει αν είναι αρκετά κοντά. Επιτυχία: +{pts} πόντος.
+781|Χωρίς Εκδίκηση, η ερώτηση της πλειοψηφίας εμφανίζεται κατά τη συζήτηση.
+782|Πόντοι
+783|Κάθε ύποπτος που αποκαλύφθηκε: +{pts} σε κάθε μέλος της πλειοψηφίας (μυστική ψηφοφορία: +1 για κάθε ύποπτο που ονόμασες).
+784|Παιχνίδι χωρίς παρείσακτο, σωστά εντοπισμένο: +{pts} στην πλειοψηφία.
+785|Ύποπτος που δεν αποκαλύφθηκε: +{pts}.
+786|Πετυχημένη Εκδίκηση: +{pts}.
+787|Γελωτοποιός που κατηγορήθηκε: +{bouffon}. Μαριονέτα που δεν κατηγορήθηκε: +{pantin}.
+788|Προδότης: +{pts} αν δεν κατηγορηθεί, +{per} για κάθε αθώο που κατηγορήθηκε άδικα (έως {max}). Χωρίς Εκδίκηση: ήξερε ήδη την ερώτηση.
+789|Λάθος κατηγορία: 0. Εγκαταλελειμμένο παιχνίδι: κανένας πόντος.
+790|Έξυπνη εξισορρόπηση
+791|Ενεργή από προεπιλογή, απενεργοποιείται στις ρυθμίσεις για προχωρημένους. Δεν αλλάζει ποτέ τους κανόνες και δεν αποκαλύπτει τίποτα.
+792|<strong>Προτεινόμενη ρύθμιση</strong> ανάλογα με τον αριθμό παικτών: 1 παρείσακτος έως 6, 2 έως 11, 3 πάνω από αυτό (προσαρμοσμένο στο επίπεδο της παρέας).
+793|<strong>Δείκτης ισορροπίας</strong>: εκτίμηση των πιθανοτήτων της πλειοψηφίας με τη ρύθμιση που επιλέχθηκε, με συμβουλές για επανεξισορρόπηση. Ζώνη-στόχος: η πλειοψηφία κερδίζει το 45 έως 70% των παιχνιδιών.
+794|<strong>Αυτόματη επανεξισορρόπηση</strong>: εκτός ζώνης, ένα κουμπί προτείνει τη μικρότερη αλλαγή (μία έως τρεις ρυθμίσεις: παρείσακτοι, ρόλος, δυσκολία, παραλλαγή…) που φέρνει το παιχνίδι πίσω στη ζώνη. Τίποτα δεν εφαρμόζεται χωρίς την έγκρισή σου· οι παίκτες, τα πακέτα και η λειτουργία δεν αλλάζουν.
+795|<strong>Προσαρμοστική δυσκολία</strong>: αν η παρέα σας αποκαλύπτει σχεδόν πάντα τους παρείσακτους, βγαίνουν πιο συχνά πιο λεπτά ζευγάρια· αν ξεγελιέται συχνά, πιο απλά.
+796|<strong>Δίκαιη κατανομή</strong>: ένας παίκτης που μόλις ήταν παρείσακτος ή είχε ρόλο έχει λιγότερες πιθανότητες να τον ξαναπάρει αμέσως. Η κλήρωση μένει τυχαία.
+797|Εποχικές συλλογές
+798|Το Halloween, τα Χριστούγεννα, το καλοκαίρι, η επιστροφή στο σχολείο και οι χειμερινές και ανοιξιάτικες διακοπές έχουν η καθεμία τη δική της συλλογή ερωτήσεων, δωρεάν την εποχή της (ημερομηνία συσκευής) και διαθέσιμη όλο τον χρόνο στο «Ξεκλείδωμα όλων». Η αρχική οθόνη αλλάζει όψη στη διάρκεια της εποχής· το θέμα απενεργοποιείται στις Ρυθμίσεις.
+799|Γύροι καθρέφτης
+800|Κάποια ζευγάρια διαφέρουν σε μία μόνο λεπτομέρεια («καθημερινές» / «το Σαββατοκύριακο»). Επισημαίνονται μόνο στην αποκάλυψη. Η συχνότητά τους ρυθμίζεται στις ρυθμίσεις για προχωρημένους.

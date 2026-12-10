@@ -1,0 +1,404 @@
+@bg
+701|{n} играч
+702|Откажи се
+703|Поредица „Оцеляване“ в ход
+704|{n} оцелял
+705|{n} оцелели
+706|Край
+707|Данните са поправени
+708|Част от локалните данни беше нечетима и беше нулирана.
+709|Сезонна колекция
+710|Безплатно {dates}.
+711|Играй
+712|Същата група, същите правила
+713|Меню
+714|Да се откажеш ли от играта?
+715|Няма да се брои за точките и статистиката.
+716|Да приключи ли поредицата „Оцеляване“?
+717|Текущите животи ще бъдат изтрити. Вече изиграните игри остават в статистиката.
+718|раздаване
+719|отговори
+720|дебат
+721|гласуване
+722|резултати
+723|Само един телефон
+724|Минава от ръка на ръка. Всеки поглежда тайно картата си и после я скрива.
+725|Почти същият въпрос
+726|Почти всички получават един и същ въпрос. Един или повече играчи получават друг, много сходен. Те не го знаят.
+727|Отговаряйте на глас
+728|Всеки казва отговора си, без никога да чете въпроса си. Странен отговор може да е невинен.
+729|Дебат, гласуване
+730|Открийте кой е бил извън темата. После се разкрива всичко: роли, въпроси, точки. Една игра = един рунд.
+731|Слайд {i} от {n}
+732|Назад
+733|Хайде
+734|Готово
+735|Напред
+736|Цел
+737|Идеята
+738|Мнозинството тайно получава въпрос. Един или повече <strong>натрапници</strong> получават друг, много сходен, без да знаят. Всички отговарят на глас, без да казват въпроса си. Групата обсъжда и гласува, за да разкрие онези, които са били извън темата.
+739|<strong>От 3 до 16 играчи, само един телефон. Една игра = един-единствен рунд.</strong> След това: играйте пак, сменете правилата или спрете.
+740|Забрави въпроса си? По време на отговорите и дебата „Виж пак въпроса ми“ позволява на играч да провери картата си сам, както при раздаването. Таймерът на дебата спира междувременно.
+741|Режими
+742|Броят на натрапниците се обявява.
+743|Режим по подразбиране. Обикновените натрапници не знаят, че са натрапници.
+744|Нула, един или повече натрапници. Никой не знае.
+745|Броят на натрапниците се тегли на случаен принцип и никога не се обявява. При гласуването „Няма натрапник“ е валиден отговор: мнозинството печели, ако познае.
+746|5 секунди за отговор, 20 за дебат.
+747|Всеки играч има таймер за отговора; когато изтече, ред е на следващия. Времената се задават преди играта.
+748|3 живота, няколко игри, един оцелял.
+749|Поредицата „Оцеляване“ свързва независими игри. Всеки започва с 3 живота.
+750|Разкрит заподозрян: −1 живот.
+751|Невинен, обвинен по грешка: −1 живот.
+752|Обвинен Шут не губи нищо: това беше целта му.
+753|С 0 живота ставаш зрител: слушаш, но вече не гласуваш.
+754|Поредицата свършва, когато останат по-малко от 3 играчи. Печели този с най-много животи; при равенство – обвиняваният най-малко пъти, после този с най-много точки. Пълно равенство: обща победа.
+755|Никакъв въпрос не се показва преди гласуването.
+756|Като режим „Нормален“, но въпросът на мнозинството никога не се разкрива преди гласуването. Така натрапниците никога не разбират, че са натрапници: всички разчитат само на отговорите и дискусията. Обвиненията са много по-трудни.
+757|Не е нужен Реванш. Ако е включен, се добавя: разкритите заподозрени пак се опитват да познаят въпроса.
+758|Вариантът „Наслепо“ може да се включи и в разширените настройки на другите режими („Хаос“, „Блиц“, „Оцеляване“).
+759|Натрапникът заразява другите.
+760|От 5 играчи. В началото само един играч има въпроса на натрапниците: <strong>нулевият пациент</strong>, който го знае.
+761|Играта има няколко рунда отговори: във всеки рунд всеки дава нов отговор.
+762|Между рундовете всички затварят очи; нулевият пациент взима телефона и заразява един играч. После всички пак поглеждат картата си: заразеният открива новия си въпрос и вече играе за вируса.
+763|В края на всеки рунд (без последния) има <strong>тест</strong>: групата може да посочи кого смята за нулев пациент или да пропусне. Открит: епидемията спира, няма повече заразявания, остава само да се разкрият заразените. Грешка: нулевият пациент печели +1.
+764|Никой не може да бъде заразен два пъти: нулевият пациент винаги избира здрав играч.
+765|1 заразяване до 6 играчи, 2 до 10, 3 над това. Броят на заразените за разкриване се обявява.
+766|Точки: като натрапниците (+2 за всеки неразкрит заразен) и +{pts} за нулевия пациент за всеки заразен, който никога не е разкрит.
+767|Ценна улика: отговор, който сменя посоката от рунд на рунд.
+768|Роли (по желание)
+769|Изключени по подразбиране. Десет роли в три семейства, всяко със свой цвят. Хамелеонът избира семейство при раздаването и картата му приема цвета на избраната страна.
+770|{max} при {n}
+771|Броят на ролите се ограничава според размера на групата, за да остане играта ясна: {list} играчи. Бутонът „Състави балансирани роли“ тегли комбинация в това ограничение, която остава в балансираната зона.
+772|Гласуването
+773|<strong>Общо гласуване</strong> (по подразбиране): групата се разбира и избира заподозрените на телефона.
+774|<strong>Тайно гласуване</strong>: телефонът минава от ръка на ръка.
+775|Обявен брой заподозрени (K): обвиняват се K играчи с най-много гласове. Равенство на границата: равните получават полза от съмнението.
+776|Неизвестен брой: обвинява се всеки играч, посочен от повече от половината гласуващи.
+777|Въздържалите се не се броят. По подразбиране не може да гласуваш за себе си.
+778|Кмет в играта: гласът му се брои двойно, автоматично и без да се разкрива кой е.
+779|Реванш
+780|По желание. Тогава въпросът на мнозинството остава скрит до след гласуването. Всеки разкрит заподозрян (включително Самозванецът и Хамелеонът) се опитва да го познае; групата преценява дали е достатъчно близо. Успех: +{pts} точка.
+781|Без Реванш въпросът на мнозинството се показва по време на дебата.
+782|Точки
+783|Всеки разкрит заподозрян: +{pts} за всеки член на мнозинството (тайно гласуване: +1 за всеки посочен от теб заподозрян).
+784|Игра без натрапник, правилно разпозната: +{pts} за мнозинството.
+785|Неразкрит заподозрян: +{pts}.
+786|Успешен Реванш: +{pts}.
+787|Обвинен Шут: +{bouffon}. Необвинена Марионетка: +{pantin}.
+788|Предател: +{pts}, ако не е обвинен, +{per} за всеки невинен, обвинен по грешка (макс. {max}). Без Реванш: вече знаеше въпроса.
+789|Грешно обвинение: 0. Изоставена игра: без точки.
+790|Умно балансиране
+791|Включено по подразбиране, може да се изключи в разширените настройки. Никога не променя правилата и не разкрива нищо.
+792|<strong>Препоръчителна настройка</strong> според броя играчи: 1 натрапник до 6, 2 до 11, 3 над това (нагодено към нивото на групата).
+793|<strong>Индикатор за баланс</strong>: оценка на шансовете на мнозинството с избраната настройка и съвети за балансиране. Целева зона: мнозинството печели 45 до 70% от игрите.
+794|<strong>Автоматично балансиране</strong>: извън зоната бутон предлага най-малката промяна (една до три настройки: натрапници, роля, трудност, вариант…), която връща играта в зоната. Нищо не се прилага без твое съгласие; играчите, пакетите и режимът не се променят.
+795|<strong>Адаптивна трудност</strong>: ако групата ви почти винаги разкрива натрапниците, по-фините двойки идват по-често; ако често я заблуждават – по-простите.
+796|<strong>Честно разпределение</strong>: играч, който току-що е бил натрапник или е имал роля, има по-малък шанс да я получи веднага пак. Тегленето остава случайно.
+797|Сезонни колекции
+798|Хелоуин, Коледа, лятото, началото на учебната година и зимната и пролетната ваканция имат своя колекция от въпроси, безплатна през сезона си (по датата на устройството) и включена през цялата година в „Отключи всичко“. Началният екран сменя облика си през сезона; темата може да се изключи в Настройки.
+799|Огледални рундове
+800|Някои двойки се различават само по един детайл („през седмицата“ / „през уикенда“). Отбелязват се едва при разкриването. Честотата им се задава в разширените настройки.
+@he
+701|שחקן {n}
+702|לנטוש
+703|סדרת הישרדות בעיצומה
+704|שורד {n}
+705|{n} שורדים
+706|סיום
+707|הנתונים תוקנו
+708|חלק מהנתונים המקומיים לא היה קריא ואופס.
+709|אוסף עונתי
+710|חינם {dates}.
+711|לשחק
+712|אותה קבוצה, אותם חוקים
+713|תפריט
+714|לנטוש את המשחק?
+715|הוא לא ייספר לניקוד או לסטטיסטיקה.
+716|לסיים את סדרת ההישרדות?
+717|החיים הנוכחיים יימחקו. משחקים ששוחקו כבר נשארים בסטטיסטיקה.
+718|חלוקה
+719|תשובות
+720|דיון
+721|הצבעה
+722|תוצאות
+723|טלפון אחד בלבד
+724|הוא עובר מיד ליד. כל אחד מסתכל בסוד על הקלף שלו ואז מסתיר אותו.
+725|כמעט אותה שאלה
+726|כמעט כולם מקבלים את אותה שאלה. שחקן אחד או יותר מקבלים שאלה אחרת, דומה מאוד. הם לא יודעים.
+727|לענות בקול
+728|כל אחד עונה בלי לקרוא אף פעם את השאלה שלו. תשובה מוזרה יכולה להיות תמימה.
+729|דיון, הצבעה
+730|גלו מי היה מחוץ לנושא. ואז הכול נחשף: תפקידים, שאלות, נקודות. משחק אחד = סיבוב אחד.
+731|שקופית {i} מתוך {n}
+732|חזרה
+733|יאללה
+734|סיום
+735|הבא
+736|מטרה
+737|הרעיון
+738|הרוב מקבל בסוד שאלה. <strong>פולש</strong> אחד או יותר מקבלים שאלה אחרת, דומה מאוד, בלי לדעת. כולם עונים בקול בלי לומר את השאלה שלהם. הקבוצה מתדיינת ואז מצביעה כדי לחשוף את מי שהיו מחוץ לנושא.
+739|<strong>3 עד 16 שחקנים, טלפון אחד בלבד. משחק אחד = סיבוב אחד.</strong> אחר כך: לשחק שוב, לשנות את החוקים או לסיים.
+740|שכחתם את השאלה? בזמן התשובות והדיון, „לראות שוב את השאלה שלי“ מאפשר לשחקן לבדוק את הקלף לבד, כמו בחלוקה. הטיימר של הדיון נעצר בינתיים.
+741|מצבים
+742|מספר הפולשים מוכרז.
+743|מצב ברירת המחדל. פולשים רגילים לא יודעים שהם פולשים.
+744|אפס, אחד או כמה פולשים. אף אחד לא יודע.
+745|מספר הפולשים מוגרל ולא מוכרז אף פעם. בהצבעה, „אין פולש“ היא תשובה תקפה: הרוב מנצח אם צדק.
+746|5 שניות לתשובה, 20 לדיון.
+747|לכל שחקן יש טיימר לתשובה; כשהזמן נגמר, תורו של הבא. משכי הזמן נקבעים לפני המשחק.
+748|3 חיים, כמה משחקים, שורד אחד.
+749|סדרת הישרדות משרשרת משחקים עצמאיים. כולם מתחילים עם 3 חיים.
+750|חשוד נחשף: ‎−1 חיים.
+751|חף מפשע שהואשם בטעות: ‎−1 חיים.
+752|ליצן שהואשם לא מפסיד כלום: זו הייתה המטרה שלו.
+753|עם 0 חיים הופכים לצופים: מקשיבים, אבל כבר לא מצביעים.
+754|הסדרה נגמרת כשנשארים פחות מ־3 שחקנים. מנצח מי שיש לו הכי הרבה חיים; בשוויון, מי שהואשם הכי מעט, ואז מי שיש לו הכי הרבה נקודות. שוויון מושלם: ניצחון משותף.
+755|אף שאלה לא מוצגת לפני ההצבעה.
+756|כמו המצב הרגיל, אבל שאלת הרוב לא נחשפת אף פעם לפני ההצבעה. כך הפולשים לא מגלים לעולם שהם פולשים: כולם יכולים לסמוך רק על התשובות והדיון. להאשים קשה הרבה יותר.
+757|לא צריך נקמה כדי שזה יעבוד. אם היא פעילה, היא מתווספת: חשודים שנחשפו עדיין מנסים לנחש את השאלה.
+758|את וריאנט העיוור אפשר להפעיל גם בהגדרות המתקדמות של המצבים האחרים (כאוס, בליץ, הישרדות).
+759|הפולש מדביק את האחרים.
+760|מ־5 שחקנים. בהתחלה רק לשחקן אחד יש את שאלת הפולשים: <strong>חולה אפס</strong>, שיודע את זה.
+761|במשחק יש כמה סיבובי תשובות: בכל סיבוב כל אחד נותן תשובה חדשה.
+762|בין הסיבובים כולם עוצמים עיניים; חולה אפס לוקח את הטלפון ומדביק שחקן. אחר כך כולם בודקים שוב את הקלף: הנדבק מגלה את השאלה החדשה שלו ומעכשיו משחק בשביל הנגיף.
+763|בסוף כל סיבוב (חוץ מהאחרון) יש <strong>בדיקה</strong>: הקבוצה יכולה לנקוב במי שלדעתה הוא חולה אפס, או לוותר. נמצא: המגפה נעצרת, אין עוד הדבקות, נשאר רק לחשוף את הנדבקים. טעות: חולה אפס מקבל ‎+1.
+764|אף אחד לא יכול להידבק פעמיים: חולה אפס בוחר תמיד שחקן בריא.
+765|הדבקה 1 עד 6 שחקנים, 2 עד 10, 3 מעבר לזה. מספר הנדבקים שצריך לחשוף מוכרז.
+766|נקודות: כמו הפולשים (‎+2 לכל נדבק שלא נחשף), ו־‎+{pts} לחולה אפס על כל נדבק שלא נחשף אף פעם.
+767|רמז יקר ערך: תשובה שמשנה כיוון מסיבוב לסיבוב.
+768|תפקידים (רשות)
+769|כבויים כברירת מחדל. עשרה תפקידים בשלוש משפחות, לכל אחת צבע משלה. הזיקית בוחרת משפחה בזמן החלוקה, והקלף שלה מקבל את צבע הצד שנבחר.
+770|{max} עם {n}
+771|מספר התפקידים מוגבל לפי גודל הקבוצה כדי שהמשחק יישאר ברור: {list} שחקנים. הכפתור „להרכיב תפקידים מאוזנים“ מגריל שילוב בתוך המגבלה הזו שנשאר באזור המאוזן.
+772|ההצבעה
+773|<strong>הצבעה משותפת</strong> (ברירת מחדל): הקבוצה מסכימה ובוחרת את החשודים בטלפון.
+774|<strong>הצבעה סודית</strong>: הטלפון עובר מיד ליד.
+775|מספר חשודים מוכרז (K): מואשמים K השחקנים שקיבלו הכי הרבה קולות. שוויון בגבול: המשתווים נהנים מהספק.
+776|מספר לא ידוע: מואשם כל שחקן שיותר ממחצית המצביעים נקבו בשמו.
+777|נמנעים לא נספרים. כברירת מחדל אי אפשר להצביע לעצמך.
+778|ראש עיר במשחק: הקול שלו נספר פעמיים, אוטומטית ובלי לחשוף מי הוא.
+779|נקמה
+780|רשות. שאלת הרוב נשארת אז מוסתרת עד אחרי ההצבעה. כל חשוד שנחשף (כולל המתחזה והזיקית) מנסה לנחש אותה; הקבוצה מחליטה אם זה קרוב מספיק. הצלחה: ‎+{pts} נקודה.
+781|בלי נקמה, שאלת הרוב מוצגת בזמן הדיון.
+782|נקודות
+783|כל חשוד שנחשף: ‎+{pts} לכל חבר ברוב (הצבעה סודית: ‎+1 לכל חשוד שנקבת בשמו).
+784|משחק בלי פולש, שזוהה נכון: ‎+{pts} לרוב.
+785|חשוד שלא נחשף: ‎+{pts}.
+786|נקמה מוצלחת: ‎+{pts}.
+787|ליצן שהואשם: ‎+{bouffon}. בובה שלא הואשמה: ‎+{pantin}.
+788|בוגד: ‎+{pts} אם לא הואשם, ‎+{per} לכל חף מפשע שהואשם בטעות (עד {max}). בלי נקמה: הוא כבר ידע את השאלה.
+789|האשמה שגויה: 0. משחק שננטש: אין נקודות.
+790|איזון חכם
+791|פעיל כברירת מחדל, אפשר לכבות בהגדרות המתקדמות. הוא אף פעם לא משנה את החוקים ולא חושף כלום.
+792|<strong>הגדרה מומלצת</strong> לפי מספר השחקנים: פולש 1 עד 6, 2 עד 11, 3 מעבר לזה (מותאם לרמת הקבוצה).
+793|<strong>מד איזון</strong>: הערכה של סיכויי הרוב עם ההגדרה שנבחרה, עם טיפים לאיזון. אזור היעד: הרוב מנצח ב־45 עד 70% מהמשחקים.
+794|<strong>איזון אוטומטי</strong>: מחוץ לאזור, כפתור מציע את השינוי הקטן ביותר (אחת עד שלוש הגדרות: פולשים, תפקיד, קושי, וריאנט…) שמחזיר את המשחק לאזור. שום דבר לא מוחל בלי האישור שלכם; השחקנים, החבילות והמצב לא משתנים.
+795|<strong>קושי מסתגל</strong>: אם הקבוצה שלכם חושפת כמעט תמיד את הפולשים, זוגות עדינים יותר יופיעו לעיתים קרובות יותר; אם היא נופלת בפח לעיתים קרובות, יופיעו פשוטים יותר.
+796|<strong>חלוקה הוגנת</strong>: שחקן שהיה זה עתה פולש או קיבל תפקיד יקבל אותו שוב מיד בסיכוי נמוך יותר. ההגרלה נשארת אקראית.
+797|אוספים עונתיים
+798|לליל כל הקדושים, לחג המולד, לקיץ, לחזרה ללימודים ולחופשות החורף והאביב יש לכל אחד אוסף שאלות משלו, חינם בעונה שלו (לפי תאריך המכשיר) וכלול כל השנה ב„לפתוח הכול“. מסך הבית משנה את המראה שלו בעונה; אפשר לכבות את ערכת הנושא בהגדרות.
+799|סיבובי מראה
+800|חלק מהזוגות שונים רק בפרט אחד („באמצע השבוע“ / „בסוף השבוע“). הם מסומנים רק בחשיפה. התדירות שלהם נקבעת בהגדרות המתקדמות.
+@sq
+701|{n} lojtar
+702|Braktis
+703|Seancë Mbijetese në vazhdim
+704|{n} i mbijetuar
+705|{n} të mbijetuar
+706|Përfundo
+707|Të dhënat u riparuan
+708|Një pjesë e të dhënave lokale ishte e palexueshme dhe u rivendos.
+709|Koleksion sezonal
+710|Falas {dates}.
+711|Luaj
+712|I njëjti grup, të njëjtat rregulla
+713|Menyja
+714|Ta braktisësh lojën?
+715|Nuk do të llogaritet për pikët apo statistikat.
+716|Të përfundojë seanca Mbijetesë?
+717|Jetët aktuale do të fshihen. Lojërat e luajtura mbeten në statistika.
+718|shpërndarja
+719|përgjigjet
+720|debati
+721|votimi
+722|rezultatet
+723|Vetëm një telefon
+724|Kalon dorë më dorë. Secili e sheh kartën fshehurazi, pastaj e fsheh.
+725|Pothuajse e njëjta pyetje
+726|Pothuajse të gjithë marrin të njëjtën pyetje. Një ose më shumë lojtarë marrin një tjetër, shumë të ngjashme. Ata nuk e dinë.
+727|Përgjigjuni me zë
+728|Secili jep përgjigjen pa e lexuar kurrë pyetjen. Një përgjigje e çuditshme mund të jetë e pafajshme.
+729|Debatoni, votoni
+730|Zbuloni kush ishte jashtë teme. Pastaj zbulohet gjithçka: rolet, pyetjet, pikët. Një lojë = një raund.
+731|Faqja {i} nga {n}
+732|Pas
+733|Hajde
+734|U krye
+735|Tjetra
+736|Qëllimi
+737|Ideja
+738|Shumica merr fshehurazi një pyetje. Një ose më shumë <strong>ndërhyrës</strong> marrin një tjetër, shumë të ngjashme, pa e ditur. Të gjithë përgjigjen me zë pa e thënë pyetjen. Grupi debaton, pastaj voton për të demaskuar ata që ishin jashtë teme.
+739|<strong>3 deri 16 lojtarë, vetëm një telefon. Një lojë = një raund i vetëm.</strong> Pastaj: luani sërish, ndryshoni rregullat ose ndaluni.
+740|E harrove pyetjen? Gjatë përgjigjeve dhe debatit, „Rishiko pyetjen time“ i lejon një lojtari ta kontrollojë kartën vetëm, si në shpërndarje. Kohëmatësi i debatit ndalet ndërkohë.
+741|Modalitetet
+742|Numri i ndërhyrësve shpallet.
+743|Modaliteti i paracaktuar. Ndërhyrësit e zakonshëm nuk e dinë që janë ndërhyrës.
+744|Zero, një ose disa ndërhyrës. Askush s’e di.
+745|Numri i ndërhyrësve hidhet në short dhe nuk shpallet kurrë. Në votim, „Asnjë ndërhyrës“ është përgjigje e vlefshme: shumica fiton nëse e qëllon.
+746|5 sekonda për përgjigje, 20 për debat.
+747|Çdo lojtar ka kohëmatës për t’u përgjigjur; kur mbaron koha, radhën e ka tjetri. Kohëzgjatjet caktohen para lojës.
+748|3 jetë, disa lojëra, një i mbijetuar.
+749|Seanca Mbijetesë lidh lojëra të pavarura. Të gjithë nisin me 3 jetë.
+750|I dyshuar i demaskuar: −1 jetë.
+751|I pafajshëm i akuzuar gabimisht: −1 jetë.
+752|Gazmori i akuzuar nuk humb asgjë: ky ishte qëllimi i tij.
+753|Me 0 jetë bëhesh spektator: dëgjon, por nuk voton më.
+754|Seanca mbaron kur mbeten më pak se 3 lojtarë. Fiton ai me më shumë jetë; në barazim, ai që është akuzuar më pak herë, pastaj ai me më shumë pikë. Barazim i plotë: fitore e përbashkët.
+755|Asnjë pyetje nuk shfaqet para votimit.
+756|Si modaliteti Normal, por pyetja e shumicës nuk zbulohet kurrë para votimit. Kështu ndërhyrësit nuk e kuptojnë kurrë që janë ndërhyrës: të gjithë mbështeten vetëm te përgjigjet dhe diskutimi. Akuzat janë shumë më të vështira.
+757|Hakmarrja nuk është e nevojshme. Nëse është aktive, shtohet: të dyshuarit e demaskuar provojnë gjithsesi ta gjejnë pyetjen.
+758|Varianti Verbërisht mund të aktivizohet edhe te cilësimet e avancuara të modaliteteve të tjera (Kaos, Blitz, Mbijetesë).
+759|Ndërhyrësi infekton të tjerët.
+760|Nga 5 lojtarë. Në fillim, vetëm një lojtar ka pyetjen e ndërhyrësve: <strong>pacienti zero</strong>, që e di.
+761|Loja ka disa raunde përgjigjesh: në çdo raund, secili jep një përgjigje të re.
+762|Mes raundeve, të gjithë mbyllin sytë; pacienti zero merr telefonin dhe infekton një lojtar. Pastaj të gjithë e kontrollojnë sërish kartën: i infektuari zbulon pyetjen e re dhe tani luan për virusin.
+763|Në fund të çdo raundi (përveç të fundit), <strong>testim</strong>: grupi mund të emërojë atë që mendon se është pacienti zero, ose të kalojë. U gjet: epidemia ndalet, s’ka më infektime, mbetet vetëm demaskimi i të infektuarve. Gabim: pacienti zero fiton +1.
+764|Askush nuk mund të infektohet dy herë: pacienti zero zgjedh gjithmonë një lojtar të shëndetshëm.
+765|1 infektim deri në 6 lojtarë, 2 deri në 10, 3 më tej. Numri i të infektuarve për t’u demaskuar shpallet.
+766|Pikët: si për ndërhyrësit (+2 për çdo të infektuar të pademaskuar), dhe +{pts} për pacientin zero për çdo të infektuar që s’demaskohet kurrë.
+767|Gjurmë e çmuar: një përgjigje që ndryshon drejtim nga një raund te tjetri.
+768|Rolet (opsionale)
+769|Të fikura si parazgjedhje. Dhjetë role në tri familje, secila me ngjyrën e vet. Kameleoni zgjedh një familje gjatë shpërndarjes, dhe karta e tij merr ngjyrën e anës së zgjedhur.
+770|{max} me {n}
+771|Numri i roleve kufizohet sipas madhësisë së grupit, që loja të mbetet e qartë: {list} lojtarë. Butoni „Krijo role të balancuara“ hedh në short një kombinim brenda këtij kufiri që mbetet në zonën e balancuar.
+772|Votimi
+773|<strong>Votim i përbashkët</strong> (parazgjedhje): grupi bie dakord dhe zgjedh të dyshuarit në telefon.
+774|<strong>Votim sekret</strong>: telefoni kalon dorë më dorë.
+775|Numri i shpallur i të dyshuarve (K): akuzohen K lojtarët me më shumë vota. Barazim te kufiri: të barazuarit përfitojnë nga dyshimi.
+776|Numër i panjohur: akuzohet çdo lojtar i përmendur nga më shumë se gjysma e votuesve.
+777|Abstenimet nuk llogariten. Si parazgjedhje nuk mund të votosh për veten.
+778|Kryetar në lojë: vota e tij vlen dyfish, automatikisht dhe pa zbuluar kush është.
+779|Hakmarrja
+780|Opsionale. Pyetja e shumicës mbetet atëherë e fshehur deri pas votimit. Çdo i dyshuar i demaskuar (përfshirë Mashtruesin dhe Kameleonin) provon ta gjejë; grupi gjykon nëse është mjaft afër. Sukses: +{pts} pikë.
+781|Pa Hakmarrje, pyetja e shumicës shfaqet gjatë debatit.
+782|Pikët
+783|Çdo i dyshuar i demaskuar: +{pts} për çdo anëtar të shumicës (votim sekret: +1 për çdo të dyshuar që ke përmendur).
+784|Lojë pa ndërhyrës, e kuptuar saktë: +{pts} për shumicën.
+785|I dyshuar i pademaskuar: +{pts}.
+786|Hakmarrje e suksesshme: +{pts}.
+787|Gazmor i akuzuar: +{bouffon}. Kukull e paakuzuar: +{pantin}.
+788|Tradhtar: +{pts} nëse nuk akuzohet, +{per} për çdo të pafajshëm të akuzuar gabimisht (maks. {max}). Pa Hakmarrje: e dinte tashmë pyetjen.
+789|Akuzë e gabuar: 0. Lojë e braktisur: asnjë pikë.
+790|Balancim i zgjuar
+791|Aktiv si parazgjedhje, mund të fiket te cilësimet e avancuara. Nuk i ndryshon kurrë rregullat dhe nuk zbulon asgjë.
+792|<strong>Cilësim i rekomanduar</strong> sipas numrit të lojtarëve: 1 ndërhyrës deri në 6, 2 deri në 11, 3 më tej (i përshtatur me nivelin e grupit).
+793|<strong>Matësi i balancës</strong>: vlerësim i shanseve të shumicës me cilësimin e zgjedhur, me këshilla për ribalancim. Zona e synuar: shumica fiton 45 deri 70% të lojërave.
+794|<strong>Ribalancim automatik</strong>: jashtë zonës, një buton propozon ndryshimin më të vogël (një deri tre cilësime: ndërhyrës, rol, vështirësi, variant…) që e kthen lojën në zonë. Asgjë nuk zbatohet pa miratimin tënd; lojtarët, paketat dhe modaliteti nuk ndryshojnë.
+795|<strong>Vështirësi përshtatëse</strong>: nëse grupi juaj i demaskon pothuajse gjithmonë ndërhyrësit, dalin më shpesh çifte më delikate; nëse mashtrohet shpesh, dalin më të thjeshta.
+796|<strong>Shpërndarje e drejtë</strong>: një lojtar që sapo ishte ndërhyrës ose kishte rol ka më pak gjasa ta marrë sërish menjëherë. Shorti mbetet i rastësishëm.
+797|Koleksione sezonale
+798|Halloween, Krishtlindjet, vera, fillimi i shkollës dhe pushimet e dimrit e të pranverës kanë secili koleksionin e vet të pyetjeve, falas gjatë sezonit (data e pajisjes) dhe të përfshirë gjithë vitin te „Zhblloko gjithçka“. Ekrani kryesor ndryshon pamje gjatë sezonit; tema mund të fiket te Cilësimet.
+799|Raunde pasqyrë
+800|Disa çifte ndryshojnë vetëm në një detaj („gjatë javës“ / „në fundjavë“). Shënohen vetëm në zbulim. Shpeshtësia e tyre caktohet te cilësimet e avancuara.
+@bs
+701|{n} igrač
+702|Odustani
+703|Serija Preživljavanje u toku
+704|{n} preživjeli
+705|{n} preživjelih
+706|Završi
+707|Podaci popravljeni
+708|Dio lokalnih podataka bio je nečitljiv i resetovan je.
+709|Sezonska kolekcija
+710|Besplatno {dates}.
+711|Igraj
+712|Ista grupa, ista pravila
+713|Meni
+714|Odustati od igre?
+715|Neće se računati u bodove ni statistiku.
+716|Završiti seriju Preživljavanje?
+717|Trenutni životi bit će obrisani. Već odigrane igre ostaju u statistici.
+718|dijeljenje
+719|odgovori
+720|rasprava
+721|glasanje
+722|rezultati
+723|Samo jedan telefon
+724|Ide iz ruke u ruku. Svako tajno pogleda svoju kartu, pa je sakrije.
+725|Skoro isto pitanje
+726|Skoro svi dobiju isto pitanje. Jedan ili više igrača dobije drugo, vrlo slično. Oni to ne znaju.
+727|Odgovarajte naglas
+728|Svako daje odgovor, a da nikad ne pročita svoje pitanje. Čudan odgovor može biti nevin.
+729|Raspravljajte, glasajte
+730|Otkrijte ko je bio van teme. Zatim se sve otkriva: uloge, pitanja, bodovi. Jedna igra = jedna runda.
+731|Slajd {i} od {n}
+732|Nazad
+733|Idemo
+734|Gotovo
+735|Dalje
+736|Cilj
+737|Ideja
+738|Većina tajno dobije pitanje. Jedan ili više <strong>uljeza</strong> dobije drugo, vrlo slično, a da ne zna. Svi odgovaraju naglas bez izgovaranja svog pitanja. Grupa raspravlja, pa glasa da razotkrije one koji su bili van teme.
+739|<strong>3 do 16 igrača, samo jedan telefon. Jedna igra = jedna jedina runda.</strong> Zatim: igrajte ponovo, promijenite pravila ili prestanite.
+740|Zaboravio si pitanje? Tokom odgovora i rasprave, „Ponovo vidi moje pitanje“ omogućava igraču da sam provjeri kartu, kao pri dijeljenju. Tajmer rasprave se u međuvremenu zaustavlja.
+741|Načini
+742|Broj uljeza se najavljuje.
+743|Zadani način. Obični uljezi ne znaju da su uljezi.
+744|Nijedan, jedan ili više uljeza. Niko ne zna.
+745|Broj uljeza se izvlači nasumično i nikad se ne najavljuje. Na glasanju je „Nema uljeza“ važeći odgovor: većina pobjeđuje ako pogodi.
+746|5 sekundi za odgovor, 20 za raspravu.
+747|Svaki igrač ima tajmer za odgovor; kad istekne, na redu je sljedeći. Trajanja se postavljaju prije igre.
+748|3 života, više igara, jedan preživjeli.
+749|Serija Preživljavanje povezuje nezavisne igre. Svi počinju s 3 života.
+750|Razotkriven osumnjičeni: −1 život.
+751|Nevin, pogrešno optužen: −1 život.
+752|Optužena Dvorska luda ne gubi ništa: to joj je bio cilj.
+753|S 0 života postaješ gledalac: slušaš, ali više ne glasaš.
+754|Serija se završava kad ostane manje od 3 igrača. Pobjeđuje onaj s najviše života; kod neriješenog, onaj koji je najmanje puta optužen, zatim onaj s najviše bodova. Potpuno neriješeno: zajednička pobjeda.
+755|Nijedno pitanje se ne prikazuje prije glasanja.
+756|Kao Normalni način, ali pitanje većine se nikad ne otkriva prije glasanja. Tako uljezi nikad ne saznaju da su uljezi: svi se mogu osloniti samo na odgovore i raspravu. Optuživati je mnogo teže.
+757|Osveta nije potrebna. Ako je uključena, dodaje se: razotkriveni osumnjičeni ipak pokušavaju pogoditi pitanje.
+758|Varijanta Naslijepo može se uključiti i u naprednim postavkama drugih načina (Haos, Blitz, Preživljavanje).
+759|Uljez zarazi ostale.
+760|Od 5 igrača. Na početku samo jedan igrač ima pitanje uljeza: <strong>nulti pacijent</strong>, koji to zna.
+761|Igra ima više rundi odgovora: u svakoj rundi svako daje novi odgovor.
+762|Između rundi svi zatvore oči; nulti pacijent uzima telefon i zarazi jednog igrača. Zatim svi ponovo provjere kartu: zaraženi otkriva svoje novo pitanje i sada igra za virus.
+763|Na kraju svake runde (osim posljednje) je <strong>testiranje</strong>: grupa može imenovati onoga za koga misli da je nulti pacijent ili preskočiti. Pronađen: epidemija staje, nema više zaraza, ostaje samo razotkriti zaražene. Promašaj: nulti pacijent dobija +1.
+764|Niko ne može biti zaražen dvaput: nulti pacijent uvijek bira zdravog igrača.
+765|1 zaraza do 6 igrača, 2 do 10, 3 preko toga. Broj zaraženih za razotkrivanje se najavljuje.
+766|Bodovi: kao uljezi (+2 za svakog nerazotkrivenog zaraženog) i +{pts} za nultog pacijenta za svakog zaraženog koji nikad nije razotkriven.
+767|Dragocjen trag: odgovor koji mijenja smjer iz runde u rundu.
+768|Uloge (neobavezno)
+769|Isključene po zadanom. Deset uloga u tri porodice, svaka sa svojom bojom. Kameleon bira porodicu pri dijeljenju, a njegova karta poprima boju odabrane strane.
+770|{max} sa {n}
+771|Broj uloga ograničen je veličinom grupe da igra ostane pregledna: {list} igrača. Dugme „Sastavi uravnotežene uloge“ izvlači kombinaciju unutar te granice koja ostaje u uravnoteženoj zoni.
+772|Glasanje
+773|<strong>Zajedničko glasanje</strong> (zadano): grupa se dogovori i izabere osumnjičene na telefonu.
+774|<strong>Tajno glasanje</strong>: telefon ide iz ruke u ruku.
+775|Najavljen broj osumnjičenih (K): optuženo je K igrača s najviše glasova. Neriješeno na granici: izjednačeni imaju korist od sumnje.
+776|Nepoznat broj: optužen je svaki igrač kojeg je navelo više od polovine onih koji glasaju.
+777|Suzdržani se ne računaju. Po zadanom ne možeš glasati za sebe.
+778|Gradonačelnik u igri: njegov glas se računa dvostruko, automatski i bez otkrivanja ko je.
+779|Osveta
+780|Neobavezno. Pitanje većine tada ostaje skriveno do nakon glasanja. Svaki razotkriveni osumnjičeni (uključujući Varalicu i Kameleona) pokušava ga pogoditi; grupa procjenjuje je li dovoljno blizu. Uspjeh: +{pts} bod.
+781|Bez Osvete, pitanje većine prikazuje se tokom rasprave.
+782|Bodovi
+783|Svaki razotkriveni osumnjičeni: +{pts} za svakog člana većine (tajno glasanje: +1 za svakog osumnjičenog kojeg si naveo).
+784|Igra bez uljeza, tačno prepoznata: +{pts} za većinu.
+785|Nerazotkriveni osumnjičeni: +{pts}.
+786|Uspješna Osveta: +{pts}.
+787|Optužena Dvorska luda: +{bouffon}. Neoptužena Marioneta: +{pantin}.
+788|Izdajnik: +{pts} ako nije optužen, +{per} za svakog pogrešno optuženog nevinog (najviše {max}). Bez Osvete: već je znao pitanje.
+789|Pogrešna optužba: 0. Napuštena igra: bez bodova.
+790|Pametno uravnoteženje
+791|Uključeno po zadanom, može se isključiti u naprednim postavkama. Nikad ne mijenja pravila i ništa ne otkriva.
+792|<strong>Preporučena postavka</strong> prema broju igrača: 1 uljez do 6, 2 do 11, 3 preko toga (prilagođeno nivou grupe).
+793|<strong>Mjerač ravnoteže</strong>: procjena šansi većine s odabranom postavkom, uz savjete za uravnoteženje. Ciljna zona: većina pobjeđuje u 45 do 70% igara.
+794|<strong>Automatsko uravnoteženje</strong>: izvan zone dugme predlaže najmanju promjenu (jedna do tri postavke: uljezi, uloga, težina, varijanta…) koja vraća igru u zonu. Ništa se ne primjenjuje bez tvog odobrenja; igrači, paketi i način se ne mijenjaju.
+795|<strong>Prilagodljiva težina</strong>: ako vaša grupa skoro uvijek razotkrije uljeze, češće dolaze suptilniji parovi; ako je često prevare, dolaze jednostavniji.
+796|<strong>Pravedna raspodjela</strong>: igrač koji je upravo bio uljez ili imao ulogu ima manje šanse da je odmah ponovo dobije. Izvlačenje ostaje nasumično.
+797|Sezonske kolekcije
+798|Noć vještica, Božić, ljeto, povratak u školu te zimski i proljetni raspust imaju svaki svoju kolekciju pitanja, besplatnu tokom sezone (datum uređaja) i uključenu cijele godine u „Otključaj sve“. Početni ekran mijenja izgled tokom sezone; tema se može isključiti u Postavkama.
+799|Runde ogledala
+800|Neki parovi razlikuju se samo u jednom detalju („radnim danima“ / „vikendom“). Označavaju se tek pri otkrivanju. Njihova učestalost podešava se u naprednim postavkama.

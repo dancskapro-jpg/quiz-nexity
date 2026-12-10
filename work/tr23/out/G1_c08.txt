@@ -1,0 +1,404 @@
+@ca
+701|{n} jugador
+702|Abandonar
+703|Sessió Supervivència en curs
+704|{n} supervivent
+705|{n} supervivents
+706|Acabar
+707|Dades reparades
+708|Part de les dades locals era il·legible i s’ha reiniciat.
+709|Col·lecció de temporada
+710|Gratis {dates}.
+711|Jugar
+712|Mateix grup, mateixes regles
+713|Menú
+714|Abandonar la partida?
+715|No comptarà per als punts ni per a les estadístiques.
+716|Acabar la sessió Supervivència?
+717|Les vides actuals s’esborraran. Les partides ja jugades es queden a les estadístiques.
+718|repartiment
+719|respostes
+720|debat
+721|votació
+722|resultats
+723|Un sol mòbil
+724|Passa de mà en mà. Cadascú mira la seva carta en secret i després l’amaga.
+725|Gairebé la mateixa pregunta
+726|Gairebé tothom rep la mateixa pregunta. Un o més jugadors en reben una altra, molt semblant. No ho saben.
+727|Respondre en veu alta
+728|Cadascú dona la seva resposta sense llegir mai la pregunta. Una resposta estranya pot ser innocent.
+729|Debatre, votar
+730|Descobriu qui estava fora de tema. Després es revela tot: rols, preguntes, punts. Una partida = una ronda.
+731|Diapositiva {i} de {n}
+732|Enrere
+733|Som-hi
+734|Fet
+735|Següent
+736|Objectiu
+737|La idea
+738|La majoria rep en secret una pregunta. Un o més <strong>intrusos</strong> en reben una altra, molt semblant, sense saber-ho. Tothom respon en veu alta sense dir la seva pregunta. El grup debat i vota per desemmascarar els que estaven fora de tema.
+739|<strong>De 3 a 16 jugadors, un sol mòbil. Una partida = una sola ronda.</strong> Després: tornar a jugar, canviar les regles o plegar.
+740|Has oblidat la pregunta? Durant les respostes i el debat, «Tornar a veure la meva pregunta» permet a un jugador revisar la seva carta sol, com en el repartiment. El temporitzador del debat s’atura mentre la mira.
+741|Modes
+742|S’anuncia el nombre d’intrusos.
+743|Mode per defecte. Els intrusos normals no saben que ho són.
+744|Cap, un o diversos intrusos. Ningú no ho sap.
+745|El nombre d’intrusos es sorteja i no s’anuncia mai. A la votació, «Cap intrús» és una resposta vàlida: la majoria guanya si l’encerta.
+746|5 segons per respondre, 20 per debatre.
+747|Cada jugador té un temporitzador per respondre; quan s’acaba, li toca al següent. Les durades es fixen abans de la partida.
+748|3 vides, diverses partides, un supervivent.
+749|Una sessió Supervivència encadena partides independents. Tothom comença amb 3 vides.
+750|Sospitós desemmascarat: −1 vida.
+751|Innocent acusat per error: −1 vida.
+752|Un Bufó acusat no perd res: era el seu objectiu.
+753|Amb 0 vides, passes a ser espectador: escoltes, però ja no votes.
+754|La sessió s’acaba quan queden menys de 3 jugadors. Guanya qui té més vides; en cas d’empat, qui ha estat acusat menys vegades, després qui té més punts. Empat perfecte: victòria compartida.
+755|Cap pregunta visible abans de la votació.
+756|Com el mode Normal, però la pregunta de la majoria no es revela mai abans de la votació. Així els intrusos no descobreixen mai que ho són: tothom només es pot fiar de les respostes i del debat. Acusar és molt més difícil.
+757|No cal la Revenja perquè funcioni. Si està activada, s’hi afegeix: els sospitosos desemmascarats intenten igualment endevinar la pregunta.
+758|La variant A cegues també es pot activar als ajustos avançats dels altres modes (Caos, Blitz, Supervivència).
+759|L’intrús contagia els altres.
+760|A partir de 5 jugadors. Al principi, només un jugador té la pregunta dels intrusos: el <strong>pacient zero</strong>, que ho sap.
+761|La partida té diverses rondes de respostes: a cada ronda, tothom dona una resposta nova.
+762|Entre rondes, tothom tanca els ulls; el pacient zero agafa el mòbil i contagia un jugador. Després tothom torna a mirar la seva carta: el contagiat descobreix la seva nova pregunta i ara juga per al virus.
+763|Al final de cada ronda (menys l’última), <strong>prova</strong>: el grup pot dir qui creu que és el pacient zero, o passar. Encertat: l’epidèmia s’atura, no hi ha més contagis i només queda desemmascarar els contagiats. Fallat: el pacient zero guanya +1.
+764|Ningú no pot ser contagiat dues vegades: el pacient zero sempre tria un jugador sa.
+765|1 contagi fins a 6 jugadors, 2 fins a 10, 3 a partir d’aquí. S’anuncia el nombre de contagiats per desemmascarar.
+766|Punts: com els intrusos (+2 per contagiat no desemmascarat), i +{pts} per al pacient zero per cada contagiat que no es desemmascara mai.
+767|Pista valuosa: una resposta que canvia de rumb d’una ronda a l’altra.
+768|Rols (opcional)
+769|Desactivats per defecte. Deu rols en tres famílies, cadascuna amb el seu color. El Camaleó tria una família durant el repartiment i la seva carta agafa el color del bàndol escollit.
+770|{max} amb {n}
+771|El nombre de rols està limitat segons la mida del grup perquè la partida sigui clara: {list} jugadors. El botó «Compondre rols equilibrats» sorteja una combinació dins d’aquest límit que es queda a la zona equilibrada.
+772|La votació
+773|<strong>Vot conjunt</strong> (per defecte): el grup es posa d’acord i tria els sospitosos al mòbil.
+774|<strong>Vot secret</strong>: el mòbil passa de mà en mà.
+775|Nombre de sospitosos anunciat (K): s’acusen els K jugadors més votats. Empat al límit: els empatats tenen el benefici del dubte.
+776|Nombre desconegut: s’acusa qualsevol jugador citat per més de la meitat dels que voten.
+777|Les abstencions no compten. Per defecte no es pot votar per un mateix.
+778|Alcalde en joc: el seu vot compta doble, aplicat automàticament sense revelar qui és.
+779|Revenja
+780|Opcional. La pregunta de la majoria queda amagada fins després de la votació. Cada sospitós desemmascarat (Impostor i Camaleó inclosos) intenta endevinar-la; el grup decideix si s’hi acosta prou. Encert: +{pts} punt.
+781|Sense Revenja, la pregunta de la majoria es mostra durant el debat.
+782|Punts
+783|Cada sospitós desemmascarat: +{pts} per a cada membre de la majoria (vot secret: +1 per sospitós que hagis assenyalat).
+784|Partida sense intrús ben detectada: +{pts} per a la majoria.
+785|Sospitós no desemmascarat: +{pts}.
+786|Revenja encertada: +{pts}.
+787|Bufó acusat: +{bouffon}. Titella no acusat: +{pantin}.
+788|Traïdor: +{pts} si no l’acusen, +{per} per innocent acusat per error ({max} màx.). Sense Revenja: ja coneixia la pregunta.
+789|Acusació errònia: 0. Partida abandonada: cap punt.
+790|Equilibri intel·ligent
+791|Activat per defecte, es pot desactivar als ajustos avançats. No canvia mai les regles i no revela res.
+792|<strong>Configuració recomanada</strong> segons el nombre de jugadors: 1 intrús fins a 6, 2 fins a 11, 3 a partir d’aquí (ajustat segons el nivell del grup).
+793|<strong>Indicador d’equilibri</strong>: estimació de les possibilitats de la majoria amb la configuració escollida, amb consells per reequilibrar. Zona objectiu: la majoria guanya entre el 45 i el 70% de les partides.
+794|<strong>Reequilibri automàtic</strong>: fora de la zona, un botó proposa el canvi més petit (d’un a tres ajustos: intrusos, rol, dificultat, variant…) que torna la partida a la zona. No s’aplica res sense la teva aprovació; els jugadors, els packs i el mode no canvien.
+795|<strong>Dificultat adaptativa</strong>: si el vostre grup desemmascara gairebé sempre els intrusos, surten més sovint parelles més subtils; si sovint us enganyen, en surten de més simples.
+796|<strong>Repartiment just</strong>: un jugador que acaba de ser intrús o de tenir un rol té menys probabilitats de repetir-ho tot seguit. El sorteig continua sent aleatori.
+797|Col·leccions de temporada
+798|Halloween, Nadal, l’estiu, la tornada a l’escola i les vacances d’hivern i de primavera tenen cadascun la seva col·lecció de preguntes, gratuïta durant la temporada (data de l’aparell) i inclosa tot l’any a «Desbloquejar-ho tot». La pantalla d’inici canvia d’aspecte durant la temporada; el tema es pot desactivar als Ajustos.
+799|Rondes mirall
+800|Algunes parelles només es diferencien en un detall («entre setmana» / «el cap de setmana»). Només s’indiquen a la revelació. La freqüència es configura als ajustos avançats.
+@ro
+701|{n} jucător
+702|Abandonează
+703|Sesiune Supraviețuire în desfășurare
+704|{n} supraviețuitor
+705|{n} supraviețuitori
+706|Termină
+707|Date reparate
+708|O parte din datele locale era ilizibilă și a fost resetată.
+709|Colecție de sezon
+710|Gratuit {dates}.
+711|Joacă
+712|Același grup, aceleași reguli
+713|Meniu
+714|Abandonezi jocul?
+715|Nu va conta pentru scor sau statistici.
+716|Închei sesiunea Supraviețuire?
+717|Viețile actuale vor fi șterse. Jocurile deja jucate rămân în statistici.
+718|împărțirea
+719|răspunsuri
+720|dezbatere
+721|vot
+722|rezultate
+723|Un singur telefon
+724|Trece din mână în mână. Fiecare își vede cartea în secret, apoi o ascunde.
+725|Aproape aceeași întrebare
+726|Aproape toți primesc aceeași întrebare. Unul sau mai mulți jucători primesc alta, foarte asemănătoare. Ei nu știu asta.
+727|Răspunde cu voce tare
+728|Fiecare își dă răspunsul fără să-și citească vreodată întrebarea. Un răspuns ciudat poate fi nevinovat.
+729|Dezbateți, votați
+730|Aflați cine a fost pe lângă subiect. Apoi se dezvăluie tot: roluri, întrebări, puncte. Un joc = o rundă.
+731|Diapozitivul {i} din {n}
+732|Înapoi
+733|Hai
+734|Gata
+735|Înainte
+736|Scop
+737|Ideea
+738|Majoritatea primește în secret o întrebare. Unul sau mai mulți <strong>intruși</strong> primesc alta, foarte asemănătoare, fără să știe. Toți răspund cu voce tare fără să-și spună întrebarea. Grupul dezbate, apoi votează ca să-i demaște pe cei de pe lângă subiect.
+739|<strong>3–16 jucători, un singur telefon. Un joc = o singură rundă.</strong> Apoi: mai jucați, schimbați regulile sau vă opriți.
+740|Ți-ai uitat întrebarea? În timpul răspunsurilor și al dezbaterii, „Revezi întrebarea mea” îi permite unui jucător să-și verifice cartea singur, ca la împărțire. Cronometrul dezbaterii se oprește cât timp se uită.
+741|Moduri
+742|Numărul de intruși e anunțat.
+743|Modul implicit. Intrușii obișnuiți nu știu că sunt intruși.
+744|Zero, unul sau mai mulți intruși. Nimeni nu știe.
+745|Numărul de intruși e tras la sorți și nu e anunțat niciodată. La vot, „Niciun intrus” e un răspuns valid: majoritatea câștigă dacă a ghicit.
+746|5 secunde pentru răspuns, 20 pentru dezbatere.
+747|Fiecare jucător are un cronometru pentru răspuns; când expiră, urmează următorul. Duratele se stabilesc înainte de joc.
+748|3 vieți, mai multe jocuri, un supraviețuitor.
+749|O sesiune Supraviețuire înlănțuie jocuri independente. Toți încep cu 3 vieți.
+750|Suspect demascat: −1 viață.
+751|Nevinovat acuzat pe nedrept: −1 viață.
+752|Un Bufon acuzat nu pierde nimic: asta era ținta lui.
+753|La 0 vieți devii spectator: asculți, dar nu mai votezi.
+754|Sesiunea se termină când rămân mai puțin de 3 jucători. Câștigă cel cu cele mai multe vieți; la egalitate, cel acuzat de cele mai puține ori, apoi cel cu cele mai multe puncte. Egalitate perfectă: victorie împărțită.
+755|Nicio întrebare afișată înainte de vot.
+756|Ca modul Normal, dar întrebarea majorității nu e dezvăluită niciodată înainte de vot. Astfel intrușii nu află niciodată că sunt intruși: toți se pot baza doar pe răspunsuri și pe discuție. Acuzațiile sunt mult mai grele.
+757|Revanșa nu e necesară. Dacă e activă, se adaugă: suspecții demascați încearcă totuși să ghicească întrebarea.
+758|Varianta Orb se poate activa și din setările avansate ale celorlalte moduri (Haos, Blitz, Supraviețuire).
+759|Intrusul îi infectează pe ceilalți.
+760|De la 5 jucători. La început, doar un jucător are întrebarea intrușilor: <strong>pacientul zero</strong>, care știe asta.
+761|Jocul are mai multe runde de răspunsuri: în fiecare rundă, fiecare dă un răspuns nou.
+762|Între runde, toți închid ochii; pacientul zero ia telefonul și infectează un jucător. Apoi toți își revăd cartea: infectatul își descoperă noua întrebare și joacă de acum pentru virus.
+763|La finalul fiecărei runde (în afară de ultima), <strong>testare</strong>: grupul poate numi cine crede că e pacientul zero sau poate trece. Găsit: epidemia se oprește, gata cu infectările, mai trebuie doar demascați infectații. Ratat: pacientul zero primește +1.
+764|Nimeni nu poate fi infectat de două ori: pacientul zero alege mereu un jucător sănătos.
+765|1 infectare până la 6 jucători, 2 până la 10, 3 peste. Numărul de infectați de demascat e anunțat.
+766|Puncte: ca la intruși (+2 pentru fiecare infectat nedemascat), plus +{pts} pentru pacientul zero pentru fiecare infectat care nu e demascat niciodată.
+767|Indiciu prețios: un răspuns care își schimbă direcția de la o rundă la alta.
+768|Roluri (opțional)
+769|Oprite implicit. Zece roluri în trei familii, fiecare cu culoarea ei. Cameleonul își alege o familie la împărțire, iar cartea lui ia culoarea taberei alese.
+770|{max} la {n}
+771|Numărul de roluri e limitat după mărimea grupului, ca jocul să rămână clar: {list} jucători. Butonul „Compune roluri echilibrate” trage la sorți o combinație în această limită, care rămâne în zona echilibrată.
+772|Votul
+773|<strong>Vot împreună</strong> (implicit): grupul se înțelege și alege suspecții pe telefon.
+774|<strong>Vot secret</strong>: telefonul trece din mână în mână.
+775|Număr de suspecți anunțat (K): sunt acuzați cei K jucători cu cele mai multe voturi. Egalitate la limită: cei la egalitate beneficiază de îndoială.
+776|Număr necunoscut: e acuzat orice jucător numit de mai mult de jumătate dintre cei care votează.
+777|Abținerile nu contează. Implicit nu te poți vota pe tine.
+778|Primar în joc: votul lui contează dublu, aplicat automat fără să se dezvăluie cine e.
+779|Revanșa
+780|Opțională. Întrebarea majorității rămâne ascunsă până după vot. Fiecare suspect demascat (inclusiv Impostorul și Cameleonul) încearcă s-o ghicească; grupul decide dacă e destul de aproape. Reușită: +{pts} punct.
+781|Fără Revanșă, întrebarea majorității e afișată în timpul dezbaterii.
+782|Puncte
+783|Fiecare suspect demascat: +{pts} pentru fiecare membru al majorității (vot secret: +1 pentru fiecare suspect pe care l-ai numit).
+784|Joc fără intrus, ghicit corect: +{pts} pentru majoritate.
+785|Suspect nedemascat: +{pts}.
+786|Revanșă reușită: +{pts}.
+787|Bufon acuzat: +{bouffon}. Marionetă neacuzată: +{pantin}.
+788|Trădător: +{pts} dacă nu e acuzat, +{per} pentru fiecare nevinovat acuzat pe nedrept (max. {max}). Fără Revanșă: știa deja întrebarea.
+789|Acuzație greșită: 0. Joc abandonat: niciun punct.
+790|Echilibrare inteligentă
+791|Activă implicit, se poate opri din setările avansate. Nu schimbă niciodată regulile și nu dezvăluie nimic.
+792|<strong>Setare recomandată</strong> după numărul de jucători: 1 intrus până la 6, 2 până la 11, 3 peste (ajustat după nivelul grupului).
+793|<strong>Indicator de echilibru</strong>: estimarea șanselor majorității cu setările alese, cu sfaturi de reechilibrare. Zona țintă: majoritatea câștigă 45–70% din jocuri.
+794|<strong>Reechilibrare automată</strong>: în afara zonei, un buton propune cea mai mică modificare (una până la trei setări: intruși, rol, dificultate, variantă…) care aduce jocul înapoi în zonă. Nimic nu se aplică fără acordul tău; jucătorii, pachetele și modul nu se schimbă.
+795|<strong>Dificultate adaptivă</strong>: dacă grupul vostru îi demască aproape mereu pe intruși, apar mai des perechi subtile; dacă e păcălit des, apar unele mai simple.
+796|<strong>Distribuție echitabilă</strong>: un jucător care tocmai a fost intrus sau a avut un rol are mai puține șanse să-l primească din nou imediat. Tragerea rămâne aleatorie.
+797|Colecții de sezon
+798|Halloween, Crăciunul, vara, începutul școlii și vacanțele de iarnă și de primăvară au fiecare colecția lor de întrebări, gratuită în sezonul ei (data dispozitivului) și inclusă tot anul în „Deblochează tot”. Ecranul principal își schimbă aspectul în sezon; tema se poate opri din Setări.
+799|Runde oglindă
+800|Unele perechi diferă printr-un singur detaliu („în timpul săptămânii” / „în weekend”). Sunt semnalate doar la dezvăluire. Frecvența se setează din setările avansate.
+@cs
+701|{n} hráč
+702|Vzdát
+703|Probíhá série Přežití
+704|{n} přeživší
+705|{n} přeživších
+706|Ukončit
+707|Data opravena
+708|Část místních dat byla nečitelná a byla obnovena.
+709|Sezónní kolekce
+710|Zdarma {dates}.
+711|Hrát
+712|Stejná skupina, stejná pravidla
+713|Menu
+714|Vzdát hru?
+715|Nezapočítá se do skóre ani do statistik.
+716|Ukončit sérii Přežití?
+717|Aktuální životy budou smazány. Odehrané hry zůstanou ve statistikách.
+718|rozdávání
+719|odpovědi
+720|debata
+721|hlasování
+722|výsledky
+723|Jediný telefon
+724|Koluje z ruky do ruky. Každý se tajně podívá na svou kartu a pak ji schová.
+725|Skoro stejná otázka
+726|Skoro všichni dostanou stejnou otázku. Jeden nebo více hráčů dostane jinou, velmi podobnou. Nevědí to.
+727|Odpovídejte nahlas
+728|Každý odpoví, aniž by kdy přečetl svou otázku. Divná odpověď může být nevinná.
+729|Debatujte, hlasujte
+730|Zjistěte, kdo byl mimo téma. Pak se vše odhalí: role, otázky, body. Jedna hra = jedno kolo.
+731|Snímek {i} z {n}
+732|Zpět
+733|Jdeme na to
+734|Hotovo
+735|Další
+736|Cíl
+737|Princip
+738|Většina tajně dostane otázku. Jeden nebo více <strong>vetřelců</strong> dostane jinou, velmi podobnou, aniž by to věděli. Všichni odpovídají nahlas, aniž by řekli svou otázku. Skupina debatuje a pak hlasuje, aby odhalila ty, kdo byli mimo téma.
+739|<strong>3 až 16 hráčů, jediný telefon. Jedna hra = jediné kolo.</strong> Pak: hrát znovu, změnit pravidla nebo skončit.
+740|Zapomněl jsi otázku? Během odpovědí a debaty umožní „Znovu zobrazit mou otázku“ hráči zkontrolovat kartu o samotě, jako při rozdávání. Časovač debaty se mezitím zastaví.
+741|Režimy
+742|Počet vetřelců je oznámen.
+743|Výchozí režim. Obyčejní vetřelci nevědí, že jsou vetřelci.
+744|Žádný, jeden nebo více vetřelců. Nikdo neví.
+745|Počet vetřelců se losuje a nikdy se neoznamuje. Při hlasování je „Žádný vetřelec“ platná odpověď: většina vyhraje, pokud to uhodne.
+746|5 sekund na odpověď, 20 na debatu.
+747|Každý hráč má na odpověď časovač; když vyprší, je na řadě další. Délky se nastavují před hrou.
+748|3 životy, několik her, jeden přeživší.
+749|Série Přežití řetězí nezávislé hry. Každý začíná se 3 životy.
+750|Odhalený podezřelý: −1 život.
+751|Neprávem obviněný nevinný: −1 život.
+752|Obviněný Šašek nic neztrácí: to byl jeho cíl.
+753|S 0 životy se stáváš divákem: posloucháš, ale už nehlasuješ.
+754|Série končí, když zbývají méně než 3 hráči. Vyhrává ten s nejvíce životy; při rovnosti ten nejméně obviňovaný, pak ten s nejvíce body. Dokonalá rovnost: společné vítězství.
+755|Před hlasováním se nezobrazí žádná otázka.
+756|Jako režim Normální, ale otázka většiny se před hlasováním nikdy neodhalí. Vetřelci tak nikdy nezjistí, že jsou vetřelci: všichni se můžou spolehnout jen na odpovědi a diskusi. Obviňovat je mnohem těžší.
+757|Odveta není nutná. Pokud je zapnutá, přidá se: odhalení podezřelí se stejně pokusí otázku uhodnout.
+758|Variantu Naslepo lze zapnout i v pokročilém nastavení ostatních režimů (Chaos, Blitz, Přežití).
+759|Vetřelec nakazí ostatní.
+760|Od 5 hráčů. Na začátku má otázku vetřelců jen jeden hráč: <strong>pacient nula</strong>, který to ví.
+761|Hra má několik kol odpovědí: v každém kole dá každý novou odpověď.
+762|Mezi koly všichni zavřou oči; pacient nula vezme telefon a nakazí jednoho hráče. Pak se všichni znovu podívají na kartu: nakažený zjistí svou novou otázku a od teď hraje za virus.
+763|Na konci každého kola (kromě posledního) <strong>testování</strong>: skupina může jmenovat toho, koho považuje za pacienta nula, nebo to přeskočit. Nalezen: epidemie se zastaví, žádné další nákazy, zbývá odhalit nakažené. Vedle: pacient nula získá +1.
+764|Nikdo nemůže být nakažen dvakrát: pacient nula vždy vybírá zdravého hráče.
+765|1 nákaza do 6 hráčů, 2 do 10, 3 nad. Počet nakažených k odhalení je oznámen.
+766|Body: jako vetřelci (+2 za každého neodhaleného nakaženého) a +{pts} pro pacienta nula za každého nakaženého, který nebyl nikdy odhalen.
+767|Cenná stopa: odpověď, která z kola na kolo změní směr.
+768|Role (volitelné)
+769|Ve výchozím stavu vypnuté. Deset rolí ve třech rodinách, každá má svou barvu. Chameleon si při rozdávání vybere rodinu a jeho karta převezme barvu zvolené strany.
+770|{max} při {n}
+771|Počet rolí je omezen velikostí skupiny, aby hra zůstala přehledná: {list} hráčů. Tlačítko „Sestavit vyvážené role“ vylosuje kombinaci v tomto limitu, která zůstane ve vyvážené zóně.
+772|Hlasování
+773|<strong>Společné hlasování</strong> (výchozí): skupina se domluví a vybere podezřelé v telefonu.
+774|<strong>Tajné hlasování</strong>: telefon koluje z ruky do ruky.
+775|Oznámený počet podezřelých (K): obviněno je K hráčů s nejvíce hlasy. Rovnost na hranici: hráči se stejným počtem mají výhodu pochybnosti.
+776|Neznámý počet: obviněn je každý hráč, kterého jmenovala více než polovina hlasujících.
+777|Zdržení se nepočítá. Hlasovat pro sebe ve výchozím stavu nelze.
+778|Starosta ve hře: jeho hlas se počítá dvakrát, automaticky a bez prozrazení, kdo to je.
+779|Odveta
+780|Volitelné. Otázka většiny pak zůstane skrytá až po hlasování. Každý odhalený podezřelý (včetně Podvodníka a Chameleona) se ji pokusí uhodnout; skupina posoudí, zda je dost blízko. Úspěch: +{pts} bod.
+781|Bez Odvety se otázka většiny zobrazí během debaty.
+782|Body
+783|Každý odhalený podezřelý: +{pts} pro každého člena většiny (tajné hlasování: +1 za každého podezřelého, kterého jsi jmenoval).
+784|Hra bez vetřelce, správně odhalená: +{pts} pro většinu.
+785|Neodhalený podezřelý: +{pts}.
+786|Úspěšná Odveta: +{pts}.
+787|Obviněný Šašek: +{bouffon}. Neobviněná Loutka: +{pantin}.
+788|Zrádce: +{pts}, pokud není obviněn, +{per} za každého neprávem obviněného nevinného (max. {max}). Bez Odvety: otázku už znal.
+789|Chybné obvinění: 0. Vzdaná hra: žádné body.
+790|Chytré vyvažování
+791|Ve výchozím stavu zapnuté, lze vypnout v pokročilém nastavení. Nikdy nemění pravidla a nic neprozradí.
+792|<strong>Doporučené nastavení</strong> podle počtu hráčů: 1 vetřelec do 6, 2 do 11, 3 nad (upraveno podle úrovně skupiny).
+793|<strong>Ukazatel vyváženosti</strong>: odhad šancí většiny se zvoleným nastavením a tipy na vyvážení. Cílová zóna: většina vyhrává 45 až 70 % her.
+794|<strong>Automatické vyvážení</strong>: mimo zónu nabídne tlačítko nejmenší změnu (jedno až tři nastavení: vetřelci, role, obtížnost, varianta…), která hru vrátí do zóny. Nic se nepoužije bez tvého souhlasu; hráči, balíčky a režim se nemění.
+795|<strong>Přizpůsobivá obtížnost</strong>: když vaše skupina vetřelce skoro vždy odhalí, objevují se častěji jemnější dvojice; když se často nechá napálit, objevují se jednodušší.
+796|<strong>Spravedlivé rozdělování</strong>: hráč, který byl právě vetřelcem nebo měl roli, to má hned znovu s menší pravděpodobností. Losování zůstává náhodné.
+797|Sezónní kolekce
+798|Halloween, Vánoce, léto, začátek školy a zimní a jarní prázdniny mají každý svou kolekci otázek, zdarma během sezóny (datum zařízení) a celý rok součástí „Odemknout vše“. Úvodní obrazovka během sezóny změní vzhled; motiv lze vypnout v Nastavení.
+799|Zrcadlová kola
+800|Některé dvojice se liší jen v jednom detailu („ve všední dny“ / „o víkendu“). Označí se až při odhalení. Jejich četnost se nastavuje v pokročilém nastavení.
+@da
+701|{n} spiller
+702|Opgiv
+703|Overlevelsessession i gang
+704|{n} overlevende
+705|{n} overlevende
+706|Afslut
+707|Data repareret
+708|Noget af de lokale data var ulæseligt og er blevet nulstillet.
+709|Sæsonsamling
+710|Gratis {dates}.
+711|Spil
+712|Samme gruppe, samme regler
+713|Menu
+714|Opgiv spillet?
+715|Det tæller ikke med i point eller statistik.
+716|Afslut overlevelsessessionen?
+717|De nuværende liv slettes. Spil, der allerede er spillet, bliver i statistikken.
+718|uddeling
+719|svar
+720|debat
+721|afstemning
+722|resultater
+723|Kun én telefon
+724|Den går fra hånd til hånd. Alle ser deres kort i hemmelighed og skjuler det så.
+725|Næsten det samme spørgsmål
+726|Næsten alle får det samme spørgsmål. En eller flere spillere får et andet, meget lignende. De ved det ikke.
+727|Svar højt
+728|Alle giver deres svar uden nogensinde at læse spørgsmålet op. Et mærkeligt svar kan være uskyldigt.
+729|Debattér, stem
+730|Find ud af, hvem der var ved siden af emnet. Så afsløres alt: roller, spørgsmål, point. Ét spil = én runde.
+731|Side {i} af {n}
+732|Tilbage
+733|Kom så
+734|Færdig
+735|Næste
+736|Mål
+737|Ideen
+738|Flertallet får i hemmelighed et spørgsmål. En eller flere <strong>ubudne</strong> får et andet, meget lignende, uden at vide det. Alle svarer højt uden at sige deres spørgsmål. Gruppen debatterer og stemmer for at afsløre dem, der var ved siden af emnet.
+739|<strong>3 til 16 spillere, kun én telefon. Ét spil = én enkelt runde.</strong> Derefter: spil igen, skift reglerne eller stop.
+740|Glemt dit spørgsmål? Under svar og debat lader „Se mit spørgsmål igen“ en spiller tjekke sit kort alene, ligesom ved uddelingen. Debattens timer stopper imens.
+741|Tilstande
+742|Antallet af ubudne annonceres.
+743|Standardtilstand. Almindelige ubudne ved ikke, at de er ubudne.
+744|Ingen, én eller flere ubudne. Ingen ved det.
+745|Antallet af ubudne trækkes tilfældigt og annonceres aldrig. Ved afstemningen er „Ingen ubuden“ et gyldigt svar: flertallet vinder, hvis det gætter rigtigt.
+746|5 sekunder til at svare, 20 til at debattere.
+747|Hver spiller har en timer til at svare; når tiden er gået, er det næste spillers tur. Tiderne sættes før spillet.
+748|3 liv, flere spil, én overlevende.
+749|En overlevelsessession kæder uafhængige spil sammen. Alle starter med 3 liv.
+750|Mistænkt afsløret: −1 liv.
+751|Uskyldig anklaget ved en fejl: −1 liv.
+752|En anklaget Nar mister intet: det var målet.
+753|Ved 0 liv bliver du tilskuer: du lytter, men stemmer ikke længere.
+754|Sessionen slutter, når der er færre end 3 spillere tilbage. Den med flest liv vinder; ved lighed den, der er anklaget færrest gange, derefter den med flest point. Fuldstændig lighed: delt sejr.
+755|Intet spørgsmål vises før afstemningen.
+756|Som Normal tilstand, men flertallets spørgsmål afsløres aldrig før afstemningen. Så de ubudne opdager aldrig, at de er ubudne: alle kan kun stole på svarene og diskussionen. Det er meget sværere at anklage.
+757|Hævn er ikke nødvendig. Hvis den er slået til, kommer den oveni: afslørede mistænkte prøver stadig at gætte spørgsmålet.
+758|Blind-varianten kan også slås til i de avancerede indstillinger for de andre tilstande (Kaos, Blitz, Overlevelse).
+759|Den ubudne smitter de andre.
+760|Fra 5 spillere. I starten har kun én spiller de ubudnes spørgsmål: <strong>patient nul</strong>, som ved det.
+761|Spillet har flere svarrunder: i hver runde giver alle et nyt svar.
+762|Mellem runderne lukker alle øjnene; patient nul tager telefonen og smitter en spiller. Derefter tjekker alle deres kort igen: den smittede opdager sit nye spørgsmål og spiller nu for virussen.
+763|Ved slutningen af hver runde (undtagen den sidste) er der <strong>test</strong>: gruppen kan udpege, hvem de tror er patient nul, eller springe over. Fundet: epidemien stopper, ingen flere smitter, nu skal de smittede bare afsløres. Forkert: patient nul får +1.
+764|Ingen kan smittes to gange: patient nul vælger altid en rask spiller.
+765|1 smitte op til 6 spillere, 2 op til 10, 3 derover. Antallet af smittede, der skal afsløres, annonceres.
+766|Point: som de ubudne (+2 pr. smittet, der ikke afsløres), og +{pts} til patient nul for hver smittet, der aldrig afsløres.
+767|Værdifuldt spor: et svar, der skifter retning fra én runde til den næste.
+768|Roller (valgfrit)
+769|Slået fra som standard. Ti roller i tre familier, hver med sin egen farve. Kamæleonen vælger en familie under uddelingen, og kortet får farven fra den valgte side.
+770|{max} ved {n}
+771|Antallet af roller begrænses efter gruppens størrelse, så spillet forbliver overskueligt: {list} spillere. Knappen „Sammensæt balancerede roller“ trækker en tilfældig kombination inden for grænsen, der holder sig i den balancerede zone.
+772|Afstemningen
+773|<strong>Fælles afstemning</strong> (standard): gruppen bliver enig og vælger de mistænkte på telefonen.
+774|<strong>Hemmelig afstemning</strong>: telefonen går fra hånd til hånd.
+775|Annonceret antal mistænkte (K): de K spillere med flest stemmer anklages. Lighed ved grænsen: de lige spillere får tvivlen til gode.
+776|Ukendt antal: enhver spiller, der nævnes af mere end halvdelen af dem, der stemmer, anklages.
+777|Blanke stemmer tæller ikke. Man kan som standard ikke stemme på sig selv.
+778|Borgmester i spil: stemmen tæller dobbelt, automatisk og uden at afsløre, hvem det er.
+779|Hævn
+780|Valgfrit. Flertallets spørgsmål forbliver så skjult til efter afstemningen. Hver afsløret mistænkt (Bedrager og Kamæleon inklusive) prøver at gætte det; gruppen afgør, om det er tæt nok på. Succes: +{pts} point.
+781|Uden Hævn vises flertallets spørgsmål under debatten.
+782|Point
+783|Hver afsløret mistænkt: +{pts} til hvert medlem af flertallet (hemmelig afstemning: +1 pr. mistænkt, du udpegede).
+784|Spil uden ubuden, korrekt opdaget: +{pts} til flertallet.
+785|Mistænkt ikke afsløret: +{pts}.
+786|Vellykket hævn: +{pts}.
+787|Anklaget Nar: +{bouffon}. Ikke-anklaget Marionet: +{pantin}.
+788|Forræder: +{pts}, hvis ikke anklaget, +{per} pr. uskyldig anklaget ved en fejl (maks. {max}). Ingen Hævn: kendte allerede spørgsmålet.
+789|Forkert anklage: 0. Opgivet spil: ingen point.
+790|Smart balance
+791|Slået til som standard, kan slås fra i de avancerede indstillinger. Den ændrer aldrig reglerne og afslører intet.
+792|<strong>Anbefalet opsætning</strong> efter antal spillere: 1 ubuden op til 6, 2 op til 11, 3 derover (tilpasset gruppens niveau).
+793|<strong>Balancemåler</strong>: skøn over flertallets chancer med den valgte opsætning, med tips til at genbalancere. Målzone: flertallet vinder 45 til 70 % af spillene.
+794|<strong>Automatisk genbalancering</strong>: uden for zonen foreslår en knap den mindste ændring (én til tre indstillinger: ubudne, rolle, sværhedsgrad, variant…), der bringer spillet tilbage i zonen. Intet anvendes uden din godkendelse; spillere, pakker og tilstand ændres ikke.
+795|<strong>Tilpasset sværhedsgrad</strong>: hvis jeres gruppe næsten altid afslører de ubudne, kommer mere subtile par oftere; hvis I tit bliver snydt, kommer der lettere.
+796|<strong>Fair fordeling</strong>: en spiller, der lige har været ubuden eller haft en rolle, har mindre chance for at få det igen med det samme. Trækningen er stadig tilfældig.
+797|Sæsonsamlinger
+798|Halloween, jul, sommer, skolestart og vinter- og forårsferien har hver deres spørgsmålssamling, gratis i sæsonen (enhedens dato) og med hele året i „Lås alt op“. Startskærmen skifter udseende i sæsonen; temaet kan slås fra i Indstillinger.
+799|Spejlrunder
+800|Nogle par adskiller sig kun ved én detalje („på hverdage“ / „i weekenden“). De markeres først ved afsløringen. Hyppigheden indstilles i de avancerede indstillinger.

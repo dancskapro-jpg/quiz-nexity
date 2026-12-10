@@ -1,0 +1,404 @@
+@eu
+701|Jokalari {n}
+702|Utzi
+703|Biziraupen-saioa abian
+704|Bizirauzle {n}
+705|{n} bizirauzle
+706|Amaitu
+707|Datuak konponduta
+708|Datu lokalen zati bat irakurtezina zen eta berrezarri egin da.
+709|Denboraldiko bilduma
+710|Doan {dates}.
+711|Jokatu
+712|Talde bera, arau berak
+713|Menua
+714|Partida utzi?
+715|Ez da kontatuko puntuetan ez estatistiketan.
+716|Biziraupen-saioa amaitu?
+717|Uneko bizitzak ezabatuko dira. Jokatutako partidak estatistiketan geratzen dira.
+718|banaketa
+719|erantzunak
+720|eztabaida
+721|bozketa
+722|emaitzak
+723|Telefono bakarra
+724|Eskuz esku doa. Bakoitzak bere txartela ezkutuan begiratu eta gero ezkutatzen du.
+725|Ia galdera bera
+726|Ia denek galdera bera jasotzen dute. Jokalari batek edo gehiagok beste bat jasotzen dute, oso antzekoa. Ez dakite.
+727|Erantzun ozen
+728|Bakoitzak bere erantzuna ematen du, bere galdera inoiz irakurri gabe. Erantzun bitxi bat errugabea izan daiteke.
+729|Eztabaidatu, bozkatu
+730|Aurkitu nor zegoen gaitik kanpo. Gero dena agerian geratzen da: rolak, galderak, puntuak. Partida bat = txanda bat.
+731|{i}. diapositiba ({n}etik)
+732|Atzera
+733|Goazen
+734|Eginda
+735|Hurrengoa
+736|Helburua
+737|Ideia
+738|Gehiengoak galdera bat jasotzen du ezkutuan. <strong>Sartzaile</strong> batek edo gehiagok beste bat jasotzen dute, oso antzekoa, jakin gabe. Denek ozen erantzuten dute beren galdera esan gabe. Taldeak eztabaidatu eta bozkatu egiten du gaitik kanpo zeudenak agerian uzteko.
+739|<strong>3 eta 16 jokalari artean, telefono bakarra. Partida bat = txanda bakarra.</strong> Gero: berriro jokatu, arauak aldatu edo utzi.
+740|Galdera ahaztu duzu? Erantzunetan eta eztabaidan, «Nire galdera berriro ikusi» botoiarekin jokalari batek bere txartela bakarrik begira dezake, banaketan bezala. Eztabaidaren tenporizadorea gelditu egiten da bitartean.
+741|Moduak
+742|Sartzaile kopurua iragartzen da.
+743|Modu lehenetsia. Sartzaile arruntek ez dakite sartzaile direnik.
+744|Zero, bat edo hainbat sartzaile. Inork ez daki.
+745|Sartzaile kopurua zozkatu egiten da eta ez da inoiz iragartzen. Bozketan, «Sartzailerik ez» erantzun baliozkoa da: gehiengoak irabazten du asmatzen badu.
+746|5 segundo erantzuteko, 20 eztabaidatzeko.
+747|Jokalari bakoitzak tenporizadore bat du erantzuteko; denbora amaitzean, hurrengoaren txanda da. Iraupenak partida aurretik ezartzen dira.
+748|3 bizitza, hainbat partida, bizirauzle bat.
+749|Biziraupen-saio batek partida independenteak kateatzen ditu. Denek 3 bizitzarekin hasten dira.
+750|Susmagilea agerian: −1 bizitza.
+751|Errugabea okerrez salatua: −1 bizitza.
+752|Salatutako Bufoiak ez du ezer galtzen: hori zen bere helburua.
+753|0 bizitzarekin ikusle bihurtzen zara: entzuten duzu, baina ez duzu gehiago bozkatzen.
+754|Saioa amaitzen da 3 jokalari baino gutxiago geratzen direnean. Bizitza gehien dituenak irabazten du; berdinketan, gutxienetan salatuak, gero puntu gehien dituenak. Berdinketa perfektua: garaipen partekatua.
+755|Bozketaren aurretik ez da galderarik erakusten.
+756|Modu Normala bezala, baina gehiengoaren galdera ez da inoiz agerian jartzen bozketaren aurretik. Horrela sartzaileek ez dute inoiz jakingo sartzaile direnik: denek erantzunez eta eztabaidaz bakarrik fida daitezke. Salatzea askoz zailagoa da.
+757|Ez da Mendekurik behar. Aktibatuta badago, gehitu egiten da: agerian utzitako susmagileak galdera asmatzen saiatzen dira hala ere.
+758|Itsu aldaera beste moduen ezarpen aurreratuetan ere aktiba daiteke (Kaosa, Blitz, Biziraupena).
+759|Sartzaileak besteak kutsatzen ditu.
+760|5 jokalaritik aurrera. Hasieran, jokalari batek bakarrik du sartzaileen galdera: <strong>zero gaixoak</strong>, eta badaki.
+761|Partidak hainbat erantzun-txanda ditu: txanda bakoitzean, denek erantzun berri bat ematen dute.
+762|Txanden artean, denek begiak ixten dituzte; zero gaixoak telefonoa hartu eta jokalari bat kutsatzen du. Gero denek txartela berriro begiratzen dute: kutsatuak bere galdera berria aurkitzen du eta birusaren alde jokatzen du hemendik aurrera.
+763|Txanda bakoitzaren amaieran (azkenean izan ezik), <strong>proba</strong>: taldeak zero gaixoa nor den uste duen izendatu dezake, edo pasatu. Aurkitua: epidemia gelditzen da, ez dago kutsatze gehiagorik, kutsatuak agerian uztea bakarrik geratzen da. Huts: zero gaixoak +1 lortzen du.
+764|Inor ezin da bi aldiz kutsatu: zero gaixoak beti jokalari osasuntsu bat aukeratzen du.
+765|Kutsatze 1 6 jokalari arte, 2 10 arte, 3 hortik aurrera. Agerian utzi beharreko kutsatu kopurua iragartzen da.
+766|Puntuak: sartzaileek bezala (+2 agerian utzi gabeko kutsatu bakoitzeko), eta +{pts} zero gaixoarentzat inoiz agerian uzten ez den kutsatu bakoitzeko.
+767|Arrasto baliotsua: txanda batetik bestera norabidez aldatzen den erantzuna.
+768|Rolak (aukerakoak)
+769|Lehenespenez desaktibatuta. Hamar rol hiru familiatan, bakoitza bere kolorearekin. Kameleoiak familia bat aukeratzen du banaketan, eta bere txartelak aukeratutako aldearen kolorea hartzen du.
+770|{max} {n}rekin
+771|Rol kopurua taldearen tamainaren arabera mugatzen da, partida argia izan dadin: {list} jokalari. «Osatu rol orekatuak» botoiak muga horren barruko konbinazio bat zozkatzen du, eremu orekatuan geratzen dena.
+772|Bozketa
+773|<strong>Bozketa bateratua</strong> (lehenetsia): taldea ados jarri eta susmagileak telefonoan aukeratzen ditu.
+774|<strong>Bozketa sekretua</strong>: telefonoa eskuz esku doa.
+775|Iragarritako susmagile kopurua (K): boto gehien dituzten K jokalariak salatzen dira. Berdinketa mugan: berdindutakoek zalantzaren onura dute.
+776|Kopuru ezezaguna: bozkatzen dutenen erdiak baino gehiagok aipatutako jokalari oro salatzen da.
+777|Abstentzioek ez dute balio. Lehenespenez ezin duzu zeure buruari bozkatu.
+778|Alkatea jokoan: bere botoak bikoitza balio du, automatikoki eta nor den agerian utzi gabe.
+779|Mendekua
+780|Aukerakoa. Gehiengoaren galdera ezkutuan geratzen da bozketa amaitu arte. Agerian utzitako susmagile bakoitzak (Iruzurgilea eta Kameleoia barne) asmatzen saiatzen da; taldeak erabakitzen du nahikoa hurbil dagoen. Asmatuz gero: +{pts} puntu.
+781|Mendekurik gabe, gehiengoaren galdera eztabaidan erakusten da.
+782|Puntuak
+783|Agerian utzitako susmagile bakoitzeko: +{pts} gehiengoko kide bakoitzarentzat (bozketa sekretua: +1 aipatu duzun susmagile bakoitzeko).
+784|Sartzailerik gabeko partida, ondo antzemana: +{pts} gehiengoarentzat.
+785|Agerian utzi gabeko susmagilea: +{pts}.
+786|Mendeku arrakastatsua: +{pts}.
+787|Salatutako Bufoia: +{bouffon}. Salatu gabeko Txotxongiloa: +{pantin}.
+788|Traidorea: +{pts} salatzen ez badute, +{per} okerrez salatutako errugabe bakoitzeko (gehienez {max}). Mendekurik ez: bazekien galdera.
+789|Salaketa okerra: 0. Utzitako partida: punturik ez.
+790|Oreka adimenduna
+791|Lehenespenez aktibatuta, ezarpen aurreratuetan desaktiba daiteke. Ez ditu inoiz arauak aldatzen eta ez du ezer agerian uzten.
+792|<strong>Gomendatutako ezarpena</strong> jokalari kopuruaren arabera: sartzaile 1 6 arte, 2 11 arte, 3 hortik aurrera (taldearen mailara egokitua).
+793|<strong>Oreka-adierazlea</strong>: aukeratutako ezarpenarekin gehiengoak dituen aukeren estimazioa, orekatzeko aholkuekin. Helburu-eremua: gehiengoak partiden % 45-70 irabazten ditu.
+794|<strong>Orekatze automatikoa</strong>: eremutik kanpo, botoi batek aldaketa txikiena proposatzen du (ezarpen bat eta hiru artean: sartzaileak, rola, zailtasuna, aldaera…) partida eremura itzultzeko. Ez da ezer aplikatzen zure onespenik gabe; jokalariak, paketeak eta modua ez dira aldatzen.
+795|<strong>Zailtasun moldagarria</strong>: zuen taldeak sartzaileak ia beti agerian uzten baditu, bikote finagoak maizago agertzen dira; sarri engainatzen bazaituzte, sinpleagoak.
+796|<strong>Banaketa zuzena</strong>: sartzaile izan berri den edo rol bat izan duen jokalari batek aukera gutxiago ditu berehala berriro izateko. Zozketak ausazkoa izaten jarraitzen du.
+797|Denboraldiko bildumak
+798|Halloweenek, Gabonek, udak, ikasturte-hasierak eta neguko eta udaberriko oporrek beren galdera-bilduma dute, doan beren denboraldian (gailuaren data) eta urte osoan «Desblokeatu dena» barruan. Hasierako pantailak itxura aldatzen du denboraldian; gaia Ezarpenetan desaktiba daiteke.
+799|Ispilu-txandak
+800|Bikote batzuk xehetasun bakar batean bereizten dira («astegunetan» / «asteburuan»). Agerian jartzean bakarrik adierazten dira. Maiztasuna ezarpen aurreratuetan ezartzen da.
+@eo
+701|{n} ludanto
+702|Rezigni
+703|Postviva serio okazanta
+704|{n} postvivanto
+705|{n} postvivantoj
+706|Fini
+707|Datumoj riparitaj
+708|Parto de la lokaj datumoj estis nelegebla kaj estis rekomencigita.
+709|Sezona kolekto
+710|Senpage {dates}.
+711|Ludi
+712|Sama grupo, samaj reguloj
+713|Menuo
+714|Ĉu rezigni la ludon?
+715|Ĝi ne kalkuliĝos por poentoj nek statistikoj.
+716|Ĉu fini la postvivan serion?
+717|La nunaj vivoj estos forviŝitaj. Jam luditaj ludoj restas en la statistikoj.
+718|disdono
+719|respondoj
+720|debato
+721|voĉdono
+722|rezultoj
+723|Nur unu telefono
+724|Ĝi pasas de mano al mano. Ĉiu sekrete rigardas sian karton, poste kaŝas ĝin.
+725|Preskaŭ la sama demando
+726|Preskaŭ ĉiuj ricevas la saman demandon. Unu aŭ pluraj ludantoj ricevas alian, tre similan. Ili ne scias tion.
+727|Respondu laŭte
+728|Ĉiu donas sian respondon sen iam laŭtlegi sian demandon. Stranga respondo povas esti senkulpa.
+729|Debatu, voĉdonu
+730|Trovu, kiu estis ekster la temo. Poste ĉio malkaŝiĝas: roloj, demandoj, poentoj. Unu ludo = unu raŭndo.
+731|Lumbildo {i} el {n}
+732|Reen
+733|Ek
+734|Farite
+735|Sekva
+736|Celo
+737|La ideo
+738|La plimulto sekrete ricevas demandon. Unu aŭ pluraj <strong>entruduloj</strong> ricevas alian, tre similan, sen scii tion. Ĉiuj respondas laŭte sen diri sian demandon. La grupo debatas, poste voĉdonas por malkaŝi tiujn, kiuj estis ekster la temo.
+739|<strong>3 ĝis 16 ludantoj, nur unu telefono. Unu ludo = unu sola raŭndo.</strong> Poste: reludi, ŝanĝi la regulojn aŭ ĉesi.
+740|Ĉu vi forgesis vian demandon? Dum la respondoj kaj la debato, „Revidi mian demandon“ permesas al ludanto kontroli sian karton sola, kiel dum la disdono. La debata tempomezurilo paŭzas intertempe.
+741|Reĝimoj
+742|La nombro de entruduloj estas anoncata.
+743|Defaŭlta reĝimo. Ordinaraj entruduloj ne scias, ke ili estas entruduloj.
+744|Nul, unu aŭ pluraj entruduloj. Neniu scias.
+745|La nombro de entruduloj estas lotumata kaj neniam anoncata. Dum la voĉdono, „Neniu entrudulo“ estas valida respondo: la plimulto venkas, se ĝi divenas ĝuste.
+746|5 sekundoj por respondi, 20 por debati.
+747|Ĉiu ludanto havas tempomezurilon por respondi; kiam la tempo finiĝas, venas la vico de la sekva. La daŭroj estas agordataj antaŭ la ludo.
+748|3 vivoj, pluraj ludoj, unu postvivanto.
+749|Postviva serio ĉenas sendependajn ludojn. Ĉiuj komencas kun 3 vivoj.
+750|Suspektato malkaŝita: −1 vivo.
+751|Senkulpulo erare akuzita: −1 vivo.
+752|Akuzita Bufono perdas nenion: tio estis ria celo.
+753|Kun 0 vivoj, vi fariĝas spektanto: vi aŭskultas, sed ne plu voĉdonas.
+754|La serio finiĝas, kiam restas malpli ol 3 ludantoj. Venkas tiu kun plej multaj vivoj; ĉe egaleco, la plej malofte akuzita, poste tiu kun plej multaj poentoj. Perfekta egaleco: kunhavata venko.
+755|Neniu demando montriĝas antaŭ la voĉdono.
+756|Kiel la Normala reĝimo, sed la demando de la plimulto neniam malkaŝiĝas antaŭ la voĉdono. Tiel la entruduloj neniam ekscias, ke ili estas entruduloj: ĉiuj povas fidi nur la respondojn kaj la diskuton. Akuzi estas multe pli malfacile.
+757|Venĝo ne necesas. Se ĝi estas ŝaltita, ĝi aldoniĝas: malkaŝitaj suspektatoj tamen provas diveni la demandon.
+758|La Blinda varianto ankaŭ ŝalteblas en la altnivelaj agordoj de la aliaj reĝimoj (Kaoso, Blitz, Postvivado).
+759|La entrudulo infektas la aliajn.
+760|Ekde 5 ludantoj. Komence, nur unu ludanto havas la demandon de la entruduloj: la <strong>paciento nulo</strong>, kiu scias tion.
+761|La ludo havas plurajn raŭndojn de respondoj: en ĉiu raŭndo, ĉiu donas novan respondon.
+762|Inter la raŭndoj, ĉiuj fermas la okulojn; la paciento nulo prenas la telefonon kaj infektas ludanton. Poste ĉiuj rekontrolas sian karton: la infektito malkovras sian novan demandon kaj de nun ludas por la viruso.
+763|Je la fino de ĉiu raŭndo (krom la lasta) okazas <strong>testado</strong>: la grupo povas nomi tiun, kiun ĝi kredas la paciento nulo, aŭ preterpasi. Trovita: la epidemio ĉesas, ne plu infektoj, restas nur malkaŝi la infektitojn. Maltrafo: la paciento nulo gajnas +1.
+764|Neniu povas esti infektita dufoje: la paciento nulo ĉiam elektas sanan ludanton.
+765|1 infekto ĝis 6 ludantoj, 2 ĝis 10, 3 pli. La nombro de malkaŝendaj infektitoj estas anoncata.
+766|Poentoj: kiel la entruduloj (+2 por ĉiu nemalkaŝita infektito), kaj +{pts} al la paciento nulo por ĉiu infektito neniam malkaŝita.
+767|Valora indico: respondo, kiu ŝanĝas direkton de unu raŭndo al la sekva.
+768|Roloj (nedevigaj)
+769|Defaŭlte malŝaltitaj. Dek roloj en tri familioj, ĉiu kun sia koloro. La Kameleono elektas familion dum la disdono, kaj ria karto prenas la koloron de la elektita flanko.
+770|{max} kun {n}
+771|La nombro de roloj estas limigita laŭ la grandeco de la grupo, por ke la ludo restu klara: {list} ludantoj. La butono „Kunmeti ekvilibrajn rolojn“ lotumas kombinon ene de tiu limo, kiu restas en la ekvilibra zono.
+772|La voĉdono
+773|<strong>Komuna voĉdono</strong> (defaŭlte): la grupo interkonsentas kaj elektas la suspektatojn en la telefono.
+774|<strong>Sekreta voĉdono</strong>: la telefono pasas de mano al mano.
+775|Anoncita nombro de suspektatoj (K): la K ludantoj kun plej multaj voĉoj estas akuzitaj. Egaleco ĉe la limo: la egalaj profitas la dubon.
+776|Nekonata nombro: estas akuzita ĉiu ludanto nomita de pli ol duono de la voĉdonantoj.
+777|Sindetenoj ne kalkuliĝas. Defaŭlte oni ne povas voĉdoni por si mem.
+778|Urbestro en la ludo: ria voĉdono kalkuliĝas duoble, aŭtomate kaj sen malkaŝi, kiu ri estas.
+779|Venĝo
+780|Nedeviga. La demando de la plimulto tiam restas kaŝita ĝis post la voĉdono. Ĉiu malkaŝita suspektato (inkluzive de la Trompanto kaj la Kameleono) provas diveni ĝin; la grupo juĝas, ĉu sufiĉe proksime. Sukceso: +{pts} poento.
+781|Sen Venĝo, la demando de la plimulto montriĝas dum la debato.
+782|Poentoj
+783|Ĉiu malkaŝita suspektato: +{pts} por ĉiu ano de la plimulto (sekreta voĉdono: +1 por ĉiu suspektato, kiun vi nomis).
+784|Ludo sen entrudulo, ĝuste rimarkita: +{pts} por la plimulto.
+785|Nemalkaŝita suspektato: +{pts}.
+786|Sukcesa Venĝo: +{pts}.
+787|Akuzita Bufono: +{bouffon}. Neakuzita Marioneto: +{pantin}.
+788|Perfidulo: +{pts} se ne akuzita, +{per} por ĉiu senkulpulo erare akuzita (maks. {max}). Sen Venĝo: ri jam konis la demandon.
+789|Erara akuzo: 0. Rezignita ludo: neniuj poentoj.
+790|Inteligenta ekvilibrigo
+791|Defaŭlte ŝaltita, malŝaltebla en la altnivelaj agordoj. Ĝi neniam ŝanĝas la regulojn kaj malkaŝas nenion.
+792|<strong>Rekomendita agordo</strong> laŭ la nombro de ludantoj: 1 entrudulo ĝis 6, 2 ĝis 11, 3 pli (alĝustigita al la nivelo de la grupo).
+793|<strong>Ekvilibra mezurilo</strong>: takso de la ŝancoj de la plimulto kun la elektita agordo, kun konsiloj por reekvilibrigi. Cela zono: la plimulto venkas en 45 ĝis 70% de la ludoj.
+794|<strong>Aŭtomata reekvilibrigo</strong>: ekster la zono, butono proponas la plej malgrandan ŝanĝon (unu ĝis tri agordoj: entruduloj, rolo, malfacileco, varianto…), kiu revenigas la ludon en la zonon. Nenio aplikiĝas sen via konsento; ludantoj, pakoj kaj reĝimo ne ŝanĝiĝas.
+795|<strong>Adapta malfacileco</strong>: se via grupo preskaŭ ĉiam malkaŝas la entrudulojn, pli subtilaj paroj aperas pli ofte; se ĝi ofte estas trompita, aperas pli simplaj.
+796|<strong>Justa distribuo</strong>: ludanto, kiu ĵus estis entrudulo aŭ havis rolon, malpli verŝajne tuj ricevos ĝin denove. La lotado restas hazarda.
+797|Sezonaj kolektoj
+798|Halloween, Kristnasko, somero, lerneja rekomenco kaj la vintraj kaj printempaj ferioj ĉiu havas sian demandokolekton, senpagan dum sia sezono (dato de la aparato) kaj inkluzivitan la tutan jaron en „Malŝlosi ĉion“. La hejmekrano ŝanĝas aspekton dum la sezono; la etoso malŝalteblas en Agordoj.
+799|Spegulaj raŭndoj
+800|Kelkaj paroj malsamas nur per unu detalo („dum labortagoj“ / „semajnfine“). Ili estas indikataj nur ĉe la malkaŝo. Ilia ofteco estas agordata en la altnivelaj agordoj.
+@fo
+701|{n} spælari
+702|Gev upp
+703|Yvirlivingarrøð í gongd
+704|{n} yvirlivari
+705|{n} yvirlivarar
+706|Enda
+707|Dáta umvæld
+708|Ein partur av lokalu dátunum var ólesiligur og er nullstillaður.
+709|Árstíðarsavn
+710|Ókeypis {dates}.
+711|Spæl
+712|Sami bólkur, somu reglur
+713|Valmynd
+714|Gevast við spælið?
+715|Tað verður ikki talt við í stigum ella hagtølum.
+716|Enda yvirlivingarrøðina?
+717|Núverandi lív verða strikað. Spøl, ið longu eru spæld, verða verandi í hagtølunum.
+718|býting
+719|svar
+720|kjak
+721|atkvøðugreiðsla
+722|úrslit
+723|Bert ein telefon
+724|Hon gongur úr hond í hond. Hvør hyggur loyniliga at sínum korti og fjalir tað síðan.
+725|Næstan sami spurningur
+726|Næstan øll fáa sama spurning. Ein ella fleiri spælarar fáa ein annan, sera líkan. Teir vita tað ikki.
+727|Svara hart
+728|Hvør gevur sítt svar uttan nakrantíð at lesa sín spurning. Eitt løgið svar kann vera sakleyst.
+729|Kjakist, atkvøðið
+730|Finnið út, hvør var uttan fyri evnið. Síðan verður alt avdúkað: leiklutir, spurningar, stig. Eitt spæl = eitt umfar.
+731|Mynd {i} av {n}
+732|Aftur
+733|Nú fara vit
+734|Liðugt
+735|Næsta
+736|Mál
+737|Hugskotið
+738|Meirilutin fær í loyndum ein spurning. Ein ella fleiri <strong>átrokarar</strong> fáa ein annan, sera líkan, uttan at vita tað. Øll svara hart uttan at siga sín spurning. Bólkurin kjakast og atkvøðir síðan fyri at avdúka teir, ið vóru uttan fyri evnið.
+739|<strong>3 til 16 spælarar, bert ein telefon. Eitt spæl = eitt einstakt umfar.</strong> Síðan: spælið aftur, broytið reglurnar ella steðgið.
+740|Gloymt spurningin? Undir svarum og kjaki letur „Sí mín spurning aftur“ ein spælara kanna kortið einsamallan, júst sum við býtingina. Tíðarmátarin í kjakinum steðgar á meðan.
+741|Hættir
+742|Talið av átrokarum verður kunngjørt.
+743|Vanligur háttur. Vanligir átrokarar vita ikki, at teir eru átrokarar.
+744|Null, ein ella fleiri átrokarar. Eingin veit tað.
+745|Talið av átrokarum verður avgjørt við lutakasti og ongantíð kunngjørt. Í atkvøðugreiðsluni er „Eingin átrokari“ eitt gilt svar: meirilutin vinnur, um hann gitir rætt.
+746|5 sekund at svara, 20 at kjakast.
+747|Hvør spælari hevur ein tíðarmátara at svara; tá ið tíðin er úti, er tað næsta spælarans tørn. Tíðirnar verða settar áðrenn spælið.
+748|3 lív, fleiri spøl, ein yvirlivari.
+749|Ein yvirlivingarrøð knýtir sjálvstøðug spøl saman. Øll byrja við 3 lívum.
+750|Grunaður avdúkaður: −1 lív.
+751|Sakleysur skuldsettur við órøttum: −1 lív.
+752|Ein skuldsettur Narri missir einki: tað var hansara mál.
+753|Við 0 lívum verður tú áskoðari: tú lurtar, men atkvøðir ikki longur.
+754|Røðin endar, tá ið færri enn 3 spælarar eru eftir. Tann við flestum lívum vinnur; um javnt, tann ið fægstu ferðir var skuldsettur, síðan tann við flestum stigum. Fullkomiliga javnt: deildur sigur.
+755|Eingin spurningur verður vístur áðrenn atkvøðugreiðsluna.
+756|Sum Vanligur háttur, men spurningur meirilutans verður ongantíð avdúkaður áðrenn atkvøðugreiðsluna. Soleiðis fáa átrokararnir ongantíð at vita, at teir eru átrokarar: øll kunnu bert líta á svarini og orðaskiftið. Tað er nógv torførari at skulda.
+757|Hevnd er ikki neyðug. Er hon tendrað, kemur hon afturat: avdúkaðir grunaðir royna kortini at gita spurningin.
+758|Blinda tilbrigdið kann eisini tendrast í víðkaðu stillingunum hjá hinum háttunum (Kaos, Blitz, Yvirliving).
+759|Átrokarin smittar hinar.
+760|Frá 5 spælarum. Í byrjanini hevur bert ein spælari spurning átrokaranna: <strong>sjúklingur null</strong>, sum veit tað.
+761|Spælið hevur fleiri svarumfør: í hvørjum umfari gevur hvør eitt nýtt svar.
+762|Millum umførini lata øll eygun aftur; sjúklingur null tekur telefonina og smittar ein spælara. Síðan kanna øll kortið aftur: hin smittaði sær sín nýggja spurning og spælir nú fyri virusið.
+763|Við enda á hvørjum umfari (uttan tí seinasta) er <strong>kanning</strong>: bólkurin kann nevna tann, hann heldur er sjúklingur null, ella sleppa. Funnin: farsóttin steðgar, ongar fleiri smittur, nú skulu teir smittaðu bert avdúkast. Skeivt: sjúklingur null fær +1.
+764|Eingin kann smittast tvær ferðir: sjúklingur null velur altíð ein frískan spælara.
+765|1 smitta upp til 6 spælarar, 2 upp til 10, 3 omanfyri. Talið av smittaðum at avdúka verður kunngjørt.
+766|Stig: sum átrokararnir (+2 fyri hvønn smittaðan, ið ikki verður avdúkaður), og +{pts} til sjúkling null fyri hvønn smittaðan, ið ongantíð verður avdúkaður.
+767|Virðismikil ábending: eitt svar, ið skiftir kós frá einum umfari til næsta.
+768|Leiklutir (valfríir)
+769|Sløktir sum standard. Tíggju leiklutir í trimum familjum, hvør við síni egnu litum. Kamelónin velur eina familju undir býtingini, og kortið fær litin á tí valdu síðuni.
+770|{max} við {n}
+771|Talið av leiklutum er avmarkað eftir støddini á bólkinum, so spælið verður greitt: {list} spælarar. Knøtturin „Set saman javnvigaðar leiklutir“ kastar lut um eina samanseting innan fyri markið, sum heldur seg í javnvága økinum.
+772|Atkvøðugreiðslan
+773|<strong>Felags atkvøðugreiðsla</strong> (standard): bólkurin verður samdur og velur teir grunaðu á telefonini.
+774|<strong>Loynilig atkvøðugreiðsla</strong>: telefonin gongur úr hond í hond.
+775|Kunngjørt tal av grunaðum (K): teir K spælararnir við flestum atkvøðum verða skuldsettir. Javnt við markið: teir javnu fáa ivan til góðar.
+776|Ókent tal: hvør spælari, sum meira enn helvtin av atkvøðandi nevna, verður skuldsettur.
+777|Blankar atkvøður telja ikki. Tú kanst sum standard ikki atkvøða fyri tær sjálvum.
+778|Borgarstjóri í spælinum: atkvøðan telur dupult, sjálvvirkandi og uttan at avdúka, hvør hann er.
+779|Hevnd
+780|Valfrí. Spurningur meirilutans verður tá fjaldur til eftir atkvøðugreiðsluna. Hvør avdúkaður grunaður (Falskarin og Kamelónin íroknað) roynir at gita hann; bólkurin metir, um tað er nóg tætt. Eydnast: +{pts} stig.
+781|Uttan Hevnd verður spurningur meirilutans vístur undir kjakinum.
+782|Stig
+783|Hvør avdúkaður grunaður: +{pts} til hvønn lim í meirilutanum (loynilig atkvøðugreiðsla: +1 fyri hvønn grunaðan, tú nevndi).
+784|Spæl uttan átrokara, rætt funnið: +{pts} til meirilutan.
+785|Grunaður ikki avdúkaður: +{pts}.
+786|Eydnað hevnd: +{pts}.
+787|Skuldsettur Narri: +{bouffon}. Ikki skuldsettur Marionett: +{pantin}.
+788|Svikari: +{pts} um ikki skuldsettur, +{per} fyri hvønn sakleysan skuldsettan við órøttum (í mesta lagi {max}). Eingin Hevnd: kendi longu spurningin.
+789|Skeiv skulding: 0. Uppgivið spæl: eingi stig.
+790|Klók javnvág
+791|Tendrað sum standard, kann sløkkjast í víðkaðu stillingunum. Hon broytir ongantíð reglurnar og avdúkar einki.
+792|<strong>Viðmæld uppseting</strong> eftir tali av spælarum: 1 átrokari upp til 6, 2 upp til 11, 3 omanfyri (tillagað eftir støði bólksins).
+793|<strong>Javnvágsmátari</strong>: meting av møguleikum meirilutans við valdu uppsetingini, við ráðum til at javnviga. Máløki: meirilutin vinnur 45 til 70 % av spølunum.
+794|<strong>Sjálvvirkandi javnviging</strong>: uttan fyri økið skjýtur ein knøttur upp ta minstu broytingina (ein til tríggjar stillingar: átrokarar, leiklutur, torleiki, tilbrigdi…), ið førir spælið aftur í økið. Einki verður nýtt uttan títt samtykki; spælarar, pakkar og háttur broytast ikki.
+795|<strong>Lagaður torleiki</strong>: um tykkara bólkur næstan altíð avdúkar átrokararnar, koma fínari pør oftari; um tit ofta verða narraði, koma lættari.
+796|<strong>Rættvís býting</strong>: ein spælari, ið júst hevur verið átrokari ella havt ein leiklut, hevur minni møguleika at fáa tað aftur beinanvegin. Lutakastið er framvegis tilvildarligt.
+797|Árstíðarsøvn
+798|Halloween, jól, summar, skúlabyrjan og vetrar- og várfríggjar hava hvør sítt spurningasavn, ókeypis í síni árstíð (dagfesting á eindini) og við alt árið í „Lat alt upp“. Heimaskíggin skiftir útsjónd í árstíðini; temað kann sløkkjast í Stillingum.
+799|Spegilsumfør
+800|Summi pør eru bert ólík í einum smálutti („gerandisdagar“ / „í vikuskiftinum“). Tey verða bert merkt við avdúkingina. Hvussu ofta tey koma, verður sett í víðkaðu stillingunum.
+@fa
+701|{n} بازیکن
+702|رها کردن
+703|جلسهٔ بقا در جریان است
+704|{n} بازمانده
+705|{n} بازمانده
+706|پایان
+707|داده‌ها تعمیر شد
+708|بخشی از داده‌های محلی خوانا نبود و بازنشانی شد.
+709|مجموعهٔ فصلی
+710|رایگان {dates}.
+711|بازی کن
+712|همان گروه، همان قوانین
+713|منو
+714|بازی رها شود؟
+715|در امتیازها و آمار حساب نمی‌شود.
+716|جلسهٔ بقا تمام شود؟
+717|جان‌های فعلی پاک می‌شوند. بازی‌های انجام‌شده در آمار می‌مانند.
+718|پخش کارت
+719|جواب‌ها
+720|بحث
+721|رأی‌گیری
+722|نتایج
+723|فقط یک گوشی
+724|دست‌به‌دست می‌چرخد. هر کس مخفیانه کارتش را می‌بیند و بعد پنهانش می‌کند.
+725|تقریباً همان سؤال
+726|تقریباً همه یک سؤال می‌گیرند. یک یا چند بازیکن سؤال دیگری می‌گیرند که خیلی شبیه است. خودشان نمی‌دانند.
+727|بلند جواب بده
+728|هر کس جوابش را می‌گوید بی‌آنکه هرگز سؤالش را بخواند. جواب عجیب ممکن است بی‌گناه باشد.
+729|بحث کنید، رأی بدهید
+730|بفهمید چه کسی پرت بود. بعد همه‌چیز افشا می‌شود: نقش‌ها، سؤال‌ها، امتیازها. یک بازی = یک دور.
+731|اسلاید {i} از {n}
+732|برگشت
+733|برویم
+734|تمام
+735|بعدی
+736|هدف
+737|ایده
+738|اکثریت مخفیانه یک سؤال می‌گیرند. یک یا چند <strong>نفوذی</strong> سؤال دیگری می‌گیرند که خیلی شبیه است، بی‌آنکه بدانند. همه بلند جواب می‌دهند بی‌آنکه سؤالشان را بگویند. گروه بحث می‌کند و بعد رأی می‌دهد تا پرت‌ها را افشا کند.
+739|<strong>۳ تا ۱۶ بازیکن، فقط یک گوشی. یک بازی = فقط یک دور.</strong> بعد: دوباره بازی، تغییر قوانین یا پایان.
+740|سؤالت را فراموش کردی؟ در طول جواب‌ها و بحث، «دوباره دیدن سؤالم» به یک بازیکن اجازه می‌دهد کارتش را تنهایی ببیند، مثل زمان پخش کارت. زمان‌سنج بحث در این فاصله متوقف می‌شود.
+741|حالت‌ها
+742|تعداد نفوذی‌ها اعلام می‌شود.
+743|حالت پیش‌فرض. نفوذی‌های معمولی نمی‌دانند نفوذی‌اند.
+744|صفر، یک یا چند نفوذی. هیچ‌کس نمی‌داند.
+745|تعداد نفوذی‌ها قرعه‌کشی می‌شود و هرگز اعلام نمی‌شود. در رأی‌گیری، «نفوذی‌ای نیست» جواب معتبری است: اگر اکثریت درست حدس بزند می‌برد.
+746|۵ ثانیه برای جواب، ۲۰ ثانیه برای بحث.
+747|هر بازیکن برای جواب یک زمان‌سنج دارد؛ وقتی تمام شد، نوبت نفر بعد است. مدت‌ها پیش از بازی تنظیم می‌شوند.
+748|۳ جان، چند بازی، یک بازمانده.
+749|جلسهٔ بقا بازی‌های مستقل را پشت هم می‌چیند. همه با ۳ جان شروع می‌کنند.
+750|مظنون افشا شد: ‎−1 جان.
+751|بی‌گناهِ اشتباهی متهم‌شده: ‎−1 جان.
+752|دلقکی که متهم شود چیزی از دست نمی‌دهد: هدفش همین بود.
+753|با ۰ جان تماشاگر می‌شوی: گوش می‌دهی، اما دیگر رأی نمی‌دهی.
+754|جلسه وقتی تمام می‌شود که کمتر از ۳ بازیکن بمانند. کسی که بیشترین جان را دارد می‌برد؛ در تساوی، کسی که کمتر متهم شده، بعد کسی که امتیاز بیشتری دارد. تساوی کامل: برد مشترک.
+755|پیش از رأی‌گیری هیچ سؤالی نشان داده نمی‌شود.
+756|مثل حالت عادی، اما سؤال اکثریت هرگز پیش از رأی‌گیری افشا نمی‌شود. پس نفوذی‌ها هیچ‌وقت نمی‌فهمند نفوذی‌اند: همه فقط می‌توانند به جواب‌ها و بحث تکیه کنند. متهم کردن خیلی سخت‌تر است.
+757|برای کار کردنش نیازی به انتقام نیست. اگر فعال باشد، اضافه می‌شود: مظنون‌های افشاشده باز هم سعی می‌کنند سؤال را حدس بزنند.
+758|گونهٔ کور را می‌شود در تنظیمات پیشرفتهٔ حالت‌های دیگر (آشوب، برق‌آسا، بقا) هم روشن کرد.
+759|نفوذی بقیه را آلوده می‌کند.
+760|از ۵ بازیکن. در شروع فقط یک بازیکن سؤال نفوذی‌ها را دارد: <strong>بیمار صفر</strong>، که خودش می‌داند.
+761|بازی چند دور جواب دارد: در هر دور، همه یک جواب تازه می‌دهند.
+762|بین دورها همه چشم‌ها را می‌بندند؛ بیمار صفر گوشی را برمی‌دارد و یک بازیکن را آلوده می‌کند. بعد همه دوباره کارتشان را نگاه می‌کنند: آلوده سؤال تازه‌اش را کشف می‌کند و از این به بعد برای ویروس بازی می‌کند.
+763|در پایان هر دور (جز آخری)، <strong>آزمایش</strong>: گروه می‌تواند کسی را که فکر می‌کند بیمار صفر است نام ببرد، یا رد کند. پیدا شد: همه‌گیری متوقف می‌شود، دیگر آلودگی نیست، فقط افشای آلوده‌ها می‌ماند. اشتباه: بیمار صفر ‎+1 می‌گیرد.
+764|هیچ‌کس دو بار آلوده نمی‌شود: بیمار صفر همیشه یک بازیکن سالم را انتخاب می‌کند.
+765|۱ آلوده‌سازی تا ۶ بازیکن، ۲ تا ۱۰، ۳ بیشتر از آن. تعداد آلوده‌هایی که باید افشا شوند اعلام می‌شود.
+766|امتیاز: مثل نفوذی‌ها (‎+2 برای هر آلودهٔ افشانشده)، و ‎+{pts} برای بیمار صفر به ازای هر آلوده‌ای که هرگز افشا نشود.
+767|سرنخ ارزشمند: جوابی که از یک دور به دور بعد مسیرش عوض شود.
+768|نقش‌ها (اختیاری)
+769|به‌طور پیش‌فرض خاموش. ده نقش در سه خانواده، هر کدام با رنگ خودش. آفتاب‌پرست هنگام پخش کارت خانواده‌ای را انتخاب می‌کند و کارتش رنگ طرف انتخاب‌شده را می‌گیرد.
+770|{max} با {n}
+771|تعداد نقش‌ها بر اساس اندازهٔ گروه محدود می‌شود تا بازی روشن بماند: {list} بازیکن. دکمهٔ «ساخت نقش‌های متعادل» ترکیبی در این محدوده قرعه می‌کشد که در محدودهٔ متعادل بماند.
+772|رأی‌گیری
+773|<strong>رأی جمعی</strong> (پیش‌فرض): گروه به توافق می‌رسد و مظنون‌ها را در گوشی انتخاب می‌کند.
+774|<strong>رأی مخفی</strong>: گوشی دست‌به‌دست می‌چرخد.
+775|تعداد مظنون‌های اعلام‌شده (K): K بازیکنی که بیشترین رأی را دارند متهم می‌شوند. تساوی در مرز: افراد مساوی از شک بهره می‌برند.
+776|تعداد نامعلوم: هر بازیکنی که بیش از نیمی از رأی‌دهندگان نامش را ببرند متهم می‌شود.
+777|رأی ممتنع حساب نمی‌شود. به‌طور پیش‌فرض نمی‌شود به خود رأی داد.
+778|شهردار در بازی: رأیش دو برابر حساب می‌شود، خودکار و بی‌آنکه معلوم شود کیست.
+779|انتقام
+780|اختیاری. در این صورت سؤال اکثریت تا بعد از رأی‌گیری پنهان می‌ماند. هر مظنون افشاشده (از جمله شیاد و آفتاب‌پرست) سعی می‌کند حدسش بزند؛ گروه قضاوت می‌کند که به اندازهٔ کافی نزدیک است یا نه. موفقیت: ‎+{pts} امتیاز.
+781|بدون انتقام، سؤال اکثریت در طول بحث نشان داده می‌شود.
+782|امتیازها
+783|هر مظنون افشاشده: ‎+{pts} برای هر عضو اکثریت (رأی مخفی: ‎+1 برای هر مظنونی که نام بردی).
+784|بازی بدون نفوذی که درست تشخیص داده شود: ‎+{pts} برای اکثریت.
+785|مظنون افشانشده: ‎+{pts}.
+786|انتقام موفق: ‎+{pts}.
+787|دلقک متهم‌شده: ‎+{bouffon}. عروسک خیمه‌شب‌بازیِ متهم‌نشده: ‎+{pantin}.
+788|خائن: ‎+{pts} اگر متهم نشود، ‎+{per} به ازای هر بی‌گناهِ اشتباهی متهم‌شده (حداکثر {max}). بدون انتقام: از قبل سؤال را می‌دانست.
+789|اتهام اشتباه: ۰. بازی رهاشده: بدون امتیاز.
+790|متعادل‌سازی هوشمند
+791|به‌طور پیش‌فرض روشن، در تنظیمات پیشرفته خاموش می‌شود. هرگز قوانین را تغییر نمی‌دهد و چیزی را فاش نمی‌کند.
+792|<strong>تنظیم پیشنهادی</strong> بر اساس تعداد بازیکنان: ۱ نفوذی تا ۶ نفر، ۲ تا ۱۱، ۳ بیشتر از آن (متناسب با سطح گروه).
+793|<strong>نشانگر تعادل</strong>: برآورد شانس اکثریت با تنظیم انتخاب‌شده، همراه با پیشنهادهایی برای متعادل کردن. محدودهٔ هدف: اکثریت ۴۵ تا ۷۰٪ بازی‌ها را می‌برد.
+794|<strong>متعادل‌سازی خودکار</strong>: بیرون از محدوده، یک دکمه کوچک‌ترین تغییر (یک تا سه تنظیم: نفوذی‌ها، نقش، سختی، گونه…) را پیشنهاد می‌دهد که بازی را به محدوده برگرداند. هیچ‌چیز بدون تأیید تو اعمال نمی‌شود؛ بازیکنان، بسته‌ها و حالت تغییر نمی‌کنند.
+795|<strong>سختی تطبیقی</strong>: اگر گروه شما تقریباً همیشه نفوذی‌ها را افشا می‌کند، جفت‌های ظریف‌تر بیشتر می‌آیند؛ اگر زیاد گول می‌خورد، ساده‌ترها.
+796|<strong>توزیع منصفانه</strong>: بازیکنی که تازه نفوذی بوده یا نقش داشته، احتمال کمتری دارد بلافاصله دوباره آن را بگیرد. قرعه همچنان تصادفی است.
+797|مجموعه‌های فصلی
+798|هالووین، کریسمس، تابستان، بازگشایی مدارس و تعطیلات زمستانی و بهاری هر کدام مجموعه سؤال خودشان را دارند، رایگان در فصل خودشان (تاریخ دستگاه) و تمام سال جزو «باز کردن همه». صفحهٔ اصلی در طول فصل ظاهرش را عوض می‌کند؛ تم را می‌شود در تنظیمات خاموش کرد.
+799|دورهای آینه‌ای
+800|بعضی جفت‌ها فقط در یک جزئیات فرق دارند («وسط هفته» / «آخر هفته»). فقط هنگام افشا مشخص می‌شوند. فراوانی‌شان در تنظیمات پیشرفته تنظیم می‌شود.
