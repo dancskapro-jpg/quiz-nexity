@@ -1,0 +1,404 @@
+@ca
+201|intrusos amb rol: {list}
+202|rol solitari: {list}
+203|rols solitaris: {list}
+204|investigador: {list}
+205|investigadors: {list}
+206|{n} Camaleó
+207|{n} Camaleons
+208|Majoria, sense rol
+209|{name} (investigador, majoria)
+210|Majoria o intrús (sorteig secret)
+211|Intrús
+212|{name} (intrús amb rol)
+213|{name} (rol solitari)
+214|{name} (tria bàndol)
+215|<strong>{n}</strong> de la majoria
+216|inclosos {list}
+217|de 0 a {max}
+218|<strong>{range}</strong> intrusos
+219|<strong>{n}</strong> intrús
+220|<strong>{count}</strong> intrusos
+221|no ho sap
+222|no ho saben
+223|<strong>{n}</strong> intrús amb rol
+224|<strong>{count}</strong> intrusos amb rol
+225|<strong>{n}</strong> solitari
+226|<strong>{n}</strong> Camaleó
+227|<strong>{n}</strong> Camaleons
+228|tria bàndol
+229|Qui hi ha
+230|{n} jugadors
+231|Un punt = un jugador. Qui té què es sorteja a l’inici.
+232|Reequilibrar automàticament
+233|Cap petit ajust no n’hi ha prou: prova una altra combinació de rols o un altre mode.
+234|{n} de cada 10
+235|Reequilibrar la partida
+236|La majoria guanyaria aproximadament <strong>{before}</strong> partides. Amb aquest canvi: <strong>{after}</strong>.
+237|La majoria guanyaria aproximadament <strong>{before}</strong> partides. Amb aquests canvis: <strong>{after}</strong>.
+238|Els jugadors, els packs i el mode no canvien.
+239|Mantenir la meva configuració
+240|Aplicar
+241|Configuració reequilibrada.
+242|Serà contagiat durant la partida
+243|Majoria
+244|El virus
+245|Composició
+246|1 pacient zero i {n} contagi
+247|1 pacient zero i {n} contagis
+248|<strong>1</strong> pacient zero <span class="muted">té la pregunta dels intrusos i ho sap</span>
+249|<strong>{n}</strong> contagi <span class="muted">un entre cada ronda</span>
+250|<strong>{n}</strong> contagis <span class="muted">un entre cada ronda</span>
+251|<strong>{n}</strong> es quedarà sa
+252|<strong>{count}</strong> es quedaran sans
+253|Com funciona
+254|<strong>Repartiment.</strong> El pacient zero rep la pregunta dels intrusos; tots els altres, la de la majoria.
+255|<strong>{n} rondes de respostes.</strong> A cada ronda, tothom dona una resposta nova.
+256|<strong>Contagi.</strong> Entre dues rondes, tothom tanca els ulls; el pacient zero agafa el mòbil i contagia un jugador. Després tothom torna a mirar la seva carta: el contagiat descobreix la seva nova pregunta.
+257|<strong>Votació.</strong> Heu de desemmascarar els {n} contagiats. Una resposta que canvia de rumb entre dues rondes és una pista!
+258|1 contagi fins a 6 jugadors, 2 fins a 10, 3 a partir d’aquí. Sense rols especials en aquest mode.
+259|Objectiu:
+260|Exemple
+261|Poder
+262|Victòria
+263|Bo de saber
+264|Treure
+265|Afegir
+266|L’Alcalde necessita el vot secret: el seu vot compta doble sense que ningú ho sàpiga.
+267|Passar al vot secret
+268|Vot secret activat.
+269|El Vident sap el nombre d’intrusos: només serveix si aquest nombre és secret (mode Caos o un Camaleó en joc).
+270|També es treu el Vident: sense Camaleó, el nombre d’intrusos és conegut.
+271|{n} rol com a màxim amb {players} jugadors: treu-ne un primer.
+272|{n} rols com a màxim amb {players} jugadors: treu-ne un primer.
+273|No es poden sortejar rols amb aquesta configuració: afegeix jugadors o canvia el nombre d’intrusos.
+274|cap
+275|Quants intrusos?
+276|Es sorteja a cada partida, entre 0 i {max}. Ningú no sap quants n’hi ha.
+277|Quants intrusos en Caos
+278|Les barres mostren les probabilitats de 0, 1, 2… intrusos.
+279|Reben una pregunta diferent… sense saber-ho.
+280|Nombre d’intrusos
+281|{n} intrús (recomanat)
+282|{count} intrusos (recomanat)
+283|recomanat
+284|Com juga {name}?
+285|Un menys
+286|Un més
+287|Toca un rol per afegir-lo, <strong>?</strong> per veure com es juga.
+288|Rols sortejats a l’atzar
+289|Equilibrat per a {n} jugadors. Toca un rol per veure com es juga.
+290|Tornar a sortejar
+291|Reequilibrar
+292|Qui juga contra qui?
+293|Com jugar
+294|Simple
+295|Intrusos, sense poders.
+296|Amb rols
+297|Tu tries.
+298|Sorpresa
+299|Rols a l’atzar.
+300|Tots
+@ro
+201|intruși cu rol: {list}
+202|rol solitar: {list}
+203|roluri solitare: {list}
+204|anchetator: {list}
+205|anchetatori: {list}
+206|{n} Cameleon
+207|{n} Cameleoni
+208|Majoritate, fără rol
+209|{name} (anchetator, majoritate)
+210|Majoritate sau intrus (tragere secretă)
+211|Intrus
+212|{name} (intrus cu rol)
+213|{name} (rol solitar)
+214|{name} (își alege tabăra)
+215|<strong>{n}</strong> din majoritate
+216|inclusiv {list}
+217|de la 0 la {max}
+218|<strong>{range}</strong> intruși
+219|<strong>{n}</strong> intrus
+220|<strong>{count}</strong> intruși
+221|nu știe
+222|nu știu
+223|<strong>{n}</strong> intrus cu rol
+224|<strong>{count}</strong> intruși cu rol
+225|<strong>{n}</strong> solitar
+226|<strong>{n}</strong> Cameleon
+227|<strong>{n}</strong> Cameleoni
+228|își alege tabăra
+229|Cine e în joc
+230|{n} jucători
+231|Un punct = un jucător. Cine primește ce se trage la sorți la început.
+232|Reechilibrează automat
+233|Nicio ajustare simplă nu ajunge: încearcă alt amestec de roluri sau alt mod.
+234|{n} din 10
+235|Reechilibrează jocul
+236|Majoritatea ar câștiga cam <strong>{before}</strong> jocuri. Cu această schimbare: <strong>{after}</strong>.
+237|Majoritatea ar câștiga cam <strong>{before}</strong> jocuri. Cu aceste schimbări: <strong>{after}</strong>.
+238|Jucătorii, pachetele și modul rămân la fel.
+239|Păstrează setările mele
+240|Aplică
+241|Setări reechilibrate.
+242|Va fi infectat în timpul jocului
+243|Majoritate
+244|Virusul
+245|Componență
+246|1 pacient zero și {n} infectare
+247|1 pacient zero și {n} infectări
+248|<strong>1</strong> pacient zero <span class="muted">are întrebarea intrușilor și știe asta</span>
+249|<strong>{n}</strong> infectare <span class="muted">câte una între runde</span>
+250|<strong>{n}</strong> infectări <span class="muted">câte una între runde</span>
+251|<strong>{n}</strong> va rămâne sănătos
+252|<strong>{count}</strong> vor rămâne sănătoși
+253|Cum se joacă
+254|<strong>Împărțirea.</strong> Pacientul zero primește întrebarea intrușilor, toți ceilalți primesc întrebarea majorității.
+255|<strong>{n} runde de răspunsuri.</strong> În fiecare rundă, fiecare dă un răspuns nou.
+256|<strong>Infectarea.</strong> Între două runde, toți închid ochii; pacientul zero ia telefonul și infectează un jucător. Apoi toți își revăd cartea: infectatul își descoperă noua întrebare.
+257|<strong>Votul.</strong> Trebuie să-i demascați pe cei {n} infectați. Un răspuns care schimbă direcția între două runde e un indiciu!
+258|1 infectare până la 6 jucători, 2 până la 10, 3 peste. Fără roluri speciale în acest mod.
+259|Scop:
+260|Exemplu
+261|Putere
+262|Victorie
+263|Bine de știut
+264|Elimină
+265|Adaugă
+266|Primarul are nevoie de votul secret: votul lui contează dublu fără ca nimeni să știe.
+267|Treci la votul secret
+268|Vot secret activat.
+269|Văzătorul știe numărul de intruși: e util doar dacă acest număr e secret (modul Haos sau un Cameleon în joc).
+270|Și Văzătorul e eliminat: fără Cameleon, numărul de intruși e cunoscut.
+271|Maximum {n} rol cu {players} jucători: elimină mai întâi unul.
+272|Maximum {n} roluri cu {players} jucători: elimină mai întâi unul.
+273|Nu se pot trage roluri cu aceste setări: adaugă jucători sau schimbă numărul de intruși.
+274|niciunul
+275|Câți intruși?
+276|Tras la sorți la fiecare joc, între 0 și {max}. Nimeni nu știe câți.
+277|Câți intruși în Haos
+278|Barele arată șansele pentru 0, 1, 2… intruși.
+279|Primesc o întrebare diferită… fără să știe.
+280|Numărul de intruși
+281|{n} intrus (recomandat)
+282|{count} intruși (recomandat)
+283|recomandat
+284|Cum joacă {name}?
+285|Unul mai puțin
+286|Unul în plus
+287|Atinge un rol ca să-l adaugi, <strong>?</strong> ca să vezi cum se joacă.
+288|Roluri trase la sorți
+289|Echilibrat pentru {n} jucători. Atinge un rol ca să vezi cum se joacă.
+290|Trage din nou
+291|Reechilibrează
+292|Cine joacă împotriva cui?
+293|Cum se joacă
+294|Simplu
+295|Intruși, fără puteri.
+296|Cu roluri
+297|Alegi tu.
+298|Surpriză
+299|Roluri la întâmplare.
+300|Toate
+@cs
+201|vetřelci s rolí: {list}
+202|samostatná role: {list}
+203|samostatné role: {list}
+204|vyšetřovatel: {list}
+205|vyšetřovatelé: {list}
+206|{n} Chameleon
+207|{n} Chameleoni
+208|Většina, bez role
+209|{name} (vyšetřovatel, většina)
+210|Většina nebo vetřelec (tajné losování)
+211|Vetřelec
+212|{name} (vetřelec s rolí)
+213|{name} (samostatná role)
+214|{name} (volí stranu)
+215|<strong>{n}</strong> ve většině
+216|včetně: {list}
+217|0 až {max}
+218|<strong>{range}</strong> vetřelců
+219|<strong>{n}</strong> vetřelec
+220|<strong>{count}</strong> vetřelců
+221|neví to
+222|nevědí to
+223|<strong>{n}</strong> vetřelec s rolí
+224|<strong>{count}</strong> vetřelců s rolí
+225|<strong>{n}</strong> samotář
+226|<strong>{n}</strong> Chameleon
+227|<strong>{n}</strong> Chameleoni
+228|volí stranu
+229|Kdo hraje
+230|{n} hráčů
+231|Jedna tečka = jeden hráč. Kdo dostane co, se losuje na začátku.
+232|Automaticky vyvážit
+233|Žádná jednoduchá úprava nestačí: zkus jinou kombinaci rolí nebo jiný režim.
+234|{n} z 10
+235|Vyvážit hru
+236|Většina by vyhrála zhruba <strong>{before}</strong> her. S touto změnou: <strong>{after}</strong>.
+237|Většina by vyhrála zhruba <strong>{before}</strong> her. S těmito změnami: <strong>{after}</strong>.
+238|Hráči, balíčky a režim zůstávají stejné.
+239|Ponechat moje nastavení
+240|Použít
+241|Nastavení vyváženo.
+242|Bude během hry nakažen
+243|Většina
+244|Virus
+245|Složení
+246|1 pacient nula a {n} nákaza
+247|1 pacient nula a {n} nákaz
+248|<strong>1</strong> pacient nula <span class="muted">má otázku vetřelců a ví to</span>
+249|<strong>{n}</strong> nákaza <span class="muted">jedna mezi každými koly</span>
+250|<strong>{n}</strong> nákaz <span class="muted">jedna mezi každými koly</span>
+251|<strong>{n}</strong> zůstane zdravý
+252|<strong>{count}</strong> zůstane zdravých
+253|Jak to probíhá
+254|<strong>Rozdání.</strong> Pacient nula dostane otázku vetřelců, všichni ostatní otázku většiny.
+255|<strong>{n} kol odpovědí.</strong> V každém kole dá každý novou odpověď.
+256|<strong>Nákaza.</strong> Mezi dvěma koly všichni zavřou oči; pacient nula vezme telefon a nakazí jednoho hráče. Pak se všichni znovu podívají na kartu: nakažený zjistí svou novou otázku.
+257|<strong>Hlasování.</strong> Musíte odhalit {n} nakažené. Odpověď, která mezi dvěma koly změní směr, je stopa!
+258|1 nákaza do 6 hráčů, 2 do 10, 3 nad. V tomto režimu nejsou speciální role.
+259|Cíl:
+260|Příklad
+261|Schopnost
+262|Vítězství
+263|Dobré vědět
+264|Odebrat
+265|Přidat
+266|Starosta potřebuje tajné hlasování: jeho hlas se počítá dvakrát, aniž by to kdo věděl.
+267|Přepnout na tajné hlasování
+268|Tajné hlasování zapnuto.
+269|Vidoucí zná počet vetřelců: hodí se jen tehdy, když je ten počet tajný (režim Chaos nebo Chameleon ve hře).
+270|Vidoucí se odebírá také: bez Chameleona je počet vetřelců známý.
+271|Max. {n} role s {players} hráči: nejdřív jednu odeber.
+272|Max. {n} rolí s {players} hráči: nejdřív jednu odeber.
+273|S tímto nastavením nelze losovat role: přidej hráče nebo změň počet vetřelců.
+274|žádný
+275|Kolik vetřelců?
+276|Losuje se v každé hře, mezi 0 a {max}. Nikdo neví kolik.
+277|Kolik vetřelců v Chaosu
+278|Sloupce ukazují pravděpodobnost 0, 1, 2… vetřelců.
+279|Dostanou jinou otázku… aniž by to věděli.
+280|Počet vetřelců
+281|{n} vetřelec (doporučeno)
+282|{count} vetřelců (doporučeno)
+283|doporučeno
+284|Jak hraje {name}?
+285|O jednoho méně
+286|O jednoho víc
+287|Klepni na roli a přidej ji, <strong>?</strong> ukáže, jak se hraje.
+288|Náhodně vylosované role
+289|Vyváženo pro {n} hráčů. Klepni na roli a uvidíš, jak se hraje.
+290|Losovat znovu
+291|Vyvážit
+292|Kdo hraje proti komu?
+293|Jak hrát
+294|Jednoduše
+295|Vetřelci bez schopností.
+296|S rolemi
+297|Vybereš si.
+298|Překvapení
+299|Náhodné role.
+300|Vše
+@da
+201|ubudne med rolle: {list}
+202|solorolle: {list}
+203|soloroller: {list}
+204|efterforsker: {list}
+205|efterforskere: {list}
+206|{n} Kamæleon
+207|{n} Kamæleoner
+208|Flertal, ingen rolle
+209|{name} (efterforsker, flertal)
+210|Flertal eller ubuden (hemmelig lodtrækning)
+211|Ubuden
+212|{name} (ubuden med rolle)
+213|{name} (solorolle)
+214|{name} (vælger side)
+215|<strong>{n}</strong> i flertallet
+216|inklusive {list}
+217|0 til {max}
+218|<strong>{range}</strong> ubudne
+219|<strong>{n}</strong> ubuden
+220|<strong>{count}</strong> ubudne
+221|ved det ikke
+222|ved det ikke
+223|<strong>{n}</strong> ubuden med rolle
+224|<strong>{count}</strong> ubudne med rolle
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kamæleon
+227|<strong>{n}</strong> Kamæleoner
+228|vælger side
+229|Hvem er med
+230|{n} spillere
+231|Én prik = én spiller. Hvem der får hvad, trækkes tilfældigt ved start.
+232|Genbalancér automatisk
+233|Ingen simpel justering er nok: prøv en anden blanding af roller eller en anden tilstand.
+234|{n} ud af 10
+235|Genbalancér spillet
+236|Flertallet ville vinde omkring <strong>{before}</strong> spil. Med denne ændring: <strong>{after}</strong>.
+237|Flertallet ville vinde omkring <strong>{before}</strong> spil. Med disse ændringer: <strong>{after}</strong>.
+238|Spillere, pakker og tilstand forbliver de samme.
+239|Behold min opsætning
+240|Anvend
+241|Opsætning genbalanceret.
+242|Bliver smittet under spillet
+243|Flertal
+244|Virussen
+245|Sammensætning
+246|1 patient nul og {n} smitte
+247|1 patient nul og {n} smitter
+248|<strong>1</strong> patient nul <span class="muted">har de ubudnes spørgsmål og ved det</span>
+249|<strong>{n}</strong> smitte <span class="muted">én mellem hver runde</span>
+250|<strong>{n}</strong> smitter <span class="muted">én mellem hver runde</span>
+251|<strong>{n}</strong> forbliver rask
+252|<strong>{count}</strong> forbliver raske
+253|Sådan foregår det
+254|<strong>Uddeling.</strong> Patient nul får de ubudnes spørgsmål, alle andre får flertallets.
+255|<strong>{n} runder med svar.</strong> I hver runde giver alle et nyt svar.
+256|<strong>Smitte.</strong> Mellem to runder lukker alle øjnene; patient nul tager telefonen og smitter en spiller. Derefter ser alle deres kort igen: den smittede opdager sit nye spørgsmål.
+257|<strong>Afstemning.</strong> I skal afsløre de {n} smittede. Et svar, der skifter retning mellem to runder, er et spor!
+258|1 smitte op til 6 spillere, 2 op til 10, 3 derover. Ingen særlige roller i denne tilstand.
+259|Mål:
+260|Eksempel
+261|Evne
+262|Sejr
+263|Godt at vide
+264|Fjern
+265|Tilføj
+266|Borgmesteren kræver hemmelig afstemning: vedkommendes stemme tæller dobbelt, uden at nogen ved det.
+267|Skift til hemmelig afstemning
+268|Hemmelig afstemning slået til.
+269|Seeren kender antallet af ubudne: kun nyttigt, hvis det antal er hemmeligt (Kaostilstand eller en Kamæleon i spil).
+270|Seeren fjernes også: uden Kamæleon er antallet af ubudne kendt.
+271|Højst {n} rolle med {players} spillere: fjern én først.
+272|Højst {n} roller med {players} spillere: fjern én først.
+273|Kan ikke trække roller med denne opsætning: tilføj spillere eller ændr antallet af ubudne.
+274|ingen
+275|Hvor mange ubudne?
+276|Trækkes tilfældigt hvert spil, mellem 0 og {max}. Ingen ved hvor mange.
+277|Hvor mange ubudne i Kaos
+278|Søjlerne viser chancerne for 0, 1, 2… ubudne.
+279|De får et andet spørgsmål… uden at vide det.
+280|Antal ubudne
+281|{n} ubuden (anbefalet)
+282|{count} ubudne (anbefalet)
+283|anbefalet
+284|Hvordan spiller {name}?
+285|Én mindre
+286|Én mere
+287|Tryk på en rolle for at tilføje den, <strong>?</strong> for at se, hvordan den spilles.
+288|Tilfældigt trukne roller
+289|Balanceret til {n} spillere. Tryk på en rolle for at se, hvordan den spilles.
+290|Træk igen
+291|Genbalancér
+292|Hvem spiller mod hvem?
+293|Sådan spiller du
+294|Enkel
+295|Ubudne uden evner.
+296|Med roller
+297|Du vælger.
+298|Overraskelse
+299|Tilfældige roller.
+300|Alle

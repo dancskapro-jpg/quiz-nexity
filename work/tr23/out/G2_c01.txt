@@ -1,0 +1,404 @@
+@nb
+1|Avslutt spillet
+2|Avslutte spillet?
+3|Det blir avbrutt: ingen poeng, ingen statistikk.
+4|Avslutt
+5|Spill videre
+6|{n} mistenkt å avsløre
+7|{n} mistenkte å avsløre
+8|Ukjent antall mistenkte, kanskje ingen
+9|Mellom {min} og {max} mistenkte
+10|Kort {i} av {n}
+11|Runde {round} · kort {i} / {n}
+12|Kort {i} / {n}
+13|Gi telefonen til
+14|Alle andre, se bort.
+15|Jeg er {name}
+16|Vis kortet mitt
+17|Trykk for å se kortet ditt.
+18|Skjønner
+19|Kameleon · {family}
+20|Du velger
+21|Gå over til motstanderne
+22|Gå over til flertallet
+23|Endelig valg. Du ser bare ett spørsmål.
+24|Spørsmålet ditt
+25|Runde {round} / {rounds} · du er fortsatt frisk: spørsmålet ditt endres ikke.
+26|Svar høyt uten å lese opp spørsmålet ditt.
+27|DU ER SMITTET!
+28|FORTSATT SMITTET
+29|Spørsmålet ditt er ikke det samme som de andres … og det vet du.
+30|Runde {round} / {rounds}.
+31|Etter denne runden, mens alle lukker øynene, smitter du en spiller ({n} smitte igjen).
+32|Etter denne runden, mens alle lukker øynene, smitter du en spiller ({n} smitter igjen).
+33|Ingen flere smitter: beskytt de smittede til avstemningen.
+34|Pasient null valgte deg. Spørsmålet ditt har nettopp endret seg.
+35|Nå spiller du for viruset: ikke bli avslørt, og endre svaret ditt i det stille.
+36|Runde {round} / {rounds}. Spørsmålet ditt er fortsatt virusets.
+37|Virus
+38|Ingen mistenkte å avsløre.
+39|mistenkt å avsløre.
+40|mistenkte å avsløre.
+41|Inkludert inntrengere, motstanderroller og Kameleoner som har gått over til inntrengerne.
+42|Du har gått over til <strong>motstanderne</strong>: du er en mistenkt som skal avsløres.
+43|Du har gått over til <strong>flertallet</strong>.
+44|Tre mulige svar på flertallets spørsmål
+45|Gjett temaet og finn på et troverdig svar. Du kan svare først.
+46|Ditt tvungne svar
+47|Si det ord for ord når det er din tur, og forsvar deg. Hvis ingen anklager deg, vinner du.
+48|Talerekkefølge
+49|Blind
+50|Runde {round} / {rounds}
+51|Svar {i} / {n}
+52|Høyt. Ikke si spørsmålet ditt.
+53|Svar (valgfritt)
+54|F.eks. 12 minutter
+55|Siste svar
+56|Svar gitt
+57|Tiden er ute for {name}.
+58|Testing · runde {round}
+59|Hvem er pasient null?
+60|Snakk litt om det, og velg en mistenkt sammen.
+61|Hvis det er pasient null, stopper epidemien: ingen flere smitter, dere må bare finne den smittede.
+62|Hvis det er pasient null, stopper epidemien: ingen flere smitter, dere må bare finne de {n} smittede.
+63|Hvis det er pasient null, er ingen smittet ennå: dere vinner med en gang.
+64|Hvis dere tar feil, får vedkommende 1 poeng.
+65|Pasient null?
+66|{n} smitte igjen hvis dere ikke finner vedkommende.
+67|{n} smitter igjen hvis dere ikke finner vedkommende.
+68|Hopp over
+69|Test {name}
+70|Velg en mistenkt
+71|Positiv test
+72|{name} var pasient null!
+73|Epidemien stopper: ingen flere smitter.
+74|Én smittet gjenstår å avsløre i avstemningen.
+75|{n} smittede gjenstår å avsløre i avstemningen.
+76|Ingen var smittet: spillet er vunnet.
+77|Negativ test
+78|Det er ikke {name}
+79|Pasient null er fortsatt på frifot … og får 1 poeng. Obs: {name} kan likevel ha blitt smittet.
+80|Gå til smitte
+81|Siste debatt
+82|Se resultatene
+83|Smitte {i} / {n}
+84|Alle lukker øynene
+85|Pasient null, og bare vedkommende, åpner øynene, tar telefonen og trykker på knappen.
+86|Helt stille: hold øynene lukket til signalet.
+87|Jeg er pasient null
+88|Pasient null
+89|Hvem vil du smitte?
+90|Den du velger får spørsmålet ditt og går over på din side. Vedkommende oppdager det når kortet vises igjen.
+91|allerede smittet
+92|Ingen lyd, ingen vibrasjon: ingen hører valget ditt.
+93|Legg fra deg telefonen og lukk øynene
+94|Om noen sekunder kan alle åpne øynene igjen.
+95|Alle sjekker kortet sitt
+96|Alle åpner øynene
+97|Alle ser kortet sitt igjen: et spørsmål kan ha endret seg …
+98|Debatt
+99|Flertallets spørsmål
+100|Hvis det ikke var ditt … var du helt på jordet.
+@fi
+1|Lopeta peli
+2|Lopetetaanko peli?
+3|Peli keskeytetään: ei pisteitä, ei tilastoja.
+4|Lopeta
+5|Jatka pelaamista
+6|{n} epäilty paljastettavana
+7|{n} epäiltyä paljastettavana
+8|Epäiltyjen määrä tuntematon, ehkä ei yhtään
+9|{min}–{max} epäiltyä
+10|Kortti {i}/{n}
+11|Kierros {round} · kortti {i} / {n}
+12|Kortti {i} / {n}
+13|Anna puhelin pelaajalle
+14|Muut, älkää katsoko.
+15|Olen {name}
+16|Näytä korttini
+17|Napauta paljastaaksesi korttisi.
+18|Selvä
+19|Kameleontti · {family}
+20|Sinä valitset
+21|Liity vastapuoleen
+22|Liity enemmistöön
+23|Lopullinen valinta. Näet vain yhden kysymyksen.
+24|Kysymyksesi
+25|Kierros {round} / {rounds} · olet yhä terve: kysymyksesi ei muutu.
+26|Vastaa ääneen lukematta kysymystäsi.
+27|SAIT TARTUNNAN!
+28|YHÄ TARTUNNAN SAANUT
+29|Kysymyksesi ei ole sama kuin muilla… ja tiedät sen.
+30|Kierros {round} / {rounds}.
+31|Tämän kierroksen jälkeen, kun kaikki sulkevat silmänsä, tartutat yhden pelaajan ({n} tartunta jäljellä).
+32|Tämän kierroksen jälkeen, kun kaikki sulkevat silmänsä, tartutat yhden pelaajan ({n} tartuntaa jäljellä).
+33|Tartuntoja ei ole enää: suojele tartuttamiasi äänestykseen asti.
+34|Potilas nolla valitsi sinut. Kysymyksesi vaihtui juuri.
+35|Pelaat nyt viruksen puolella: älä paljastu ja muuta vastaustasi huomaamatta.
+36|Kierros {round} / {rounds}. Kysymyksesi on yhä viruksen kysymys.
+37|Virus
+38|Ei paljastettavia epäiltyjä.
+39|epäilty paljastettavana.
+40|epäiltyä paljastettavana.
+41|Mukaan lukien tunkeilijat, vastapuolen roolit ja tunkeilijoihin liittyneet Kameleontit.
+42|Liityit <strong>vastapuoleen</strong>: olet paljastettava epäilty.
+43|Liityit <strong>enemmistöön</strong>.
+44|Kolme mahdollista vastausta enemmistön kysymykseen
+45|Arvaa aihe ja keksi uskottava vastaus. Voit vastata ensimmäisenä.
+46|Pakotettu vastauksesi
+47|Sano se sanasta sanaan vuorollasi ja puolusta sitten itseäsi. Jos kukaan ei syytä sinua, voitat.
+48|Puhejärjestys
+49|Sokkona
+50|Kierros {round} / {rounds}
+51|Vastaus {i} / {n}
+52|Ääneen. Älä kerro kysymystäsi.
+53|Vastaus (valinnainen)
+54|Esim. 12 minuuttia
+55|Viimeisin vastaus
+56|Vastaus annettu
+57|Aika loppui pelaajalta {name}.
+58|Testaus · kierros {round}
+59|Kuka on potilas nolla?
+60|Keskustelkaa hetki ja valitkaa sitten yhdessä epäilty.
+61|Jos se on potilas nolla, epidemia pysähtyy: ei enää tartuntoja, teidän tarvitsee vain löytää tartunnan saanut.
+62|Jos se on potilas nolla, epidemia pysähtyy: ei enää tartuntoja, teidän tarvitsee vain löytää {n} tartunnan saanutta.
+63|Jos se on potilas nolla, kukaan ei ole vielä saanut tartuntaa: voitatte heti.
+64|Jos olette väärässä, hän saa 1 pisteen.
+65|Potilas nolla?
+66|{n} tartunta jäljellä, jos ette löydä häntä.
+67|{n} tartuntaa jäljellä, jos ette löydä häntä.
+68|Ohita
+69|Testaa {name}
+70|Valitse epäilty
+71|Positiivinen testi
+72|{name} oli potilas nolla!
+73|Epidemia pysähtyy: ei enää tartuntoja.
+74|Yksi tartunnan saanut on vielä paljastettava äänestyksessä.
+75|{n} tartunnan saanutta on vielä paljastettava äänestyksessä.
+76|Kukaan ei ollut saanut tartuntaa: peli on voitettu.
+77|Negatiivinen testi
+78|Se ei ole {name}
+79|Potilas nolla on yhä vapaana… ja saa 1 pisteen. Varo: {name} on voinut silti saada tartunnan.
+80|Siirry tartuntaan
+81|Loppukeskustelu
+82|Näytä tulokset
+83|Tartunta {i} / {n}
+84|Kaikki sulkevat silmänsä
+85|Potilas nolla, ja vain hän, avaa silmänsä, ottaa puhelimen ja napauttaa painiketta.
+86|Hiljaa: pitäkää silmät kiinni merkkiin asti.
+87|Olen potilas nolla
+88|Potilas nolla
+89|Kenet tartutat?
+90|Valitsemasi saa kysymyksesi ja siirtyy puolellesi. Hän huomaa sen, kun näkee korttinsa uudelleen.
+91|jo tartunnan saanut
+92|Ei ääntä, ei värinää: kukaan ei kuule valintaasi.
+93|Laske puhelin ja sulje silmäsi
+94|Muutaman sekunnin päästä kaikki voivat avata silmänsä.
+95|Kaikki tarkistavat korttinsa
+96|Kaikki avaavat silmänsä
+97|Kaikki katsovat korttinsa uudelleen: jokin kysymys on ehkä muuttunut…
+98|Keskustelu
+99|Enemmistön kysymys
+100|Jos se ei ollut sinun… olit aivan aiheen ohi.
+@hu
+1|Kilépés a játékból
+2|Kilépsz a játékból?
+3|A játék félbemarad: se pont, se statisztika.
+4|Kilépés
+5|Játék folytatása
+6|{n} gyanúsítottat kell leleplezni
+7|{n} gyanúsítottat kell leleplezni
+8|Ismeretlen számú gyanúsított, talán egy sem
+9|{min}–{max} gyanúsított
+10|{i}. kártya / {n}
+11|{round}. kör · {i}. kártya / {n}
+12|Kártya {i} / {n}
+13|Add át a telefont neki:
+14|Mindenki más, ne nézzen ide.
+15|Én vagyok {name}
+16|Kártyám felfedése
+17|Koppints a kártyád felfedéséhez.
+18|Értem
+19|Kaméleon · {family}
+20|Te döntesz
+21|Csatlakozás az ellenfelekhez
+22|Csatlakozás a többséghez
+23|Végleges döntés. Csak egy kérdést fogsz látni.
+24|A kérdésed
+25|{round}. kör / {rounds} · még egészséges vagy: a kérdésed nem változik.
+26|Válaszolj hangosan, a kérdésed felolvasása nélkül.
+27|MEGFERTŐZTEK!
+28|MÉG MINDIG FERTŐZÖTT
+29|A kérdésed nem ugyanaz, mint a többieké… és ezt te is tudod.
+30|{round}. kör / {rounds}.
+31|E kör után, amíg mindenki becsukja a szemét, megfertőzöl egy játékost ({n} fertőzés maradt).
+32|E kör után, amíg mindenki becsukja a szemét, megfertőzöl egy játékost ({n} fertőzés maradt).
+33|Nincs több fertőzés: védd a fertőzöttjeidet a szavazásig.
+34|A nulladik páciens téged választott. A kérdésed épp megváltozott.
+35|Mostantól a vírusért játszol: ne lepleződj le, és finoman igazítsd a válaszodat.
+36|{round}. kör / {rounds}. A kérdésed továbbra is a vírusé.
+37|Vírus
+38|Nincs leleplezendő gyanúsított.
+39|gyanúsítottat kell leleplezni.
+40|gyanúsítottat kell leleplezni.
+41|Beleértve a betolakodókat, az ellenfél-szerepeket és a betolakodókhoz csatlakozott Kaméleonokat.
+42|Csatlakoztál <strong>az ellenfelekhez</strong>: leleplezendő gyanúsított vagy.
+43|Csatlakoztál <strong>a többséghez</strong>.
+44|Három lehetséges válasz a többség kérdésére
+45|Találd ki a témát, és mondj egy hihető választ. Válaszolhatsz elsőként.
+46|A kötelező válaszod
+47|Mondd el szóról szóra, amikor sorra kerülsz, aztán védd meg magad. Ha senki nem vádol, nyersz.
+48|Beszédsorrend
+49|Vakon
+50|{round}. kör / {rounds}
+51|Válasz {i} / {n}
+52|Hangosan. Ne mondd el a kérdésedet.
+53|Válasz (nem kötelező)
+54|Pl. 12 perc
+55|Utolsó válasz
+56|Válasz megadva
+57|{name} ideje lejárt.
+58|Tesztelés · {round}. kör
+59|Ki a nulladik páciens?
+60|Beszéljétek meg egy kicsit, aztán válasszatok együtt egy gyanúsítottat.
+61|Ha ő a nulladik páciens, a járvány megáll: nincs több fertőzés, már csak a fertőzöttet kell megtalálnotok.
+62|Ha ő a nulladik páciens, a járvány megáll: nincs több fertőzés, már csak a {n} fertőzöttet kell megtalálnotok.
+63|Ha ő a nulladik páciens, még senkit sem fertőzött meg: azonnal nyertek.
+64|Ha tévedtek, ő kap 1 pontot.
+65|Nulladik páciens?
+66|{n} fertőzés marad, ha nem találjátok meg.
+67|{n} fertőzés marad, ha nem találjátok meg.
+68|Kihagyás
+69|{name} tesztelése
+70|Válassz egy gyanúsítottat
+71|Pozitív teszt
+72|{name} volt a nulladik páciens!
+73|A járvány megáll: nincs több fertőzés.
+74|Egy fertőzöttet kell még leleplezni a szavazáson.
+75|{n} fertőzöttet kell még leleplezni a szavazáson.
+76|Senki sem fertőződött meg: a játék megnyerve.
+77|Negatív teszt
+78|Nem {name} az
+79|A nulladik páciens még szabadon van… és 1 pontot kap. Vigyázat: {name} attól még megfertőződhetett.
+80|Tovább a fertőzéshez
+81|Záróvita
+82|Eredmények megtekintése
+83|Fertőzés {i} / {n}
+84|Mindenki csukja be a szemét
+85|A nulladik páciens, és csak ő, kinyitja a szemét, elveszi a telefont, és megnyomja a gombot.
+86|Csendben: tartsátok csukva a szemeteket a jelzésig.
+87|Én vagyok a nulladik páciens
+88|Nulladik páciens
+89|Kit fertőzöl meg?
+90|A kiválasztott megkapja a kérdésedet, és a te oldaladra áll. Akkor tudja meg, amikor újra megnézi a kártyáját.
+91|már fertőzött
+92|Se hang, se rezgés: senki sem hallja a döntésedet.
+93|Tedd le a telefont, és csukd be a szemed
+94|Néhány másodperc múlva mindenki kinyithatja a szemét.
+95|Mindenki megnézi a kártyáját
+96|Mindenki nyissa ki a szemét
+97|Mindenki újra megnézi a kártyáját: lehet, hogy egy kérdés megváltozott…
+98|Vita
+99|A többség kérdése
+100|Ha nem a tiéd volt… akkor eltértél a témától.
+@el
+1|Έξοδος από το παιχνίδι
+2|Έξοδος από το παιχνίδι;
+3|Θα εγκαταλειφθεί: κανένας πόντος, καμία στατιστική.
+4|Έξοδος
+5|Συνέχεια παιχνιδιού
+6|{n} ύποπτος για αποκάλυψη
+7|{n} ύποπτοι για αποκάλυψη
+8|Άγνωστος αριθμός υπόπτων, ίσως κανένας
+9|Από {min} έως {max} ύποπτοι
+10|Κάρτα {i} από {n}
+11|Γύρος {round} · κάρτα {i} / {n}
+12|Κάρτα {i} / {n}
+13|Δώσε το κινητό στον/στην
+14|Όλοι οι άλλοι, μην κοιτάτε.
+15|Είμαι ο/η {name}
+16|Αποκάλυψη της κάρτας μου
+17|Πάτα για να αποκαλύψεις την κάρτα σου.
+18|Κατάλαβα
+19|Χαμαιλέων · {family}
+20|Διαλέγεις εσύ
+21|Πήγαινε με τους αντιπάλους
+22|Πήγαινε με την πλειοψηφία
+23|Οριστική επιλογή. Θα δεις μόνο μία ερώτηση.
+24|Η ερώτησή σου
+25|Γύρος {round} / {rounds} · είσαι ακόμα υγιής: η ερώτησή σου δεν αλλάζει.
+26|Απάντησε δυνατά, χωρίς να διαβάσεις την ερώτησή σου.
+27|ΜΟΛΥΝΘΗΚΕΣ!
+28|ΑΚΟΜΑ ΜΟΛΥΣΜΕΝΟΣ
+29|Η ερώτησή σου δεν είναι ίδια με των άλλων… και το ξέρεις.
+30|Γύρος {round} / {rounds}.
+31|Μετά από αυτόν τον γύρο, ενώ όλοι κλείνουν τα μάτια, θα μολύνεις έναν παίκτη (απομένει {n} μόλυνση).
+32|Μετά από αυτόν τον γύρο, ενώ όλοι κλείνουν τα μάτια, θα μολύνεις έναν παίκτη (απομένουν {n} μολύνσεις).
+33|Δεν απομένουν μολύνσεις: προστάτεψε τους μολυσμένους σου μέχρι την ψηφοφορία.
+34|Ο ασθενής μηδέν διάλεξε εσένα. Η ερώτησή σου μόλις άλλαξε.
+35|Τώρα παίζεις για τον ιό: μην αποκαλυφθείς και άλλαξε την απάντησή σου διακριτικά.
+36|Γύρος {round} / {rounds}. Η ερώτησή σου είναι ακόμα αυτή του ιού.
+37|Ιός
+38|Κανένας ύποπτος για αποκάλυψη.
+39|ύποπτος για αποκάλυψη.
+40|ύποπτοι για αποκάλυψη.
+41|Μαζί με τους παρείσακτους, τους αντίπαλους ρόλους και τους Χαμαιλέοντες που πέρασαν στους παρείσακτους.
+42|Πέρασες στους <strong>αντιπάλους</strong>: είσαι ύποπτος για αποκάλυψη.
+43|Πέρασες στην <strong>πλειοψηφία</strong>.
+44|Τρεις πιθανές απαντήσεις στην ερώτηση της πλειοψηφίας
+45|Μάντεψε το θέμα και σκέψου μια πειστική απάντηση. Μπορείς να απαντήσεις πρώτος.
+46|Η υποχρεωτική σου απάντηση
+47|Πες την λέξη προς λέξη όταν έρθει η σειρά σου και μετά υπερασπίσου τον εαυτό σου. Αν κανείς δεν σε κατηγορήσει, κερδίζεις.
+48|Σειρά ομιλίας
+49|Στα τυφλά
+50|Γύρος {round} / {rounds}
+51|Απάντηση {i} / {n}
+52|Δυνατά. Μην πεις την ερώτησή σου.
+53|Απάντηση (προαιρετικά)
+54|Π.χ. 12 λεπτά
+55|Τελευταία απάντηση
+56|Η απάντηση δόθηκε
+57|Ο χρόνος τελείωσε για τον/την {name}.
+58|Τεστ · γύρος {round}
+59|Ποιος είναι ο ασθενής μηδέν;
+60|Συζητήστε λίγο και μετά διαλέξτε μαζί έναν ύποπτο.
+61|Αν είναι ο ασθενής μηδέν, η επιδημία σταματά: όχι άλλες μολύνσεις, θα χρειαστεί μόνο να βρείτε τον μολυσμένο.
+62|Αν είναι ο ασθενής μηδέν, η επιδημία σταματά: όχι άλλες μολύνσεις, θα χρειαστεί μόνο να βρείτε τους {n} μολυσμένους.
+63|Αν είναι ο ασθενής μηδέν, κανείς δεν έχει μολυνθεί ακόμα: κερδίζετε αμέσως.
+64|Αν κάνετε λάθος, κερδίζει 1 πόντο.
+65|Ασθενής μηδέν;
+66|Απομένει {n} μόλυνση αν δεν τον βρείτε.
+67|Απομένουν {n} μολύνσεις αν δεν τον βρείτε.
+68|Παράλειψη
+69|Τεστ στον/στην {name}
+70|Διάλεξε έναν ύποπτο
+71|Θετικό τεστ
+72|Ο/Η {name} ήταν ο ασθενής μηδέν!
+73|Η επιδημία σταματά: όχι άλλες μολύνσεις.
+74|Μένει ένας μολυσμένος για αποκάλυψη στην ψηφοφορία.
+75|Μένουν {n} μολυσμένοι για αποκάλυψη στην ψηφοφορία.
+76|Κανείς δεν είχε μολυνθεί: το παιχνίδι κερδήθηκε.
+77|Αρνητικό τεστ
+78|Δεν είναι ο/η {name}
+79|Ο ασθενής μηδέν κυκλοφορεί ακόμα ελεύθερος… και κερδίζει 1 πόντο. Προσοχή: ο/η {name} μπορεί παρ’ όλα αυτά να έχει μολυνθεί.
+80|Πήγαινε στη μόλυνση
+81|Τελική συζήτηση
+82|Δες τα αποτελέσματα
+83|Μόλυνση {i} / {n}
+84|Όλοι κλείστε τα μάτια
+85|Ο ασθενής μηδέν, και μόνο αυτός, ανοίγει τα μάτια, παίρνει το κινητό και πατάει το κουμπί.
+86|Καθόλου θόρυβος: κρατήστε τα μάτια κλειστά μέχρι το σήμα.
+87|Είμαι ο ασθενής μηδέν
+88|Ασθενής μηδέν
+89|Ποιον θα μολύνεις;
+90|Αυτός που θα διαλέξεις παίρνει την ερώτησή σου και περνά με το μέρος σου. Θα το μάθει όταν ξαναδεί την κάρτα του.
+91|ήδη μολυσμένος
+92|Χωρίς ήχο, χωρίς δόνηση: κανείς δεν θα ακούσει την επιλογή σου.
+93|Άφησε κάτω το κινητό και κλείσε τα μάτια
+94|Σε λίγα δευτερόλεπτα, όλοι μπορούν να ανοίξουν ξανά τα μάτια.
+95|Όλοι ελέγχουν την κάρτα τους
+96|Όλοι ανοίξτε τα μάτια
+97|Όλοι θα ξαναδούν την κάρτα τους: ίσως άλλαξε κάποια ερώτηση…
+98|Συζήτηση
+99|Η ερώτηση της πλειοψηφίας
+100|Αν δεν ήταν η δική σου… ήσουν εκτός θέματος.

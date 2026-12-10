@@ -1,0 +1,404 @@
+@ca
+101|Mode a cegues
+102|Pregunta secreta
+103|Ningú no veurà la pregunta abans de la votació.
+104|Queda amagada fins després de la votació.
+105|Fieu-vos només de les respostes i del debat. Ni tan sols els intrusos saben que ho són.
+106|Revenja activada: els sospitosos desemmascarats poden intentar endevinar-la.
+107|Pausa
+108|Acuseu, defenseu-vos, justifiqueu les respostes. Voteu quan estigueu a punt.
+109|S’ha acabat el temps: a votar.
+110|Anar a votar
+111|Reprendre
+112|Tornar a veure la meva pregunta
+113|Qui vol tornar a veure la seva pregunta?
+114|La mira sol, la resta no mira.
+115|Cancel·lar
+116|Tornar a veure la teva pregunta
+117|Tornar a veure la meva carta
+118|Toca per tornar a veure la teva carta.
+119|D’acord, amaga-la
+120|tu
+121|Sospitós
+122|Ningú no és intrús
+123|{n} sospitosos com a màxim.
+124|Confirmar: cap intrús
+125|Acusar
+126|Votació en grup
+127|Qui estava fora de tema?
+128|Vot {i} / {n}
+129|Vot secret · passa el mòbil a
+130|Ningú no veurà el teu vot.
+131|Vot desat
+132|Torna el mòbil.
+133|Tria els teus sospitosos
+134|Tria el teu sospitós
+135|Un vot compta doble: el de l’Alcalde.
+136|M’abstinc
+137|Confirmar el meu vot
+138|Revenja {i} / {n}
+139|Revenja
+140|Desemmascarat
+141|Última oportunitat
+142|{name}, quina era la pregunta dels altres?
+143|Com respondre
+144|En veu alta
+145|Per escrit
+146|La teva proposta
+147|Crec que era…
+148|Digues la teva proposta en veu alta. El grup decidirà després de la revelació.
+149|Proposta feta
+150|Veredicte de la revenja
+151|La pregunta de la majoria era
+152|Decideix el grup: la proposta s’hi acosta prou?
+153|Resposta oral
+154|Fallat
+155|Encertat
+156|Jugador {n}
+157|Tria almenys un pack desbloquejat que tingui preguntes.
+158|Regles
+159|Qui juga?
+160|Jugadors
+161|De {min} a {max}
+162|Nombre de jugadors
+163|Canviar l’avatar de {name}
+164|Nom del jugador {n}
+165|Avatars a l’atzar
+166|Els noms i els avatars es queden en aquest mòbil per a la propera vegada.
+167|Continuar
+168|Tria el teu avatar
+169|Avatar {n} (agafat, s’intercanviarà)
+170|Avatar {n}
+171|Un avatar ja agafat s’intercanvia amb l’altre jugador.
+172|Tancar
+173|Normal
+174|La partida bàsica.
+175|S’anuncia el nombre d’intrusos. Simple i ràpid.
+176|Caos
+177|Quants intrusos? Misteri.
+178|Potser cap, potser uns quants. «Cap intrús» passa a ser una resposta vàlida.
+179|Blitz
+180|Tot va de pressa.
+181|5 segons per respondre, 20 per debatre. Ajustable.
+182|Supervivència
+183|3 vides cadascú.
+184|Una sessió de partides seguides. Guanya l’últim supervivent.
+185|Acuseu sense xarxa.
+186|La pregunta de la majoria no es mostra mai abans de la votació. Només compten les respostes i el debat.
+187|L’intrús contagia.
+188|Un sol intrús al principi. Entre rondes, passa la seva pregunta en secret. A partir de 5 jugadors.
+189|Quin mode?
+190|Mode de joc
+191|Intrusos amb rol
+192|Saben que són intrusos.
+193|Investigadors
+194|Ajuden la majoria.
+195|Solitaris
+196|Juguen per a ells mateixos.
+197|Tria bàndol en secret.
+198|intrusos: de 0 a {max}, a l’atzar
+199|{n} intrús
+200|{count} intrusos
+@ro
+101|Modul Orb
+102|Întrebare secretă
+103|Nimeni nu va vedea întrebarea înainte de vot.
+104|Rămâne ascunsă până după vot.
+105|Bazați-vă doar pe răspunsuri și pe discuție. Nici măcar intrușii nu știu că sunt intruși.
+106|Revanșa e activă: suspecții demascați pot încerca s-o ghicească.
+107|Pauză
+108|Acuzați, apărați-vă, justificați-vă răspunsurile. Votați când sunteți gata.
+109|Timpul a expirat: la vot.
+110|Mergi la vot
+111|Reia
+112|Revezi întrebarea mea
+113|Cine vrea să-și revadă întrebarea?
+114|O privește singur, ceilalți nu se uită.
+115|Anulează
+116|Revezi întrebarea ta
+117|Revezi cartea mea
+118|Atinge ca să-ți revezi cartea.
+119|Bine, ascunde-o
+120|tu
+121|Suspect
+122|Nimeni nu e intrus
+123|Cel mult {n} suspecți.
+124|Confirmă: niciun intrus
+125|Acuză
+126|Vot de grup
+127|Cine a fost pe lângă subiect?
+128|Votul {i} / {n}
+129|Vot secret · dă telefonul lui
+130|Nimeni nu-ți va vedea votul.
+131|Vot salvat
+132|Dă telefonul înapoi.
+133|Alege-ți suspecții
+134|Alege-ți suspectul
+135|Un vot contează dublu: al Primarului.
+136|Mă abțin
+137|Confirmă votul
+138|Revanșa {i} / {n}
+139|Revanșă
+140|Demascat
+141|Ultima șansă
+142|{name}, care era întrebarea celorlalți?
+143|Cum răspunzi
+144|Cu voce tare
+145|În scris
+146|Varianta ta
+147|Cred că era…
+148|Spune-ți varianta cu voce tare. Grupul va decide după dezvăluire.
+149|Variantă dată
+150|Verdictul revanșei
+151|Întrebarea majorității era
+152|Grupul decide: e varianta destul de aproape?
+153|Răspuns oral
+154|Ratat
+155|Corect
+156|Jucătorul {n}
+157|Alege cel puțin un pachet deblocat care are întrebări.
+158|Reguli
+159|Cine joacă?
+160|Jucători
+161|De la {min} la {max}
+162|Numărul de jucători
+163|Schimbă avatarul lui {name}
+164|Prenumele jucătorului {n}
+165|Avataruri la întâmplare
+166|Numele și avatarurile rămân pe acest telefon pentru data viitoare.
+167|Continuă
+168|Alege-ți avatarul
+169|Avatarul {n} (luat, va fi schimbat)
+170|Avatarul {n}
+171|Un avatar deja luat se schimbă cu celălalt jucător.
+172|Închide
+173|Normal
+174|Jocul de bază.
+175|Numărul de intruși e anunțat. Simplu și rapid.
+176|Haos
+177|Câți intruși? Mister.
+178|Poate niciunul, poate mai mulți. „Niciun intrus” devine un răspuns valid.
+179|Blitz
+180|Totul merge repede.
+181|5 secunde pentru răspuns, 20 pentru dezbatere. Ajustabil.
+182|Supraviețuire
+183|Câte 3 vieți.
+184|O sesiune de jocuri la rând. Câștigă ultimul supraviețuitor.
+185|Acuzați fără plasă de siguranță.
+186|Întrebarea majorității nu e afișată niciodată înainte de vot. Contează doar răspunsurile și discuția.
+187|Intrusul infectează.
+188|Un singur intrus la început. Între runde, își transmite în secret întrebarea. De la 5 jucători.
+189|Ce mod?
+190|Mod de joc
+191|Intruși cu rol
+192|Știu că sunt intruși.
+193|Anchetatori
+194|Ajută majoritatea.
+195|Solitari
+196|Joacă pentru ei înșiși.
+197|Își alege tabăra în secret.
+198|intruși: de la 0 la {max}, la întâmplare
+199|{n} intrus
+200|{count} intruși
+@cs
+101|Režim naslepo
+102|Tajná otázka
+103|Nikdo neuvidí otázku před hlasováním.
+104|Zůstane skrytá až do konce hlasování.
+105|Spolehněte se jen na odpovědi a diskusi. Ani vetřelci nevědí, že jsou vetřelci.
+106|Odveta zapnutá: odhalení podezřelí se ji můžou pokusit uhodnout.
+107|Pauza
+108|Obviňujte, braňte se, zdůvodňujte odpovědi. Hlasujte, až budete připravení.
+109|Čas vypršel: jde se hlasovat.
+110|K hlasování
+111|Pokračovat
+112|Znovu zobrazit mou otázku
+113|Kdo chce znovu vidět svou otázku?
+114|Podívá se sám, ostatní se nedívají.
+115|Zrušit
+116|Znovu zobrazit tvou otázku
+117|Znovu zobrazit mou kartu
+118|Klepni a znovu uvidíš svou kartu.
+119|Dobře, skrýt
+120|ty
+121|Podezřelý
+122|Nikdo není vetřelec
+123|Nejvýše {n} podezřelí.
+124|Potvrdit: žádný vetřelec
+125|Obvinit
+126|Skupinové hlasování
+127|Kdo byl mimo téma?
+128|Hlas {i} / {n}
+129|Tajné hlasování · podej telefon hráči
+130|Tvůj hlas nikdo neuvidí.
+131|Hlas uložen
+132|Vrať telefon.
+133|Vyber své podezřelé
+134|Vyber svého podezřelého
+135|Jeden hlas se počítá dvakrát: hlas Starosty.
+136|Zdržuji se
+137|Potvrdit hlas
+138|Odveta {i} / {n}
+139|Odveta
+140|Odhalen
+141|Poslední šance
+142|{name}, jaká byla otázka ostatních?
+143|Jak odpovědět
+144|Nahlas
+145|Písemně
+146|Tvůj tip
+147|Myslím, že to bylo…
+148|Řekni svůj tip nahlas. Skupina rozhodne po odhalení.
+149|Tip zadán
+150|Verdikt odvety
+151|Otázka většiny byla
+152|Rozhoduje skupina: je tip dost blízko?
+153|Ústní odpověď
+154|Vedle
+155|Správně
+156|Hráč {n}
+157|Vyber aspoň jeden odemčený balíček, který obsahuje otázky.
+158|Pravidla
+159|Kdo hraje?
+160|Hráči
+161|{min} až {max}
+162|Počet hráčů
+163|Změnit avatar hráče {name}
+164|Jméno hráče {n}
+165|Náhodné avatary
+166|Jména a avatary zůstanou v tomto telefonu na příště.
+167|Pokračovat
+168|Vyber si avatar
+169|Avatar {n} (obsazený, vymění se)
+170|Avatar {n}
+171|Už obsazený avatar se vymění s druhým hráčem.
+172|Zavřít
+173|Normální
+174|Základní hra.
+175|Počet vetřelců je oznámen. Jednoduché a rychlé.
+176|Chaos
+177|Kolik vetřelců? Záhada.
+178|Možná žádný, možná několik. „Žádný vetřelec“ se stává platnou odpovědí.
+179|Blitz
+180|Všechno jde rychle.
+181|5 sekund na odpověď, 20 na debatu. Nastavitelné.
+182|Přežití
+183|Každý má 3 životy.
+184|Série her za sebou. Vyhrává poslední, kdo přežije.
+185|Obviňujte bez záchranné sítě.
+186|Otázka většiny se před hlasováním nikdy nezobrazí. Počítají se jen odpovědi a diskuse.
+187|Vetřelec nakazí.
+188|Na začátku jen jeden vetřelec. Mezi koly tajně předává svou otázku. Od 5 hráčů.
+189|Jaký režim?
+190|Herní režim
+191|Vetřelci s rolí
+192|Vědí, že jsou vetřelci.
+193|Vyšetřovatelé
+194|Pomáhají většině.
+195|Samotáři
+196|Hrají sami za sebe.
+197|Tajně si vybere stranu.
+198|vetřelci: 0 až {max}, náhodně
+199|{n} vetřelec
+200|{count} vetřelců
+@da
+101|Blindtilstand
+102|Hemmeligt spørgsmål
+103|Ingen ser spørgsmålet før afstemningen.
+104|Det forbliver skjult indtil efter afstemningen.
+105|Stol kun på svarene og diskussionen. Selv de ubudne ved ikke, at de er det.
+106|Hævn slået til: afslørede mistænkte kan prøve at gætte det.
+107|Pause
+108|Anklag, forsvar jer, begrund jeres svar. Stem, når I er klar.
+109|Tiden er gået: til afstemning.
+110|Gå til afstemning
+111|Fortsæt
+112|Se mit spørgsmål igen
+113|Hvem vil se sit spørgsmål igen?
+114|Vedkommende ser det alene, alle andre kigger væk.
+115|Annuller
+116|Se dit spørgsmål igen
+117|Se mit kort igen
+118|Tryk for at se dit kort igen.
+119|OK, skjul det
+120|dig
+121|Mistænkt
+122|Ingen er ubuden
+123|Højst {n} mistænkte.
+124|Bekræft: ingen ubuden
+125|Anklag
+126|Gruppeafstemning
+127|Hvem var ved siden af emnet?
+128|Stemme {i} / {n}
+129|Hemmelig afstemning · giv telefonen til
+130|Ingen ser din stemme.
+131|Stemme gemt
+132|Giv telefonen tilbage.
+133|Vælg dine mistænkte
+134|Vælg din mistænkte
+135|Én stemme tæller dobbelt: Borgmesterens.
+136|Jeg undlader at stemme
+137|Bekræft min stemme
+138|Hævn {i} / {n}
+139|Hævn
+140|Afsløret
+141|Sidste chance
+142|{name}, hvad var de andres spørgsmål?
+143|Sådan svarer du
+144|Højt
+145|Skriftligt
+146|Dit gæt
+147|Jeg tror, det var…
+148|Sig dit gæt højt. Gruppen dømmer efter afsløringen.
+149|Gæt afgivet
+150|Hævnens dom
+151|Flertallets spørgsmål var
+152|Gruppen bestemmer: er gættet tæt nok på?
+153|Mundtligt svar
+154|Forkert
+155|Rigtigt
+156|Spiller {n}
+157|Vælg mindst én låst op pakke, der indeholder spørgsmål.
+158|Regler
+159|Hvem spiller?
+160|Spillere
+161|{min} til {max}
+162|Antal spillere
+163|Skift {name}s avatar
+164|Spiller {n}s fornavn
+165|Tilfældige avatarer
+166|Navne og avatarer bliver på denne telefon til næste gang.
+167|Fortsæt
+168|Vælg din avatar
+169|Avatar {n} (taget, bliver byttet)
+170|Avatar {n}
+171|En avatar, der allerede er taget, byttes med den anden spiller.
+172|Luk
+173|Normal
+174|Grundspillet.
+175|Antallet af ubudne bliver annonceret. Enkelt og hurtigt.
+176|Kaos
+177|Hvor mange ubudne? Det er et mysterium.
+178|Måske ingen, måske flere. „Ingen ubuden“ bliver et gyldigt svar.
+179|Blitz
+180|Alt går stærkt.
+181|5 sekunder til at svare, 20 til at debattere. Kan justeres.
+182|Overlevelse
+183|3 liv hver.
+184|En række spil i træk. Den sidste overlevende vinder.
+185|Anklag uden sikkerhedsnet.
+186|Flertallets spørgsmål vises aldrig før afstemningen. Kun svarene og diskussionen tæller.
+187|Den ubudne smitter.
+188|Kun én ubuden fra start. Mellem runderne giver vedkommende sit spørgsmål videre i hemmelighed. Fra 5 spillere.
+189|Hvilken tilstand?
+190|Spiltilstand
+191|Ubudne med rolle
+192|De ved, at de er ubudne.
+193|Efterforskere
+194|De hjælper flertallet.
+195|Solospillere
+196|De spiller for sig selv.
+197|Vælger side i hemmelighed.
+198|ubudne: 0 til {max}, tilfældigt
+199|{n} ubuden
+200|{count} ubudne

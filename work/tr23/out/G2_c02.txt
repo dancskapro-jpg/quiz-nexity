@@ -1,0 +1,404 @@
+@nb
+101|Blindmodus
+102|Hemmelig spørsmål
+103|Ingen ser spørsmålet før avstemningen.
+104|Det forblir skjult til etter avstemningen.
+105|Stol bare på svarene og diskusjonen. Selv inntrengerne vet ikke at de er det.
+106|Hevn på: avslørte mistenkte kan prøve å gjette det.
+107|Pause
+108|Anklag, forsvar dere, begrunn svarene. Stem når dere er klare.
+109|Tiden er ute: til avstemning.
+110|Gå til avstemning
+111|Fortsett
+112|Se spørsmålet mitt igjen
+113|Hvem vil se spørsmålet sitt igjen?
+114|Vedkommende ser alene, alle andre ser bort.
+115|Avbryt
+116|Se spørsmålet ditt igjen
+117|Se kortet mitt igjen
+118|Trykk for å se kortet ditt igjen.
+119|OK, skjul det
+120|deg
+121|Mistenkt
+122|Ingen er inntrenger
+123|Maks {n} mistenkte.
+124|Bekreft: ingen inntrenger
+125|Anklag
+126|Gruppeavstemning
+127|Hvem var utenfor temaet?
+128|Stemme {i} / {n}
+129|Hemmelig avstemning · gi telefonen til
+130|Ingen ser stemmen din.
+131|Stemme lagret
+132|Gi telefonen tilbake.
+133|Velg dine mistenkte
+134|Velg din mistenkte
+135|Én stemme teller dobbelt: Ordførerens.
+136|Jeg avstår
+137|Bekreft stemmen min
+138|Hevn {i} / {n}
+139|Hevn
+140|Avslørt
+141|Siste sjanse
+142|{name}, hva var de andres spørsmål?
+143|Hvordan svare
+144|Høyt
+145|Skriftlig
+146|Ditt gjett
+147|Jeg tror det var …
+148|Si gjettet ditt høyt. Gruppen dømmer etter avsløringen.
+149|Gjett levert
+150|Hevnens dom
+151|Flertallets spørsmål var
+152|Gruppen avgjør: er gjettet nært nok?
+153|Muntlig svar
+154|Bom
+155|Riktig
+156|Spiller {n}
+157|Velg minst én opplåst pakke som inneholder spørsmål.
+158|Regler
+159|Hvem spiller?
+160|Spillere
+161|{min} til {max}
+162|Antall spillere
+163|Endre avataren til {name}
+164|Fornavnet til spiller {n}
+165|Tilfeldige avatarer
+166|Navn og avatarer blir lagret på denne telefonen til neste gang.
+167|Fortsett
+168|Velg avatar
+169|Avatar {n} (tatt, blir byttet)
+170|Avatar {n}
+171|En avatar som allerede er tatt, byttes med den andre spilleren.
+172|Lukk
+173|Normal
+174|Grunnspillet.
+175|Antall inntrengere annonseres. Enkelt og raskt.
+176|Kaos
+177|Hvor mange inntrengere? Det er et mysterium.
+178|Kanskje ingen, kanskje flere. «Ingen inntrenger» blir et gyldig svar.
+179|Blitz
+180|Alt går fort.
+181|5 sekunder til å svare, 20 til å debattere. Kan justeres.
+182|Overlevelse
+183|3 liv hver.
+184|En rekke spill på rad. Den siste overlevende vinner.
+185|Anklag uten sikkerhetsnett.
+186|Flertallets spørsmål vises aldri før avstemningen. Bare svarene og diskusjonen teller.
+187|Inntrengeren smitter.
+188|Bare én inntrenger i starten. Mellom rundene gir vedkommende spørsmålet sitt videre i hemmelighet. Fra 5 spillere.
+189|Hvilken modus?
+190|Spillmodus
+191|Inntrengere med rolle
+192|De vet at de er inntrengere.
+193|Etterforskere
+194|De hjelper flertallet.
+195|Soloer
+196|De spiller for seg selv.
+197|Velger side i hemmelighet.
+198|inntrengere: 0 til {max}, tilfeldig
+199|{n} inntrenger
+200|{count} inntrengere
+@fi
+101|Sokkotila
+102|Salainen kysymys
+103|Kukaan ei näe kysymystä ennen äänestystä.
+104|Se pysyy piilossa äänestyksen jälkeen asti.
+105|Luottakaa vain vastauksiin ja keskusteluun. Edes tunkeilijat eivät tiedä olevansa tunkeilijoita.
+106|Kosto käytössä: paljastetut epäillyt voivat yrittää arvata sen.
+107|Tauko
+108|Syyttäkää, puolustautukaa, perustelkaa vastauksenne. Äänestäkää, kun olette valmiita.
+109|Aika loppui: äänestykseen.
+110|Siirry äänestykseen
+111|Jatka
+112|Näytä kysymykseni uudelleen
+113|Kuka haluaa nähdä kysymyksensä uudelleen?
+114|Hän katsoo sitä yksin, muut katsovat pois.
+115|Peruuta
+116|Näytä kysymyksesi uudelleen
+117|Näytä korttini uudelleen
+118|Napauta nähdäksesi korttisi uudelleen.
+119|OK, piilota
+120|sinä
+121|Epäilty
+122|Kukaan ei ole tunkeilija
+123|Enintään {n} epäiltyä.
+124|Vahvista: ei tunkeilijaa
+125|Syytä
+126|Ryhmääänestys
+127|Kuka oli aiheen ohi?
+128|Ääni {i} / {n}
+129|Salainen äänestys · anna puhelin pelaajalle
+130|Kukaan ei näe ääntäsi.
+131|Ääni tallennettu
+132|Anna puhelin takaisin.
+133|Valitse epäiltysi
+134|Valitse epäiltysi
+135|Yksi ääni lasketaan kahdesti: Pormestarin.
+136|Pidätän ääneni
+137|Vahvista ääneni
+138|Kosto {i} / {n}
+139|Kosto
+140|Paljastettu
+141|Viimeinen mahdollisuus
+142|{name}, mikä oli muiden kysymys?
+143|Miten vastaat
+144|Ääneen
+145|Kirjallisesti
+146|Arvauksesi
+147|Luulen, että se oli…
+148|Sano arvauksesi ääneen. Ryhmä ratkaisee paljastuksen jälkeen.
+149|Arvaus tehty
+150|Koston tuomio
+151|Enemmistön kysymys oli
+152|Ryhmä päättää: onko arvaus tarpeeksi lähellä?
+153|Suullinen vastaus
+154|Ohi
+155|Oikein
+156|Pelaaja {n}
+157|Valitse vähintään yksi avattu paketti, jossa on kysymyksiä.
+158|Säännöt
+159|Kuka pelaa?
+160|Pelaajat
+161|{min}–{max}
+162|Pelaajien määrä
+163|Vaihda pelaajan {name} avatar
+164|Pelaajan {n} etunimi
+165|Satunnaiset avatarit
+166|Nimet ja avatarit jäävät tähän puhelimeen seuraavaa kertaa varten.
+167|Jatka
+168|Valitse avatarisi
+169|Avatar {n} (varattu, vaihdetaan)
+170|Avatar {n}
+171|Jo varattu avatar vaihdetaan toisen pelaajan kanssa.
+172|Sulje
+173|Normaali
+174|Peruspeli.
+175|Tunkeilijoiden määrä kerrotaan. Helppoa ja nopeaa.
+176|Kaaos
+177|Montako tunkeilijaa? Se on arvoitus.
+178|Ehkä ei yhtään, ehkä useampi. ”Ei tunkeilijaa” on kelvollinen vastaus.
+179|Blitz
+180|Kaikki käy nopeasti.
+181|5 sekuntia vastaamiseen, 20 keskusteluun. Säädettävissä.
+182|Selviytyminen
+183|3 elämää jokaisella.
+184|Sarja pelejä peräkkäin. Viimeinen selviytyjä voittaa.
+185|Syyttäkää ilman turvaverkkoa.
+186|Enemmistön kysymystä ei koskaan näytetä ennen äänestystä. Vain vastaukset ja keskustelu ratkaisevat.
+187|Tunkeilija tartuttaa.
+188|Alussa vain yksi tunkeilija. Kierrosten välissä hän välittää kysymyksensä salaa eteenpäin. Vähintään 5 pelaajaa.
+189|Mikä tila?
+190|Pelitila
+191|Roolitunkeilijat
+192|He tietävät olevansa tunkeilijoita.
+193|Tutkijat
+194|He auttavat enemmistöä.
+195|Yksinäiset
+196|He pelaavat omaan pussiinsa.
+197|Valitsee puolensa salaa.
+198|tunkeilijoita: 0–{max}, satunnaisesti
+199|{n} tunkeilija
+200|{count} tunkeilijaa
+@hu
+101|Vak mód
+102|Titkos kérdés
+103|Senki sem látja a kérdést a szavazás előtt.
+104|A szavazás végéig rejtve marad.
+105|Csak a válaszokra és a vitára hagyatkozzatok. Még a betolakodók sem tudják, hogy azok.
+106|Visszavágó bekapcsolva: a leleplezett gyanúsítottak megpróbálhatják kitalálni.
+107|Szünet
+108|Vádoljatok, védekezzetek, indokoljátok a válaszaitokat. Szavazzatok, ha készen vagytok.
+109|Lejárt az idő: jöhet a szavazás.
+110|Tovább a szavazásra
+111|Folytatás
+112|Kérdésem újra
+113|Ki szeretné újra látni a kérdését?
+114|Egyedül nézi meg, a többiek elfordulnak.
+115|Mégse
+116|Kérdésed újra
+117|Kártyám újra
+118|Koppints, hogy újra lásd a kártyádat.
+119|Rendben, elrejtés
+120|te
+121|Gyanúsított
+122|Senki sem betolakodó
+123|Legfeljebb {n} gyanúsított.
+124|Megerősítés: nincs betolakodó
+125|Vádolás
+126|Csoportos szavazás
+127|Ki tért el a témától?
+128|Szavazat {i} / {n}
+129|Titkos szavazás · add át a telefont neki:
+130|Senki sem látja a szavazatodat.
+131|Szavazat mentve
+132|Add vissza a telefont.
+133|Válaszd ki a gyanúsítottaidat
+134|Válaszd ki a gyanúsítottadat
+135|Egy szavazat duplán számít: a Polgármesteré.
+136|Tartózkodom
+137|Szavazatom megerősítése
+138|Visszavágó {i} / {n}
+139|Visszavágó
+140|Leleplezve
+141|Utolsó esély
+142|{name}, mi volt a többiek kérdése?
+143|Hogyan válaszolsz
+144|Hangosan
+145|Írásban
+146|A tipped
+147|Szerintem ez volt…
+148|Mondd ki hangosan a tippedet. A csoport a felfedés után dönt.
+149|Tipp leadva
+150|A visszavágó ítélete
+151|A többség kérdése ez volt
+152|A csoport dönt: elég közel van a tipp?
+153|Szóbeli válasz
+154|Mellé
+155|Talált
+156|{n}. játékos
+157|Válassz legalább egy feloldott csomagot, amelyben vannak kérdések.
+158|Szabályok
+159|Ki játszik?
+160|Játékosok
+161|{min}–{max}
+162|Játékosok száma
+163|{name} avatarjának cseréje
+164|A(z) {n}. játékos keresztneve
+165|Véletlen avatarok
+166|A nevek és az avatarok legközelebbre ezen a telefonon maradnak.
+167|Tovább
+168|Válaszd ki az avatarodat
+169|{n}. avatar (foglalt, cserélve lesz)
+170|{n}. avatar
+171|A már foglalt avatart a másik játékossal cseréljük.
+172|Bezárás
+173|Normál
+174|Az alapjáték.
+175|A betolakodók számát bejelentik. Egyszerű és gyors.
+176|Káosz
+177|Hány betolakodó? Rejtély.
+178|Talán egy sem, talán több. A „Nincs betolakodó” is érvényes válasz.
+179|Blitz
+180|Minden gyorsan megy.
+181|5 másodperc a válaszra, 20 a vitára. Állítható.
+182|Túlélés
+183|Mindenkinek 3 élete van.
+184|Egymás utáni játékok sorozata. Az utolsó túlélő nyer.
+185|Vádoljatok biztonsági háló nélkül.
+186|A többség kérdése sosem látszik a szavazás előtt. Csak a válaszok és a vita számít.
+187|A betolakodó fertőz.
+188|Kezdetben csak egy betolakodó van. A körök között titokban továbbadja a kérdését. 5 játékostól.
+189|Melyik mód?
+190|Játékmód
+191|Szerepes betolakodók
+192|Tudják, hogy betolakodók.
+193|Nyomozók
+194|A többséget segítik.
+195|Magányos farkasok
+196|A saját javukra játszanak.
+197|Titokban választ oldalt.
+198|betolakodók: 0–{max}, véletlenszerűen
+199|{n} betolakodó
+200|{count} betolakodó
+@el
+101|Λειτουργία στα τυφλά
+102|Μυστική ερώτηση
+103|Κανείς δεν θα δει την ερώτηση πριν από την ψηφοφορία.
+104|Μένει κρυφή μέχρι μετά την ψηφοφορία.
+105|Βασιστείτε μόνο στις απαντήσεις και στη συζήτηση. Ούτε οι παρείσακτοι δεν ξέρουν ότι είναι.
+106|Η εκδίκηση είναι ενεργή: οι ύποπτοι που αποκαλύφθηκαν μπορούν να προσπαθήσουν να τη μαντέψουν.
+107|Παύση
+108|Κατηγορήστε, υπερασπιστείτε τον εαυτό σας, αιτιολογήστε τις απαντήσεις σας. Ψηφίστε όταν είστε έτοιμοι.
+109|Ο χρόνος τελείωσε: στην ψηφοφορία.
+110|Στην ψηφοφορία
+111|Συνέχεια
+112|Ξαναδές την ερώτησή μου
+113|Ποιος θέλει να ξαναδεί την ερώτησή του;
+114|Την κοιτάζει μόνος του, οι άλλοι γυρίζουν αλλού.
+115|Ακύρωση
+116|Ξαναδές την ερώτησή σου
+117|Ξαναδές την κάρτα μου
+118|Πάτα για να ξαναδείς την κάρτα σου.
+119|Εντάξει, κρύψ’ την
+120|εσύ
+121|Ύποπτος
+122|Κανείς δεν είναι παρείσακτος
+123|Το πολύ {n} ύποπτοι.
+124|Επιβεβαίωση: κανένας παρείσακτος
+125|Κατηγόρησε
+126|Ομαδική ψηφοφορία
+127|Ποιος ήταν εκτός θέματος;
+128|Ψήφος {i} / {n}
+129|Μυστική ψηφοφορία · δώσε το κινητό στον/στην
+130|Κανείς δεν θα δει την ψήφο σου.
+131|Η ψήφος καταγράφηκε
+132|Δώσε πίσω το κινητό.
+133|Διάλεξε τους υπόπτους σου
+134|Διάλεξε τον ύποπτό σου
+135|Μία ψήφος μετράει διπλά: του Δημάρχου.
+136|Απέχω
+137|Επιβεβαίωση ψήφου
+138|Εκδίκηση {i} / {n}
+139|Εκδίκηση
+140|Αποκαλύφθηκε
+141|Τελευταία ευκαιρία
+142|{name}, ποια ήταν η ερώτηση των άλλων;
+143|Πώς απαντάς
+144|Δυνατά
+145|Γραπτώς
+146|Η μαντεψιά σου
+147|Νομίζω ότι ήταν…
+148|Πες τη μαντεψιά σου δυνατά. Η ομάδα θα κρίνει μετά την αποκάλυψη.
+149|Η μαντεψιά δόθηκε
+150|Ετυμηγορία εκδίκησης
+151|Η ερώτηση της πλειοψηφίας ήταν
+152|Αποφασίζει η ομάδα: είναι αρκετά κοντά η μαντεψιά;
+153|Προφορική απάντηση
+154|Άστοχο
+155|Σωστό
+156|Παίκτης {n}
+157|Διάλεξε τουλάχιστον ένα ξεκλείδωτο πακέτο με ερωτήσεις.
+158|Κανόνες
+159|Ποιος παίζει;
+160|Παίκτες
+161|{min} έως {max}
+162|Αριθμός παικτών
+163|Αλλαγή άβαταρ του/της {name}
+164|Όνομα παίκτη {n}
+165|Τυχαία άβαταρ
+166|Τα ονόματα και τα άβαταρ μένουν σε αυτό το κινητό για την επόμενη φορά.
+167|Συνέχεια
+168|Διάλεξε το άβατάρ σου
+169|Άβαταρ {n} (πιασμένο, θα ανταλλαχθεί)
+170|Άβαταρ {n}
+171|Ένα άβαταρ που είναι ήδη πιασμένο ανταλλάσσεται με τον άλλον παίκτη.
+172|Κλείσιμο
+173|Κανονικό
+174|Το βασικό παιχνίδι.
+175|Ο αριθμός των παρείσακτων ανακοινώνεται. Απλό και γρήγορο.
+176|Χάος
+177|Πόσοι παρείσακτοι; Μυστήριο.
+178|Ίσως κανένας, ίσως αρκετοί. Το «Κανένας παρείσακτος» γίνεται έγκυρη απάντηση.
+179|Blitz
+180|Όλα γίνονται γρήγορα.
+181|5 δευτερόλεπτα για απάντηση, 20 για συζήτηση. Ρυθμιζόμενο.
+182|Επιβίωση
+183|3 ζωές ο καθένας.
+184|Μια σειρά από συνεχόμενα παιχνίδια. Κερδίζει ο τελευταίος επιζών.
+185|Κατηγορήστε χωρίς δίχτυ ασφαλείας.
+186|Η ερώτηση της πλειοψηφίας δεν εμφανίζεται ποτέ πριν από την ψηφοφορία. Μετράνε μόνο οι απαντήσεις και η συζήτηση.
+187|Ο παρείσακτος μολύνει.
+188|Μόνο ένας παρείσακτος στην αρχή. Ανάμεσα στους γύρους, μεταδίδει κρυφά την ερώτησή του. Από 5 παίκτες.
+189|Ποια λειτουργία;
+190|Λειτουργία παιχνιδιού
+191|Παρείσακτοι με ρόλο
+192|Ξέρουν ότι είναι παρείσακτοι.
+193|Ερευνητές
+194|Βοηθούν την πλειοψηφία.
+195|Μοναχικοί
+196|Παίζουν για τον εαυτό τους.
+197|Διαλέγει πλευρά κρυφά.
+198|παρείσακτοι: 0 έως {max}, τυχαία
+199|{n} παρείσακτος
+200|{count} παρείσακτοι

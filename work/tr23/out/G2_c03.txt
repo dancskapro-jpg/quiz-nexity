@@ -1,0 +1,404 @@
+@nb
+201|inntrengere med rolle: {list}
+202|solorolle: {list}
+203|soloroller: {list}
+204|etterforsker: {list}
+205|etterforskere: {list}
+206|{n} Kameleon
+207|{n} Kameleoner
+208|Flertall, ingen rolle
+209|{name} (etterforsker, flertall)
+210|Flertall eller inntrenger (hemmelig trekning)
+211|Inntrenger
+212|{name} (inntrenger med rolle)
+213|{name} (solorolle)
+214|{name} (velger side)
+215|<strong>{n}</strong> i flertallet
+216|inkludert {list}
+217|0 til {max}
+218|<strong>{range}</strong> inntrengere
+219|<strong>{n}</strong> inntrenger
+220|<strong>{count}</strong> inntrengere
+221|vet det ikke
+222|vet det ikke
+223|<strong>{n}</strong> inntrenger med rolle
+224|<strong>{count}</strong> inntrengere med rolle
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kameleon
+227|<strong>{n}</strong> Kameleoner
+228|velger side
+229|Hvem er med
+230|{n} spillere
+231|Én prikk = én spiller. Hvem som får hva, trekkes tilfeldig ved start.
+232|Balanser automatisk
+233|Ingen enkel justering holder: prøv en annen miks av roller eller en annen modus.
+234|{n} av 10
+235|Balanser spillet
+236|Flertallet ville vunnet omtrent <strong>{before}</strong> spill. Med denne endringen: <strong>{after}</strong>.
+237|Flertallet ville vunnet omtrent <strong>{before}</strong> spill. Med disse endringene: <strong>{after}</strong>.
+238|Spillere, pakker og modus forblir de samme.
+239|Behold oppsettet mitt
+240|Bruk
+241|Oppsettet er balansert.
+242|Blir smittet i løpet av spillet
+243|Flertall
+244|Viruset
+245|Oppstilling
+246|1 pasient null og {n} smitte
+247|1 pasient null og {n} smitter
+248|<strong>1</strong> pasient null <span class="muted">har inntrengernes spørsmål og vet det</span>
+249|<strong>{n}</strong> smitte <span class="muted">én mellom hver runde</span>
+250|<strong>{n}</strong> smitter <span class="muted">én mellom hver runde</span>
+251|<strong>{n}</strong> forblir frisk
+252|<strong>{count}</strong> forblir friske
+253|Slik foregår det
+254|<strong>Utdeling.</strong> Pasient null får inntrengernes spørsmål, alle andre får flertallets.
+255|<strong>{n} runder med svar.</strong> I hver runde gir alle et nytt svar.
+256|<strong>Smitte.</strong> Mellom to runder lukker alle øynene; pasient null tar telefonen og smitter en spiller. Så ser alle kortet sitt igjen: den smittede oppdager sitt nye spørsmål.
+257|<strong>Avstemning.</strong> Dere må avsløre de {n} smittede. Et svar som skifter retning mellom to runder, er et spor!
+258|1 smitte opptil 6 spillere, 2 opptil 10, 3 over det. Ingen spesialroller i denne modusen.
+259|Mål:
+260|Eksempel
+261|Evne
+262|Seier
+263|Greit å vite
+264|Fjern
+265|Legg til
+266|Ordføreren trenger hemmelig avstemning: stemmen teller dobbelt uten at noen vet det.
+267|Bytt til hemmelig avstemning
+268|Hemmelig avstemning på.
+269|Seeren vet antall inntrengere: bare nyttig hvis antallet er hemmelig (Kaosmodus eller en Kameleon i spill).
+270|Seeren fjernes også: uten Kameleon er antall inntrengere kjent.
+271|Maks {n} rolle med {players} spillere: fjern én først.
+272|Maks {n} roller med {players} spillere: fjern én først.
+273|Kan ikke trekke roller med dette oppsettet: legg til spillere eller endre antall inntrengere.
+274|ingen
+275|Hvor mange inntrengere?
+276|Trekkes tilfeldig hvert spill, mellom 0 og {max}. Ingen vet hvor mange.
+277|Hvor mange inntrengere i Kaos
+278|Søylene viser sjansene for 0, 1, 2 … inntrengere.
+279|De får et annet spørsmål … uten å vite det.
+280|Antall inntrengere
+281|{n} inntrenger (anbefalt)
+282|{count} inntrengere (anbefalt)
+283|anbefalt
+284|Hvordan spiller {name}?
+285|Én mindre
+286|Én til
+287|Trykk på en rolle for å legge den til, <strong>?</strong> for å se hvordan den spilles.
+288|Tilfeldig trukne roller
+289|Balansert for {n} spillere. Trykk på en rolle for å se hvordan den spilles.
+290|Trekk på nytt
+291|Balanser
+292|Hvem spiller mot hvem?
+293|Slik spiller du
+294|Enkel
+295|Inntrengere uten evner.
+296|Med roller
+297|Du velger.
+298|Overraskelse
+299|Tilfeldige roller.
+300|Alle
+@fi
+201|roolitunkeilijat: {list}
+202|yksinäinen rooli: {list}
+203|yksinäiset roolit: {list}
+204|tutkija: {list}
+205|tutkijat: {list}
+206|{n} Kameleontti
+207|{n} Kameleonttia
+208|Enemmistö, ei roolia
+209|{name} (tutkija, enemmistö)
+210|Enemmistö tai tunkeilija (salainen arvonta)
+211|Tunkeilija
+212|{name} (roolitunkeilija)
+213|{name} (yksinäinen rooli)
+214|{name} (valitsee puolensa)
+215|<strong>{n}</strong> enemmistössä
+216|mukaan lukien {list}
+217|0–{max}
+218|<strong>{range}</strong> tunkeilijaa
+219|<strong>{n}</strong> tunkeilija
+220|<strong>{count}</strong> tunkeilijaa
+221|ei tiedä sitä
+222|eivät tiedä sitä
+223|<strong>{n}</strong> roolitunkeilija
+224|<strong>{count}</strong> roolitunkeilijaa
+225|<strong>{n}</strong> yksinäinen
+226|<strong>{n}</strong> Kameleontti
+227|<strong>{n}</strong> Kameleonttia
+228|valitsee puolensa
+229|Ketkä ovat mukana
+230|{n} pelaajaa
+231|Yksi piste = yksi pelaaja. Kuka saa mitäkin, arvotaan alussa.
+232|Tasapainota automaattisesti
+233|Mikään yksinkertainen säätö ei riitä: kokeile toista roolien yhdistelmää tai toista tilaa.
+234|{n}/10
+235|Tasapainota peli
+236|Enemmistö voittaisi noin <strong>{before}</strong> peliä. Tällä muutoksella: <strong>{after}</strong>.
+237|Enemmistö voittaisi noin <strong>{before}</strong> peliä. Näillä muutoksilla: <strong>{after}</strong>.
+238|Pelaajat, paketit ja tila pysyvät ennallaan.
+239|Pidä asetukseni
+240|Käytä
+241|Asetukset tasapainotettu.
+242|Saa tartunnan pelin aikana
+243|Enemmistö
+244|Virus
+245|Kokoonpano
+246|1 potilas nolla ja {n} tartunta
+247|1 potilas nolla ja {n} tartuntaa
+248|<strong>1</strong> potilas nolla <span class="muted">on saanut tunkeilijoiden kysymyksen ja tietää sen</span>
+249|<strong>{n}</strong> tartunta <span class="muted">yksi kierrosten välissä</span>
+250|<strong>{n}</strong> tartuntaa <span class="muted">yksi kierrosten välissä</span>
+251|<strong>{n}</strong> pysyy terveenä
+252|<strong>{count}</strong> pysyy terveenä
+253|Näin peli etenee
+254|<strong>Jako.</strong> Potilas nolla saa tunkeilijoiden kysymyksen, kaikki muut enemmistön kysymyksen.
+255|<strong>{n} vastauskierrosta.</strong> Jokaisella kierroksella jokainen antaa uuden vastauksen.
+256|<strong>Tartunta.</strong> Kahden kierroksen välissä kaikki sulkevat silmänsä; potilas nolla ottaa puhelimen ja tartuttaa yhden pelaajan. Sitten kaikki katsovat korttinsa uudelleen: tartunnan saanut huomaa uuden kysymyksensä.
+257|<strong>Äänestys.</strong> Teidän on paljastettava {n} tartunnan saanutta. Vastaus, joka vaihtaa suuntaa kahden kierroksen välillä, on vihje!
+258|1 tartunta enintään 6 pelaajalla, 2 enintään 10:llä, 3 sitä useammalla. Tässä tilassa ei ole erikoisrooleja.
+259|Tavoite:
+260|Esimerkki
+261|Kyky
+262|Voitto
+263|Hyvä tietää
+264|Poista
+265|Lisää
+266|Pormestari tarvitsee salaisen äänestyksen: hänen äänensä lasketaan kahdesti kenenkään tietämättä.
+267|Vaihda salaiseen äänestykseen
+268|Salainen äänestys käytössä.
+269|Näkijä tietää tunkeilijoiden määrän: hyödyllinen vain, jos määrä on salainen (Kaaostila tai Kameleontti pelissä).
+270|Myös Näkijä poistetaan: ilman Kameleonttia tunkeilijoiden määrä tiedetään.
+271|Enintään {n} rooli {players} pelaajalla: poista ensin yksi.
+272|Enintään {n} roolia {players} pelaajalla: poista ensin yksi.
+273|Rooleja ei voi arpoa näillä asetuksilla: lisää pelaajia tai muuta tunkeilijoiden määrää.
+274|ei mitään
+275|Montako tunkeilijaa?
+276|Arvotaan joka pelissä, 0–{max}. Kukaan ei tiedä montako.
+277|Montako tunkeilijaa Kaaoksessa
+278|Palkit näyttävät todennäköisyydet 0, 1, 2… tunkeilijalle.
+279|He saavat eri kysymyksen… tietämättään.
+280|Tunkeilijoiden määrä
+281|{n} tunkeilija (suositus)
+282|{count} tunkeilijaa (suositus)
+283|suositus
+284|Miten {name} pelaa?
+285|Yksi vähemmän
+286|Yksi lisää
+287|Napauta roolia lisätäksesi sen, <strong>?</strong> nähdäksesi miten sitä pelataan.
+288|Satunnaisesti arvotut roolit
+289|Tasapainotettu {n} pelaajalle. Napauta roolia nähdäksesi miten sitä pelataan.
+290|Arvo uudelleen
+291|Tasapainota
+292|Kuka pelaa ketä vastaan?
+293|Miten pelataan
+294|Yksinkertainen
+295|Tunkeilijat ilman kykyjä.
+296|Roolien kanssa
+297|Sinä valitset.
+298|Yllätys
+299|Satunnaiset roolit.
+300|Kaikki
+@hu
+201|szerepes betolakodók: {list}
+202|magányos szerep: {list}
+203|magányos szerepek: {list}
+204|nyomozó: {list}
+205|nyomozók: {list}
+206|{n} Kaméleon
+207|{n} Kaméleon
+208|Többség, szerep nélkül
+209|{name} (nyomozó, többség)
+210|Többség vagy betolakodó (titkos sorsolás)
+211|Betolakodó
+212|{name} (szerepes betolakodó)
+213|{name} (magányos szerep)
+214|{name} (oldalt választ)
+215|<strong>{n}</strong> a többségben
+216|köztük: {list}
+217|0–{max}
+218|<strong>{range}</strong> betolakodó
+219|<strong>{n}</strong> betolakodó
+220|<strong>{count}</strong> betolakodó
+221|nem tudja
+222|nem tudják
+223|<strong>{n}</strong> szerepes betolakodó
+224|<strong>{count}</strong> szerepes betolakodó
+225|<strong>{n}</strong> magányos
+226|<strong>{n}</strong> Kaméleon
+227|<strong>{n}</strong> Kaméleon
+228|oldalt választ
+229|Ki van benne
+230|{n} játékos
+231|Egy pont = egy játékos. Hogy ki mit kap, az elején sorsoljuk.
+232|Automatikus kiegyensúlyozás
+233|Egyetlen egyszerű módosítás sem elég: próbálj más szerepkeveréket vagy másik módot.
+234|10-ből {n}
+235|A játék kiegyensúlyozása
+236|A többség nagyjából <strong>{before}</strong> játékot nyerne. Ezzel a változtatással: <strong>{after}</strong>.
+237|A többség nagyjából <strong>{before}</strong> játékot nyerne. Ezekkel a változtatásokkal: <strong>{after}</strong>.
+238|A játékosok, a csomagok és a mód nem változik.
+239|Megtartom a beállításaimat
+240|Alkalmaz
+241|Beállítás kiegyensúlyozva.
+242|A játék során megfertőződik
+243|Többség
+244|A vírus
+245|Felállás
+246|1 nulladik páciens és {n} fertőzés
+247|1 nulladik páciens és {n} fertőzés
+248|<strong>1</strong> nulladik páciens <span class="muted">a betolakodók kérdését kapja, és tudja ezt</span>
+249|<strong>{n}</strong> fertőzés <span class="muted">körönként egy</span>
+250|<strong>{n}</strong> fertőzés <span class="muted">körönként egy</span>
+251|<strong>{n}</strong> egészséges marad
+252|<strong>{count}</strong> egészséges marad
+253|Így zajlik
+254|<strong>Osztás.</strong> A nulladik páciens a betolakodók kérdését kapja, mindenki más a többségét.
+255|<strong>{n} válaszkör.</strong> Minden körben mindenki új választ ad.
+256|<strong>Fertőzés.</strong> Két kör között mindenki becsukja a szemét; a nulladik páciens elveszi a telefont, és megfertőz egy játékost. Utána mindenki újra megnézi a kártyáját: a fertőzött felfedezi az új kérdését.
+257|<strong>Szavazás.</strong> Le kell lepleznetek a(z) {n} fertőzöttet. Egy válasz, amely két kör között irányt vált, árulkodó jel!
+258|1 fertőzés 6 játékosig, 2 10-ig, 3 felette. Ebben a módban nincsenek különleges szerepek.
+259|Cél:
+260|Példa
+261|Képesség
+262|Győzelem
+263|Jó tudni
+264|Eltávolítás
+265|Hozzáadás
+266|A Polgármesterhez titkos szavazás kell: a szavazata duplán számít, anélkül hogy bárki tudná.
+267|Váltás titkos szavazásra
+268|Titkos szavazás bekapcsolva.
+269|A Látó ismeri a betolakodók számát: csak akkor hasznos, ha ez a szám titkos (Káosz mód vagy Kaméleon a játékban).
+270|A Látó is kikerül: Kaméleon nélkül a betolakodók száma ismert.
+271|Legfeljebb {n} szerep {players} játékossal: előbb vegyél ki egyet.
+272|Legfeljebb {n} szerep {players} játékossal: előbb vegyél ki egyet.
+273|Ezzel a beállítással nem lehet szerepeket sorsolni: adj hozzá játékosokat, vagy változtasd meg a betolakodók számát.
+274|egy sem
+275|Hány betolakodó?
+276|Minden játékban sorsolva, 0 és {max} között. Senki sem tudja, hány.
+277|Hány betolakodó Káoszban
+278|Az oszlopok a 0, 1, 2… betolakodó esélyét mutatják.
+279|Más kérdést kapnak… anélkül, hogy tudnák.
+280|Betolakodók száma
+281|{n} betolakodó (ajánlott)
+282|{count} betolakodó (ajánlott)
+283|ajánlott
+284|Hogyan játszik {name}?
+285|Eggyel kevesebb
+286|Eggyel több
+287|Koppints egy szerepre a hozzáadáshoz, a <strong>?</strong> megmutatja, hogyan működik.
+288|Véletlenül sorsolt szerepek
+289|{n} játékosra kiegyensúlyozva. Koppints egy szerepre, hogy lásd, hogyan működik.
+290|Újrasorsolás
+291|Kiegyensúlyozás
+292|Ki játszik ki ellen?
+293|Hogyan játsszunk
+294|Egyszerű
+295|Betolakodók képességek nélkül.
+296|Szerepekkel
+297|Te választasz.
+298|Meglepetés
+299|Véletlen szerepek.
+300|Mind
+@el
+201|παρείσακτοι με ρόλο: {list}
+202|μοναχικός ρόλος: {list}
+203|μοναχικοί ρόλοι: {list}
+204|ερευνητής: {list}
+205|ερευνητές: {list}
+206|{n} Χαμαιλέων
+207|{n} Χαμαιλέοντες
+208|Πλειοψηφία, χωρίς ρόλο
+209|{name} (ερευνητής, πλειοψηφία)
+210|Πλειοψηφία ή παρείσακτος (μυστική κλήρωση)
+211|Παρείσακτος
+212|{name} (παρείσακτος με ρόλο)
+213|{name} (μοναχικός ρόλος)
+214|{name} (διαλέγει πλευρά)
+215|<strong>{n}</strong> στην πλειοψηφία
+216|μαζί με {list}
+217|0 έως {max}
+218|<strong>{range}</strong> παρείσακτοι
+219|<strong>{n}</strong> παρείσακτος
+220|<strong>{count}</strong> παρείσακτοι
+221|δεν το ξέρει
+222|δεν το ξέρουν
+223|<strong>{n}</strong> παρείσακτος με ρόλο
+224|<strong>{count}</strong> παρείσακτοι με ρόλο
+225|<strong>{n}</strong> μοναχικός
+226|<strong>{n}</strong> Χαμαιλέων
+227|<strong>{n}</strong> Χαμαιλέοντες
+228|διαλέγει πλευρά
+229|Ποιοι παίζουν
+230|{n} παίκτες
+231|Μία κουκκίδα = ένας παίκτης. Ποιος παίρνει τι κληρώνεται στην αρχή.
+232|Αυτόματη εξισορρόπηση
+233|Καμία απλή προσαρμογή δεν αρκεί: δοκίμασε άλλο συνδυασμό ρόλων ή άλλη λειτουργία.
+234|{n} στα 10
+235|Εξισορρόπηση παιχνιδιού
+236|Η πλειοψηφία θα κέρδιζε περίπου <strong>{before}</strong> παιχνίδια. Με αυτή την αλλαγή: <strong>{after}</strong>.
+237|Η πλειοψηφία θα κέρδιζε περίπου <strong>{before}</strong> παιχνίδια. Με αυτές τις αλλαγές: <strong>{after}</strong>.
+238|Οι παίκτες, τα πακέτα και η λειτουργία μένουν ίδια.
+239|Κράτα τη ρύθμισή μου
+240|Εφαρμογή
+241|Η ρύθμιση εξισορροπήθηκε.
+242|Θα μολυνθεί κατά τη διάρκεια του παιχνιδιού
+243|Πλειοψηφία
+244|Ο ιός
+245|Σύνθεση
+246|1 ασθενής μηδέν και {n} μόλυνση
+247|1 ασθενής μηδέν και {n} μολύνσεις
+248|<strong>1</strong> ασθενής μηδέν <span class="muted">έχει την ερώτηση των παρείσακτων και το ξέρει</span>
+249|<strong>{n}</strong> μόλυνση <span class="muted">μία ανάμεσα σε κάθε γύρο</span>
+250|<strong>{n}</strong> μολύνσεις <span class="muted">μία ανάμεσα σε κάθε γύρο</span>
+251|<strong>{n}</strong> θα μείνει υγιής
+252|<strong>{count}</strong> θα μείνουν υγιείς
+253|Πώς εξελίσσεται
+254|<strong>Μοίρασμα.</strong> Ο ασθενής μηδέν παίρνει την ερώτηση των παρείσακτων, όλοι οι άλλοι την ερώτηση της πλειοψηφίας.
+255|<strong>{n} γύροι απαντήσεων.</strong> Σε κάθε γύρο, όλοι δίνουν μια νέα απάντηση.
+256|<strong>Μόλυνση.</strong> Ανάμεσα σε δύο γύρους, όλοι κλείνουν τα μάτια· ο ασθενής μηδέν παίρνει το κινητό και μολύνει έναν παίκτη. Μετά όλοι ξαναβλέπουν την κάρτα τους: ο μολυσμένος ανακαλύπτει τη νέα του ερώτηση.
+257|<strong>Ψηφοφορία.</strong> Πρέπει να αποκαλύψετε τους {n} μολυσμένους. Μια απάντηση που αλλάζει κατεύθυνση ανάμεσα σε δύο γύρους είναι στοιχείο!
+258|1 μόλυνση έως 6 παίκτες, 2 έως 10, 3 πάνω από αυτό. Χωρίς ειδικούς ρόλους σε αυτή τη λειτουργία.
+259|Στόχος:
+260|Παράδειγμα
+261|Δύναμη
+262|Νίκη
+263|Καλό να ξέρεις
+264|Αφαίρεση
+265|Προσθήκη
+266|Ο Δήμαρχος χρειάζεται μυστική ψηφοφορία: η ψήφος του μετράει διπλά χωρίς να το ξέρει κανείς.
+267|Αλλαγή σε μυστική ψηφοφορία
+268|Η μυστική ψηφοφορία ενεργοποιήθηκε.
+269|Ο Οραματιστής ξέρει τον αριθμό των παρείσακτων: χρήσιμος μόνο αν ο αριθμός είναι μυστικός (λειτουργία Χάος ή Χαμαιλέων στο παιχνίδι).
+270|Αφαιρείται και ο Οραματιστής: χωρίς Χαμαιλέοντα, ο αριθμός των παρείσακτων είναι γνωστός.
+271|Έως {n} ρόλος με {players} παίκτες: αφαίρεσε πρώτα έναν.
+272|Έως {n} ρόλοι με {players} παίκτες: αφαίρεσε πρώτα έναν.
+273|Δεν γίνεται κλήρωση ρόλων με αυτή τη ρύθμιση: πρόσθεσε παίκτες ή άλλαξε τον αριθμό των παρείσακτων.
+274|κανένας
+275|Πόσοι παρείσακτοι;
+276|Κληρώνεται σε κάθε παιχνίδι, από 0 έως {max}. Κανείς δεν ξέρει πόσοι.
+277|Πόσοι παρείσακτοι στο Χάος
+278|Οι μπάρες δείχνουν τις πιθανότητες για 0, 1, 2… παρείσακτους.
+279|Παίρνουν διαφορετική ερώτηση… χωρίς να το ξέρουν.
+280|Αριθμός παρείσακτων
+281|{n} παρείσακτος (προτείνεται)
+282|{count} παρείσακτοι (προτείνεται)
+283|προτείνεται
+284|Πώς παίζει ο/η {name};
+285|Ένας λιγότερος
+286|Ένας παραπάνω
+287|Πάτα έναν ρόλο για να τον προσθέσεις, <strong>?</strong> για να δεις πώς παίζεται.
+288|Ρόλοι με τυχαία κλήρωση
+289|Ισορροπημένο για {n} παίκτες. Πάτα έναν ρόλο για να δεις πώς παίζεται.
+290|Νέα κλήρωση
+291|Εξισορρόπηση
+292|Ποιος παίζει εναντίον ποιου;
+293|Πώς παίζεται
+294|Απλό
+295|Παρείσακτοι χωρίς δυνάμεις.
+296|Με ρόλους
+297|Διαλέγεις εσύ.
+298|Έκπληξη
+299|Τυχαίοι ρόλοι.
+300|Όλα

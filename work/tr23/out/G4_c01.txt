@@ -1,0 +1,404 @@
+@eu
+1|Irten jokotik
+2|Jokotik irten?
+3|Jokoa bertan behera geratuko da: punturik ez, estatistikarik ez.
+4|Irten
+5|Jarraitu jokatzen
+6|Susmagile {n} agerian utzi behar da
+7|{n} susmagile agerian utzi behar dira
+8|Susmagile kopurua ezezaguna, agian bat ere ez
+9|{min} eta {max} susmagile artean
+10|{i}. txartela ({n}etik)
+11|{round}. txanda · {i}. txartela / {n}
+12|Txartela {i} / {n}
+13|Pasa telefonoa honi:
+14|Beste guztiok, ez begiratu.
+15|{name} naiz
+16|Erakutsi nire txartela
+17|Ukitu zure txartela ikusteko.
+18|Ulertuta
+19|Kameleoia · {family}
+20|Zuk aukeratu
+21|Aurkariekin bat egin
+22|Gehiengoarekin bat egin
+23|Behin betiko aukera. Galdera bakarra ikusiko duzu.
+24|Zure galdera
+25|{round}. txanda / {rounds} · oraindik osasuntsu zaude: zure galdera ez da aldatzen.
+26|Erantzun ozen, zure galdera irakurri gabe.
+27|KUTSATUTA ZAUDE!
+28|ORAINDIK KUTSATUTA
+29|Zure galdera ez da besteena bezalakoa… eta badakizu.
+30|{round}. txanda / {rounds}.
+31|Txanda honen ondoren, denek begiak ixten dituzten bitartean, jokalari bat kutsatuko duzu ({n} kutsatze geratzen da).
+32|Txanda honen ondoren, denek begiak ixten dituzten bitartean, jokalari bat kutsatuko duzu ({n} kutsatze geratzen dira).
+33|Ez da kutsatzerik geratzen: babestu zure kutsatuak bozketara arte.
+34|Zero gaixoak zu aukeratu zaitu. Zure galdera aldatu berri da.
+35|Orain birusaren alde jokatzen duzu: ez utzi zure burua agerian eta aldatu erantzuna disimuluz.
+36|{round}. txanda / {rounds}. Zure galdera birusarena da oraindik.
+37|Birusa
+38|Ez dago agerian utzi beharreko susmagilerik.
+39|susmagile agerian utzi behar da.
+40|susmagile agerian utzi behar dira.
+41|Sartzaileak, aurkako rolak eta sartzaileekin bat egin duten Kameleoiak barne.
+42|<strong>Aurkariekin</strong> bat egin duzu: agerian utzi beharreko susmagilea zara.
+43|<strong>Gehiengoarekin</strong> bat egin duzu.
+44|Gehiengoaren galderarako hiru erantzun posible
+45|Asmatu gaia eta sortu erantzun sinesgarri bat. Lehenengo erantzun dezakezu.
+46|Zure derrigorrezko erantzuna
+47|Esan hitzez hitz zure txandan, eta gero defendatu zaitez. Inork salatzen ez bazaitu, irabazten duzu.
+48|Hitz egiteko ordena
+49|Itsuan
+50|{round}. txanda / {rounds}
+51|Erantzuna {i} / {n}
+52|Ozen. Ez esan zure galdera.
+53|Erantzuna (aukerakoa)
+54|Adib. 12 minutu
+55|Emandako azken erantzuna
+56|Erantzuna emanda
+57|{name}(r)en denbora amaitu da.
+58|Proba · {round}. txanda
+59|Nor da zero gaixoa?
+60|Hitz egin pixka bat, eta gero aukeratu susmagile bat denon artean.
+61|Zero gaixoa bada, epidemia gelditzen da: kutsatze gehiagorik ez, kutsatua bakarrik aurkitu beharko duzue.
+62|Zero gaixoa bada, epidemia gelditzen da: kutsatze gehiagorik ez, {n} kutsatuak bakarrik aurkitu beharko dituzue.
+63|Zero gaixoa bada, inor ez da oraindik kutsatu: berehala irabazten duzue.
+64|Huts egiten baduzue, puntu 1 irabaziko du.
+65|Zero gaixoa?
+66|Kutsatze {n} geratzen da aurkitzen ez baduzue.
+67|{n} kutsatze geratzen dira aurkitzen ez baduzue.
+68|Saltatu
+69|{name} probatu
+70|Aukeratu susmagile bat
+71|Proba positiboa
+72|{name} zen zero gaixoa!
+73|Epidemia gelditu da: kutsatze gehiagorik ez.
+74|Kutsatu bat geratzen da bozketan agerian uzteko.
+75|{n} kutsatu geratzen dira bozketan agerian uzteko.
+76|Inor ez zegoen kutsatuta: partida irabazita.
+77|Proba negatiboa
+78|Ez da {name}
+79|Zero gaixoa aske dabil oraindik… eta puntu 1 irabazten du. Kontuz: baliteke {name} hala ere kutsatuta egotea.
+80|Kutsatzera joan
+81|Azken eztabaida
+82|Ikusi emaitzak
+83|Kutsatzea {i} / {n}
+84|Denok itxi begiak
+85|Zero gaixoak, eta berak bakarrik, begiak ireki, telefonoa hartu eta botoia ukitzen du.
+86|Zaratarik gabe: eduki begiak itxita seinalera arte.
+87|Zero gaixoa naiz
+88|Zero gaixoa
+89|Nor kutsatuko duzu?
+90|Aukeratzen duzunak zure galdera jasoko du eta zure aldera pasatuko da. Txartela berriro ikustean jakingo du.
+91|dagoeneko kutsatuta
+92|Soinurik gabe, bibraziorik gabe: inork ez du zure aukera entzungo.
+93|Utzi telefonoa eta itxi begiak
+94|Segundo batzuk barru, denek begiak ireki ahal izango dituzte.
+95|Denek beren txartela begiratzen dute
+96|Denok ireki begiak
+97|Denek txartela berriro ikusiko dute: agian galderaren bat aldatu da…
+98|Eztabaida
+99|Gehiengoaren galdera
+100|Zurea ez bazen… gaitik kanpo zeunden.
+@eo
+1|Forlasi la ludon
+2|Ĉu forlasi la ludon?
+3|Ĝi estos forlasita: neniuj poentoj, neniuj statistikoj.
+4|Forlasi
+5|Daŭrigi la ludon
+6|{n} suspektato malkaŝenda
+7|{n} suspektatoj malkaŝendaj
+8|Nekonata nombro da suspektatoj, eble neniu
+9|Inter {min} kaj {max} suspektatoj
+10|Karto {i} el {n}
+11|Raŭndo {round} · karto {i} / {n}
+12|Karto {i} / {n}
+13|Donu la telefonon al
+14|Ĉiuj aliaj, ne rigardu.
+15|Mi estas {name}
+16|Malkaŝi mian karton
+17|Tuŝetu por malkaŝi vian karton.
+18|Komprenite
+19|Kameleono · {family}
+20|Vi elektas
+21|Aliĝi al la kontraŭuloj
+22|Aliĝi al la plimulto
+23|Fina elekto. Vi vidos nur unu demandon.
+24|Via demando
+25|Raŭndo {round} / {rounds} · vi ankoraŭ sanas: via demando ne ŝanĝiĝas.
+26|Respondu laŭte, sen legi vian demandon.
+27|VI ESTAS INFEKTITA!
+28|ANKORAŬ INFEKTITA
+29|Via demando ne estas la sama kiel tiu de la aliaj… kaj vi scias tion.
+30|Raŭndo {round} / {rounds}.
+31|Post ĉi tiu raŭndo, dum ĉiuj fermas la okulojn, vi infektos ludanton (restas {n} infekto).
+32|Post ĉi tiu raŭndo, dum ĉiuj fermas la okulojn, vi infektos ludanton (restas {n} infektoj).
+33|Ne plu restas infektoj: protektu viajn infektitojn ĝis la voĉdono.
+34|La paciento nulo elektis vin. Via demando ĵus ŝanĝiĝis.
+35|Nun vi ludas por la viruso: ne lasu vin malkaŝi, kaj ŝanĝu vian respondon diskrete.
+36|Raŭndo {round} / {rounds}. Via demando ankoraŭ estas tiu de la viruso.
+37|Viruso
+38|Neniu suspektato malkaŝenda.
+39|suspektato malkaŝenda.
+40|suspektatoj malkaŝendaj.
+41|Inkluzive de entruduloj, kontraŭaj roloj kaj Kameleonoj, kiuj aliĝis al la entruduloj.
+42|Vi aliĝis al <strong>la kontraŭuloj</strong>: vi estas suspektato malkaŝenda.
+43|Vi aliĝis al <strong>la plimulto</strong>.
+44|Tri eblaj respondoj al la demando de la plimulto
+45|Divenu la temon kaj elpensu kredeblan respondon. Vi rajtas respondi unue.
+46|Via trudita respondo
+47|Diru ĝin vorton post vorto je via vico, poste defendu vin. Se neniu akuzas vin, vi gajnas.
+48|Ordo de parolado
+49|Blinde
+50|Raŭndo {round} / {rounds}
+51|Respondo {i} / {n}
+52|Laŭte. Ne diru vian demandon.
+53|Respondo (nedeviga)
+54|Ekz. 12 minutoj
+55|Lasta donita respondo
+56|Respondo donita
+57|La tempo de {name} finiĝis.
+58|Testado · raŭndo {round}
+59|Kiu estas la paciento nulo?
+60|Diskutu iomete, poste elektu kune suspektaton.
+61|Se tio estas la paciento nulo, la epidemio ĉesas: ne plu infektoj, vi nur devos trovi la infektiton.
+62|Se tio estas la paciento nulo, la epidemio ĉesas: ne plu infektoj, vi nur devos trovi la {n} infektitojn.
+63|Se tio estas la paciento nulo, neniu estas ankoraŭ infektita: vi tuj gajnas.
+64|Se vi eraras, ri gajnas 1 poenton.
+65|Ĉu la paciento nulo?
+66|Restas {n} infekto, se vi ne trovas rin.
+67|Restas {n} infektoj, se vi ne trovas rin.
+68|Preterlasi
+69|Testi {name}
+70|Elektu suspektaton
+71|Pozitiva testo
+72|{name} estis la paciento nulo!
+73|La epidemio ĉesas: ne plu infektoj.
+74|Restas unu infektito malkaŝenda dum la voĉdono.
+75|Restas {n} infektitoj malkaŝendaj dum la voĉdono.
+76|Neniu estis infektita: la ludo estas gajnita.
+77|Negativa testo
+78|Ne estas {name}
+79|La paciento nulo ankoraŭ estas libera… kaj gajnas 1 poenton. Atentu: {name} eble tamen estis infektita.
+80|Al la infektado
+81|Fina debato
+82|Vidi la rezultojn
+83|Infekto {i} / {n}
+84|Ĉiuj fermu la okulojn
+85|La paciento nulo, kaj nur ri, malfermas la okulojn, prenas la telefonon kaj tuŝetas la butonon.
+86|Senbrue: tenu la okulojn fermitaj ĝis la signalo.
+87|Mi estas la paciento nulo
+88|Paciento nulo
+89|Kiun vi infektos?
+90|Via elektito ricevas vian demandon kaj aliĝas al via flanko. Ri ekscios tion, kiam ri revidos sian karton.
+91|jam infektita
+92|Sen sono, sen vibrado: neniu aŭdos vian elekton.
+93|Demetu la telefonon kaj fermu la okulojn
+94|Post kelkaj sekundoj, ĉiuj povos remalfermi la okulojn.
+95|Ĉiuj kontrolas sian karton
+96|Ĉiuj malfermu la okulojn
+97|Ĉiuj revidos sian karton: eble iu demando ŝanĝiĝis…
+98|Debato
+99|La demando de la plimulto
+100|Se ĝi ne estis via… vi estis ekster la temo.
+@fo
+1|Gevst við spælið
+2|Gevast við spælið?
+3|Tað verður givið upp: ongi stig, ongin hagtøl.
+4|Gevst
+5|Halt fram at spæla
+6|{n} grunaður at avdúka
+7|{n} grunaðir at avdúka
+8|Ókent tal av grunaðum, kanska eingin
+9|Millum {min} og {max} grunaðir
+10|Kort {i} av {n}
+11|Umfar {round} · kort {i} / {n}
+12|Kort {i} / {n}
+13|Gev telefonina til
+14|Allir hinir, hyggið burtur.
+15|Eg eri {name}
+16|Vís mítt kort
+17|Trýst fyri at síggja títt kort.
+18|Skilt
+19|Kamelón · {family}
+20|Tú velur
+21|Far yvir til mótstøðumenninar
+22|Far yvir til meirilutan
+23|Endaligt val. Tú sært bert ein spurning.
+24|Tín spurningur
+25|Umfar {round} / {rounds} · tú ert enn frískur: tín spurningur broytist ikki.
+26|Svara hart uttan at lesa tín spurning.
+27|TÚ ERT SMITTAÐUR!
+28|ENN SMITTAÐUR
+29|Tín spurningur er ikki tann sami sum hjá hinum… og tað veitst tú.
+30|Umfar {round} / {rounds}.
+31|Eftir hetta umfarið, meðan øll lata eygun aftur, smittar tú ein spælara ({n} smitta eftir).
+32|Eftir hetta umfarið, meðan øll lata eygun aftur, smittar tú ein spælara ({n} smittur eftir).
+33|Ongar fleiri smittur: verja tínar smittaðu til atkvøðugreiðsluna.
+34|Sjúklingur null valdi teg. Tín spurningur er júst broyttur.
+35|Nú spælir tú fyri virusið: lat teg ikki avdúka, og broyt svarið varisliga.
+36|Umfar {round} / {rounds}. Tín spurningur er enn virusins.
+37|Virus
+38|Ongin grunaður at avdúka.
+39|grunaður at avdúka.
+40|grunaðir at avdúka.
+41|Íroknað átrokarar, mótstøðuleiklutir og Kamelónir, ið eru farnar yvir til átrokararnar.
+42|Tú ert farin yvir til <strong>mótstøðumenninar</strong>: tú ert ein grunaður at avdúka.
+43|Tú ert farin yvir til <strong>meirilutan</strong>.
+44|Trý møgulig svar til spurning meirilutans
+45|Gita evnið og finn upp á eitt trúligt svar. Tú kanst svara fyrst.
+46|Títt kravda svar
+47|Sig tað orð fyri orð, tá ið tað er tín tørn, og verja teg so. Um eingin skuldsetir teg, vinnur tú.
+48|Talurað
+49|Blindur
+50|Umfar {round} / {rounds}
+51|Svar {i} / {n}
+52|Hart. Sig ikki tín spurning.
+53|Svar (valfrítt)
+54|T.d. 12 minuttir
+55|Seinasta svar
+56|Svar givið
+57|Tíðin er úti fyri {name}.
+58|Kanning · umfar {round}
+59|Hvør er sjúklingur null?
+60|Tosið eitt sindur um tað, og veljið so ein grunaðan saman.
+61|Er tað sjúklingur null, steðgar farsóttin: ongar fleiri smittur, tit skulu bert finna tann smittaða.
+62|Er tað sjúklingur null, steðgar farsóttin: ongar fleiri smittur, tit skulu bert finna teir {n} smittaðu.
+63|Er tað sjúklingur null, er eingin smittaður enn: tit vinna beinanvegin.
+64|Taka tit feil, fær viðkomandi 1 stig.
+65|Sjúklingur null?
+66|{n} smitta eftir, um tit ikki finna viðkomandi.
+67|{n} smittur eftir, um tit ikki finna viðkomandi.
+68|Leyp um
+69|Kanna {name}
+70|Vel ein grunaðan
+71|Jaligt úrslit
+72|{name} var sjúklingur null!
+73|Farsóttin steðgar: ongar fleiri smittur.
+74|Ein smittaður er eftir at avdúka í atkvøðugreiðsluni.
+75|{n} smittaðir eru eftir at avdúka í atkvøðugreiðsluni.
+76|Eingin var smittaður: spælið er vunnið.
+77|Neiligt úrslit
+78|Tað er ikki {name}
+79|Sjúklingur null gongur enn leysur… og fær 1 stig. Varið tykkum: {name} kann tó vera smittaður.
+80|Far til smittu
+81|Endalig umrøða
+82|Sí úrslitini
+83|Smitta {i} / {n}
+84|Øll lata eygun aftur
+85|Sjúklingur null, og bert hann, letur eygun upp, tekur telefonina og trýstir á knøttin.
+86|Ongin ljóð: havið eygun aftur til teknið.
+87|Eg eri sjúklingur null
+88|Sjúklingur null
+89|Hvønn vilt tú smitta?
+90|Tann valdi fær tín spurning og fer yvir á tína síðu. Viðkomandi kemur eftir tí, tá kortið verður sæð aftur.
+91|longu smittaður
+92|Ongin ljóð, ongin skelving: eingin hoyrir títt val.
+93|Legg telefonina frá tær og lat eygun aftur
+94|Um fáar sekund kunnu øll lata eygun upp aftur.
+95|Øll hyggja at sínum korti
+96|Øll lata eygun upp
+97|Øll síggja sítt kort aftur: kanska er ein spurningur broyttur…
+98|Umrøða
+99|Spurningur meirilutans
+100|Var hann ikki tín… so vart tú uttan fyri evnið.
+@fa
+1|خروج از بازی
+2|از بازی خارج می‌شوی؟
+3|بازی رها می‌شود: نه امتیازی، نه آماری.
+4|خروج
+5|ادامهٔ بازی
+6|{n} مظنون برای افشا
+7|{n} مظنون برای افشا
+8|تعداد مظنون‌ها نامعلوم است، شاید هیچ‌کس
+9|بین {min} تا {max} مظنون
+10|کارت {i} از {n}
+11|دور {round} · کارت {i} / {n}
+12|کارت {i} / {n}
+13|گوشی را بده به
+14|بقیه، نگاه نکنید.
+15|من {name} هستم
+16|نشان دادن کارتم
+17|برای دیدن کارتت ضربه بزن.
+18|فهمیدم
+19|آفتاب‌پرست · {family}
+20|انتخاب با توست
+21|پیوستن به مخالفان
+22|پیوستن به اکثریت
+23|انتخاب نهایی. فقط یک سؤال خواهی دید.
+24|سؤال تو
+25|دور {round} / {rounds} · هنوز سالمی: سؤالت عوض نمی‌شود.
+26|بلند جواب بده، بدون اینکه سؤالت را بخوانی.
+27|آلوده شدی!
+28|هنوز آلوده
+29|سؤالت با سؤال بقیه یکی نیست… و خودت این را می‌دانی.
+30|دور {round} / {rounds}.
+31|بعد از این دور، وقتی همه چشم‌هایشان را می‌بندند، یک بازیکن را آلوده می‌کنی ({n} آلوده‌سازی مانده).
+32|بعد از این دور، وقتی همه چشم‌هایشان را می‌بندند، یک بازیکن را آلوده می‌کنی ({n} آلوده‌سازی مانده).
+33|آلوده‌سازی دیگری نمانده: تا رأی‌گیری از آلوده‌هایت محافظت کن.
+34|بیمار صفر تو را انتخاب کرد. سؤالت همین حالا عوض شد.
+35|حالا برای ویروس بازی می‌کنی: لو نرو و جوابت را آرام‌آرام تغییر بده.
+36|دور {round} / {rounds}. سؤالت هنوز سؤال ویروس است.
+37|ویروس
+38|مظنونی برای افشا نیست.
+39|مظنون برای افشا.
+40|مظنون برای افشا.
+41|شامل نفوذی‌ها، نقش‌های مخالف و آفتاب‌پرست‌هایی که به نفوذی‌ها پیوسته‌اند.
+42|به <strong>مخالفان</strong> پیوستی: مظنونی هستی که باید افشا شود.
+43|به <strong>اکثریت</strong> پیوستی.
+44|سه جواب ممکن برای سؤال اکثریت
+45|موضوع را حدس بزن و جوابی باورپذیر بساز. می‌توانی اول جواب بدهی.
+46|جواب اجباری تو
+47|وقتی نوبتت شد، کلمه به کلمه بگویش و بعد از خودت دفاع کن. اگر کسی متهمت نکند، برنده‌ای.
+48|ترتیب صحبت
+49|کور
+50|دور {round} / {rounds}
+51|جواب {i} / {n}
+52|بلند. سؤالت را نگو.
+53|جواب (اختیاری)
+54|مثلاً ۱۲ دقیقه
+55|آخرین جواب داده‌شده
+56|جواب داده شد
+57|وقت {name} تمام شد.
+58|آزمایش · دور {round}
+59|بیمار صفر کیست؟
+60|کمی با هم حرف بزنید، بعد با هم یک مظنون انتخاب کنید.
+61|اگر بیمار صفر باشد، همه‌گیری متوقف می‌شود: دیگر آلودگی نیست و فقط باید آلوده را پیدا کنید.
+62|اگر بیمار صفر باشد، همه‌گیری متوقف می‌شود: دیگر آلودگی نیست و فقط باید {n} آلوده را پیدا کنید.
+63|اگر بیمار صفر باشد، هنوز کسی آلوده نشده: فوراً برنده‌اید.
+64|اگر اشتباه کنید، او ۱ امتیاز می‌گیرد.
+65|بیمار صفر؟
+66|اگر پیدایش نکنید، {n} آلوده‌سازی می‌ماند.
+67|اگر پیدایش نکنید، {n} آلوده‌سازی می‌ماند.
+68|رد کردن
+69|آزمایش {name}
+70|یک مظنون انتخاب کنید
+71|آزمایش مثبت
+72|{name} بیمار صفر بود!
+73|همه‌گیری متوقف شد: دیگر آلودگی نیست.
+74|یک آلوده مانده که باید در رأی‌گیری افشا شود.
+75|{n} آلوده مانده‌اند که باید در رأی‌گیری افشا شوند.
+76|هیچ‌کس آلوده نشده بود: بازی را بردید.
+77|آزمایش منفی
+78|{name} نیست
+79|بیمار صفر هنوز آزاد است… و ۱ امتیاز می‌گیرد. مراقب باشید: ممکن است {name} با این حال آلوده شده باشد.
+80|برو به آلوده‌سازی
+81|بحث پایانی
+82|دیدن نتایج
+83|آلوده‌سازی {i} / {n}
+84|همه چشم‌ها را ببندید
+85|بیمار صفر، و فقط او، چشم‌هایش را باز می‌کند، گوشی را برمی‌دارد و دکمه را می‌زند.
+86|بی‌صدا: تا علامت چشم‌هایتان را بسته نگه دارید.
+87|من بیمار صفر هستم
+88|بیمار صفر
+89|چه کسی را آلوده می‌کنی؟
+90|کسی که انتخاب کنی سؤال تو را می‌گیرد و به طرف تو می‌آید. وقتی دوباره کارتش را ببیند، می‌فهمد.
+91|از قبل آلوده
+92|بی‌صدا، بی‌لرزش: هیچ‌کس انتخابت را نمی‌شنود.
+93|گوشی را بگذار و چشم‌هایت را ببند
+94|چند ثانیه دیگر همه می‌توانند چشم‌هایشان را باز کنند.
+95|همه کارتشان را چک می‌کنند
+96|همه چشم‌ها را باز کنید
+97|همه دوباره کارتشان را می‌بینند: شاید سؤالی عوض شده باشد…
+98|بحث
+99|سؤال اکثریت
+100|اگر مال تو نبود… پرت بودی.

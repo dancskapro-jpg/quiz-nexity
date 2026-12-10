@@ -1,0 +1,303 @@
+@kk
+1|Ойыннан шығу
+2|Ойыннан шығасың ба?
+3|Ойын тоқтатылады: ұпай да, статистика да жоқ.
+4|Шығу
+5|Ойынды жалғастыру
+6|Әшкерелеу керек: {n} күдікті
+7|Әшкерелеу керек: {n} күдікті
+8|Күдіктілер саны белгісіз, мүмкін ешкім жоқ
+9|{min}–{max} күдікті
+10|Карта {i} / {n}
+11|Раунд {round} · карта {i} / {n}
+12|Карта {i} / {n}
+13|Телефонды бер:
+14|Қалғандарың, қарамаңдар.
+15|Мен — {name}
+16|Картамды көрсету
+17|Картаңды көру үшін бас.
+18|Түсіндім
+19|Хамелеон · {family}
+20|Өзің таңда
+21|Қарсыластарға қосылу
+22|Көпшілікке қосылу
+23|Соңғы шешім. Тек бір сұрақты көресің.
+24|Сенің сұрағың
+25|Раунд {round} / {rounds} · сен әлі саусың: сұрағың өзгермейді.
+26|Сұрағыңды оқымай, дауыстап жауап бер.
+27|САҒАН ЖҰҚТЫ!
+28|ӘЛІ ДЕ ЖҰҚТЫРҒАН
+29|Сенің сұрағың басқаларыңдікімен бірдей емес… және сен оны білесің.
+30|Раунд {round} / {rounds}.
+31|Осы раундтан кейін, бәрі көзін жұмғанда, сен бір ойыншыға жұқтырасың ({n} жұқтыру қалды).
+32|Осы раундтан кейін, бәрі көзін жұмғанда, сен бір ойыншыға жұқтырасың ({n} жұқтыру қалды).
+33|Жұқтыру қалмады: дауыс беруге дейін жұқтырғандарыңды қорға.
+34|Нөлдік науқас сені таңдады. Сұрағың жаңа ғана өзгерді.
+35|Енді сен вирус үшін ойнайсың: әшкере болма, жауабыңды байқатпай өзгерт.
+36|Раунд {round} / {rounds}. Сұрағың әлі де вирустікі.
+37|Вирус
+38|Әшкерелейтін күдікті жоқ.
+39|күдікті әшкерелеу керек.
+40|күдікті әшкерелеу керек.
+41|Бөгделер, қарсылас рөлдер және бөгделерге қосылған Хамелеондар да есепке алынған.
+42|Сен <strong>қарсыластарға</strong> қосылдың: сен әшкерелеуге тиіс күдіктісің.
+43|Сен <strong>көпшілікке</strong> қосылдың.
+44|Көпшіліктің сұрағына үш ықтимал жауап
+45|Тақырыпты тауып, сенімді жауап ойлап тап. Бірінші болып жауап бере аласың.
+46|Сенің міндетті жауабың
+47|Кезегің келгенде оны сөзбе-сөз айт, сосын өзіңді қорға. Ешкім айыптамаса, сен жеңесің.
+48|Сөйлеу кезегі
+49|Соқыр
+50|Раунд {round} / {rounds}
+51|Жауап {i} / {n}
+52|Дауыстап. Сұрағыңды айтпа.
+53|Жауап (міндетті емес)
+54|Мыс. 12 минут
+55|Соңғы берілген жауап
+56|Жауап берілді
+57|{name} уақыты бітті.
+58|Тексеру · раунд {round}
+59|Нөлдік науқас кім?
+60|Біраз талқылаңдар, сосын бірге бір күдіктіні таңдаңдар.
+61|Егер ол нөлдік науқас болса, індет тоқтайды: енді жұқтыру жоқ, тек жұқтырғанды табу қалады.
+62|Егер ол нөлдік науқас болса, індет тоқтайды: енді жұқтыру жоқ, тек {n} жұқтырғанды табу қалады.
+63|Егер ол нөлдік науқас болса, әлі ешкімге жұқпаған: бірден жеңесіңдер.
+64|Қателессеңдер, ол 1 ұпай алады.
+65|Нөлдік науқас па?
+66|Оны таппасаңдар, {n} жұқтыру қалады.
+67|Оны таппасаңдар, {n} жұқтыру қалады.
+68|Өткізіп жіберу
+69|{name} тексеру
+70|Күдіктіні таңда
+71|Оң нәтиже
+72|{name} нөлдік науқас болып шықты!
+73|Індет тоқтады: енді жұқтыру жоқ.
+74|Дауыс беруде әшкерелеуге бір жұқтырған қалды.
+75|Дауыс беруде әшкерелеуге {n} жұқтырған қалды.
+76|Ешкімге жұқпаған екен: ойын жеңілді.
+77|Теріс нәтиже
+78|Бұл {name} емес
+79|Нөлдік науқас әлі бостандықта… және 1 ұпай алады. Абай болыңдар: {name} бәрібір жұқтырған болуы мүмкін.
+80|Жұқтыруға өту
+81|Қорытынды талқылау
+82|Нәтижелерді көру
+83|Жұқтыру {i} / {n}
+84|Бәрі көзін жұмсын
+85|Нөлдік науқас, тек сол ғана, көзін ашып, телефонды алып, батырманы басады.
+86|Дыбыссыз: белгі берілгенше көздеріңді ашпаңдар.
+87|Мен нөлдік науқаспын
+88|Нөлдік науқас
+89|Кімге жұқтырасың?
+90|Сен таңдаған адам сенің сұрағыңды алып, сенің жағыңа өтеді. Картасын қайта көргенде біледі.
+91|жұқтырып қойған
+92|Дыбыс жоқ, діріл жоқ: таңдауыңды ешкім естімейді.
+93|Телефонды қойып, көзіңді жұм
+94|Бірнеше секундтан кейін бәрі көзін аша алады.
+95|Бәрі өз картасын тексереді
+96|Бәрі көзін ашсын
+97|Бәрі картасын қайта көреді: бір сұрақ өзгерген болуы мүмкін…
+98|Талқылау
+99|Көпшіліктің сұрағы
+100|Егер ол сенікі болмаса… сен тақырыптан тыс болдың.
+@uz
+1|Oʻyindan chiqish
+2|Oʻyindan chiqasanmi?
+3|Oʻyin toʻxtatiladi: na ochko, na statistika.
+4|Chiqish
+5|Oʻynashda davom etish
+6|Fosh qilinishi kerak: {n} gumondor
+7|Fosh qilinishi kerak: {n} gumondor
+8|Gumondorlar soni nomaʼlum, balki hech kim yoʻq
+9|{min} dan {max} gacha gumondor
+10|Karta {i} / {n}
+11|Raund {round} · karta {i} / {n}
+12|Karta {i} / {n}
+13|Telefonni ber:
+14|Qolganlar, qaramanglar.
+15|Men — {name}
+16|Kartamni koʻrsat
+17|Kartangni koʻrish uchun bos.
+18|Tushundim
+19|Xameleon · {family}
+20|Oʻzing tanla
+21|Raqiblarga qoʻshilish
+22|Koʻpchilikka qoʻshilish
+23|Yakuniy tanlov. Faqat bitta savolni koʻrasan.
+24|Sening savoling
+25|Raund {round} / {rounds} · sen hali sogʻlomsan: savoling oʻzgarmaydi.
+26|Savolingni oʻqimasdan, baland ovozda javob ber.
+27|SENGA YUQDI!
+28|HALI HAM YUQTIRGAN
+29|Sening savoling boshqalarnikiga oʻxshamaydi… buni oʻzing bilasan.
+30|Raund {round} / {rounds}.
+31|Bu raunddan keyin, hamma koʻzini yumganda, bitta oʻyinchiga yuqtirasan ({n} ta yuqtirish qoldi).
+32|Bu raunddan keyin, hamma koʻzini yumganda, bitta oʻyinchiga yuqtirasan ({n} ta yuqtirish qoldi).
+33|Yuqtirish qolmadi: ovoz berishgacha yuqtirganlaringni himoya qil.
+34|Nolinchi bemor seni tanladi. Savoling hozirgina oʻzgardi.
+35|Endi virus uchun oʻynaysan: fosh boʻlma va javobingni sezdirmay oʻzgartir.
+36|Raund {round} / {rounds}. Savoling hali ham virusniki.
+37|Virus
+38|Fosh qilinadigan gumondor yoʻq.
+39|gumondor fosh qilinishi kerak.
+40|gumondor fosh qilinishi kerak.
+41|Begonalar, raqib rollar va begonalarga qoʻshilgan Xameleonlar ham hisobga olingan.
+42|Sen <strong>raqiblarga</strong> qoʻshilding: sen fosh qilinishi kerak boʻlgan gumondorsan.
+43|Sen <strong>koʻpchilikka</strong> qoʻshilding.
+44|Koʻpchilik savoliga uchta ehtimoliy javob
+45|Mavzuni top va ishonarli javob oʻylab chiq. Birinchi boʻlib javob bera olasan.
+46|Majburiy javobing
+47|Navbating kelganda uni soʻzma-soʻz ayt, keyin oʻzingni himoya qil. Hech kim ayblamasa, gʻolib boʻlasan.
+48|Soʻzlash tartibi
+49|Koʻr
+50|Raund {round} / {rounds}
+51|Javob {i} / {n}
+52|Baland ovozda. Savolingni aytma.
+53|Javob (ixtiyoriy)
+54|Masalan, 12 daqiqa
+55|Oxirgi berilgan javob
+56|Javob berildi
+57|{name} uchun vaqt tugadi.
+58|Tekshiruv · raund {round}
+59|Nolinchi bemor kim?
+60|Biroz muhokama qilinglar, keyin birgalikda bitta gumondorni tanlanglar.
+61|Agar u nolinchi bemor boʻlsa, epidemiya toʻxtaydi: boshqa yuqtirish yoʻq, faqat yuqtirganni topish qoladi.
+62|Agar u nolinchi bemor boʻlsa, epidemiya toʻxtaydi: boshqa yuqtirish yoʻq, faqat {n} ta yuqtirganni topish qoladi.
+63|Agar u nolinchi bemor boʻlsa, hali hech kimga yuqmagan: darhol gʻolib boʻlasizlar.
+64|Adashsangizlar, u 1 ochko oladi.
+65|Nolinchi bemormi?
+66|Uni topmasangizlar, {n} ta yuqtirish qoladi.
+67|Uni topmasangizlar, {n} ta yuqtirish qoladi.
+68|Oʻtkazib yuborish
+69|{name}ni tekshirish
+70|Gumondorni tanla
+71|Ijobiy natija
+72|{name} nolinchi bemor ekan!
+73|Epidemiya toʻxtadi: boshqa yuqtirish yoʻq.
+74|Ovoz berishda fosh qilinadigan bitta yuqtirgan qoldi.
+75|Ovoz berishda fosh qilinadigan {n} ta yuqtirgan qoldi.
+76|Hech kimga yuqmagan ekan: oʻyin yutildi.
+77|Salbiy natija
+78|Bu {name} emas
+79|Nolinchi bemor hali ham erkinlikda… va 1 ochko oladi. Ehtiyot boʻlinglar: {name} baribir yuqtirgan boʻlishi mumkin.
+80|Yuqtirishga oʻtish
+81|Yakuniy muhokama
+82|Natijalarni koʻrish
+83|Yuqtirish {i} / {n}
+84|Hamma koʻzini yumsin
+85|Nolinchi bemor, faqat u, koʻzini ochadi, telefonni oladi va tugmani bosadi.
+86|Ovozsiz: signalgacha koʻzlaringizni yumib turinglar.
+87|Men nolinchi bemorman
+88|Nolinchi bemor
+89|Kimga yuqtirasan?
+90|Tanlaganing sening savolingni oladi va sening tomoningga oʻtadi. Kartasini yana koʻrganda bilib oladi.
+91|allaqachon yuqtirgan
+92|Ovoz yoʻq, tebranish yoʻq: tanlovingni hech kim eshitmaydi.
+93|Telefonni qoʻy va koʻzingni yum
+94|Bir necha soniyadan keyin hamma koʻzini ochishi mumkin.
+95|Hamma oʻz kartasini tekshiradi
+96|Hamma koʻzini ochsin
+97|Hamma kartasini yana koʻradi: balki biror savol oʻzgargandir…
+98|Muhokama
+99|Koʻpchilikning savoli
+100|Agar u seniki boʻlmagan boʻlsa… sen mavzudan tashqarida eding.
+@mn
+1|Тоглоомоос гарах
+2|Тоглоомоос гарах уу?
+3|Тоглоом зогсоно: оноо ч, статистик ч байхгүй.
+4|Гарах
+5|Үргэлжлүүлэн тоглох
+6|Илрүүлэх {n} сэжигтэн
+7|Илрүүлэх {n} сэжигтэн
+8|Сэжигтний тоо тодорхойгүй, магадгүй нэг ч байхгүй
+9|{min}–{max} сэжигтэн
+10|{n}-ээс {i}-р карт
+11|{round}-р үе · карт {i} / {n}
+12|Карт {i} / {n}
+13|Утсаа өг:
+14|Бусад нь бүү хар.
+15|Би бол {name}
+16|Картаа харуулах
+17|Картаа харахын тулд товш.
+18|Ойлголоо
+19|Хамелеон · {family}
+20|Чи сонго
+21|Өрсөлдөгчидтэй нэгдэх
+22|Олонхитой нэгдэх
+23|Эцсийн сонголт. Чи зөвхөн нэг асуулт харна.
+24|Чиний асуулт
+25|{round}-р үе / {rounds} · чи эрүүл хэвээр байна: асуулт чинь өөрчлөгдөхгүй.
+26|Асуултаа уншилгүйгээр чанга хариул.
+27|ЧИ ХАЛДВАРЛАЛАА!
+28|ХАЛДВАРТСАН ХЭВЭЭР
+29|Чиний асуулт бусдынхтай адилгүй… чи үүнийг мэднэ.
+30|{round}-р үе / {rounds}.
+31|Энэ үеийн дараа бүгд нүдээ аних үед чи нэг тоглогчийг халдварлана ({n} халдварлалт үлдсэн).
+32|Энэ үеийн дараа бүгд нүдээ аних үед чи нэг тоглогчийг халдварлана ({n} халдварлалт үлдсэн).
+33|Халдварлалт үлдсэнгүй: санал хураалт хүртэл халдвартнуудаа хамгаал.
+34|Тэг дэх өвчтөн чамайг сонголоо. Асуулт чинь дөнгөж сая өөрчлөгдлөө.
+35|Одоо чи вирусын төлөө тоглож байна: бүү илрэ, хариултаа анзааргүй өөрчил.
+36|{round}-р үе / {rounds}. Асуулт чинь вирусынх хэвээр.
+37|Вирус
+38|Илрүүлэх сэжигтэн алга.
+39|сэжигтэн илрүүлэх.
+40|сэжигтэн илрүүлэх.
+41|Халдагчид, өрсөлдөгч дүрүүд болон халдагчидтай нэгдсэн Хамелеонуудыг оролцуулан.
+42|Чи <strong>өрсөлдөгчидтэй</strong> нэгдлээ: чи илрүүлэх ёстой сэжигтэн.
+43|Чи <strong>олонхитой</strong> нэгдлээ.
+44|Олонхийн асуултын гурван боломжит хариулт
+45|Сэдвийг таагаад итгэл төрүүлэх хариулт зохио. Чи эхэлж хариулж болно.
+46|Чиний албадан хариулт
+47|Ээлж ирэхэд үгчлэн хэлээд, дараа нь өөрийгөө хамгаал. Хэн ч буруутгахгүй бол чи ялна.
+48|Ярих дараалал
+49|Сохор
+50|{round}-р үе / {rounds}
+51|Хариулт {i} / {n}
+52|Чанга. Асуултаа бүү хэл.
+53|Хариулт (заавал биш)
+54|Жишээ нь 12 минут
+55|Сүүлд өгсөн хариулт
+56|Хариулт өгсөн
+57|{name}-ийн цаг дууслаа.
+58|Шинжилгээ · {round}-р үе
+59|Тэг дэх өвчтөн хэн бэ?
+60|Бага зэрэг ярилцаад, хамтдаа нэг сэжигтэн сонго.
+61|Хэрэв тэр тэг дэх өвчтөн бол тахал зогсоно: дахиж халдварлалт байхгүй, зөвхөн халдвартныг олоход л болно.
+62|Хэрэв тэр тэг дэх өвчтөн бол тахал зогсоно: дахиж халдварлалт байхгүй, зөвхөн {n} халдвартныг олоход л болно.
+63|Хэрэв тэр тэг дэх өвчтөн бол хэн ч халдвар аваагүй байна: та нар шууд ялна.
+64|Хэрэв алдвал тэр 1 оноо авна.
+65|Тэг дэх өвчтөн үү?
+66|Түүнийг олохгүй бол {n} халдварлалт үлдэнэ.
+67|Түүнийг олохгүй бол {n} халдварлалт үлдэнэ.
+68|Алгасах
+69|{name}-г шинжлэх
+70|Сэжигтэн сонго
+71|Эерэг шинжилгээ
+72|{name} тэг дэх өвчтөн байжээ!
+73|Тахал зогслоо: дахиж халдварлалт байхгүй.
+74|Санал хураалтаар илрүүлэх нэг халдвартан үлдлээ.
+75|Санал хураалтаар илрүүлэх {n} халдвартан үлдлээ.
+76|Хэн ч халдвар аваагүй байжээ: тоглоом ялалтаар дууслаа.
+77|Сөрөг шинжилгээ
+78|Энэ {name} биш
+79|Тэг дэх өвчтөн чөлөөтэй хэвээр… бас 1 оноо авна. Болгоомжтой: {name} ямар ч байсан халдвар авсан байж магадгүй.
+80|Халдварлалт руу очих
+81|Эцсийн хэлэлцүүлэг
+82|Үр дүнг харах
+83|Халдварлалт {i} / {n}
+84|Бүгд нүдээ аниарай
+85|Тэг дэх өвчтөн, зөвхөн тэр, нүдээ нээж, утсаа аваад, товчийг дарна.
+86|Чимээгүй: дохио өгөх хүртэл нүдээ аньсан хэвээр байгаарай.
+87|Би бол тэг дэх өвчтөн
+88|Тэг дэх өвчтөн
+89|Хэнийг халдварлах вэ?
+90|Чиний сонгосон хүн асуултыг чинь авч, чиний талд орно. Картаа дахин харахдаа мэдэх болно.
+91|аль хэдийн халдвартсан
+92|Дуугүй, чичиргээгүй: сонголтыг чинь хэн ч сонсохгүй.
+93|Утсаа тавиад нүдээ ань
+94|Хэдэн секундын дараа бүгд нүдээ нээж болно.
+95|Бүгд картаа шалгана
+96|Бүгд нүдээ нээгээрэй
+97|Бүгд картаа дахин харна: магадгүй нэг асуулт өөрчлөгдсөн байх…
+98|Хэлэлцүүлэг
+99|Олонхийн асуулт
+100|Хэрэв энэ чинийх биш байсан бол… чи сэдвээс гадуур байсан.

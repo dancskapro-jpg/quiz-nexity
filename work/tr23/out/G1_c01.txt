@@ -1,0 +1,404 @@
+@ca
+1|Abandonar la partida
+2|Vols abandonar la partida?
+3|Quedarà abandonada: cap punt, cap estadística.
+4|Abandonar
+5|Continuar jugant
+6|{n} sospitós per desemmascarar
+7|{n} sospitosos per desemmascarar
+8|Nombre de sospitosos desconegut, potser cap
+9|Entre {min} i {max} sospitosos
+10|Carta {i} de {n}
+11|Ronda {round} · carta {i} / {n}
+12|Carta {i} / {n}
+13|Passa el mòbil a
+14|La resta, no mireu.
+15|Soc {name}
+16|Mostrar la meva carta
+17|Toca per descobrir la teva carta.
+18|Entesos
+19|Camaleó · {family}
+20|Tu tries
+21|Unir-se als adversaris
+22|Unir-se a la majoria
+23|Elecció definitiva. Només veuràs una pregunta.
+24|La teva pregunta
+25|Ronda {round} / {rounds} · encara estàs sa: la teva pregunta no canvia.
+26|Respon en veu alta, sense llegir la teva pregunta.
+27|ESTÀS CONTAGIAT!
+28|ENCARA CONTAGIAT
+29|La teva pregunta no és la mateixa que la dels altres… i ho saps.
+30|Ronda {round} / {rounds}.
+31|Després d’aquesta ronda, mentre tothom tanca els ulls, contagiaràs un jugador ({n} contagi restant).
+32|Després d’aquesta ronda, mentre tothom tanca els ulls, contagiaràs un jugador ({n} contagis restants).
+33|No queden contagis: protegeix els teus contagiats fins a la votació.
+34|El pacient zero t’ha escollit. La teva pregunta acaba de canviar.
+35|Ara jugues per al virus: que no et desemmascarin i fes canviar la teva resposta amb suavitat.
+36|Ronda {round} / {rounds}. La teva pregunta continua sent la del virus.
+37|Virus
+38|Cap sospitós per desemmascarar.
+39|sospitós per desemmascarar.
+40|sospitosos per desemmascarar.
+41|Inclosos intrusos, rols adversaris i Camaleons que s’han unit als intrusos.
+42|T’has unit <strong>als adversaris</strong>: ets un sospitós per desemmascarar.
+43|T’has unit <strong>a la majoria</strong>.
+44|Tres respostes possibles a la pregunta de la majoria
+45|Endevina el tema i inventa una resposta creïble. Pots respondre primer.
+46|La teva resposta imposada
+47|Digues-la paraula per paraula quan et toqui i després defensa’t. Si ningú t’acusa, guanyes.
+48|Ordre de paraula
+49|A cegues
+50|Ronda {round} / {rounds}
+51|Resposta {i} / {n}
+52|En veu alta. No diguis la teva pregunta.
+53|Resposta (opcional)
+54|P. ex. 12 minuts
+55|Última resposta donada
+56|Resposta donada
+57|S’ha acabat el temps per a {name}.
+58|Prova · ronda {round}
+59|Qui és el pacient zero?
+60|Parleu-ne un moment i després trieu un sospitós entre tots.
+61|Si és el pacient zero, l’epidèmia s’atura: no hi haurà més contagis, només haureu de trobar el contagiat.
+62|Si és el pacient zero, l’epidèmia s’atura: no hi haurà més contagis, només haureu de trobar els {n} contagiats.
+63|Si és el pacient zero, encara no ha contagiat ningú: guanyeu de seguida.
+64|Si us equivoqueu, guanya 1 punt.
+65|Pacient zero?
+66|{n} contagi restant si no el trobeu.
+67|{n} contagis restants si no el trobeu.
+68|Saltar
+69|Fer la prova a {name}
+70|Tria un sospitós
+71|Prova positiva
+72|{name} era el pacient zero!
+73|L’epidèmia s’atura: no hi haurà més contagis.
+74|Queda un contagiat per desemmascarar a la votació.
+75|Queden {n} contagiats per desemmascarar a la votació.
+76|Ningú no s’havia contagiat: partida guanyada.
+77|Prova negativa
+78|No és {name}
+79|El pacient zero continua lliure… i guanya 1 punt. Compte: potser {name} ha estat contagiat igualment.
+80|Anar al contagi
+81|Debat final
+82|Veure els resultats
+83|Contagi {i} / {n}
+84|Tothom tanca els ulls
+85|El pacient zero, i només ell, obre els ulls, agafa el mòbil i toca el botó.
+86|Sense soroll: mantingueu els ulls tancats fins al senyal.
+87|Soc el pacient zero
+88|Pacient zero
+89|A qui contagiaràs?
+90|El teu escollit rep la teva pregunta i s’uneix al teu bàndol. Ho descobrirà quan torni a veure la seva carta.
+91|ja contagiat
+92|Sense so, sense vibració: ningú no sentirà la teva elecció.
+93|Deixa el mòbil i tanca els ulls
+94|D’aquí a uns segons, tothom podrà tornar a obrir els ulls.
+95|Tothom revisa la seva carta
+96|Tothom obre els ulls
+97|Tothom tornarà a mirar la seva carta: potser una pregunta ha canviat…
+98|Debat
+99|La pregunta de la majoria
+100|Si no era la teva… estaves fora de tema.
+@ro
+1|Ieși din joc
+2|Ieși din joc?
+3|Va fi abandonat: niciun punct, nicio statistică.
+4|Ieși
+5|Continuă jocul
+6|{n} suspect de demascat
+7|{n} suspecți de demascat
+8|Număr necunoscut de suspecți, poate niciunul
+9|Între {min} și {max} suspecți
+10|Cartea {i} din {n}
+11|Runda {round} · cartea {i} / {n}
+12|Cartea {i} / {n}
+13|Dă telefonul lui
+14|Toți ceilalți, nu vă uitați.
+15|Sunt {name}
+16|Arată-mi cartea
+17|Atinge ca să-ți descoperi cartea.
+18|Am înțeles
+19|Cameleon · {family}
+20|Alegi tu
+21|Treci la adversari
+22|Treci la majoritate
+23|Alegere definitivă. Vei vedea o singură întrebare.
+24|Întrebarea ta
+25|Runda {round} / {rounds} · ești încă sănătos: întrebarea ta nu se schimbă.
+26|Răspunde cu voce tare, fără să-ți citești întrebarea.
+27|EȘTI INFECTAT!
+28|ÎNCĂ INFECTAT
+29|Întrebarea ta nu e aceeași cu a celorlalți… și știi asta.
+30|Runda {round} / {rounds}.
+31|După această rundă, în timp ce toți închid ochii, vei infecta un jucător ({n} infectare rămasă).
+32|După această rundă, în timp ce toți închid ochii, vei infecta un jucător ({n} infectări rămase).
+33|Nu mai ai infectări: protejează-ți infectații până la vot.
+34|Pacientul zero te-a ales. Întrebarea ta tocmai s-a schimbat.
+35|Acum joci pentru virus: nu te lăsa demascat și schimbă-ți răspunsul pe nesimțite.
+36|Runda {round} / {rounds}. Întrebarea ta e tot cea a virusului.
+37|Virus
+38|Niciun suspect de demascat.
+39|suspect de demascat.
+40|suspecți de demascat.
+41|Inclusiv intruși, roluri adverse și Cameleoni trecuți de partea intrușilor.
+42|Ai trecut la <strong>adversari</strong>: ești un suspect de demascat.
+43|Ai trecut la <strong>majoritate</strong>.
+44|Trei răspunsuri posibile la întrebarea majorității
+45|Ghicește subiectul și inventează un răspuns credibil. Poți răspunde primul.
+46|Răspunsul tău impus
+47|Spune-l cuvânt cu cuvânt când îți vine rândul, apoi apără-te. Dacă nimeni nu te acuză, câștigi.
+48|Ordinea vorbitorilor
+49|Orb
+50|Runda {round} / {rounds}
+51|Răspunsul {i} / {n}
+52|Cu voce tare. Nu-ți spune întrebarea.
+53|Răspuns (opțional)
+54|De ex. 12 minute
+55|Ultimul răspuns dat
+56|Răspuns dat
+57|Timpul a expirat pentru {name}.
+58|Testare · runda {round}
+59|Cine e pacientul zero?
+60|Discutați puțin, apoi alegeți împreună un suspect.
+61|Dacă e pacientul zero, epidemia se oprește: gata cu infectările, va trebui doar să găsiți infectatul.
+62|Dacă e pacientul zero, epidemia se oprește: gata cu infectările, va trebui doar să găsiți cei {n} infectați.
+63|Dacă e pacientul zero, nimeni nu a fost încă infectat: câștigați imediat.
+64|Dacă greșiți, el primește 1 punct.
+65|Pacientul zero?
+66|{n} infectare rămasă dacă nu-l găsiți.
+67|{n} infectări rămase dacă nu-l găsiți.
+68|Sari peste
+69|Testează-l pe {name}
+70|Alege un suspect
+71|Test pozitiv
+72|{name} era pacientul zero!
+73|Epidemia se oprește: gata cu infectările.
+74|A mai rămas un infectat de demascat la vot.
+75|Au mai rămas {n} infectați de demascat la vot.
+76|Nimeni nu fusese infectat: jocul e câștigat.
+77|Test negativ
+78|Nu e {name}
+79|Pacientul zero e încă liber… și primește 1 punct. Atenție: {name} poate fi totuși infectat.
+80|Mergi la infectare
+81|Dezbaterea finală
+82|Vezi rezultatele
+83|Infectarea {i} / {n}
+84|Toată lumea închide ochii
+85|Pacientul zero, și numai el, deschide ochii, ia telefonul și apasă butonul.
+86|Fără zgomot: țineți ochii închiși până la semnal.
+87|Sunt pacientul zero
+88|Pacientul zero
+89|Pe cine infectezi?
+90|Alesul tău primește întrebarea ta și trece de partea ta. Va afla când își va revedea cartea.
+91|deja infectat
+92|Fără sunet, fără vibrații: nimeni nu-ți va auzi alegerea.
+93|Lasă telefonul jos și închide ochii
+94|În câteva secunde, toată lumea poate deschide ochii.
+95|Toată lumea își verifică cartea
+96|Toată lumea deschide ochii
+97|Toată lumea își va revedea cartea: poate o întrebare s-a schimbat…
+98|Dezbatere
+99|Întrebarea majorității
+100|Dacă nu era a ta… ai fost pe lângă subiect.
+@cs
+1|Ukončit hru
+2|Ukončit hru?
+3|Hra bude zrušena: žádné body, žádné statistiky.
+4|Ukončit
+5|Hrát dál
+6|{n} podezřelý k odhalení
+7|{n} podezřelí k odhalení
+8|Neznámý počet podezřelých, možná žádný
+9|Mezi {min} a {max} podezřelými
+10|Karta {i} z {n}
+11|Kolo {round} · karta {i} / {n}
+12|Karta {i} / {n}
+13|Podej telefon hráči
+14|Ostatní, nedívejte se.
+15|Jsem {name}
+16|Odkrýt kartu
+17|Klepni a odkryj svou kartu.
+18|Rozumím
+19|Chameleon · {family}
+20|Vyber si
+21|Přidat se k protivníkům
+22|Přidat se k většině
+23|Konečná volba. Uvidíš jen jednu otázku.
+24|Tvoje otázka
+25|Kolo {round} / {rounds} · pořád jsi zdravý: tvoje otázka se nemění.
+26|Odpověz nahlas, aniž bys četl svou otázku.
+27|JSI NAKAŽENÝ!
+28|POŘÁD NAKAŽENÝ
+29|Tvoje otázka není stejná jako ostatních… a ty to víš.
+30|Kolo {round} / {rounds}.
+31|Po tomto kole, zatímco všichni zavřou oči, nakazíš jednoho hráče (zbývá {n} nákaza).
+32|Po tomto kole, zatímco všichni zavřou oči, nakazíš jednoho hráče (zbývá {n} nákaz).
+33|Už žádné nákazy: chraň své nakažené až do hlasování.
+34|Pacient nula si vybral tebe. Tvoje otázka se právě změnila.
+35|Teď hraješ za virus: nenech se odhalit a svou odpověď měň nenápadně.
+36|Kolo {round} / {rounds}. Tvoje otázka je pořád ta virová.
+37|Virus
+38|Žádný podezřelý k odhalení.
+39|podezřelý k odhalení.
+40|podezřelí k odhalení.
+41|Včetně vetřelců, protivnických rolí a Chameleonů, kteří se přidali k vetřelcům.
+42|Přidal ses k <strong>protivníkům</strong>: jsi podezřelý k odhalení.
+43|Přidal ses k <strong>většině</strong>.
+44|Tři možné odpovědi na otázku většiny
+45|Uhádni téma a vymysli věrohodnou odpověď. Můžeš odpovídat první.
+46|Tvoje vynucená odpověď
+47|Řekni ji slovo od slova, až budeš na řadě, a pak se braň. Když tě nikdo neobviní, vyhráváš.
+48|Pořadí mluvčích
+49|Naslepo
+50|Kolo {round} / {rounds}
+51|Odpověď {i} / {n}
+52|Nahlas. Neříkej svou otázku.
+53|Odpověď (nepovinné)
+54|Např. 12 minut
+55|Poslední odpověď
+56|Odpověď zadána
+57|Čas pro hráče {name} vypršel.
+58|Testování · kolo {round}
+59|Kdo je pacient nula?
+60|Chvíli to proberte a pak společně vyberte podezřelého.
+61|Pokud je to pacient nula, epidemie se zastaví: žádné další nákazy, stačí najít nakaženého.
+62|Pokud je to pacient nula, epidemie se zastaví: žádné další nákazy, stačí najít {n} nakažené.
+63|Pokud je to pacient nula, ještě nikoho nenakazil: vyhráváte hned.
+64|Když se spletete, získá 1 bod.
+65|Pacient nula?
+66|Zbývá {n} nákaza, pokud ho nenajdete.
+67|Zbývá {n} nákaz, pokud ho nenajdete.
+68|Přeskočit
+69|Otestovat: {name}
+70|Vyberte podezřelého
+71|Pozitivní test
+72|{name} byl pacient nula!
+73|Epidemie se zastavila: žádné další nákazy.
+74|Při hlasování zbývá odhalit jednoho nakaženého.
+75|Při hlasování zbývá odhalit {n} nakažené.
+76|Nikdo nebyl nakažen: hra je vyhraná.
+77|Negativní test
+78|Není to {name}
+79|Pacient nula je stále na svobodě… a získává 1 bod. Pozor: {name} mohl být přesto nakažen.
+80|Přejít k nákaze
+81|Závěrečná debata
+82|Zobrazit výsledky
+83|Nákaza {i} / {n}
+84|Všichni zavřete oči
+85|Pacient nula, a jen on, otevře oči, vezme telefon a klepne na tlačítko.
+86|Potichu: nechte oči zavřené až do signálu.
+87|Jsem pacient nula
+88|Pacient nula
+89|Koho nakazíš?
+90|Tvůj vyvolený dostane tvou otázku a přidá se na tvou stranu. Zjistí to, až znovu uvidí svou kartu.
+91|už nakažený
+92|Bez zvuku, bez vibrací: nikdo tvou volbu neuslyší.
+93|Polož telefon a zavři oči
+94|Za pár sekund můžou všichni znovu otevřít oči.
+95|Všichni zkontrolují svou kartu
+96|Všichni otevřete oči
+97|Všichni se znovu podívají na svou kartu: některá otázka se možná změnila…
+98|Debata
+99|Otázka většiny
+100|Jestli nebyla tvoje… byl jsi mimo téma.
+@da
+1|Forlad spillet
+2|Forlad spillet?
+3|Det bliver opgivet: ingen point, ingen statistik.
+4|Forlad
+5|Spil videre
+6|{n} mistænkt skal afsløres
+7|{n} mistænkte skal afsløres
+8|Ukendt antal mistænkte, måske ingen
+9|Mellem {min} og {max} mistænkte
+10|Kort {i} af {n}
+11|Runde {round} · kort {i} / {n}
+12|Kort {i} / {n}
+13|Giv telefonen til
+14|Alle andre, kig væk.
+15|Jeg er {name}
+16|Vis mit kort
+17|Tryk for at se dit kort.
+18|Forstået
+19|Kamæleon · {family}
+20|Du vælger
+21|Gå over til modstanderne
+22|Gå over til flertallet
+23|Endeligt valg. Du ser kun ét spørgsmål.
+24|Dit spørgsmål
+25|Runde {round} / {rounds} · du er stadig rask: dit spørgsmål ændrer sig ikke.
+26|Svar højt uden at læse dit spørgsmål op.
+27|DU ER SMITTET!
+28|STADIG SMITTET
+29|Dit spørgsmål er ikke det samme som de andres… og det ved du.
+30|Runde {round} / {rounds}.
+31|Efter denne runde, mens alle lukker øjnene, smitter du en spiller ({n} smitte tilbage).
+32|Efter denne runde, mens alle lukker øjnene, smitter du en spiller ({n} smitter tilbage).
+33|Ikke flere smitter: beskyt dine smittede indtil afstemningen.
+34|Patient nul har valgt dig. Dit spørgsmål er lige blevet ændret.
+35|Nu spiller du for virussen: lad dig ikke afsløre, og skift dit svar diskret.
+36|Runde {round} / {rounds}. Dit spørgsmål er stadig virussens.
+37|Virus
+38|Ingen mistænkte at afsløre.
+39|mistænkt skal afsløres.
+40|mistænkte skal afsløres.
+41|Inklusive ubudne, modstanderroller og Kamæleoner, der er gået over til de ubudne.
+42|Du er gået over til <strong>modstanderne</strong>: du er en mistænkt, der skal afsløres.
+43|Du er gået over til <strong>flertallet</strong>.
+44|Tre mulige svar på flertallets spørgsmål
+45|Gæt emnet og find på et troværdigt svar. Du må svare først.
+46|Dit tvungne svar
+47|Sig det ord for ord, når det er din tur, og forsvar dig så. Hvis ingen anklager dig, vinder du.
+48|Taleorden
+49|Blind
+50|Runde {round} / {rounds}
+51|Svar {i} / {n}
+52|Højt. Sig ikke dit spørgsmål.
+53|Svar (valgfrit)
+54|F.eks. 12 minutter
+55|Sidste svar
+56|Svar givet
+57|Tiden er gået for {name}.
+58|Test · runde {round}
+59|Hvem er patient nul?
+60|Snak lidt om det, og vælg så en mistænkt sammen.
+61|Hvis det er patient nul, stopper epidemien: ikke flere smitter, I skal kun finde den smittede.
+62|Hvis det er patient nul, stopper epidemien: ikke flere smitter, I skal kun finde de {n} smittede.
+63|Hvis det er patient nul, er ingen blevet smittet endnu: I vinder med det samme.
+64|Hvis I tager fejl, får vedkommende 1 point.
+65|Patient nul?
+66|{n} smitte tilbage, hvis I ikke finder vedkommende.
+67|{n} smitter tilbage, hvis I ikke finder vedkommende.
+68|Spring over
+69|Test {name}
+70|Vælg en mistænkt
+71|Positiv test
+72|{name} var patient nul!
+73|Epidemien stopper: ikke flere smitter.
+74|Én smittet mangler at blive afsløret ved afstemningen.
+75|{n} smittede mangler at blive afsløret ved afstemningen.
+76|Ingen var smittet: spillet er vundet.
+77|Negativ test
+78|Det er ikke {name}
+79|Patient nul er stadig på fri fod… og får 1 point. Pas på: {name} kan alligevel være blevet smittet.
+80|Gå til smitte
+81|Afsluttende debat
+82|Se resultaterne
+83|Smitte {i} / {n}
+84|Alle lukker øjnene
+85|Patient nul, og kun vedkommende, åbner øjnene, tager telefonen og trykker på knappen.
+86|Ingen lyd: hold øjnene lukket indtil signalet.
+87|Jeg er patient nul
+88|Patient nul
+89|Hvem vil du smitte?
+90|Den valgte får dit spørgsmål og går over på din side. Vedkommende opdager det, når kortet ses igen.
+91|allerede smittet
+92|Ingen lyd, ingen vibration: ingen hører dit valg.
+93|Læg telefonen og luk øjnene
+94|Om få sekunder kan alle åbne øjnene igen.
+95|Alle tjekker deres kort
+96|Alle åbner øjnene
+97|Alle ser deres kort igen: et spørgsmål kan have ændret sig…
+98|Debat
+99|Flertallets spørgsmål
+100|Hvis det ikke var dit… var du helt ved siden af emnet.

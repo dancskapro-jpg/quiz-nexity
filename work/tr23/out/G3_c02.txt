@@ -1,0 +1,404 @@
+@bg
+101|Режим „Наслепо“
+102|Таен въпрос
+103|Никой няма да види въпроса преди гласуването.
+104|Остава скрит до след гласуването.
+105|Разчитайте само на отговорите и на дискусията. Дори натрапниците не знаят, че са такива.
+106|Реваншът е включен: разкритите заподозрени могат да опитат да го познаят.
+107|Пауза
+108|Обвинявайте, защитавайте се, обосновавайте отговорите си. Гласувайте, когато сте готови.
+109|Времето изтече: към гласуването.
+110|Към гласуването
+111|Продължи
+112|Виж пак въпроса ми
+113|Кой иска да види пак въпроса си?
+114|Поглежда го сам, другите не гледат.
+115|Отказ
+116|Виж пак въпроса си
+117|Виж пак картата ми
+118|Докосни, за да видиш пак картата си.
+119|Добре, скрий я
+120|ти
+121|Заподозрян
+122|Никой не е натрапник
+123|Най-много {n} заподозрени.
+124|Потвърди: няма натрапник
+125|Обвини
+126|Групово гласуване
+127|Кой беше извън темата?
+128|Глас {i} / {n}
+129|Тайно гласуване · подай телефона на
+130|Никой няма да види гласа ти.
+131|Гласът е записан
+132|Върни телефона.
+133|Избери заподозрените си
+134|Избери заподозрения си
+135|Един глас се брои двойно: този на Кмета.
+136|Въздържам се
+137|Потвърди гласа ми
+138|Реванш {i} / {n}
+139|Реванш
+140|Разкрит
+141|Последен шанс
+142|{name}, какъв беше въпросът на другите?
+143|Как да отговориш
+144|На глас
+145|Писмено
+146|Твоето предположение
+147|Мисля, че беше…
+148|Кажи предположението си на глас. Групата ще реши след разкриването.
+149|Предположението е дадено
+150|Присъда за реванша
+151|Въпросът на мнозинството беше
+152|Групата решава: достатъчно близо ли е предположението?
+153|Устен отговор
+154|Не позна
+155|Позна
+156|Играч {n}
+157|Избери поне един отключен пакет, който съдържа въпроси.
+158|Правила
+159|Кой играе?
+160|Играчи
+161|От {min} до {max}
+162|Брой играчи
+163|Смени аватара на {name}
+164|Име на играч {n}
+165|Случайни аватари
+166|Имената и аватарите остават на този телефон за следващия път.
+167|Продължи
+168|Избери аватар
+169|Аватар {n} (зает, ще бъде разменен)
+170|Аватар {n}
+171|Вече зает аватар се разменя с другия играч.
+172|Затвори
+173|Нормален
+174|Основната игра.
+175|Броят на натрапниците се обявява. Просто и бързо.
+176|Хаос
+177|Колко натрапници? Загадка.
+178|Може би нито един, може би няколко. „Няма натрапник“ става валиден отговор.
+179|Блиц
+180|Всичко става бързо.
+181|5 секунди за отговор, 20 за дебат. Може да се настройва.
+182|Оцеляване
+183|По 3 живота.
+184|Поредица от игри една след друга. Печели последният оцелял.
+185|Обвинявайте без предпазна мрежа.
+186|Въпросът на мнозинството никога не се показва преди гласуването. Броят се само отговорите и дискусията.
+187|Натрапникът заразява.
+188|В началото само един натрапник. Между рундовете той тайно предава въпроса си. От 5 играчи.
+189|Кой режим?
+190|Режим на игра
+191|Натрапници с роля
+192|Знаят, че са натрапници.
+193|Следователи
+194|Помагат на мнозинството.
+195|Самотници
+196|Играят за себе си.
+197|Тайно избира страна.
+198|натрапници: от 0 до {max}, на случаен принцип
+199|{n} натрапник
+200|{count} натрапници
+@he
+101|מצב עיוור
+102|שאלה סודית
+103|אף אחד לא יראה את השאלה לפני ההצבעה.
+104|היא נשארת מוסתרת עד אחרי ההצבעה.
+105|סמכו רק על התשובות והדיון. אפילו הפולשים לא יודעים שהם פולשים.
+106|נקמה פעילה: חשודים שנחשפו יכולים לנסות לנחש אותה.
+107|השהיה
+108|האשימו, התגוננו, נמקו את התשובות. הצביעו כשאתם מוכנים.
+109|הזמן נגמר: להצבעה.
+110|להצבעה
+111|המשך
+112|לראות שוב את השאלה שלי
+113|מי רוצה לראות שוב את השאלה שלו?
+114|הוא מסתכל לבד, כל השאר לא מסתכלים.
+115|ביטול
+116|לראות שוב את השאלה שלך
+117|לראות שוב את הקלף שלי
+118|הקישו כדי לראות שוב את הקלף.
+119|אוקיי, להסתיר
+120|אתה
+121|חשוד
+122|אף אחד לא פולש
+123|לכל היותר {n} חשודים.
+124|אישור: אין פולש
+125|להאשים
+126|הצבעה קבוצתית
+127|מי היה מחוץ לנושא?
+128|הצבעה {i} / {n}
+129|הצבעה סודית · העבירו את הטלפון ל־
+130|אף אחד לא יראה את ההצבעה שלכם.
+131|ההצבעה נשמרה
+132|החזירו את הטלפון.
+133|בחרו את החשודים שלכם
+134|בחרו את החשוד שלכם
+135|קול אחד נספר פעמיים: של ראש העיר.
+136|אני נמנע
+137|לאשר את ההצבעה
+138|נקמה {i} / {n}
+139|נקמה
+140|נחשף
+141|הזדמנות אחרונה
+142|{name}, מה הייתה השאלה של כל השאר?
+143|איך לענות
+144|בקול
+145|בכתב
+146|הניחוש שלך
+147|אני חושב שזה היה…
+148|אמרו את הניחוש בקול. הקבוצה תחליט אחרי החשיפה.
+149|הניחוש נמסר
+150|פסק הדין של הנקמה
+151|שאלת הרוב הייתה
+152|הקבוצה מחליטה: האם הניחוש קרוב מספיק?
+153|תשובה בעל פה
+154|פספוס
+155|נכון
+156|שחקן {n}
+157|בחרו לפחות חבילה פתוחה אחת שיש בה שאלות.
+158|חוקים
+159|מי משחק?
+160|שחקנים
+161|{min} עד {max}
+162|מספר שחקנים
+163|לשנות את האווטאר של {name}
+164|השם של שחקן {n}
+165|אווטארים אקראיים
+166|השמות והאווטארים נשמרים בטלפון הזה לפעם הבאה.
+167|המשך
+168|בחרו אווטאר
+169|אווטאר {n} (תפוס, יוחלף)
+170|אווטאר {n}
+171|אווטאר שכבר תפוס מוחלף עם השחקן השני.
+172|סגירה
+173|רגיל
+174|המשחק הבסיסי.
+175|מספר הפולשים מוכרז. פשוט ומהיר.
+176|כאוס
+177|כמה פולשים? תעלומה.
+178|אולי אף אחד, אולי כמה. „אין פולש“ הופכת לתשובה תקפה.
+179|בליץ
+180|הכול זז מהר.
+181|5 שניות לתשובה, 20 לדיון. ניתן לשינוי.
+182|הישרדות
+183|3 חיים לכל אחד.
+184|סדרה של משחקים ברצף. השורד האחרון מנצח.
+185|האשימו בלי רשת ביטחון.
+186|שאלת הרוב לא מוצגת אף פעם לפני ההצבעה. רק התשובות והדיון קובעים.
+187|הפולש מדביק.
+188|רק פולש אחד בהתחלה. בין הסיבובים הוא מעביר בסוד את השאלה שלו. מ־5 שחקנים.
+189|איזה מצב?
+190|מצב משחק
+191|פולשים עם תפקיד
+192|הם יודעים שהם פולשים.
+193|חוקרים
+194|הם עוזרים לרוב.
+195|סולו
+196|הם משחקים בשביל עצמם.
+197|בוחר צד בסוד.
+198|פולשים: 0 עד {max}, באקראי
+199|פולש {n}
+200|{count} פולשים
+@sq
+101|Modaliteti Verbërisht
+102|Pyetje sekrete
+103|Askush s’do ta shohë pyetjen para votimit.
+104|Mbetet e fshehur deri pas votimit.
+105|Mbështetuni vetëm te përgjigjet dhe diskutimi. As ndërhyrësit nuk e dinë që janë.
+106|Hakmarrja aktive: të dyshuarit e demaskuar mund të provojnë ta gjejnë.
+107|Pauzë
+108|Akuzoni, mbrohuni, justifikoni përgjigjet. Votoni kur të jeni gati.
+109|Mbaroi koha: te votimi.
+110|Shko te votimi
+111|Vazhdo
+112|Rishiko pyetjen time
+113|Kush do ta rishohë pyetjen e vet?
+114|E shikon vetëm, të tjerët nuk shikojnë.
+115|Anulo
+116|Rishiko pyetjen tënde
+117|Rishiko kartën time
+118|Prek për ta rishikuar kartën.
+119|Mirë, fshihe
+120|ti
+121|I dyshuar
+122|Askush s’është ndërhyrës
+123|Më së shumti {n} të dyshuar.
+124|Konfirmo: asnjë ndërhyrës
+125|Akuzo
+126|Votim në grup
+127|Kush ishte jashtë teme?
+128|Vota {i} / {n}
+129|Votim sekret · jepja telefonin
+130|Askush s’do ta shohë votën tënde.
+131|Vota u ruajt
+132|Ktheje telefonin.
+133|Zgjidh të dyshuarit e tu
+134|Zgjidh të dyshuarin tënd
+135|Një votë vlen dyfish: ajo e Kryetarit.
+136|Abstenoj
+137|Konfirmo votën time
+138|Hakmarrja {i} / {n}
+139|Hakmarrje
+140|I demaskuar
+141|Shansi i fundit
+142|{name}, cila ishte pyetja e të tjerëve?
+143|Si të përgjigjesh
+144|Me zë
+145|Me shkrim
+146|Hamendja jote
+147|Mendoj se ishte…
+148|Thuaje hamendjen me zë. Grupi do të vendosë pas zbulimit.
+149|Hamendja u dha
+150|Vendimi i hakmarrjes
+151|Pyetja e shumicës ishte
+152|Vendos grupi: a është hamendja mjaft afër?
+153|Përgjigje me gojë
+154|Gabim
+155|Saktë
+156|Lojtari {n}
+157|Zgjidh të paktën një paketë të zhbllokuar që ka pyetje.
+158|Rregullat
+159|Kush luan?
+160|Lojtarët
+161|Nga {min} deri në {max}
+162|Numri i lojtarëve
+163|Ndrysho avatarin e {name}
+164|Emri i lojtarit {n}
+165|Avatarë të rastësishëm
+166|Emrat dhe avatarët mbeten në këtë telefon për herën tjetër.
+167|Vazhdo
+168|Zgjidh avatarin
+169|Avatari {n} (i zënë, do të ndërrohet)
+170|Avatari {n}
+171|Një avatar i zënë ndërrohet me lojtarin tjetër.
+172|Mbyll
+173|Normal
+174|Loja bazë.
+175|Numri i ndërhyrësve shpallet. E thjeshtë dhe e shpejtë.
+176|Kaos
+177|Sa ndërhyrës? Mister.
+178|Ndoshta asnjë, ndoshta disa. „Asnjë ndërhyrës“ bëhet përgjigje e vlefshme.
+179|Blitz
+180|Gjithçka shkon shpejt.
+181|5 sekonda për t’u përgjigjur, 20 për debat. E rregullueshme.
+182|Mbijetesë
+183|Nga 3 jetë secili.
+184|Një seri lojërash rresht. Fiton i mbijetuari i fundit.
+185|Akuzoni pa rrjet sigurie.
+186|Pyetja e shumicës nuk shfaqet kurrë para votimit. Vlejnë vetëm përgjigjet dhe diskutimi.
+187|Ndërhyrësi infekton.
+188|Vetëm një ndërhyrës në fillim. Mes raundeve, ai ia kalon fshehurazi pyetjen dikujt. Nga 5 lojtarë.
+189|Cili modalitet?
+190|Modaliteti i lojës
+191|Ndërhyrës me rol
+192|E dinë që janë ndërhyrës.
+193|Hetuesit
+194|Ndihmojnë shumicën.
+195|Vetmitarët
+196|Luajnë për veten.
+197|Zgjedh anën fshehurazi.
+198|ndërhyrës: nga 0 deri në {max}, rastësisht
+199|{n} ndërhyrës
+200|{count} ndërhyrës
+@bs
+101|Način naslijepo
+102|Tajno pitanje
+103|Niko neće vidjeti pitanje prije glasanja.
+104|Ostaje skriveno do nakon glasanja.
+105|Oslonite se samo na odgovore i raspravu. Ni uljezi ne znaju da su uljezi.
+106|Osveta uključena: razotkriveni osumnjičeni ga mogu pokušati pogoditi.
+107|Pauza
+108|Optužujte, branite se, obrazložite odgovore. Glasajte kad budete spremni.
+109|Vrijeme je isteklo: na glasanje.
+110|Idi na glasanje
+111|Nastavi
+112|Ponovo vidi moje pitanje
+113|Ko želi ponovo vidjeti svoje pitanje?
+114|Gleda ga sam, ostali skreću pogled.
+115|Otkaži
+116|Ponovo vidi svoje pitanje
+117|Ponovo vidi moju kartu
+118|Dodirni da ponovo vidiš svoju kartu.
+119|U redu, sakrij
+120|ti
+121|Osumnjičeni
+122|Niko nije uljez
+123|Najviše {n} osumnjičenih.
+124|Potvrdi: nema uljeza
+125|Optuži
+126|Grupno glasanje
+127|Ko je bio van teme?
+128|Glas {i} / {n}
+129|Tajno glasanje · dodaj telefon igraču
+130|Niko neće vidjeti tvoj glas.
+131|Glas sačuvan
+132|Vrati telefon.
+133|Izaberi svoje osumnjičene
+134|Izaberi svog osumnjičenog
+135|Jedan glas se računa dvostruko: Gradonačelnikov.
+136|Suzdržavam se
+137|Potvrdi moj glas
+138|Osveta {i} / {n}
+139|Osveta
+140|Razotkriven
+141|Posljednja šansa
+142|{name}, koje je bilo pitanje ostalih?
+143|Kako odgovoriti
+144|Naglas
+145|Pismeno
+146|Tvoja pretpostavka
+147|Mislim da je bilo…
+148|Izgovori pretpostavku naglas. Grupa odlučuje nakon otkrivanja.
+149|Pretpostavka data
+150|Presuda osvete
+151|Pitanje većine je bilo
+152|Odlučuje grupa: je li pretpostavka dovoljno blizu?
+153|Usmeni odgovor
+154|Promašeno
+155|Tačno
+156|Igrač {n}
+157|Izaberi bar jedan otključan paket koji ima pitanja.
+158|Pravila
+159|Ko igra?
+160|Igrači
+161|Od {min} do {max}
+162|Broj igrača
+163|Promijeni avatar igrača {name}
+164|Ime igrača {n}
+165|Nasumični avatari
+166|Imena i avatari ostaju na ovom telefonu za sljedeći put.
+167|Nastavi
+168|Izaberi avatar
+169|Avatar {n} (zauzet, bit će zamijenjen)
+170|Avatar {n}
+171|Već zauzet avatar se mijenja s drugim igračem.
+172|Zatvori
+173|Normalno
+174|Osnovna igra.
+175|Broj uljeza se najavljuje. Jednostavno i brzo.
+176|Haos
+177|Koliko uljeza? Misterija.
+178|Možda nijedan, možda nekoliko. „Nema uljeza“ postaje važeći odgovor.
+179|Blitz
+180|Sve ide brzo.
+181|5 sekundi za odgovor, 20 za raspravu. Podesivo.
+182|Preživljavanje
+183|Svako ima 3 života.
+184|Niz igara zaredom. Pobjeđuje posljednji preživjeli.
+185|Optužujte bez sigurnosne mreže.
+186|Pitanje većine se nikad ne prikazuje prije glasanja. Računaju se samo odgovori i rasprava.
+187|Uljez zarazi.
+188|Na početku samo jedan uljez. Između rundi tajno prenosi svoje pitanje. Od 5 igrača.
+189|Koji način?
+190|Način igre
+191|Uljezi s ulogom
+192|Znaju da su uljezi.
+193|Istražitelji
+194|Pomažu većini.
+195|Samotnjaci
+196|Igraju za sebe.
+197|Tajno bira stranu.
+198|uljezi: od 0 do {max}, nasumično
+199|{n} uljez
+200|{count} uljeza

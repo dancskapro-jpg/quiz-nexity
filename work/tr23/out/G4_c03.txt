@@ -1,0 +1,404 @@
+@eu
+201|rola duten sartzaileak: {list}
+202|rol bakartia: {list}
+203|rol bakartiak: {list}
+204|ikertzailea: {list}
+205|ikertzaileak: {list}
+206|{n} Kameleoi
+207|{n} Kameleoi
+208|Gehiengoa, rolik gabe
+209|{name} (ikertzailea, gehiengoa)
+210|Gehiengoa edo sartzailea (zozketa sekretua)
+211|Sartzailea
+212|{name} (rola duen sartzailea)
+213|{name} (rol bakartia)
+214|{name} (aldea aukeratzen du)
+215|<strong>{n}</strong> gehiengoan
+216|barne: {list}
+217|0tik {max}ra
+218|<strong>{range}</strong> sartzaile
+219|<strong>{n}</strong> sartzaile
+220|<strong>{count}</strong> sartzaile
+221|ez daki
+222|ez dakite
+223|<strong>{n}</strong> rola duen sartzaile
+224|<strong>{count}</strong> rola duten sartzaile
+225|<strong>{n}</strong> bakarti
+226|<strong>{n}</strong> Kameleoi
+227|<strong>{n}</strong> Kameleoi
+228|aldea aukeratzen du
+229|Nor dago
+230|{n} jokalari
+231|Puntu bat = jokalari bat. Nork zer jasotzen duen hasieran zozkatzen da.
+232|Orekatu automatikoki
+233|Doikuntza sinple batek ere ez du balio: probatu beste rol-nahasketa bat edo beste modu bat.
+234|10etik {n}
+235|Orekatu partida
+236|Gehiengoak gutxi gorabehera <strong>{before}</strong> partida irabaziko lituzke. Aldaketa honekin: <strong>{after}</strong>.
+237|Gehiengoak gutxi gorabehera <strong>{before}</strong> partida irabaziko lituzke. Aldaketa hauekin: <strong>{after}</strong>.
+238|Jokalariak, paketeak eta modua ez dira aldatzen.
+239|Mantendu nire ezarpenak
+240|Aplikatu
+241|Ezarpenak orekatuta.
+242|Partidan zehar kutsatuko da
+243|Gehiengoa
+244|Birusa
+245|Osaera
+246|Zero gaixo 1 eta {n} kutsatze
+247|Zero gaixo 1 eta {n} kutsatze
+248|<strong>1</strong> zero gaixo <span class="muted">sartzaileen galdera du eta badaki</span>
+249|<strong>{n}</strong> kutsatze <span class="muted">bat txanda bakoitzaren artean</span>
+250|<strong>{n}</strong> kutsatze <span class="muted">bat txanda bakoitzaren artean</span>
+251|<strong>{n}</strong> osasuntsu geratuko da
+252|<strong>{count}</strong> osasuntsu geratuko dira
+253|Nola doan
+254|<strong>Banaketa.</strong> Zero gaixoak sartzaileen galdera jasotzen du; beste guztiek gehiengoarena.
+255|<strong>{n} erantzun-txanda.</strong> Txanda bakoitzean, denek erantzun berri bat ematen dute.
+256|<strong>Kutsatzea.</strong> Bi txandaren artean, denek begiak ixten dituzte; zero gaixoak telefonoa hartu eta jokalari bat kutsatzen du. Gero denek txartela berriro ikusten dute: kutsatuak bere galdera berria aurkitzen du.
+257|<strong>Bozketa.</strong> {n} kutsatuak agerian utzi behar dituzue. Bi txandaren artean norabidez aldatzen den erantzuna arrastoa da!
+258|Kutsatze 1 6 jokalari arte, 2 10 arte, 3 hortik aurrera. Modu honetan ez dago rol berezirik.
+259|Helburua:
+260|Adibidea
+261|Ahalmena
+262|Garaipena
+263|Jakitea ona da
+264|Kendu
+265|Gehitu
+266|Alkateak bozketa sekretua behar du: bere botoak bikoitza balio du inork jakin gabe.
+267|Bozketa sekretura aldatu
+268|Bozketa sekretua aktibatuta.
+269|Ikusleak badaki zenbat sartzaile dauden: kopuru hori sekretua bada bakarrik da baliagarria (Kaos modua edo Kameleoi bat jokoan).
+270|Ikuslea ere kentzen da: Kameleoirik gabe, sartzaile kopurua ezaguna da.
+271|Gehienez rol {n} {players} jokalarirekin: kendu bat lehenago.
+272|Gehienez {n} rol {players} jokalarirekin: kendu bat lehenago.
+273|Ezin dira rolak zozkatu ezarpen hauekin: gehitu jokalariak edo aldatu sartzaile kopurua.
+274|bat ere ez
+275|Zenbat sartzaile?
+276|Partida bakoitzean zozkatzen da, 0 eta {max} artean. Inork ez daki zenbat.
+277|Zenbat sartzaile Kaosean
+278|Barrek 0, 1, 2… sartzaileren aukerak erakusten dituzte.
+279|Galdera desberdina jasotzen dute… jakin gabe.
+280|Sartzaile kopurua
+281|{n} sartzaile (gomendatua)
+282|{count} sartzaile (gomendatua)
+283|gomendatua
+284|Nola jokatzen du {name}(e)k?
+285|Bat gutxiago
+286|Bat gehiago
+287|Ukitu rol bat gehitzeko, <strong>?</strong> nola jokatzen den ikusteko.
+288|Ausaz zozkatutako rolak
+289|{n} jokalarirentzat orekatua. Ukitu rol bat nola jokatzen den ikusteko.
+290|Berriro zozkatu
+291|Orekatu
+292|Nor jokatzen du noren aurka?
+293|Nola jokatu
+294|Sinplea
+295|Sartzaileak, ahalmenik gabe.
+296|Rolekin
+297|Zuk aukeratu.
+298|Ezustekoa
+299|Ausazko rolak.
+300|Guztiak
+@eo
+201|entruduloj kun rolo: {list}
+202|sola rolo: {list}
+203|solaj roloj: {list}
+204|enketisto: {list}
+205|enketistoj: {list}
+206|{n} Kameleono
+207|{n} Kameleonoj
+208|Plimulto, sen rolo
+209|{name} (enketisto, plimulto)
+210|Plimulto aŭ entrudulo (sekreta lotado)
+211|Entrudulo
+212|{name} (entrudulo kun rolo)
+213|{name} (sola rolo)
+214|{name} (elektas flankon)
+215|<strong>{n}</strong> en la plimulto
+216|inkluzive de {list}
+217|de 0 ĝis {max}
+218|<strong>{range}</strong> entruduloj
+219|<strong>{n}</strong> entrudulo
+220|<strong>{count}</strong> entruduloj
+221|ne scias tion
+222|ne scias tion
+223|<strong>{n}</strong> entrudulo kun rolo
+224|<strong>{count}</strong> entruduloj kun rolo
+225|<strong>{n}</strong> solulo
+226|<strong>{n}</strong> Kameleono
+227|<strong>{n}</strong> Kameleonoj
+228|elektas flankon
+229|Kiu partoprenas
+230|{n} ludantoj
+231|Unu punkto = unu ludanto. Kiu ricevas kion estas lotumata je la komenco.
+232|Aŭtomate reekvilibrigi
+233|Neniu simpla alĝustigo sufiĉas: provu alian miksaĵon de roloj aŭ alian reĝimon.
+234|{n} el 10
+235|Reekvilibrigi la ludon
+236|La plimulto gajnus ĉirkaŭ <strong>{before}</strong> ludojn. Kun ĉi tiu ŝanĝo: <strong>{after}</strong>.
+237|La plimulto gajnus ĉirkaŭ <strong>{before}</strong> ludojn. Kun ĉi tiuj ŝanĝoj: <strong>{after}</strong>.
+238|Ludantoj, pakoj kaj reĝimo restas samaj.
+239|Konservi mian agordon
+240|Apliki
+241|Agordo reekvilibrigita.
+242|Estos infektita dum la ludo
+243|Plimulto
+244|La viruso
+245|Konsisto
+246|1 paciento nulo kaj {n} infekto
+247|1 paciento nulo kaj {n} infektoj
+248|<strong>1</strong> paciento nulo <span class="muted">havas la demandon de la entruduloj kaj scias tion</span>
+249|<strong>{n}</strong> infekto <span class="muted">unu inter ĉiu raŭndo</span>
+250|<strong>{n}</strong> infektoj <span class="muted">unu inter ĉiu raŭndo</span>
+251|<strong>{n}</strong> restos sana
+252|<strong>{count}</strong> restos sanaj
+253|Kiel ĝi okazas
+254|<strong>Disdono.</strong> La paciento nulo ricevas la demandon de la entruduloj, ĉiuj aliaj ricevas tiun de la plimulto.
+255|<strong>{n} raŭndoj de respondoj.</strong> En ĉiu raŭndo, ĉiu donas novan respondon.
+256|<strong>Infektado.</strong> Inter du raŭndoj, ĉiuj fermas la okulojn; la paciento nulo prenas la telefonon kaj infektas ludanton. Poste ĉiuj revidas sian karton: la infektito malkovras sian novan demandon.
+257|<strong>Voĉdono.</strong> Vi devas malkaŝi la {n} infektitojn. Respondo, kiu ŝanĝas direkton inter du raŭndoj, estas indico!
+258|1 infekto ĝis 6 ludantoj, 2 ĝis 10, 3 pli. Neniuj specialaj roloj en ĉi tiu reĝimo.
+259|Celo:
+260|Ekzemplo
+261|Povo
+262|Venko
+263|Bone scii
+264|Forigi
+265|Aldoni
+266|La Urbestro bezonas la sekretan voĉdonon: ria voĉdono kalkuliĝas duoble sen ke iu scias.
+267|Ŝanĝi al sekreta voĉdono
+268|Sekreta voĉdono ŝaltita.
+269|La Viziulo scias la nombron de entruduloj: utila nur se tiu nombro estas sekreta (Kaosa reĝimo aŭ Kameleono en la ludo).
+270|Ankaŭ la Viziulo estas forigita: sen Kameleono, la nombro de entruduloj estas konata.
+271|Maksimume {n} rolo kun {players} ludantoj: unue forigu unu.
+272|Maksimume {n} roloj kun {players} ludantoj: unue forigu unu.
+273|Ne eblas loti rolojn per ĉi tiu agordo: aldonu ludantojn aŭ ŝanĝu la nombron de entruduloj.
+274|neniu
+275|Kiom da entruduloj?
+276|Lotumata en ĉiu ludo, inter 0 kaj {max}. Neniu scias kiom.
+277|Kiom da entruduloj en Kaoso
+278|La stangoj montras la ŝancojn por 0, 1, 2… entruduloj.
+279|Ili ricevas alian demandon… sen scii tion.
+280|Nombro de entruduloj
+281|{n} entrudulo (rekomendita)
+282|{count} entruduloj (rekomendita)
+283|rekomendita
+284|Kiel ludas {name}?
+285|Unu malpli
+286|Unu pli
+287|Tuŝetu rolon por aldoni ĝin, <strong>?</strong> por vidi kiel ĝi ludiĝas.
+288|Hazarde lotitaj roloj
+289|Ekvilibrigita por {n} ludantoj. Tuŝetu rolon por vidi kiel ĝi ludiĝas.
+290|Reloti
+291|Reekvilibrigi
+292|Kiu ludas kontraŭ kiu?
+293|Kiel ludi
+294|Simpla
+295|Entruduloj, sen povoj.
+296|Kun roloj
+297|Vi elektas.
+298|Surprizo
+299|Hazardaj roloj.
+300|Ĉiuj
+@fo
+201|átrokarar við leikluti: {list}
+202|einkisleiklutur: {list}
+203|einkisleiklutir: {list}
+204|kannari: {list}
+205|kannarar: {list}
+206|{n} Kamelón
+207|{n} Kamelónir
+208|Meiriluti, eingin leiklutur
+209|{name} (kannari, meiriluti)
+210|Meiriluti ella átrokari (loynilig lutakast)
+211|Átrokari
+212|{name} (átrokari við leikluti)
+213|{name} (einkisleiklutur)
+214|{name} (velur lið)
+215|<strong>{n}</strong> í meirilutanum
+216|íroknað {list}
+217|0 til {max}
+218|<strong>{range}</strong> átrokarar
+219|<strong>{n}</strong> átrokari
+220|<strong>{count}</strong> átrokarar
+221|veit tað ikki
+222|vita tað ikki
+223|<strong>{n}</strong> átrokari við leikluti
+224|<strong>{count}</strong> átrokarar við leikluti
+225|<strong>{n}</strong> einkisspælari
+226|<strong>{n}</strong> Kamelón
+227|<strong>{n}</strong> Kamelónir
+228|velur lið
+229|Hvør er við
+230|{n} spælarar
+231|Ein prikkur = ein spælari. Hvør fær hvat verður avgjørt við lutakasti í byrjanini.
+232|Javnvigað sjálvvirkandi
+233|Ongin einføld tillaging nøktar: royn eina aðra blanding av leiklutum ella ein annan hátt.
+234|{n} av 10
+235|Javnvigað spælið
+236|Meirilutin vildi vunnið umleið <strong>{before}</strong> spøl. Við hesi broyting: <strong>{after}</strong>.
+237|Meirilutin vildi vunnið umleið <strong>{before}</strong> spøl. Við hesum broytingum: <strong>{after}</strong>.
+238|Spælarar, pakkar og háttur verða óbroytt.
+239|Varðveit mína uppseting
+240|Nýt
+241|Uppsetingin er javnvigað.
+242|Verður smittaður undir spælinum
+243|Meiriluti
+244|Virusið
+245|Samanseting
+246|1 sjúklingur null og {n} smitta
+247|1 sjúklingur null og {n} smittur
+248|<strong>1</strong> sjúklingur null <span class="muted">hevur spurning átrokaranna og veit tað</span>
+249|<strong>{n}</strong> smitta <span class="muted">ein millum hvørt umfar</span>
+250|<strong>{n}</strong> smittur <span class="muted">ein millum hvørt umfar</span>
+251|<strong>{n}</strong> verður frískur
+252|<strong>{count}</strong> verða frískir
+253|Soleiðis gongur tað fyri seg
+254|<strong>Býting.</strong> Sjúklingur null fær spurning átrokaranna, allir hinir fáa spurning meirilutans.
+255|<strong>{n} umfør við svarum.</strong> Í hvørjum umfari gevur hvør eitt nýtt svar.
+256|<strong>Smitta.</strong> Millum tvey umfør lata øll eygun aftur; sjúklingur null tekur telefonina og smittar ein spælara. Síðan síggja øll sítt kort aftur: hin smittaði sær sín nýggja spurning.
+257|<strong>Atkvøðugreiðsla.</strong> Tit skulu avdúka teir {n} smittaðu. Eitt svar, ið skiftir kós millum tvey umfør, er ein ábending!
+258|1 smitta upp til 6 spælarar, 2 upp til 10, 3 omanfyri. Ongir serligir leiklutir í hesum hátti.
+259|Mál:
+260|Dømi
+261|Evni
+262|Sigur
+263|Gott at vita
+264|Tak burtur
+265|Legg afturat
+266|Borgarstjórin krevur loyniliga atkvøðugreiðslu: atkvøðan telur dupult, uttan at nakar veit tað.
+267|Skift til loyniliga atkvøðugreiðslu
+268|Loynilig atkvøðugreiðsla tendrað.
+269|Sjáarin veit talið av átrokarum: bert nyttugur, um talið er loyniligt (Kaos-háttur ella ein Kamelón í spælinum).
+270|Sjáarin verður eisini tikin burtur: uttan Kamelón er talið av átrokarum kent.
+271|Í mesta lagi {n} leiklutur við {players} spælarum: tak ein burtur fyrst.
+272|Í mesta lagi {n} leiklutir við {players} spælarum: tak ein burtur fyrst.
+273|Kann ikki kasta lut um leiklutir við hesi uppseting: legg spælarar afturat ella broyt talið av átrokarum.
+274|eingin
+275|Hvussu nógvir átrokarar?
+276|Verður avgjørt við lutakasti í hvørjum spæli, millum 0 og {max}. Eingin veit, hvussu nógvir.
+277|Hvussu nógvir átrokarar í Kaos
+278|Súlurnar vísa møguleikarnar fyri 0, 1, 2… átrokarum.
+279|Teir fáa ein annan spurning… uttan at vita tað.
+280|Tal av átrokarum
+281|{n} átrokari (mælt til)
+282|{count} átrokarar (mælt til)
+283|mælt til
+284|Hvussu spælir {name}?
+285|Ein minni
+286|Ein meira
+287|Trýst á ein leiklut fyri at leggja hann afturat, <strong>?</strong> fyri at síggja, hvussu hann verður spældur.
+288|Leiklutir við lutakasti
+289|Javnvigað til {n} spælarar. Trýst á ein leiklut fyri at síggja, hvussu hann verður spældur.
+290|Kasta lut aftur
+291|Javnvigað
+292|Hvør spælir móti hvørjum?
+293|Hvussu tú spælir
+294|Einfalt
+295|Átrokarar uttan evni.
+296|Við leiklutum
+297|Tú velur.
+298|Óvænta
+299|Tilvildarligir leiklutir.
+300|Øll
+@fa
+201|نفوذی‌های نقش‌دار: {list}
+202|نقش تک‌رو: {list}
+203|نقش‌های تک‌رو: {list}
+204|کارآگاه: {list}
+205|کارآگاه‌ها: {list}
+206|{n} آفتاب‌پرست
+207|{n} آفتاب‌پرست
+208|اکثریت، بدون نقش
+209|{name} (کارآگاه، اکثریت)
+210|اکثریت یا نفوذی (قرعهٔ مخفی)
+211|نفوذی
+212|{name} (نفوذی نقش‌دار)
+213|{name} (نقش تک‌رو)
+214|{name} (طرف انتخاب می‌کند)
+215|<strong>{n}</strong> در اکثریت
+216|از جمله {list}
+217|از ۰ تا {max}
+218|<strong>{range}</strong> نفوذی
+219|<strong>{n}</strong> نفوذی
+220|<strong>{count}</strong> نفوذی
+221|خودش نمی‌داند
+222|خودشان نمی‌دانند
+223|<strong>{n}</strong> نفوذی نقش‌دار
+224|<strong>{count}</strong> نفوذی نقش‌دار
+225|<strong>{n}</strong> تک‌رو
+226|<strong>{n}</strong> آفتاب‌پرست
+227|<strong>{n}</strong> آفتاب‌پرست
+228|طرف انتخاب می‌کند
+229|چه کسانی هستند
+230|{n} بازیکن
+231|هر نقطه = یک بازیکن. اینکه چه کسی چه بگیرد، در شروع به قید قرعه مشخص می‌شود.
+232|متعادل‌سازی خودکار
+233|هیچ تغییر ساده‌ای کافی نیست: ترکیب دیگری از نقش‌ها یا حالت دیگری را امتحان کن.
+234|{n} از ۱۰
+235|متعادل کردن بازی
+236|اکثریت تقریباً <strong>{before}</strong> بازی را می‌برد. با این تغییر: <strong>{after}</strong>.
+237|اکثریت تقریباً <strong>{before}</strong> بازی را می‌برد. با این تغییرات: <strong>{after}</strong>.
+238|بازیکنان، بسته‌ها و حالت تغییری نمی‌کنند.
+239|تنظیماتم را نگه دار
+240|اعمال
+241|تنظیمات متعادل شد.
+242|در طول بازی آلوده می‌شود
+243|اکثریت
+244|ویروس
+245|ترکیب
+246|۱ بیمار صفر و {n} آلوده‌سازی
+247|۱ بیمار صفر و {n} آلوده‌سازی
+248|<strong>1</strong> بیمار صفر <span class="muted">سؤال نفوذی‌ها را دارد و خودش می‌داند</span>
+249|<strong>{n}</strong> آلوده‌سازی <span class="muted">یکی بین هر دور</span>
+250|<strong>{n}</strong> آلوده‌سازی <span class="muted">یکی بین هر دور</span>
+251|<strong>{n}</strong> سالم می‌ماند
+252|<strong>{count}</strong> سالم می‌مانند
+253|روند بازی
+254|<strong>پخش کارت‌ها.</strong> بیمار صفر سؤال نفوذی‌ها را می‌گیرد، بقیه سؤال اکثریت را.
+255|<strong>{n} دور جواب.</strong> در هر دور، همه یک جواب تازه می‌دهند.
+256|<strong>آلوده‌سازی.</strong> بین دو دور، همه چشم‌ها را می‌بندند؛ بیمار صفر گوشی را برمی‌دارد و یک بازیکن را آلوده می‌کند. بعد همه دوباره کارتشان را می‌بینند: آلوده سؤال تازه‌اش را کشف می‌کند.
+257|<strong>رأی‌گیری.</strong> باید {n} آلوده را افشا کنید. جوابی که بین دو دور مسیرش عوض شود، سرنخ است!
+258|۱ آلوده‌سازی تا ۶ بازیکن، ۲ تا ۱۰، ۳ بیشتر از آن. در این حالت نقش ویژه‌ای نیست.
+259|هدف:
+260|مثال
+261|قدرت
+262|پیروزی
+263|خوب است بدانی
+264|حذف
+265|افزودن
+266|شهردار به رأی مخفی نیاز دارد: رأیش دو برابر حساب می‌شود بی‌آنکه کسی بداند.
+267|رفتن به رأی مخفی
+268|رأی مخفی فعال شد.
+269|بینا تعداد نفوذی‌ها را می‌داند: فقط وقتی به کار می‌آید که این عدد مخفی باشد (حالت آشوب یا یک آفتاب‌پرست در بازی).
+270|بینا هم حذف می‌شود: بدون آفتاب‌پرست، تعداد نفوذی‌ها معلوم است.
+271|حداکثر {n} نقش با {players} بازیکن: اول یکی را حذف کن.
+272|حداکثر {n} نقش با {players} بازیکن: اول یکی را حذف کن.
+273|با این تنظیمات نمی‌شود نقش قرعه کشید: بازیکن اضافه کن یا تعداد نفوذی‌ها را عوض کن.
+274|هیچ
+275|چند نفوذی؟
+276|در هر بازی به قید قرعه، بین ۰ تا {max}. هیچ‌کس نمی‌داند چند تا.
+277|چند نفوذی در آشوب
+278|ستون‌ها شانس ۰، ۱، ۲… نفوذی را نشان می‌دهند.
+279|سؤال دیگری می‌گیرند… بی‌آنکه بدانند.
+280|تعداد نفوذی‌ها
+281|{n} نفوذی (پیشنهادی)
+282|{count} نفوذی (پیشنهادی)
+283|پیشنهادی
+284|{name} چطور بازی می‌کند؟
+285|یکی کمتر
+286|یکی بیشتر
+287|روی یک نقش بزن تا اضافه شود، روی <strong>?</strong> بزن تا ببینی چطور بازی می‌شود.
+288|نقش‌های قرعه‌کشی‌شده
+289|متعادل برای {n} بازیکن. روی یک نقش بزن تا ببینی چطور بازی می‌شود.
+290|قرعهٔ دوباره
+291|متعادل کن
+292|چه کسی مقابل چه کسی بازی می‌کند؟
+293|طرز بازی
+294|ساده
+295|نفوذی‌ها، بدون قدرت.
+296|با نقش‌ها
+297|انتخاب با توست.
+298|غافلگیری
+299|نقش‌های تصادفی.
+300|همه

@@ -1,0 +1,404 @@
+@bg
+201|натрапници с роля: {list}
+202|самостоятелна роля: {list}
+203|самостоятелни роли: {list}
+204|следовател: {list}
+205|следователи: {list}
+206|{n} Хамелеон
+207|{n} Хамелеона
+208|Мнозинство, без роля
+209|{name} (следовател, мнозинство)
+210|Мнозинство или натрапник (тайно теглене)
+211|Натрапник
+212|{name} (натрапник с роля)
+213|{name} (самостоятелна роля)
+214|{name} (избира страна)
+215|<strong>{n}</strong> от мнозинството
+216|включително {list}
+217|от 0 до {max}
+218|<strong>{range}</strong> натрапници
+219|<strong>{n}</strong> натрапник
+220|<strong>{count}</strong> натрапници
+221|не го знае
+222|не го знаят
+223|<strong>{n}</strong> натрапник с роля
+224|<strong>{count}</strong> натрапници с роля
+225|<strong>{n}</strong> самостоятелен
+226|<strong>{n}</strong> Хамелеон
+227|<strong>{n}</strong> Хамелеона
+228|избира страна
+229|Кой участва
+230|{n} играчи
+231|Една точка = един играч. Кой какво получава се тегли на случаен принцип в началото.
+232|Автоматично балансиране
+233|Нито една проста промяна не стига: опитай друга комбинация от роли или друг режим.
+234|{n} от 10
+235|Балансирай играта
+236|Мнозинството би спечелило около <strong>{before}</strong> игри. С тази промяна: <strong>{after}</strong>.
+237|Мнозинството би спечелило около <strong>{before}</strong> игри. С тези промени: <strong>{after}</strong>.
+238|Играчите, пакетите и режимът остават същите.
+239|Запази моите настройки
+240|Приложи
+241|Настройките са балансирани.
+242|Ще бъде заразен по време на играта
+243|Мнозинство
+244|Вирусът
+245|Състав
+246|1 нулев пациент и {n} заразяване
+247|1 нулев пациент и {n} заразявания
+248|<strong>1</strong> нулев пациент <span class="muted">има въпроса на натрапниците и го знае</span>
+249|<strong>{n}</strong> заразяване <span class="muted">по едно между рундовете</span>
+250|<strong>{n}</strong> заразявания <span class="muted">по едно между рундовете</span>
+251|<strong>{n}</strong> ще остане здрав
+252|<strong>{count}</strong> ще останат здрави
+253|Как протича
+254|<strong>Раздаване.</strong> Нулевият пациент получава въпроса на натрапниците, всички останали – въпроса на мнозинството.
+255|<strong>{n} рунда отговори.</strong> Във всеки рунд всеки дава нов отговор.
+256|<strong>Заразяване.</strong> Между два рунда всички затварят очи; нулевият пациент взима телефона и заразява един играч. После всички пак виждат картата си: заразеният открива новия си въпрос.
+257|<strong>Гласуване.</strong> Трябва да разкриете {n} заразени. Отговор, който сменя посоката между два рунда, е улика!
+258|1 заразяване до 6 играчи, 2 до 10, 3 над това. В този режим няма специални роли.
+259|Цел:
+260|Пример
+261|Сила
+262|Победа
+263|Добре е да знаеш
+264|Премахни
+265|Добави
+266|Кметът се нуждае от тайно гласуване: гласът му се брои двойно, без никой да знае.
+267|Премини към тайно гласуване
+268|Тайното гласуване е включено.
+269|Ясновидецът знае броя на натрапниците: полезен е само ако този брой е таен (режим „Хаос“ или Хамелеон в играта).
+270|Ясновидецът също се премахва: без Хамелеон броят на натрапниците е известен.
+271|Най-много {n} роля при {players} играчи: първо премахни една.
+272|Най-много {n} роли при {players} играчи: първо премахни една.
+273|Не могат да се изтеглят роли с тези настройки: добави играчи или промени броя на натрапниците.
+274|няма
+275|Колко натрапници?
+276|Тегли се на случаен принцип във всяка игра, между 0 и {max}. Никой не знае колко.
+277|Колко натрапници в „Хаос“
+278|Стълбовете показват шансовете за 0, 1, 2… натрапници.
+279|Получават различен въпрос… без да знаят.
+280|Брой натрапници
+281|{n} натрапник (препоръчително)
+282|{count} натрапници (препоръчително)
+283|препоръчително
+284|Как играе {name}?
+285|С един по-малко
+286|С един повече
+287|Докосни роля, за да я добавиш, <strong>?</strong>, за да видиш как се играе.
+288|Случайно изтеглени роли
+289|Балансирано за {n} играчи. Докосни роля, за да видиш как се играе.
+290|Изтегли пак
+291|Балансирай
+292|Кой играе срещу кого?
+293|Как се играе
+294|Просто
+295|Натрапници без сили.
+296|С роли
+297|Ти избираш.
+298|Изненада
+299|Случайни роли.
+300|Всички
+@he
+201|פולשים עם תפקיד: {list}
+202|תפקיד סולו: {list}
+203|תפקידי סולו: {list}
+204|חוקר: {list}
+205|חוקרים: {list}
+206|זיקית {n}
+207|{n} זיקיות
+208|רוב, בלי תפקיד
+209|{name} (חוקר, רוב)
+210|רוב או פולש (הגרלה סודית)
+211|פולש
+212|{name} (פולש עם תפקיד)
+213|{name} (תפקיד סולו)
+214|{name} (בוחר צד)
+215|<strong>{n}</strong> ברוב
+216|כולל {list}
+217|0 עד {max}
+218|<strong>{range}</strong> פולשים
+219|<strong>{n}</strong> פולש
+220|<strong>{count}</strong> פולשים
+221|לא יודע את זה
+222|לא יודעים את זה
+223|<strong>{n}</strong> פולש עם תפקיד
+224|<strong>{count}</strong> פולשים עם תפקיד
+225|<strong>{n}</strong> סולו
+226|<strong>{n}</strong> זיקית
+227|<strong>{n}</strong> זיקיות
+228|בוחר צד
+229|מי משתתף
+230|{n} שחקנים
+231|נקודה אחת = שחקן אחד. מי מקבל מה נקבע בהגרלה בהתחלה.
+232|איזון אוטומטי
+233|שום שינוי פשוט לא מספיק: נסו שילוב אחר של תפקידים או מצב אחר.
+234|{n} מתוך 10
+235|לאזן את המשחק
+236|הרוב היה מנצח בערך <strong>{before}</strong> משחקים. עם השינוי הזה: <strong>{after}</strong>.
+237|הרוב היה מנצח בערך <strong>{before}</strong> משחקים. עם השינויים האלה: <strong>{after}</strong>.
+238|השחקנים, החבילות והמצב נשארים אותו דבר.
+239|להשאיר את ההגדרות שלי
+240|החלה
+241|ההגדרות אוזנו.
+242|יידבק במהלך המשחק
+243|רוב
+244|הנגיף
+245|הרכב
+246|חולה אפס 1 ו־{n} הדבקה
+247|חולה אפס 1 ו־{n} הדבקות
+248|<strong>1</strong> חולה אפס <span class="muted">יש לו את שאלת הפולשים והוא יודע את זה</span>
+249|<strong>{n}</strong> הדבקה <span class="muted">אחת בין כל סיבוב</span>
+250|<strong>{n}</strong> הדבקות <span class="muted">אחת בין כל סיבוב</span>
+251|<strong>{n}</strong> יישאר בריא
+252|<strong>{count}</strong> יישארו בריאים
+253|איך זה עובד
+254|<strong>חלוקה.</strong> חולה אפס מקבל את שאלת הפולשים, כל השאר מקבלים את שאלת הרוב.
+255|<strong>{n} סיבובי תשובות.</strong> בכל סיבוב כל אחד נותן תשובה חדשה.
+256|<strong>הדבקה.</strong> בין שני סיבובים כולם עוצמים עיניים; חולה אפס לוקח את הטלפון ומדביק שחקן. אחר כך כולם רואים שוב את הקלף שלהם: הנדבק מגלה את השאלה החדשה שלו.
+257|<strong>הצבעה.</strong> צריך לחשוף את {n} הנדבקים. תשובה שמשנה כיוון בין שני סיבובים היא רמז!
+258|הדבקה 1 עד 6 שחקנים, 2 עד 10, 3 מעבר לזה. אין תפקידים מיוחדים במצב הזה.
+259|מטרה:
+260|דוגמה
+261|כוח
+262|ניצחון
+263|כדאי לדעת
+264|להסיר
+265|להוסיף
+266|ראש העיר צריך הצבעה סודית: הקול שלו נספר פעמיים בלי שאף אחד יידע.
+267|לעבור להצבעה סודית
+268|הצבעה סודית פעילה.
+269|החוזה יודע את מספר הפולשים: שימושי רק אם המספר הזה סודי (מצב כאוס או זיקית במשחק).
+270|גם החוזה מוסר: בלי זיקית, מספר הפולשים ידוע.
+271|לכל היותר תפקיד {n} עם {players} שחקנים: הסירו אחד קודם.
+272|לכל היותר {n} תפקידים עם {players} שחקנים: הסירו אחד קודם.
+273|אי אפשר להגריל תפקידים עם ההגדרות האלה: הוסיפו שחקנים או שנו את מספר הפולשים.
+274|אין
+275|כמה פולשים?
+276|מוגרל בכל משחק, בין 0 ל־{max}. אף אחד לא יודע כמה.
+277|כמה פולשים בכאוס
+278|העמודות מראות את הסיכויים ל־0, 1, 2… פולשים.
+279|הם מקבלים שאלה אחרת… בלי לדעת.
+280|מספר הפולשים
+281|פולש {n} (מומלץ)
+282|{count} פולשים (מומלץ)
+283|מומלץ
+284|איך {name} משחק?
+285|אחד פחות
+286|אחד יותר
+287|הקישו על תפקיד כדי להוסיף אותו, על <strong>?</strong> כדי לראות איך משחקים אותו.
+288|תפקידים בהגרלה
+289|מאוזן ל־{n} שחקנים. הקישו על תפקיד כדי לראות איך משחקים אותו.
+290|להגריל שוב
+291|לאזן
+292|מי משחק נגד מי?
+293|איך משחקים
+294|פשוט
+295|פולשים בלי כוחות.
+296|עם תפקידים
+297|אתם בוחרים.
+298|הפתעה
+299|תפקידים אקראיים.
+300|הכול
+@sq
+201|ndërhyrës me rol: {list}
+202|rol solo: {list}
+203|role solo: {list}
+204|hetues: {list}
+205|hetues: {list}
+206|{n} Kameleon
+207|{n} Kameleonë
+208|Shumica, pa rol
+209|{name} (hetues, shumicë)
+210|Shumicë ose ndërhyrës (short sekret)
+211|Ndërhyrës
+212|{name} (ndërhyrës me rol)
+213|{name} (rol solo)
+214|{name} (zgjedh anën)
+215|<strong>{n}</strong> në shumicë
+216|përfshirë {list}
+217|nga 0 deri në {max}
+218|<strong>{range}</strong> ndërhyrës
+219|<strong>{n}</strong> ndërhyrës
+220|<strong>{count}</strong> ndërhyrës
+221|nuk e di
+222|nuk e dinë
+223|<strong>{n}</strong> ndërhyrës me rol
+224|<strong>{count}</strong> ndërhyrës me rol
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kameleon
+227|<strong>{n}</strong> Kameleonë
+228|zgjedh anën
+229|Kush është në lojë
+230|{n} lojtarë
+231|Një pikë = një lojtar. Kush merr çfarë hidhet në short në fillim.
+232|Ribalanco automatikisht
+233|Asnjë ndryshim i thjeshtë nuk mjafton: provo një përzierje tjetër rolesh ose një modalitet tjetër.
+234|{n} nga 10
+235|Ribalanco lojën
+236|Shumica do të fitonte rreth <strong>{before}</strong> lojëra. Me këtë ndryshim: <strong>{after}</strong>.
+237|Shumica do të fitonte rreth <strong>{before}</strong> lojëra. Me këto ndryshime: <strong>{after}</strong>.
+238|Lojtarët, paketat dhe modaliteti mbeten njësoj.
+239|Mbaj cilësimet e mia
+240|Zbato
+241|Cilësimet u ribalancuan.
+242|Do të infektohet gjatë lojës
+243|Shumica
+244|Virusi
+245|Përbërja
+246|1 pacient zero dhe {n} infektim
+247|1 pacient zero dhe {n} infektime
+248|<strong>1</strong> pacient zero <span class="muted">ka pyetjen e ndërhyrësve dhe e di</span>
+249|<strong>{n}</strong> infektim <span class="muted">një mes çdo raundi</span>
+250|<strong>{n}</strong> infektime <span class="muted">një mes çdo raundi</span>
+251|<strong>{n}</strong> do të mbetet i shëndetshëm
+252|<strong>{count}</strong> do të mbeten të shëndetshëm
+253|Si zhvillohet
+254|<strong>Shpërndarja.</strong> Pacienti zero merr pyetjen e ndërhyrësve, të gjithë të tjerët pyetjen e shumicës.
+255|<strong>{n} raunde përgjigjesh.</strong> Në çdo raund, secili jep një përgjigje të re.
+256|<strong>Infektimi.</strong> Mes dy raundeve, të gjithë mbyllin sytë; pacienti zero merr telefonin dhe infekton një lojtar. Pastaj të gjithë e shohin sërish kartën: i infektuari zbulon pyetjen e re.
+257|<strong>Votimi.</strong> Duhet të demaskoni {n} të infektuarit. Një përgjigje që ndryshon drejtim mes dy raundeve është një gjurmë!
+258|1 infektim deri në 6 lojtarë, 2 deri në 10, 3 më tej. Pa role të veçanta në këtë modalitet.
+259|Qëllimi:
+260|Shembull
+261|Fuqia
+262|Fitorja
+263|Mirë ta dish
+264|Hiq
+265|Shto
+266|Kryetari ka nevojë për votimin sekret: vota e tij vlen dyfish pa e ditur askush.
+267|Kalo te votimi sekret
+268|Votimi sekret u aktivizua.
+269|Shikuesi e di numrin e ndërhyrësve: vlen vetëm nëse ky numër është sekret (modaliteti Kaos ose një Kameleon në lojë).
+270|Hiqet edhe Shikuesi: pa Kameleon, numri i ndërhyrësve dihet.
+271|Maksimumi {n} rol me {players} lojtarë: hiq njërin më parë.
+272|Maksimumi {n} role me {players} lojtarë: hiq njërin më parë.
+273|S’mund të hidhen role në short me këto cilësime: shto lojtarë ose ndrysho numrin e ndërhyrësve.
+274|asnjë
+275|Sa ndërhyrës?
+276|Hidhet në short në çdo lojë, nga 0 deri në {max}. Askush s’e di sa.
+277|Sa ndërhyrës në Kaos
+278|Shtyllat tregojnë mundësitë për 0, 1, 2… ndërhyrës.
+279|Marrin një pyetje tjetër… pa e ditur.
+280|Numri i ndërhyrësve
+281|{n} ndërhyrës (i rekomanduar)
+282|{count} ndërhyrës (i rekomanduar)
+283|i rekomanduar
+284|Si luan {name}?
+285|Një më pak
+286|Një më shumë
+287|Prek një rol për ta shtuar, <strong>?</strong> për të parë si luhet.
+288|Role të hedhura në short
+289|I balancuar për {n} lojtarë. Prek një rol për të parë si luhet.
+290|Hidh sërish
+291|Ribalanco
+292|Kush luan kundër kujt?
+293|Si luhet
+294|E thjeshtë
+295|Ndërhyrës pa fuqi.
+296|Me role
+297|Zgjedh ti.
+298|Surprizë
+299|Role të rastësishme.
+300|Të gjitha
+@bs
+201|uljezi s ulogom: {list}
+202|solo uloga: {list}
+203|solo uloge: {list}
+204|istražitelj: {list}
+205|istražitelji: {list}
+206|{n} Kameleon
+207|{n} Kameleona
+208|Većina, bez uloge
+209|{name} (istražitelj, većina)
+210|Većina ili uljez (tajno izvlačenje)
+211|Uljez
+212|{name} (uljez s ulogom)
+213|{name} (solo uloga)
+214|{name} (bira stranu)
+215|<strong>{n}</strong> u većini
+216|uključujući {list}
+217|od 0 do {max}
+218|<strong>{range}</strong> uljeza
+219|<strong>{n}</strong> uljez
+220|<strong>{count}</strong> uljeza
+221|ne zna to
+222|ne znaju to
+223|<strong>{n}</strong> uljez s ulogom
+224|<strong>{count}</strong> uljeza s ulogom
+225|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Kameleon
+227|<strong>{n}</strong> Kameleona
+228|bira stranu
+229|Ko učestvuje
+230|{n} igrača
+231|Jedna tačka = jedan igrač. Ko dobija šta izvlači se nasumično na početku.
+232|Automatski uravnoteži
+233|Nijedna jednostavna izmjena nije dovoljna: probaj drugu kombinaciju uloga ili drugi način.
+234|{n} od 10
+235|Uravnoteži igru
+236|Većina bi pobijedila u otprilike <strong>{before}</strong> igara. S ovom izmjenom: <strong>{after}</strong>.
+237|Većina bi pobijedila u otprilike <strong>{before}</strong> igara. S ovim izmjenama: <strong>{after}</strong>.
+238|Igrači, paketi i način ostaju isti.
+239|Zadrži moje postavke
+240|Primijeni
+241|Postavke uravnotežene.
+242|Bit će zaražen tokom igre
+243|Većina
+244|Virus
+245|Sastav
+246|1 nulti pacijent i {n} zaraza
+247|1 nulti pacijent i {n} zaraza
+248|<strong>1</strong> nulti pacijent <span class="muted">ima pitanje uljeza i zna to</span>
+249|<strong>{n}</strong> zaraza <span class="muted">jedna između svake runde</span>
+250|<strong>{n}</strong> zaraza <span class="muted">jedna između svake runde</span>
+251|<strong>{n}</strong> će ostati zdrav
+252|<strong>{count}</strong> će ostati zdravi
+253|Kako teče igra
+254|<strong>Dijeljenje.</strong> Nulti pacijent dobija pitanje uljeza, svi ostali pitanje većine.
+255|<strong>{n} runde odgovora.</strong> U svakoj rundi svako daje novi odgovor.
+256|<strong>Zaraza.</strong> Između dvije runde svi zatvore oči; nulti pacijent uzima telefon i zarazi jednog igrača. Zatim svi ponovo vide svoju kartu: zaraženi otkriva svoje novo pitanje.
+257|<strong>Glasanje.</strong> Morate razotkriti {n} zaraženih. Odgovor koji promijeni smjer između dvije runde je trag!
+258|1 zaraza do 6 igrača, 2 do 10, 3 preko toga. Bez posebnih uloga u ovom načinu.
+259|Cilj:
+260|Primjer
+261|Moć
+262|Pobjeda
+263|Dobro je znati
+264|Ukloni
+265|Dodaj
+266|Gradonačelniku treba tajno glasanje: njegov glas se računa dvostruko, a da niko ne zna.
+267|Pređi na tajno glasanje
+268|Tajno glasanje uključeno.
+269|Vidovnjak zna broj uljeza: koristan je samo ako je taj broj tajan (način Haos ili Kameleon u igri).
+270|Uklanja se i Vidovnjak: bez Kameleona broj uljeza je poznat.
+271|Najviše {n} uloga sa {players} igrača: prvo ukloni jednu.
+272|Najviše {n} uloga sa {players} igrača: prvo ukloni jednu.
+273|S ovim postavkama nije moguće izvući uloge: dodaj igrače ili promijeni broj uljeza.
+274|nijedan
+275|Koliko uljeza?
+276|Izvlači se nasumično u svakoj igri, između 0 i {max}. Niko ne zna koliko.
+277|Koliko uljeza u Haosu
+278|Stupci pokazuju šanse za 0, 1, 2… uljeza.
+279|Dobijaju drugačije pitanje… a da ne znaju.
+280|Broj uljeza
+281|{n} uljez (preporučeno)
+282|{count} uljeza (preporučeno)
+283|preporučeno
+284|Kako igra {name}?
+285|Jedan manje
+286|Jedan više
+287|Dodirni ulogu da je dodaš, <strong>?</strong> da vidiš kako se igra.
+288|Nasumično izvučene uloge
+289|Uravnoteženo za {n} igrača. Dodirni ulogu da vidiš kako se igra.
+290|Izvuci ponovo
+291|Uravnoteži
+292|Ko igra protiv koga?
+293|Kako se igra
+294|Jednostavno
+295|Uljezi bez moći.
+296|S ulogama
+297|Ti biraš.
+298|Iznenađenje
+299|Nasumične uloge.
+300|Sve

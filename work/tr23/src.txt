@@ -1,0 +1,2264 @@
+1|Quitter la partie|Quit game
+2|Quitter la partie ?|Quit the game?
+3|Elle sera abandonnée : aucun point, aucune statistique.|It will be abandoned: no points, no stats.
+4|Quitter|Quit
+5|Continuer à jouer|Keep playing
+6|{n} suspect à démasquer|{n} suspect to unmask
+7|{n} suspects à démasquer|{n} suspects to unmask
+8|Nombre de suspects inconnu, peut-être aucun|Unknown number of suspects, maybe none
+9|Entre {min} et {max} suspects|Between {min} and {max} suspects
+10|Carte {i} sur {n}|Card {i} of {n}
+11|Manche {round} · carte {i} / {n}|Round {round} · card {i} / {n}
+12|Carte {i} / {n}|Card {i} / {n}
+13|Passe le téléphone à|Pass the phone to
+14|Les autres, on détourne les yeux.|Everyone else, look away.
+15|Je suis {name}|I’m {name}
+16|Découvrir ma carte|Reveal my card
+17|Appuie pour découvrir ta carte.|Tap to reveal your card.
+18|J’ai compris|Got it
+19|Caméléon · {family}|Chameleon · {family}
+20|Au choix|Your pick
+21|Rejoindre les adverses|Join the opponents
+22|Rejoindre la majorité|Join the majority
+23|Choix définitif. Tu ne verras qu’une seule question.|Final choice. You’ll only see one question.
+24|Ta question|Your question
+25|Manche {round} / {rounds} · tu es toujours sain : ta question ne change pas.|Round {round} / {rounds} · you’re still healthy: your question stays the same.
+26|Réponds à voix haute, sans lire ta question.|Answer out loud, without reading your question.
+27|TU ES CONTAMINÉ !|YOU’RE INFECTED!
+28|TOUJOURS CONTAMINÉ|STILL INFECTED
+29|Ta question n’est pas celle des autres… et tu le sais.|Your question isn't the same as the others'… and you know it.
+30|Manche {round} / {rounds}.|Round {round} / {rounds}.
+31|Après cette manche, pendant que tout le monde fermera les yeux, tu contamineras un joueur (encore {n} contamination).|After this round, while everyone closes their eyes, you’ll infect a player ({n} infection left).
+32|Après cette manche, pendant que tout le monde fermera les yeux, tu contamineras un joueur (encore {n} contaminations).|After this round, while everyone closes their eyes, you’ll infect a player ({n} infections left).
+33|Plus de contamination : à toi de protéger tes contaminés jusqu’au vote.|No more infections: protect your infected players until the vote.
+34|Le patient zéro t’a choisi. Ta question vient de changer.|Patient zero chose you. Your question just changed.
+35|Tu joues maintenant pour le virus : ne te fais pas démasquer, et change de réponse en douceur.|You now play for the virus: don’t get unmasked, and shift your answer smoothly.
+36|Manche {round} / {rounds}. Ta question reste celle du virus.|Round {round} / {rounds}. Your question is still the virus’s.
+37|Virus|Virus
+38|Aucun suspect à démasquer.|No suspects to unmask.
+39|suspect à démasquer.|suspect to unmask.
+40|suspects à démasquer.|suspects to unmask.
+41|Intrus, rôles adverses et Caméléons passés côté intrus compris.|Including intruders, opposing roles and Chameleons who joined the intruders.
+42|Tu as rejoint <strong>les adverses</strong> : tu es un suspect à démasquer.|You joined <strong>the opponents</strong>: you’re a suspect to unmask.
+43|Tu as rejoint <strong>la majorité</strong>.|You joined <strong>the majority</strong>.
+44|Trois réponses possibles à la question de la majorité|Three possible answers to the majority’s question
+45|Devine le sujet et invente une réponse crédible. Tu peux répondre en premier.|Guess the topic and make up a believable answer. You can answer first.
+46|Ta réponse imposée|Your forced answer
+47|Dis-la exactement à ton tour, puis défends-toi. Si personne ne t’accuse, tu gagnes.|Say it word for word on your turn, then defend yourself. If nobody accuses you, you win.
+48|Ordre de passage|Speaking order
+49|Aveugle|Blind
+50|Manche {round} / {rounds}|Round {round} / {rounds}
+51|Réponse {i} / {n}|Answer {i} / {n}
+52|À voix haute. Ne dis pas ta question.|Out loud. Don’t say your question.
+53|Réponse (facultatif)|Answer (optional)
+54|Ex. 12 minutes|E.g. 12 minutes
+55|Dernière réponse donnée|Last answer given
+56|Réponse donnée|Answer given
+57|Temps écoulé pour {name}.|Time’s up for {name}.
+58|Dépistage · manche {round}|Screening · round {round}
+59|Qui est le patient zéro ?|Who is patient zero?
+60|Discutez un instant, puis désignez ensemble un suspect.|Talk it over for a moment, then pick a suspect together.
+61|Si c’est le patient zéro, l’épidémie s’arrête : plus aucune contamination, il ne restera qu’à trouver le contaminé.|If it’s patient zero, the outbreak stops: no more infections, you’ll only need to find the infected player.
+62|Si c’est le patient zéro, l’épidémie s’arrête : plus aucune contamination, il ne restera qu’à trouver les {n} contaminés.|If it’s patient zero, the outbreak stops: no more infections, you’ll only need to find the {n} infected players.
+63|Si c’est le patient zéro, personne n’a encore été contaminé : vous gagnez tout de suite.|If it’s patient zero, nobody has been infected yet: you win right away.
+64|Si vous vous trompez, il marque 1 point.|If you’re wrong, they score 1 point.
+65|Patient zéro ?|Patient zero?
+66|Il reste {n} contamination si vous ne le trouvez pas.|{n} infection left if you don’t find them.
+67|Il reste {n} contaminations si vous ne le trouvez pas.|{n} infections left if you don’t find them.
+68|Passer|Skip
+69|Dépister {name}|Screen {name}
+70|Choisissez un suspect|Pick a suspect
+71|Dépistage positif|Positive screening
+72|{name} était le patient zéro !|{name} was patient zero!
+73|L’épidémie s’arrête : plus de contamination.|The outbreak stops: no more infections.
+74|Il reste un contaminé à démasquer au vote.|One infected player left to unmask in the vote.
+75|Il reste {n} contaminés à démasquer au vote.|{n} infected players left to unmask in the vote.
+76|Personne n’a été contaminé : la partie est gagnée.|Nobody was infected: the game is won.
+77|Dépistage négatif|Negative screening
+78|Ce n’est pas {name}|It’s not {name}
+79|Le patient zéro court toujours… et marque 1 point. Attention : {name} peut quand même avoir été contaminé.|Patient zero is still on the loose… and scores 1 point. Careful: {name} may still have been infected.
+80|Passer à la contamination|Go to infection
+81|Débat final|Final debate
+82|Voir les résultats|See results
+83|Contamination {i} / {n}|Infection {i} / {n}
+84|Fermez tous les yeux|Everyone, close your eyes
+85|Le patient zéro, et lui seul, ouvre les yeux, prend le téléphone et appuie sur le bouton.|Patient zero, and only them, opens their eyes, takes the phone and taps the button.
+86|Pas de bruit : on garde les yeux fermés jusqu’au signal.|No noise: keep your eyes closed until the signal.
+87|Je suis le patient zéro|I’m patient zero
+88|Patient zéro|Patient zero
+89|Qui contamines-tu ?|Who will you infect?
+90|Ton choix reçoit ta question et rejoint ton camp. Il l’apprendra en revoyant sa carte.|Your pick gets your question and joins your side. They’ll find out when they see their card again.
+91|déjà contaminé|already infected
+92|Pas de son, pas de vibration : personne n’entendra ton choix.|No sound, no vibration: nobody will hear your choice.
+93|Repose le téléphone et ferme les yeux|Put the phone down and close your eyes
+94|Dans quelques secondes, tout le monde pourra rouvrir les yeux.|In a few seconds, everyone can open their eyes again.
+95|Chacun revoit sa carte|Everyone checks their card
+96|Tout le monde rouvre les yeux|Everyone, open your eyes
+97|Chacun va revoir sa carte : une question a peut-être changé…|Everyone will check their card again: a question may have changed…
+98|Débat|Debate
+99|La question de la majorité|The majority’s question
+100|Si ce n’était pas la tienne… tu étais hors sujet.|If it wasn’t yours… you were off topic.
+101|Mode Aveugle|Blind mode
+102|Question secrète|Secret question
+103|Personne ne verra la question avant le vote.|Nobody will see the question before the vote.
+104|Elle reste cachée jusqu’après le vote.|It stays hidden until after the vote.
+105|Fiez-vous uniquement aux réponses et à la discussion. Même les intrus ne savent pas qu’ils le sont.|Rely only on the answers and the discussion. Even the intruders don’t know they are.
+106|Revanche activée : les suspects démasqués pourront la deviner.|Revenge on: unmasked suspects can try to guess it.
+107|Pause|Pause
+108|Accusez, défendez-vous, justifiez vos réponses. Votez quand vous êtes prêts.|Accuse, defend yourselves, justify your answers. Vote when you’re ready.
+109|Temps écoulé : passez au vote.|Time’s up: go to the vote.
+110|Passer au vote|Go to the vote
+111|Reprendre|Resume
+112|Revoir ma question|See my question again
+113|Qui veut revoir sa question ?|Who wants to see their question again?
+114|Il la regarde seul, les autres détournent les yeux.|They look at it alone, everyone else looks away.
+115|Annuler|Cancel
+116|Revoir sa question|See your question again
+117|Revoir ma carte|See my card again
+118|Appuie pour revoir ta carte.|Tap to see your card again.
+119|C’est bon, je cache|OK, hide it
+120|toi|you
+121|Suspect|Suspect
+122|Personne n’est intrus|Nobody is an intruder
+123|{n} suspects au maximum.|{n} suspects at most.
+124|Valider : aucun intrus|Confirm: no intruder
+125|Accuser|Accuse
+126|Vote du groupe|Group vote
+127|Qui était hors sujet ?|Who was off topic?
+128|Vote {i} / {n}|Vote {i} / {n}
+129|Vote secret · passe le téléphone à|Secret vote · pass the phone to
+130|Personne ne verra ton vote.|Nobody will see your vote.
+131|Vote enregistré|Vote saved
+132|Rends le téléphone.|Hand the phone back.
+133|Choisis ton ou tes suspects|Pick your suspect(s)
+134|Choisis ton suspect|Pick your suspect
+135|Une voix compte double : celle du Maire.|One vote counts double: the Mayor’s.
+136|Je m’abstiens|I abstain
+137|Valider mon vote|Confirm my vote
+138|Revanche {i} / {n}|Revenge {i} / {n}
+139|Revanche|Revenge
+140|Démasqué|Unmasked
+141|Dernière chance|Last chance
+142|{name}, quelle était la question des autres ?|{name}, what was everyone else’s question?
+143|Façon de répondre|How to answer
+144|À voix haute|Out loud
+145|Par écrit|In writing
+146|Ta proposition|Your guess
+147|Je pense que c’était…|I think it was…
+148|Dis ta proposition à voix haute. Le groupe jugera après la révélation.|Say your guess out loud. The group will judge after the reveal.
+149|Proposition faite|Guess made
+150|Verdict de la revanche|Revenge verdict
+151|La question de la majorité était|The majority’s question was
+152|Le groupe juge : la proposition est-elle assez proche ?|The group decides: is the guess close enough?
+153|Réponse orale|Spoken answer
+154|Raté|Missed
+155|Validé|Correct
+156|Joueur {n}|Player {n}
+157|Choisissez au moins un pack débloqué qui contient des questions.|Pick at least one unlocked pack with questions in it.
+158|Règles|Rules
+159|Qui joue ?|Who’s playing?
+160|Joueurs|Players
+161|de {min} à {max}|{min} to {max}
+162|Nombre de joueurs|Number of players
+163|Changer l’avatar de {name}|Change {name}’s avatar
+164|Prénom du joueur {n}|Player {n}’s first name
+165|Avatars au hasard|Random avatars
+166|Les prénoms et avatars restent sur ce téléphone pour la prochaine fois.|Names and avatars stay on this phone for next time.
+167|Continuer|Continue
+168|Choisis ton avatar|Choose your avatar
+169|Avatar {n} (déjà pris, sera échangé)|Avatar {n} (taken, will be swapped)
+170|Avatar {n}|Avatar {n}
+171|Un avatar déjà pris est échangé avec l’autre joueur.|An avatar that’s already taken is swapped with the other player.
+172|Fermer|Close
+173|Normal|Normal
+174|Le jeu de base.|The basic game.
+175|Le nombre d’intrus est annoncé. Simple et rapide.|The number of intruders is announced. Simple and quick.
+176|Chaos|Chaos
+177|Combien d’intrus ? Mystère.|How many intruders? It’s a mystery.
+178|Peut-être aucun, peut-être plusieurs. « Aucun intrus » devient une réponse.|Maybe none, maybe several. “No intruder” becomes a valid answer.
+179|Blitz|Blitz
+180|Tout va très vite.|Everything goes fast.
+181|5 secondes pour répondre, 20 pour débattre. Réglable.|5 seconds to answer, 20 to debate. Adjustable.
+182|Survie|Survival
+183|3 vies chacun.|3 lives each.
+184|Une session de parties enchaînées. Le dernier survivant gagne.|A session of back-to-back games. The last survivor wins.
+185|On accuse sans filet.|Accuse without a safety net.
+186|La question de la majorité n’est jamais montrée avant le vote. Seules comptent les réponses et la discussion.|The majority’s question is never shown before the vote. Only the answers and the discussion count.
+187|L’intrus contamine.|The intruder infects.
+188|Un seul intrus au départ. Entre les manches, il transmet sa question en secret. Dès 5 joueurs.|Just one intruder at the start. Between rounds, they secretly pass on their question. 5+ players.
+189|Quel mode ?|Which mode?
+190|Mode de jeu|Game mode
+191|Intrus à rôle|Role intruders
+192|Ils savent qu’ils sont intrus.|They know they’re intruders.
+193|Enquêteurs|Investigators
+194|Ils aident la majorité.|They help the majority.
+195|Solo|Solo
+196|Ils jouent pour eux seuls.|They play for themselves.
+197|Il choisit son camp en secret.|Picks a side in secret.
+198|intrus : 0 à {max}, tirés au sort|intruders: 0 to {max}, drawn at random
+199|{n} intrus|{n} intruder
+200|{count} intrus|{count} intruders
+201|intrus à rôle : {list}|role intruders: {list}
+202|rôle solo : {list}|solo role: {list}
+203|rôles solo : {list}|solo roles: {list}
+204|enquêteur : {list}|investigator: {list}
+205|enquêteurs : {list}|investigators: {list}
+206|{n} Caméléon|{n} Chameleon
+207|{n} Caméléons|{n} Chameleons
+208|Majorité, sans rôle|Majority, no role
+209|{name} (enquêteur, majorité)|{name} (investigator, majority)
+210|Majorité ou intrus (tirage secret)|Majority or intruder (secret draw)
+211|Intrus|Intruder
+212|{name} (intrus à rôle)|{name} (role intruder)
+213|{name} (rôle solo)|{name} (solo role)
+214|{name} (camp au choix)|{name} (picks a side)
+215|<strong>{n}</strong> majorité|<strong>{n}</strong> majority
+216|dont {list}|including {list}
+217|0 à {max}|0 to {max}
+218|<strong>{range}</strong> intrus|<strong>{range}</strong> intruders
+219|<strong>{n}</strong> intrus|<strong>{n}</strong> intruder
+220|<strong>{count}</strong> intrus|<strong>{count}</strong> intruders
+221|ne sait pas qu’il l’est|doesn’t know it
+222|ne savent pas qu’ils le sont|don’t know it
+223|<strong>{n}</strong> intrus à rôle|<strong>{n}</strong> role intruder
+224|<strong>{count}</strong> intrus à rôle|<strong>{count}</strong> role intruders
+225|<strong>{n}</strong> en solo|<strong>{n}</strong> solo
+226|<strong>{n}</strong> Caméléon|<strong>{n}</strong> Chameleon
+227|<strong>{n}</strong> Caméléons|<strong>{n}</strong> Chameleons
+228|camp au choix|picks a side
+229|Qui sera là|Who’s in
+230|{n} joueurs|{n} players
+231|Un rond = un joueur. Qui a quoi est tiré au sort au lancement.|One dot = one player. Who gets what is drawn at random at the start.
+232|Rééquilibrer automatiquement|Rebalance automatically
+233|Aucun réglage simple ne suffit : essayez une autre combinaison de rôles ou un autre mode.|No simple tweak is enough: try another mix of roles or another mode.
+234|{n} sur 10|{n} in 10
+235|Rééquilibrer la partie|Rebalance the game
+236|La majorité gagnerait environ <strong>{before}</strong> parties. Avec ce changement : <strong>{after}</strong>.|The majority would win about <strong>{before}</strong> games. With this change: <strong>{after}</strong>.
+237|La majorité gagnerait environ <strong>{before}</strong> parties. Avec ces changements : <strong>{after}</strong>.|The majority would win about <strong>{before}</strong> games. With these changes: <strong>{after}</strong>.
+238|Les joueurs, les packs et le mode ne changent pas.|Players, packs and mode stay the same.
+239|Garder ma configuration|Keep my setup
+240|Appliquer|Apply
+241|Configuration rééquilibrée.|Setup rebalanced.
+242|Sera contaminé en cours de partie|Will be infected during the game
+243|Majorité|Majority
+244|Le virus|The virus
+245|Composition|Line-up
+246|1 patient zéro et {n} contamination|1 patient zero and {n} infection
+247|1 patient zéro et {n} contaminations|1 patient zero and {n} infections
+248|<strong>1</strong> patient zéro <span class="muted">a la question des intrus et le sait</span>|<strong>1</strong> patient zero <span class="muted">has the intruders’ question and knows it</span>
+249|<strong>{n}</strong> contamination <span class="muted">une entre chaque manche</span>|<strong>{n}</strong> infection <span class="muted">one between each round</span>
+250|<strong>{n}</strong> contaminations <span class="muted">une entre chaque manche</span>|<strong>{n}</strong> infections <span class="muted">one between each round</span>
+251|<strong>{n}</strong> resteront sains|<strong>{n}</strong> will stay healthy
+252|<strong>{count}</strong> resteront sains|<strong>{count}</strong> will stay healthy
+253|Déroulé|How it goes
+254|<strong>Distribution.</strong> Le patient zéro reçoit la question des intrus, tous les autres la question de la majorité.|<strong>Deal.</strong> Patient zero gets the intruders’ question, everyone else gets the majority’s question.
+255|<strong>{n} manches de réponses.</strong> À chaque manche, chacun donne une nouvelle réponse.|<strong>{n} rounds of answers.</strong> Each round, everyone gives a new answer.
+256|<strong>Contamination.</strong> Entre deux manches, tout le monde ferme les yeux ; le patient zéro prend le téléphone et contamine un joueur. Puis chacun revoit sa carte : le contaminé découvre sa nouvelle question.|<strong>Infection.</strong> Between two rounds, everyone closes their eyes; patient zero takes the phone and infects a player. Then everyone sees their card again: the infected player discovers their new question.
+257|<strong>Vote.</strong> Il faut démasquer les {n} infectés. Une réponse qui change de cap entre deux manches est un indice !|<strong>Vote.</strong> You must unmask the {n} infected. An answer that changes course between two rounds is a clue!
+258|1 contamination jusqu’à 6 joueurs, 2 jusqu’à 10, 3 au-delà. Pas de rôles spéciaux dans ce mode.|1 infection up to 6 players, 2 up to 10, 3 beyond. No special roles in this mode.
+259|Son but :|Goal:
+260|Exemple|Example
+261|Pouvoir|Power
+262|Victoire|Victory
+263|À savoir|Good to know
+264|Retirer|Remove
+265|Ajouter|Add
+266|Le Maire a besoin du vote secret : sa voix compte double sans que personne ne le sache.|The Mayor needs the secret vote: their vote counts double without anyone knowing.
+267|Passer au vote secret|Switch to secret vote
+268|Vote secret activé.|Secret vote on.
+269|Le Voyant connaît le nombre d’intrus : il ne sert que si ce nombre est secret (mode Chaos ou Caméléon en jeu).|The Seer knows the number of intruders: only useful if that number is secret (Chaos mode or a Chameleon in play).
+270|Le Voyant est retiré aussi : sans Caméléon, le nombre d’intrus est connu.|The Seer is removed too: without a Chameleon, the number of intruders is known.
+271|{n} rôle au maximum à {players} joueurs : retirez-en un d’abord.|{n} role max with {players} players: remove one first.
+272|{n} rôles au maximum à {players} joueurs : retirez-en un d’abord.|{n} roles max with {players} players: remove one first.
+273|Impossible de tirer des rôles avec ce réglage : ajoutez des joueurs ou changez le nombre d’intrus.|Can’t draw roles with this setup: add players or change the number of intruders.
+274|aucun|none
+275|Combien d’intrus ?|How many intruders?
+276|Tiré au sort à chaque partie, entre 0 et {max}. Personne ne sait combien.|Drawn at random each game, between 0 and {max}. Nobody knows how many.
+277|Combien d’intrus en Chaos|How many intruders in Chaos
+278|Les barres montrent les chances pour 0, 1, 2… intrus.|The bars show the odds for 0, 1, 2… intruders.
+279|Ils reçoivent une autre question… sans le savoir.|They get a different question… without knowing it.
+280|Nombre d’intrus|Number of intruders
+281|{n} intrus (conseillé)|{n} intruder (recommended)
+282|{count} intrus (conseillé)|{count} intruders (recommended)
+283|conseillé|recommended
+284|Comment joue {name} ?|How does {name} play?
+285|Un de moins|One less
+286|Un de plus|One more
+287|Touchez un rôle pour l’ajouter, <strong>?</strong> pour voir comment il joue.|Tap a role to add it, <strong>?</strong> to see how it plays.
+288|Rôles tirés au sort|Randomly drawn roles
+289|Équilibrés pour {n} joueurs. Touchez un rôle pour voir comment il joue.|Balanced for {n} players. Tap a role to see how it plays.
+290|Un autre tirage|Draw again
+291|Rééquilibrer|Rebalance
+292|Qui joue contre qui ?|Who plays against whom?
+293|Comment jouer|How to play
+294|Simple|Simple
+295|Des intrus, aucun pouvoir.|Intruders, no powers.
+296|Avec rôles|With roles
+297|Vous choisissez.|You choose.
+298|Surprise|Surprise
+299|Rôles au hasard.|Random roles.
+300|Toutes|All
+301|Facile|Easy
+302|Moyenne|Medium
+303|Expert|Expert
+304|Jamais|Never
+305|Parfois|Sometimes
+306|Souvent|Often
+307|{title} : {value}. {hint}|{title}: {value}. {hint}
+308|Sans limite|No limit
+309|Libre|Free
+310|{n} paire active|{n} active pair
+311|{n} paires actives|{n} active pairs
+312|{n} paires|{n} pairs
+313|Verrouillé|Locked
+314|Questions et réglages|Questions and settings
+315|Les questions|The questions
+316|Garder seulement le Classique|Keep only Classic
+317|Tout cocher|Select all
+318|Touchez un pack pour le cocher. Les questions sont tirées dans les packs cochés.|Tap a pack to select it. Questions are drawn from the selected packs.
+319|Autres packs|Other packs
+320|{n} à débloquer|{n} to unlock
+321|Collections saisonnières|Seasonal collections
+322|Personnel|Personal
+323|Temps de débat|Debate time
+324|Durée du débat|Debate length
+325|Réglages avancés|Advanced settings
+326|{n} modifié|{n} changed
+327|{n} modifiés|{n} changed
+328|Facultatif|Optional
+329|Touchez une tuile pour la changer.|Tap a tile to change it.
+330|Vote|Vote
+331|Ensemble|Together
+332|Secret|Secret
+333|À voix haute, d’un coup|Out loud, all at once
+334|Chacun son tour, en secret|One at a time, in secret
+335|Abstention|Abstaining
+336|Permise|Allowed
+337|Interdite|Not allowed
+338|Voter « personne »|Vote “nobody”
+339|Voter contre soi|Vote for yourself
+340|Permis|Allowed
+341|Interdit|Not allowed
+342|Se désigner soi-même|Point at yourself
+343|Oui|Yes
+344|Non|No
+345|Démasqué, l’intrus devine la question : +1|Unmasked, the intruder guesses the question: +1
+346|Question cachée jusqu’au vote|Question hidden until the vote
+347|Temps pour répondre|Time to answer
+348|Un chrono par joueur|A timer per player
+349|Noter les réponses|Write down answers
+350|Garder une trace écrite|Keep a written record
+351|Difficulté|Difficulty
+352|Des questions plus ou moins proches|Questions more or less alike
+353|Manches miroir|Mirror rounds
+354|Un seul mot change entre les questions|Only one word changes between the questions
+355|Équilibrage|Balancing
+356|Auto|Auto
+357|Coupé|Off
+358|S’adapte à votre groupe|Adapts to your group
+359|Voir le récapitulatif|See the summary
+360|Comment voter ?|How to vote?
+361|Tout le monde pointe du doigt en même temps. Rapide, à voix haute.|Everyone points at the same time. Quick, out loud.
+362|Le téléphone passe de main en main, chacun vote seul. Nécessaire pour le Maire.|The phone goes from hand to hand, everyone votes alone. Needed for the Mayor.
+363|Le Maire est retiré : il a besoin du vote secret.|The Mayor is removed: they need the secret vote.
+364|{n} secondes chacun, puis on passe au suivant.|{n} seconds each, then on to the next player.
+365|Pas de chrono : on prend son temps.|No timer: take your time.
+366|Difficulté des questions|Question difficulty
+367|Un peu de tout (conseillé).|A bit of everything (recommended).
+368|Les deux questions sont assez différentes : l’intrus se repère vite.|The two questions are fairly different: the intruder is spotted quickly.
+369|Des questions voisines.|Similar questions.
+370|Des questions très proches : tout se joue sur les détails.|Very similar questions: it all comes down to details.
+371|Toujours deux questions bien distinctes.|Always two clearly different questions.
+372|De temps en temps, un seul mot change (« en semaine » / « le week-end »).|Now and then, only one word changes (“on weekdays” / “at the weekend”).
+373|Plus de manches où un seul mot change. Pour les experts.|More rounds where only one word changes. For experts.
+374|Pack verrouillé|Locked pack
+375|Collection gratuite {window}. Le reste de l’année, elle est incluse dans « Tout débloquer ».|Free collection {window}. The rest of the year, it’s included in “Unlock everything”.
+376|Ce pack se débloque dans la boutique.|This pack is unlocked in the shop.
+377|Plus tard|Later
+378|Voir la boutique|See the shop
+379|Ajoutez d’abord des paires dans « Mes questions ».|First add pairs in “My questions”.
+380|Modifier|Edit
+381|Prêts ?|Ready?
+382|3 vies|3 lives
+383|Qui joue|Who plays
+384|1 patient zéro · {n} contamination|1 patient zero · {n} infection
+385|1 patient zéro · {n} contaminations|1 patient zero · {n} infections
+386|{n} suspect annoncé|{n} suspect announced
+387|{n} suspects annoncés|{n} suspects announced
+388|Suspects : inconnu ({min} à {max})|Suspects: unknown ({min} to {max})
+389|Questions|Questions
+390|Réglages|Settings
+391|Débat {n} s|Debate {n} s
+392|Débat sans limite|Debate with no limit
+393|vote ensemble|vote together
+394|vote secret|secret vote
+395|revanche|revenge
+396|{n} s pour répondre|{n} s to answer
+397|sans équilibrage|no balancing
+398|Pourquoi ?|Why?
+399|Lancer la session|Start the session
+400|Lancer la partie|Start the game
+401|{title} : collection gratuite en ce moment. Les autres sont incluses dans « Tout débloquer ».|{title}: free collection right now. The others are included in “Unlock everything”.
+402|Chaque collection est gratuite pendant sa saison (prochaine : {title}, dans {n} jour), et incluse toute l’année dans « Tout débloquer ».|Each collection is free during its season (next: {title}, in {n} day), and included all year round in “Unlock everything”.
+403|Chaque collection est gratuite pendant sa saison (prochaine : {title}, dans {n} jours), et incluse toute l’année dans « Tout débloquer ».|Each collection is free during its season (next: {title}, in {n} days), and included all year round in “Unlock everything”.
+404|Chaque collection est gratuite pendant sa saison, et incluse toute l’année dans « Tout débloquer ».|Each collection is free during its season, and included all year round in “Unlock everything”.
+405|plutôt faciles|fairly easy
+406|plutôt subtiles|fairly subtle
+407|de difficulté moyenne|medium-difficulty
+408|Nouveau groupe : questions {level} pour commencer. Le niveau s’ajustera après chaque partie.|New group: {level} questions to start with. The level will adjust after each game.
+409|Questions {level} privilégiées.|{level} questions preferred.
+410|La difficulté est fixée à la main : l’ajustement des questions est en pause.|Difficulty is set manually: question adjustment is paused.
+411|{n} partie jouée par ce groupe. {diff}|{n} game played by this group. {diff}
+412|{n} parties jouées par ce groupe. {diff}|{n} games played by this group. {diff}
+413| et | and 
+414|Neutre|Neutral
+415|Hors sujet|Off topic
+416|Dans le sujet|On topic
+417|Tout révéler|Reveal all
+418|Le verdict…|The verdict…
+419|Révélation|Reveal
+420|Le groupe a accusé|The group accused
+421|Accusé|Accused
+422|Personne|Person
+423|Le groupe a déclaré : aucun intrus.|The group declared: no intruder.
+424|Aucun joueur n’a réuni assez de voix.|No player got enough votes.
+425|Révéler les rôles|Reveal the roles
+426|Qui était qui|Who was who
+427|manche {n}|round {n}
+428|côté adverses|adversaries’ side
+429|côté majorité|majority side
+430|« {said} »|“{said}”
+431|Révéler les questions|Reveal the questions
+432|Manche miroir|Mirror round
+433|La majorité|The majority
+434|Question alternative (personne ne l’avait)|Alternative question (nobody had it)
+435|{names} n’avait aucune question.|{names} had no question.
+436|{names} n’avaient aucune question.|{names} had no question.
+437|{names} avait la question de la majorité… en jouant pour les intrus.|{names} had the majority’s question… while playing for the intruders.
+438|{names} avaient la question de la majorité… en jouant pour les intrus.|{names} had the majority’s question… while playing for the intruders.
+439|Voir le verdict|See the verdict
+440|Victoire de la majorité|Majority wins
+441|Victoire partielle|Partial win
+442|Défaite de la majorité|Majority loses
+443|Résultat|Result
+444|Partager le résultat|Share the result
+445|{name} a réussi son numéro de Bouffon !|{name} pulled off the Jester act!
+446|{name} réussit sa revanche (+1).|{name} wins their Revenge (+1).
+447|{name} rate sa revanche.|{name} misses their Revenge.
+448|{name}, le Traître, a semé le doute (+{n}).|{name}, the Traitor, sowed doubt (+{n}).
+449|{name}, le Traître, est passé entre les mailles (+{n}).|{name}, the Traitor, slipped through the net (+{n}).
+450|{name}, le Pantin, a dit sa réponse imposée sans se faire accuser (+3).|{name}, the Puppet, said their set answer without being accused (+3).
+451|Patient zéro : <strong>{name}</strong>|Patient zero: <strong>{name}</strong>
+452|contaminé après la manche {n} : <strong>{name}</strong>|infected after round {n}: <strong>{name}</strong>
+453|{name} était le Maire : sa voix comptait double.|{name} was the Mayor: their vote counted double.
+454|−1 vie|−1 life
+455|Éliminé|Eliminated
+456|Comment le vote a été compté|How the vote was counted
+457|Bilan de la soirée|Evening summary
+458|Voir le vainqueur|See the winner
+459|Partie suivante|Next game
+460|Rejouer|Play again
+461|Arrêter la session|End the session
+462|Changer les règles|Change the rules
+463|Accueil|Home
+464|Arrêter la session ?|End the session?
+465|Le classement sera établi avec les vies actuelles.|The ranking will be based on current lives.
+466|Arrêter|Stop
+467|Décompte des voix|Vote count
+468|Impossible de générer l’image sur cet appareil.|Can’t generate the image on this device.
+469|Partager la soirée|Share the evening
+470|Afficher les prénoms|Show names
+471|Seulement si tout le monde est d’accord.|Only if everyone agrees.
+472|Visuel de partage au format vertical|Vertical share image
+473|Appuie longuement sur l’image pour l’enregistrer ou l’envoyer. Aucune photo, aucun son n’est enregistré.|Long-press the image to save or send it. No photo or sound is recorded.
+474|Bilan de soirée|Evening summary
+475|Partager|Share
+476|Pas encore de partie ce soir|No games yet tonight
+477|Le résumé se remplit au fil des parties terminées.|The summary fills up as games are finished.
+478|parties|games
+479|accusations justes (vote secret)|correct accusations (secret vote)
+480|accusations justes|correct accusations
+481|Trophées|Trophies
+482|Les titres|Titles
+483|Classement|Ranking
+484|{n} partie|{n} game
+485|{n} parties|{n} games
+486|{n} pts|{n} pts
+487|Soirée commencée à {time}. Une nouvelle soirée démarre après 8 h sans partie.|Evening started at {time}. A new evening starts after 8 hours without a game.
+488|Commencer une nouvelle soirée|Start a new evening
+489|Nouvelle soirée ?|New evening?
+490|Le résumé repart de zéro. Les statistiques générales sont conservées.|The summary starts from scratch. Overall stats are kept.
+491|Recommencer|Start over
+492|Session Survie|Survival session
+493|{n} partie jouée. Chaque partie reste une manche indépendante.|{n} game played. Each game is still a separate round.
+494|{n} parties jouées. Chaque partie reste une manche indépendante.|{n} games played. Each game is still a separate round.
+495|Spectateur|Spectator
+496|Les spectateurs écoutent et commentent, mais ne reçoivent plus de carte et ne votent plus.|Spectators listen and comment, but no longer get a card or vote.
+497|Fin de la session|End of session
+498|Victoire partagée|Shared victory
+499|Dernier survivant|Last survivor
+500|Départage : vies restantes, puis moins de fois accusé, puis points.|Tiebreak: lives left, then fewest times accused, then points.
+501|Passeports|Passports
+502|Créer et mettre à jour les passeports|Create and update passports
+503|Un passeport par prénom, mis à jour à la fin de chaque partie. Aucun compte : il reste sur ce téléphone.|One passport per name, updated at the end of each game. No account: it stays on this phone.
+504|Désactivé : aucun nouveau passeport, et ceux qui existent ne bougent plus. Les statistiques générales et l’historique continuent.|Off: no new passports, and existing ones stop changing. Overall stats and history carry on.
+505|Aucun passeport|No passports
+506|Terminez une partie : chaque joueur reçoit le sien.|Finish a game: every player gets their own.
+507|Activez les passeports pour en créer à la prochaine partie.|Turn on passports to create them in the next game.
+508|{n} victoire|{n} win
+509|{n} victoires|{n} wins
+510|Supprimer le passeport de {name}|Delete {name}’s passport
+511|Supprimer tous les passeports|Delete all passports
+512|Supprimer un passeport efface les statistiques de ce prénom sur ce téléphone. L’historique des parties est conservé. Un passeport supprimé est recréé si ce prénom rejoue (sauf si les passeports sont désactivés).|Deleting a passport erases that name’s stats on this phone. Game history is kept. A deleted passport is recreated if that name plays again (unless passports are turned off).
+513|Mode privé activé|Private mode on
+514|Les nouvelles parties ne mettent pas les passeports à jour.|New games don’t update passports.
+515|Supprimer le passeport de {name} ?|Delete {name}’s passport?
+516|Ses statistiques seront effacées de ce téléphone. L’historique des parties est conservé.|Their stats will be erased from this phone. Game history is kept.
+517|Supprimer|Delete
+518|Passeport supprimé.|Passport deleted.
+519|Supprimer tous les passeports ?|Delete all passports?
+520|{n} passeport sera effacé de ce téléphone. L’historique des parties est conservé.|{n} passport will be deleted from this phone. Game history is kept.
+521|{n} passeports seront effacés de ce téléphone. L’historique des parties est conservé.|{n} passports will be deleted from this phone. Game history is kept.
+522|Tout supprimer|Delete all
+523|Tous les passeports ont été supprimés.|All passports have been deleted.
+524|Passeport|Passport
+525|Passeport HORS SUJET|HORS SUJET Passport
+526|Premier passage : {date}|First played: {date}
+527|Changer d’avatar|Change avatar
+528|partie|game
+529|victoire · {pct} %|win · {pct}%
+530|victoires · {pct} %|wins · {pct}%
+531|points|points
+532|meilleure série|best streak
+533|suspect sans être pris|suspect without getting caught
+534|votes secrets justes|correct secret votes
+535|Titres|Titles
+536|Rôles favoris|Favourite roles
+537|Pas encore de rôle spécial joué.|No special role played yet.
+538|Collection de rôles · {got}/{total}|Role collection · {got}/{total}
+539|Dernière partie : {date}.|Last game: {date}.
+540|Bouffon réussi {n} fois.|Jester pulled off {n} times.
+541|Revanches réussies : {n}.|Revenges won: {n}.
+542|Supprimer ce passeport|Delete this passport
+543|Avatar de {name}|{name}’s avatar
+544|Ses statistiques seront supprimées de cet appareil. L’historique des parties est conservé.|Their stats will be deleted from this device. Game history is kept.
+545|Impossible de charger cette langue pour le moment.|Couldn't load this language right now.
+546|{n} paire|{n} pair
+547|Débloqué|Unlocked
+548|Débloquer|Unlock
+549|Boutique|Shop
+550|Version de test|Test version
+551|Les achats intégrés (App Store, Google Play) ne sont pas branchés dans cette version web. « Débloquer » ouvre le contenu sur cet appareil, gratuitement, pour l’essayer. Les prix affichés sont des prix de référence.|In-app purchases (App Store, Google Play) aren’t connected in this web version. “Unlock” opens the content on this device, for free, so you can try it. The prices shown are reference prices.
+552|Toujours gratuit|Always free
+553|Tout débloquer|Unlock everything
+554|Gratuites pendant leur saison, incluses toute l’année dans « Tout débloquer ». Pas d’achat séparé.|Free during their season, included all year round in “Unlock everything”. No separate purchase.
+555|{n} paire · gratuite {window}|{n} pair · free {window}
+556|{n} paires · gratuite {window}|{n} pairs · free {window}
+557|Gratuite|Free
+558|Débloquée|Unlocked
+559|Hors saison|Out of season
+560|Options|Options
+561|« Sans pub » : cette version ne contient aucune publicité. Le produit est prévu pour l’app mobile.|“No ads”: this version contains no ads at all. This product is planned for the mobile app.
+562|Restaurer les achats|Restore purchases
+563|Débloquer « {title} » ?|Unlock “{title}”?
+564|Version de test : aucun paiement. Le contenu est débloqué sur cet appareil uniquement.|Test version: no payment. The content is unlocked on this device only.
+565|Débloquer gratuitement|Unlock for free
+566|{title} débloqué.|{title} unlocked.
+567|{n} contenu débloqué sur cet appareil.|{n} item unlocked on this device.
+568|{n} contenus débloqués sur cet appareil.|{n} items unlocked on this device.
+569|Aucun achat à restaurer sur cet appareil.|No purchases to restore on this device.
+570|Mes questions|My questions
+571|Vos propres paires|Your own pairs
+572|Écrivez vos questions, avec vos blagues et vos références. Elles se mélangent aux packs officiels.|Write your own questions, with your jokes and your references. They get mixed in with the official packs.
+573|Contenu « Mes questions » à débloquer dans la boutique.|“My questions” content to unlock in the shop.
+574|{n} active|{n} active
+575|{n} actives|{n} active
+576|Récentes|Recent
+577|Tri|Sort
+578|Aucune paire pour l’instant|No pairs yet
+579|Exemple : « Combien de temps mets-tu à te préparer ? » / « Combien de temps faut-il pour aller au bureau ? »|Example: “How long do you take to get ready?” / “How long does it take to get to the office?”
+580|niveau {n}|level {n}
+581|Active|Active
+582|Inactive|Inactive
+583|Pour jouer avec, cochez le pack « Mes questions » dans les options de partie.|To play with them, tick the “My questions” pack in the game options.
+584|Ajouter une paire|Add a pair
+585|Supprimer cette paire ?|Delete this pair?
+586|Elle sera définitivement retirée de cet appareil.|It will be permanently removed from this device.
+587|Modifier la paire|Edit pair
+588|Nouvelle paire|New pair
+589|Question A|Question A
+590|Quel pays aimerais-tu visiter ?|Which country would you like to visit?
+591|Question B, presque pareille|Question B, almost the same
+592|Dans quel pays aimerais-tu vivre ?|Which country would you like to live in?
+593|Type de réponse|Answer type
+594|Niveau|Level
+595|Astuce : les deux questions doivent appeler le même genre de réponse (deux durées, deux pays…).|Tip: both questions should call for the same kind of answer (two durations, two countries…).
+596|Enregistrer|Save
+597|Statistiques|Statistics
+598|Les nouvelles parties ne sont pas enregistrées.|New games aren’t recorded.
+599|parties terminées|games finished
+600|joueurs|players
+601|Résumé de la soirée|Evening summary
+602|Rien à afficher pour l’instant|Nothing to show yet
+603|Terminez une partie : les statistiques restent sur ce téléphone, sans compte.|Finish a game: stats stay on this phone, no account needed.
+604|Par joueur|By player
+605|Joueur|Player
+606|Parties|Games
+607|Victoires|Wins
+608|Points|Points
+609|Bluffs|Bluffs
+610|Votes justes|Correct votes
+611|Bouffon|Jester
+612|Revanches|Revenges
+613|Historique|History
+614|hors sujet|intruder
+615|Effacer les statistiques|Clear statistics
+616|Effacer les statistiques ?|Clear statistics?
+617|Parties, titres et historique seront supprimés de cet appareil.|Games, titles and history will be deleted from this device.
+618|Effacer|Clear
+619|Paramètres|Settings
+620|Son|Sound
+621|Effets sonores|Sound effects
+622|Vibrations|Vibrations
+623|Sur les téléphones qui le permettent.|On phones that support it.
+624|Pas de musique de fond dans cette version.|No background music in this version.
+625|Accessibilité|Accessibility
+626|Réduire les animations|Reduce animations
+627|Cartes sans retournement 3D, pas de confettis.|Cards without 3D flip, no confetti.
+628|Taille du texte|Text size
+629|Normale|Normal
+630|Grande|Large
+631|Très grande|Extra large
+632|Contraste renforcé|High contrast
+633|Ambiance saisonnière|Seasonal theme
+634|Décor de l’accueil et collection de la saison (Halloween, Noël, été, rentrée, vacances).|Home screen decor and the season’s collection (Halloween, Christmas, summer, back to school, holidays).
+635|Partie par défaut|Default game
+636|Collectif|Together
+637|Vote par défaut|Default vote
+638|Revanche de l’intrus|Intruder’s Revenge
+639|Réponses|Answers
+640|Durée des réponses|Answer time
+641|Mode Chaos|Chaos mode
+642|Distribution du mode Chaos|Chaos mode distribution
+643|Tutoriel avant la première partie|Tutorial before the first game
+644|Ces réglages servent aux nouvelles configurations. Votre dernière configuration reste mémorisée.|These settings apply to new setups. Your last setup is still remembered.
+645|Oublier la dernière configuration|Forget last setup
+646|Données et confidentialité|Data and privacy
+647|Mode privé|Private mode
+648|Les parties ne sont ajoutées ni aux statistiques ni à l’historique.|Games aren’t added to statistics or history.
+649|Passeports des joueurs|Player passports
+650|Un profil par prénom (statistiques, rôles favoris). Désactivés : plus de création ni de mise à jour.|One profile per first name (stats, favourite roles). Off: no more creating or updating.
+651|Tout reste sur cet appareil : prénoms, statistiques, questions, réglages. Aucun compte, aucun envoi de données, aucune publicité ni mesure d’audience dans cette version.|Everything stays on this device: names, stats, questions, settings. No account, no data sent, no ads and no analytics in this version.
+652|Attention : le stockage local est bloqué par le navigateur, rien ne sera conservé après fermeture.|Warning: local storage is blocked by the browser, nothing will be kept after closing.
+653|Réinitialiser la rotation des questions|Reset question rotation
+654|Réinitialiser l’équilibrage des groupes|Reset group balancing
+655|Oublier les prénoms enregistrés|Forget saved names
+656|Effacer toutes les données|Delete all data
+657|À propos|About
+658|version {v} (web, test) · {pairs} paires officielles dans {packs} packs · 3 à 16 joueurs.|version {v} (web, test) · {pairs} official pairs in {packs} packs · 3 to 16 players.
+659|Règles complètes|Full rules
+660|Aucun passeport à supprimer.|No passports to delete.
+661|Dernière configuration oubliée.|Last setup forgotten.
+662|Oublier les prénoms ?|Forget the names?
+663|La liste des joueurs enregistrée sera vidée.|The saved player list will be cleared.
+664|Oublier|Forget
+665|Prénoms oubliés.|Names forgotten.
+666|Réinitialiser l’équilibrage ?|Reset balancing?
+667|Le niveau des groupes et la répartition des rôles repartent de zéro.|Group levels and role distribution start again from scratch.
+668|Réinitialiser|Reset
+669|Équilibrage réinitialisé.|Balancing reset.
+670|Réinitialiser la rotation ?|Reset rotation?
+671|Les paires déjà jouées pourront revenir dès la prochaine partie.|Pairs already played may come back from the next game.
+672|Rotation réinitialisée.|Rotation reset.
+673|Effacer toutes les données ?|Delete all data?
+674|Prénoms, statistiques, questions personnelles, contenus débloqués en test et réglages seront supprimés de cet appareil.|Names, stats, custom questions, content unlocked in test mode and settings will be deleted from this device.
+675|Tout effacer|Delete everything
+676|Toutes les données ont été effacées.|All data has been deleted.
+677|Équilibrage de vos groupes|Your groups’ balancing
+678|questions plutôt faciles|fairly easy questions
+679|questions plutôt subtiles|fairly subtle questions
+680|questions de difficulté moyenne|medium-difficulty questions
+681|La majorité réussit environ <strong>{pct} %</strong> · {level}|The majority wins about <strong>{pct}%</strong> · {level}
+682|Encore {n} partie avant d’ajuster le niveau · {level}|{n} more game before adjusting the level · {level}
+683|Encore {n} parties avant d’ajuster le niveau · {level}|{n} more games before adjusting the level · {level}
+684|Dernières parties|Recent games
+685|victoire|win
+686|partielle|partial
+687|defaite|loss
+688|MODE CHAOS|CHAOS MODE
+689|MODE BLITZ|BLITZ MODE
+690|MODE SURVIE|SURVIVAL MODE
+691|MODE AVEUGLE|BLIND MODE
+692|PARTIE|GAME
+693|LA MAJORITÉ|THE MAJORITY
+694|PERSONNE NE L’AVAIT|NOBODY HAD IT
+695|Même soirée. Pas la même question.|Same night. Not the same question.
+696|BILAN DE SOIRÉE|EVENING RECAP
+697|{n} % d’accusations justes|{n}% correct accusations
+698|Version de test : déblocage local, sans paiement|Test version: local unlock, no payment
+699|Produit inconnu.|Unknown product.
+700|Partie en cours|Game in progress
+701|{n} joueur|{n} player
+702|Abandonner|Abandon
+703|Session Survie en cours|Survival session in progress
+704|{n} survivant|{n} survivor
+705|{n} survivants|{n} survivors
+706|Terminer|End
+707|Sauvegarde réparée|Save repaired
+708|Une partie des données locales était illisible et a été réinitialisée.|Some of the local data was unreadable and has been reset.
+709|Collection de saison|Seasonal collection
+710|Gratuite {dates}.|Free {dates}.
+711|Jouer|Play
+712|Même groupe, mêmes règles|Same group, same rules
+713|Menu|Menu
+714|Abandonner la partie ?|Abandon the game?
+715|Elle ne comptera ni dans les scores ni dans les statistiques.|It won't count towards scores or statistics.
+716|Terminer la session Survie ?|End the Survival session?
+717|Les vies en cours seront effacées. Les parties déjà jouées restent dans les statistiques.|Current lives will be erased. Games already played stay in the statistics.
+718|distribution des cartes|dealing cards
+719|réponses|answers
+720|débat|debate
+721|vote|vote
+722|résultats|results
+723|Un seul téléphone|Just one phone
+724|Il passe de main en main. Chacun découvre sa carte en secret, puis la cache.|It goes from hand to hand. Everyone looks at their card in secret, then hides it.
+725|Presque la même question|Almost the same question
+726|Presque tout le monde reçoit la même question. Un ou plusieurs joueurs en reçoivent une autre, très proche. Ils ne le savent pas.|Almost everyone gets the same question. One or more players get a different, very similar one. They don't know it.
+727|Réponds à voix haute|Answer out loud
+728|Chacun donne sa réponse, sans jamais lire sa question. Une réponse bizarre peut être innocente.|Everyone gives their answer without ever reading out their question. A weird answer may be innocent.
+729|Débattez, votez|Debate, vote
+730|Trouvez qui était hors sujet. Puis on révèle tout : rôles, questions, points. Une partie = une manche.|Find out who was off topic. Then everything is revealed: roles, questions, points. One game = one round.
+731|Diapositive {i} sur {n}|Slide {i} of {n}
+732|Précédent|Back
+733|C’est parti|Let's go
+734|Terminé|Done
+735|Suivant|Next
+736|Objectif|Goal
+737|Le principe|The idea
+738|La majorité reçoit secrètement une question. Un ou plusieurs <strong>intrus</strong> reçoivent une question différente mais très proche, sans le savoir. Chacun répond à voix haute, sans dire sa question. Le groupe débat, puis vote pour démasquer ceux qui étaient hors sujet.|The majority secretly gets a question. One or more <strong>intruders</strong> get a different but very similar question, without knowing it. Everyone answers out loud without saying their question. The group debates, then votes to unmask those who were off topic.
+739|<strong>De 3 à 16 joueurs, un seul téléphone. Une partie = une seule manche.</strong> Ensuite : rejouer, changer les règles ou quitter.|<strong>3 to 16 players, just one phone. One game = a single round.</strong> Then: play again, change the rules or quit.
+740|Une question oubliée ? Pendant les réponses et le débat, « Revoir ma question » permet à un joueur de revoir sa carte seul, comme à la distribution. Le chrono du débat s’arrête le temps qu’il la regarde.|Forgot your question? During answers and the debate, “See my question again” lets a player check their card alone, just like when cards were dealt. The debate timer pauses while they look.
+741|Les modes|Modes
+742|Le nombre d’intrus est annoncé.|The number of intruders is announced.
+743|Mode par défaut. Les intrus ordinaires ne savent pas qu’ils le sont.|Default mode. Ordinary intruders don't know they are intruders.
+744|Zéro, un ou plusieurs intrus. Personne ne sait.|Zero, one or several intruders. Nobody knows.
+745|Le nombre d’intrus est tiré au sort et n’est jamais annoncé. Au vote, « Aucun intrus » est une réponse possible : la majorité gagne si elle l’a vu juste.|The number of intruders is drawn at random and never announced. During the vote, “No intruder” is a valid answer: the majority wins if they called it right.
+746|5 secondes pour répondre, 20 pour débattre.|5 seconds to answer, 20 to debate.
+747|Chaque joueur a un chrono pour répondre ; au bout du temps, on passe au suivant. Les durées se règlent avant la partie.|Each player has a timer to answer; when time runs out, it's the next player's turn. Durations are set before the game.
+748|3 vies, plusieurs parties, un survivant.|3 lives, several games, one survivor.
+749|Une session Survie enchaîne des parties indépendantes. Chacun commence avec 3 vies.|A Survival session chains independent games. Everyone starts with 3 lives.
+750|Suspect démasqué : −1 vie.|Suspect unmasked: −1 life.
+751|Innocent accusé à tort : −1 vie.|Innocent wrongly accused: −1 life.
+752|Le Bouffon accusé ne perd rien : c’était son but.|An accused Jester loses nothing: that was the goal.
+753|À 0 vie, on devient spectateur : on écoute, on ne vote plus.|At 0 lives, you become a spectator: you listen but no longer vote.
+754|La session s’arrête quand il reste moins de 3 joueurs. Gagne celui qui a le plus de vies ; à égalité, celui qui a été le moins accusé, puis celui qui a le plus de points. Égalité parfaite : victoire partagée.|The session ends when fewer than 3 players remain. The one with the most lives wins; on a tie, the one accused the least, then the one with the most points. Perfect tie: shared victory.
+755|Aucune question montrée avant le vote.|No question shown before the vote.
+756|Comme le mode Normal, mais la question de la majorité n’est jamais révélée avant le vote. Les intrus ne découvrent donc pas qu’ils sont intrus : tout le monde ne peut se fier qu’aux réponses et à la discussion. Les accusations sont beaucoup plus difficiles.|Like Normal mode, but the majority's question is never revealed before the vote. So intruders never find out they are intruders: everyone can only rely on the answers and the discussion. Accusations are much harder.
+757|Pas besoin de revanche pour que ça marche. Si la revanche est activée, elle s’ajoute : les suspects démasqués tentent quand même de deviner la question.|No need for Revenge to make it work. If Revenge is on, it's added: unmasked suspects still try to guess the question.
+758|La variante Aveugle peut aussi être activée dans les réglages avancés des autres modes (Chaos, Blitz, Survie).|The Blind variant can also be turned on in the advanced settings of the other modes (Chaos, Blitz, Survival).
+759|L’intrus contamine les autres.|The intruder infects the others.
+760|Dès 5 joueurs. Au départ, un seul joueur a la question des intrus : le <strong>patient zéro</strong>, qui le sait.|From 5 players. At the start, only one player has the intruders' question: <strong>patient zero</strong>, who knows it.
+761|La partie compte plusieurs manches de réponses : à chaque manche, chacun donne une nouvelle réponse.|The game has several answer rounds: each round, everyone gives a new answer.
+762|Entre deux manches, tout le monde ferme les yeux ; le patient zéro prend le téléphone et contamine un joueur. Puis chacun revoit sa carte : le contaminé découvre sa nouvelle question et joue désormais pour le virus.|Between rounds, everyone closes their eyes; patient zero takes the phone and infects a player. Then everyone checks their card again: the infected player discovers their new question and now plays for the virus.
+763|À la fin de chaque manche (sauf la dernière), <strong>dépistage</strong> : le groupe peut désigner qui il pense être le patient zéro, ou passer. Trouvé : l’épidémie s’arrête, plus de contamination, il ne reste qu’à démasquer les contaminés. Raté : le patient zéro marque +1.|At the end of each round (except the last), <strong>screening</strong>: the group can name who they think patient zero is, or pass. Found: the outbreak stops, no more infections, all that's left is to unmask the infected. Missed: patient zero scores +1.
+764|Personne ne peut être contaminé deux fois : le patient zéro choisit toujours un joueur sain.|Nobody can be infected twice: patient zero always picks a healthy player.
+765|1 contamination jusqu’à 6 joueurs, 2 jusqu’à 10, 3 au-delà. Le nombre d’infectés à démasquer est annoncé.|1 infection up to 6 players, 2 up to 10, 3 beyond. The number of infected to unmask is announced.
+766|Points : comme pour les intrus (+2 par infecté non démasqué), et +{pts} au patient zéro pour chaque contaminé jamais démasqué.|Points: same as intruders (+2 per infected player not unmasked), and +{pts} to patient zero for each infected player never unmasked.
+767|Indice précieux : une réponse qui change de cap d’une manche à l’autre.|Valuable clue: an answer that changes course from one round to the next.
+768|Les rôles (facultatifs)|Roles (optional)
+769|Désactivés par défaut. Dix rôles en trois familles, chacune avec sa couleur. Le Caméléon choisit sa famille pendant la distribution, et sa carte prend la couleur du camp choisi.|Off by default. Ten roles in three families, each with its own colour. The Chameleon picks a family while cards are dealt, and their card takes on the colour of the chosen side.
+770|{max} à {n}|{max} with {n}
+771|Nombre de rôles limité selon le groupe pour que la partie reste lisible : {list} joueurs. Le bouton « Composer des rôles équilibrés » tire un ensemble au hasard, dans cette limite, qui reste dans la zone équilibrée.|The number of roles is capped by group size so the game stays readable: {list} players. The “Build balanced roles” button draws a random set within this limit that stays in the balanced zone.
+772|Le vote|The vote
+773|<strong>Collectif</strong> (par défaut) : le groupe se met d’accord et désigne les suspects sur le téléphone.|<strong>Vote together</strong> (default): the group agrees and picks the suspects on the phone.
+774|<strong>Secret</strong> : le téléphone passe de main en main.|<strong>Secret vote</strong>: the phone goes from hand to hand.
+775|Nombre de suspects annoncé (K) : les K joueurs les plus votés sont accusés. Égalité à la limite : le doute profite aux ex æquo.|Number of suspects announced (K): the K players with the most votes are accused. Tie at the cut-off: the tied players get the benefit of the doubt.
+776|Nombre inconnu : est accusé tout joueur désigné par plus de la moitié des votants qui s’expriment.|Unknown number: any player named by more than half of those casting a vote is accused.
+777|Les abstentions ne comptent pas. Voter contre soi est interdit par défaut.|Abstentions don't count. Voting for yourself is not allowed by default.
+778|Maire en jeu : sa voix compte double, appliquée automatiquement sans révéler qui il est.|Mayor in play: their vote counts double, applied automatically without revealing who they are.
+779|La revanche|Revenge
+780|Option. La question de la majorité reste alors cachée jusqu’après le vote. Chaque suspect démasqué (Imposteur et Caméléon compris) tente de la deviner ; le groupe juge si c’est assez proche. Réussite : +{pts} point.|Optional. The majority's question then stays hidden until after the vote. Each unmasked suspect (Impostor and Chameleon included) tries to guess it; the group judges if it's close enough. Success: +{pts} point.
+781|Sans revanche, la question de la majorité est affichée pendant le débat.|Without Revenge, the majority's question is shown during the debate.
+782|Les points|Points
+783|Chaque suspect démasqué : +{pts} pour chaque membre de la majorité (en vote secret : +1 par suspect que vous avez désigné).|Each unmasked suspect: +{pts} for every member of the majority (secret vote: +1 per suspect you named).
+784|Partie sans intrus bien vue : +{pts} pour la majorité.|Game with no intruder, spotted correctly: +{pts} for the majority.
+785|Suspect non démasqué : +{pts}.|Suspect not unmasked: +{pts}.
+786|Revanche réussie : +{pts}.|Successful Revenge: +{pts}.
+787|Bouffon qui se fait accuser : +{bouffon}. Pantin qui ne se fait pas accuser : +{pantin}.|Jester who gets accused: +{bouffon}. Puppet who doesn't get accused: +{pantin}.
+788|Traître : +{pts} s’il n’est pas accusé, +{per} par innocent accusé à tort ({max} au maximum). Pas de revanche : il connaissait déjà la question.|Traitor: +{pts} if not accused, +{per} per innocent wrongly accused ({max} max). No Revenge: they already knew the question.
+789|Accusation fausse : 0. Partie abandonnée : aucun point.|Wrong accusation: 0. Abandoned game: no points.
+790|L’équilibrage intelligent|Smart balancing
+791|Activé par défaut, désactivable dans les réglages avancés. Il ne change jamais les règles et ne révèle rien.|On by default, can be turned off in advanced settings. It never changes the rules and reveals nothing.
+792|<strong>Réglage conseillé</strong> selon le nombre de joueurs : 1 intrus jusqu’à 6, 2 jusqu’à 11, 3 au-delà (ajusté selon le niveau du groupe).|<strong>Recommended setting</strong> based on the number of players: 1 intruder up to 6, 2 up to 11, 3 beyond (adjusted to the group's level).
+793|<strong>Jauge d’équilibre</strong> : estimation des chances de la majorité avec la configuration choisie, et conseils pour rééquilibrer. Zone visée : la majorité gagne entre 45 et 70 % des parties.|<strong>Balance gauge</strong>: estimate of the majority's chances with the chosen setup, plus tips to rebalance. Target zone: the majority wins 45 to 70% of games.
+794|<strong>Rééquilibrage automatique</strong> : hors de la zone, un bouton propose le plus petit changement (un à trois réglages : intrus, rôle, difficulté, variante…) qui ramène la partie dans la zone. Rien n’est appliqué sans votre accord ; joueurs, packs et mode ne changent pas.|<strong>Automatic rebalancing</strong>: outside the zone, a button suggests the smallest change (one to three settings: intruders, role, difficulty, variant…) that brings the game back into the zone. Nothing is applied without your approval; players, packs and mode don't change.
+795|<strong>Difficulté adaptative</strong> : si votre groupe démasque presque toujours les intrus, les paires plus subtiles sortent plus souvent ; s’il se fait souvent piéger, les plus simples.|<strong>Adaptive difficulty</strong>: if your group almost always unmasks the intruders, subtler pairs come up more often; if it often gets fooled, simpler ones do.
+796|<strong>Répartition équitable</strong> : un joueur qui vient d’être intrus ou d’avoir un rôle a moins de chances de l’être à nouveau tout de suite. Le tirage reste aléatoire.|<strong>Fair distribution</strong>: a player who has just been an intruder or had a role is less likely to get it again right away. The draw stays random.
+797|Les collections saisonnières|Seasonal collections
+798|Halloween, Noël, l’été, la rentrée et les vacances d’hiver et de printemps ont chacun leur collection de questions, gratuite pendant sa saison (dates de l’appareil) et incluse toute l’année dans « Tout débloquer ». L’accueil change de décor pendant la saison ; l’ambiance se désactive dans les Paramètres.|Halloween, Christmas, summer, back-to-school and the winter and spring holidays each have their own question collection, free during its season (device dates) and included all year round in “Unlock everything”. The home screen changes its look during the season; the theme can be turned off in Settings.
+799|Les manches miroir|Mirror rounds
+800|Certaines paires ne diffèrent que d’un détail (« en semaine » / « le week-end »). Elles ne sont signalées qu’à la révélation. Leur fréquence se règle dans les réglages avancés.|Some pairs differ by just one detail (“on weekdays” / “at the weekend”). They're only flagged at the reveal. How often they appear is set in advanced settings.
+801|Une erreur est survenue.|Something went wrong.
+802|Oups, écran indisponible|Oops, screen unavailable
+803|Erreur inconnue|Unknown error
+804|Vos données ne sont pas perdues. Revenez à l’accueil pour continuer.|Your data isn't lost. Go back to the home screen to continue.
+805|Retour à l’accueil|Back to home
+806|Retour|Back
+807|Étape {i} sur {n}|Step {i} of {n}
+808|Moins|Less
+809|Plus|More
+810|{n} vie|{n} life
+811|{n} vies|{n} lives
+812|Équilibre estimé|Estimated balance
+813|La majorité gagnerait environ {pct} % des parties|The majority would win about {pct}% of games
+814|Avantage intrus|Intruders' edge
+815|Équilibré|Balanced
+816|Avantage majorité|Majority's edge
+817|La majorité gagnerait environ <strong>{n} parties sur 10</strong>|The majority would win about <strong>{n} games out of 10</strong>
+818|{n} suspect en moyenne|{n} suspect on average
+819|{n} suspects en moyenne|{n} suspects on average
+820|Pour rééquilibrer :|To rebalance:
+821|Estimation de game design, affinée par les résultats de votre groupe.|Game design estimate, refined by your group's results.
+822|Enquêtent et disposent d’indices.|Investigate and get clues.
+823|Adverses|Opponents
+824|Bluffent, se cachent, détournent les accusations.|Bluff, hide, deflect accusations.
+825|Neutres|Neutrals
+826|Jouent pour eux-mêmes.|Play for themselves.
+827|Choisit sa famille pendant la distribution.|Chooses a family while the cards are dealt.
+828|Sans rôle|No role
+829|Réponds. Écoute. Soupçonne.|Answer. Listen. Suspect.
+830|Tu as « Combien de minutes passes-tu sous la douche ? » et tu réponds « 10 minutes ». Si quelqu’un dit « 45 minutes », il avait peut-être une autre question.|You get “How many minutes do you spend in the shower?” and answer “10 minutes”. If someone says “45 minutes”, maybe they had a different question.
+831|Repérer ceux qui ne répondent pas à la même question que toi.|Spot the people who aren't answering the same question as you.
+832|Aucun.|None.
+833|Ton camp démasque les suspects.|Your side unmasks the suspects.
+834|Le Voyant|The Seer
+835|Il sait combien. Pas qui.|Knows how many. Not who.
+836|Sa carte lui dit : 2 suspects. Le groupe en a trouvé un ? Il insiste : « Il en reste un autre, cherchez encore ! »|The Seer's card says: 2 suspects. The group has found one? They insist: “There's another one, keep looking!”
+837|Aider la majorité sans se griller.|Help the majority without blowing their cover.
+838|Connaît le nombre exact de suspects (intrus, Imposteurs, Traîtres, Illusionnistes, Oracles et Caméléons passés côté intrus).|Knows the exact number of suspects (intruders, Impostors, Traitors, Illusionists, Oracles and Chameleons who sided with the intruders).
+839|Celle de la majorité, sans bonus supplémentaire.|The majority's win, with no extra bonus.
+840|Disponible seulement si le nombre de suspects est inconnu (mode Chaos, ou Caméléon en jeu).|Only available when the number of suspects is unknown (Chaos mode, or a Chameleon in play).
+841|TU ES LE VOYANT|YOU ARE THE SEER
+842|Tu connais un secret que personne d’autre n’a.|You know a secret no one else has.
+843|Le Maire|The Mayor
+844|Sa voix pèse double.|Their vote counts double.
+845|Dan est Maire et vote contre Hugo. Hugo reçoit 4 voix au lieu de 3 et il est accusé, sans que personne sache qui a doublé.|Dan is Mayor and votes against Hugo. Hugo gets 4 votes instead of 3 and is accused, with nobody knowing whose vote counted twice.
+846|Convaincre… et ne pas se tromper.|Convince the others… and not get it wrong.
+847|Au vote secret, sa voix compte double. L’application l’applique sans révéler qui il est.|In a secret vote, their vote counts double. The app applies it without revealing who they are.
+848|Nécessite le vote secret : en vote collectif, son pouvoir ne pourrait pas s’appliquer.|Requires the secret vote: when voting together, the power couldn't apply.
+849|Un Maire convaincu de la mauvaise personne peut faire basculer la partie.|A Mayor convinced about the wrong person can swing the game.
+850|TU ES LE MAIRE|YOU ARE THE MAYOR
+851|Au vote, ta voix comptera double.|In the vote, yours will count double.
+852|Personne ne le saura.|No one will know.
+853|Le Devin|The Diviner
+854|Il entrevoit l’autre question.|Glimpses the other question.
+855|Son indice : « Thème : salle de bain. Réponse attendue : une durée. » Quand Emma répond « 20 minutes » d’un ton gêné, il la soupçonne.|Their clue: “Theme: bathroom. Expected answer: a duration.” When Emma says “20 minutes” a bit awkwardly, they suspect her.
+856|Utiliser son indice pour orienter le débat.|Use the clue to steer the debate.
+857|Reçoit un indice sur la question des intrus : son thème et le type de réponse attendu. Ne connaît pas le nombre d’intrus.|Gets a clue about the intruders' question: its theme and the kind of answer expected. Doesn't know how many intruders there are.
+858|L’indice est précieux, mais ne suffit pas à trouver les intrus tout de suite.|The clue is valuable, but not enough to find the intruders right away.
+859|TU ES LE DEVIN|YOU ARE THE DIVINER
+860|Tu entrevois la question des intrus.|You glimpse the intruders' question.
+861|L’Alchimiste|The Alchemist
+862|Un mot. Rien qu’un mot.|One word. Just one word.
+863|Son mot-clé : « attendre ». Quand Lucas répond « 20 minutes, ça m’énerve », il comprend que Lucas parlait d’attente.|Their keyword: “wait”. When Lucas answers “20 minutes, it drives me mad”, they realise Lucas was talking about waiting.
+864|Exploiter son mot-clé sans passer lui-même pour un intrus.|Use the keyword without looking like an intruder themselves.
+865|Reçoit un mot-clé tiré de la question des intrus, choisi pour ne pas la révéler directement.|Gets a keyword taken from the intruders' question, chosen so as not to give it away directly.
+866|S’il en fait trop, c’est lui qu’on soupçonnera.|Overdo it, and they'll be the one under suspicion.
+867|TU ES L’ALCHIMISTE|YOU ARE THE ALCHEMIST
+868|Un mot de l’autre question est tombé dans ton chaudron.|A word from the other question has fallen into your cauldron.
+869|L’Imposteur|The Impostor
+870|Pas de question. Que de l’aplomb.|No question. All nerve.
+871|Il n’a aucune question. Les autres disent « 10 min », « un quart d’heure »… Il répond « 12 minutes » sans savoir de quoi on parle.|They have no question. The others say “10 min”, “a quarter of an hour”… They answer “12 minutes” with no idea what it's about.
+872|Ne pas être démasqué.|Avoid being unmasked.
+873|Il sait dès le départ qu’il est suspect.|Knows from the start that they're a suspect.
+874|Il gagne s’il n’est pas accusé (+2). Démasqué, il peut tenter la revanche.|Wins if not accused (+2). If unmasked, can go for Revenge.
+875|Ne répond jamais en premier.|Never answers first.
+876|Compte comme un suspect à démasquer.|Counts as a suspect to unmask.
+877|TU ES L’IMPOSTEUR|YOU ARE THE IMPOSTOR
+878|Tu n’as aucune question.|You have no question.
+879|Écoute les autres.|Listen to the others.
+880|Invente une réponse crédible.|Make up a believable answer.
+881|Ne te fais pas démasquer.|Don't get unmasked.
+882|Le Traître|The Traitor
+883|La bonne question. Le mauvais camp.|Right question. Wrong side.
+884|Il a la même question que la majorité et répond juste. Au débat, il accuse Sarah, innocente, pour protéger le vrai intrus.|They have the majority's question and answer it straight. In the debate, they accuse Sarah, who's innocent, to protect the real intruder.
+885|Protéger les intrus et détourner les accusations vers des innocents.|Protect the intruders and steer accusations towards innocent players.
+886|Reçoit la question de la majorité : ses réponses sont parfaitement crédibles. Il ne sait pas qui sont les autres intrus.|Gets the majority's question, so their answers are perfectly believable. Doesn't know who the other intruders are.
+887|Pas démasqué : +2. Chaque innocent accusé à tort : +1 (2 au maximum).|Not unmasked: +2. Each innocent wrongly accused: +1 (2 max).
+888|Pas de revanche : il connaît déjà la question de la majorité.|No Revenge: they already know the majority's question.
+889|TU ES LE TRAÎTRE|YOU ARE THE TRAITOR
+890|Tu as la même question que la majorité…|You have the same question as the majority…
+891|… mais tu joues pour les intrus. Tu ne sais pas qui ils sont.|… but you play for the intruders. You don't know who they are.
+892|Protège-les : oriente les soupçons vers des innocents.|Protect them: point suspicion at innocent players.
+893|L’Illusionniste|The Illusionist
+894|Il se fond dans le décor.|Blends right in.
+895|Il a la question des intrus, mais sait que la majorité répond par une durée : il dit « 15 minutes » au lieu de « dans la cuisine ».|They have the intruders' question but know the majority is giving a duration, so they say “15 minutes” instead of “in the kitchen”.
+896|Reçoit la question des intrus et un indice limité sur celle de la majorité : le genre de réponse attendu.|Gets the intruders' question and a limited clue about the majority's: the kind of answer expected.
+897|Comme un intrus : +2 s’il n’est pas accusé. Démasqué, il peut tenter la revanche.|Like an intruder: +2 if not accused. If unmasked, can go for Revenge.
+898|L’indice aide à se fondre, sans protéger totalement.|The clue helps them blend in, but it's no full protection.
+899|TU ES L’ILLUSIONNISTE|YOU ARE THE ILLUSIONIST
+900|Tu es intrus, et tu le sais.|You're an intruder, and you know it.
+901|L’Oracle|The Oracle
+902|Pas de question. Trois indices.|No question. Three clues.
+903|Ses trois indices : « 7 h », « 8 h 30 », « 9 h ». Il devine qu’on parle du réveil et lance « 8 h » en premier, l’air sûr de lui.|Their three clues: “7 a.m.”, “8:30”, “9 a.m.”. They guess it's about waking up and confidently open with “8 a.m.”.
+904|Se fondre parmi les innocents sans être identifié.|Blend in with the innocent players without being identified.
+905|Ne reçoit aucune question, mais découvre trois réponses possibles à la question de la majorité. À lui de deviner le sujet et d’inventer une réponse crédible.|Gets no question, but sees three possible answers to the majority's question. Up to them to guess the topic and make up a believable answer.
+906|Contrairement à l’Imposteur, il peut répondre en premier.|Unlike the Impostor, can answer first.
+907|Aucun pouvoir après sa réponse.|No power after answering.
+908|A besoin de questions avec réponses d’exemple (pack Classique).|Needs questions with sample answers (Classic pack).
+909|TU ES L’ORACLE|YOU ARE THE ORACLE
+910|Tu ne connais pas la question.|You don't know the question.
+911|Mais tu possèdes trois indices.|But you hold three clues.
+912|Le Bouffon|The Jester
+913|Sois suspect. Avec talent.|Be suspicious. With flair.
+914|Il répond « 3 heures » à une question sur la douche, hésite, se contredit… Si le groupe l’accuse, c’est lui qui gagne.|They answer “3 hours” to a shower question, hesitate, contradict themselves… If the group accuses them, they win.
+915|Se faire accuser.|Get accused.
+916|Il a la question de la majorité et joue pour lui seul.|Has the majority's question and plays only for themselves.
+917|Vote collectif : être désigné. Vote secret : recevoir plus de la moitié des voix exprimées. Réussite : +3.|Voting together: get picked. Secret vote: get more than half the votes cast. Success: +3.
+918|Ne compte pas comme suspect : l’accuser est une erreur pour la majorité.|Doesn't count as a suspect: accusing them is a mistake for the majority.
+919|TU ES LE BOUFFON|YOU ARE THE JESTER
+920|Ton objectif n’est pas de trouver l’intrus.|Your goal isn't to find the intruder.
+921|Ton objectif est de faire croire que c’est toi.|Your goal is to make them think it's you.
+922|Le Joueur (retiré)|The Gambler (retired)
+923|Il mise sur le vainqueur.|Bets on the winner.
+924|Rôle retiré du jeu.|Role removed from the game.
+925|Deviner quel camp va gagner.|Guess which side will win.
+926|Avant le vote, il parie en secret sur la victoire de la majorité ou des intrus.|Before the vote, secretly bets on the majority or the intruders winning.
+927|Pari juste : +3. Victoire partielle de la majorité : +1 quel que soit le pari. Pari faux : 0.|Right bet: +3. Partial majority win: +1 whatever the bet. Wrong bet: 0.
+928|Pour garder le secret, tout le monde fait un pronostic : seul celui du Joueur compte.|To keep the secret, everyone makes a prediction: only the Gambler's counts.
+929|Ne compte pas comme suspect.|Doesn't count as a suspect.
+930|TU ES LE JOUEUR|YOU ARE THE GAMBLER
+931|Tu as la question de la majorité, mais tu joues pour toi.|You have the majority's question, but you play for yourself.
+932|Avant le vote, tu parieras en secret sur le camp gagnant.|Before the vote, you'll secretly bet on the winning side.
+933|Le Pantin|The Puppet
+934|Une réponse imposée. Zéro soupçon.|A forced answer. Zero suspicion.
+935|L’application lui impose « un parapluie ». Il le dit tel quel, puis s’explique : « Ben oui, je le prends toujours, au cas où ! » Pas accusé ? Il gagne.|The app forces “an umbrella” on them. They say it as is, then explain: “Well yeah, I always bring one, just in case!” Not accused? They win.
+936|Dire la réponse imposée… sans se faire accuser.|Say the forced answer… without getting accused.
+937|Reçoit la question de la majorité et une réponse imposée par l’application, choisie pour sonner hors sujet. Il doit la dire telle quelle, puis convaincre qu’il n’est pas un intrus.|Gets the majority's question and an answer forced by the app, picked to sound off-topic. They must say it word for word, then convince everyone they're not an intruder.
+938|Pas accusé : +3. Accusé : 0, et la majorité a perdu une accusation sur un innocent.|Not accused: +3. Accused: 0, and the majority has wasted an accusation on an innocent.
+939|Doit dire exactement la réponse imposée.|Must say the forced answer exactly.
+940|TU ES LE PANTIN|YOU ARE THE PUPPET
+941|L’application tire les ficelles.|The app pulls the strings.
+942|À ton tour, dis exactement cette réponse… puis débrouille-toi pour qu’on ne t’accuse pas.|On your turn, say exactly this answer… then find a way not to get accused.
+943|Le Caméléon|The Chameleon
+944|Choisis ton camp. En secret.|Pick your side. In secret.
+945|Avant de voir sa question, il choisit « intrus » : il reçoit la question des intrus et gagne avec eux s’il n’est pas démasqué.|Before seeing their question, they pick “intruder”: they get the intruders' question and win with them if not unmasked.
+946|Gagner avec le camp qu’il a choisi.|Win with the side they chose.
+947|Choisit secrètement de rejoindre les intrus ou la majorité, puis reçoit la question du camp choisi.|Secretly chooses to join the intruders or the majority, then gets the chosen side's question.
+948|Celle du camp choisi. Côté intrus, il est un suspect à démasquer.|The chosen side's win. On the intruders' side, they're a suspect to unmask.
+949|Le choix est définitif.|The choice is final.
+950|Il ne voit jamais les deux questions.|Never sees both questions.
+951|TU ES LE CAMÉLÉON|YOU ARE THE CHAMELEON
+952|Choisis ton camp. Personne ne saura lequel.|Pick your side. No one will know which.
+953|Le patient zéro|Patient zero
+954|Tout part de lui.|It all starts with them.
+955|Il a « Combien de minutes peux-tu attendre un bus ? ». Entre deux manches, les yeux fermés, il contamine Léa, qui reçoit la même question.|They have “How many minutes can you wait for a bus?”. Between two rounds, with everyone's eyes closed, they infect Léa, who gets the same question.
+956|Contaminer des joueurs sans se faire repérer.|Infect players without getting spotted.
+957|Entre deux manches de réponses, pendant que tout le monde ferme les yeux, il contamine un joueur : celui-ci reçoit sa question et rejoint son camp.|Between two answer rounds, while everyone closes their eyes, they infect a player, who gets their question and joins their side.
+958|+2 s’il n’est pas accusé, +1 par contaminé qui n’est pas démasqué.|+2 if not accused, +1 per infected player not unmasked.
+959|Mode Virus uniquement.|Virus mode only.
+960|TU ES LE PATIENT ZÉRO|YOU ARE PATIENT ZERO
+961|Entre les manches, tu contamineras d’autres joueurs.|Between rounds, you'll infect other players.
+962|Contaminé|Infected
+963|Passé de l’autre côté.|Gone over to the other side.
+964|Léa répondait « 10 minutes » à la douche. Contaminée, elle reçoit la question du bus : à la manche suivante, elle doit glisser vers « 15 minutes » sans se trahir.|Léa was answering “10 minutes” to the shower question. Once infected, she gets the bus question: next round, she has to drift towards “15 minutes” without giving herself away.
+965|Reçoit la question du patient zéro en cours de partie et joue désormais pour le virus.|Gets patient zero's question mid-game and now plays for the virus.
+966|Comme un intrus : +2 s’il n’est pas accusé.|Like an intruder: +2 if not accused.
+967|TU ES CONTAMINÉ|YOU ARE INFECTED
+968|Ta question vient de changer.|Your question just changed.
+969|Tu joues maintenant pour le virus.|You now play for the virus.
+970|un lieu|a place
+971|un nombre|a number
+972|une durée ou un moment|a duration or a time
+973|quelque chose qui se mange ou se boit|something to eat or drink
+974|un objet|an object
+975|une activité|an activity
+976|un animal|an animal
+977|une couleur|a colour
+978|une marque ou une application|a brand or an app
+979|un nom|a name
+980|un titre de film, de série ou de jeu|a film, series or game title
+981|quelque chose lié à la musique (titre, artiste, instrument…)|something music-related (song, artist, instrument…)
+982|un métier|a job
+983|un mot ou une courte phrase|a word or a short phrase
+984|une réponse courte|a short answer
+985|Le plus souvent 1 à 2 intrus (davantage dans les grands groupes), parfois aucun.|Usually 1 or 2 intruders (more in big groups), sometimes none.
+986|Pimenté|Spicy
+987|Plus de parties à plusieurs intrus.|More games with several intruders.
+988|Imprévisible|Unpredictable
+989|Toutes les quantités ont la même chance.|Every number has the same chance.
+990|Il faut au moins {n} joueurs.|You need at least {n} players.
+991|{n} joueurs maximum.|{n} players maximum.
+992|Le joueur {n} n’a pas de prénom.|Player {n} has no name.
+993|« {name}… » dépasse {n} caractères.|“{name}…” is longer than {n} characters.
+994|Deux joueurs s’appellent « {name} ». Ajoutez une initiale pour les distinguer.|Two players are called “{name}”. Add an initial to tell them apart.
+995|Le mode Virus se joue à partir de {n} joueurs : il faut assez de monde à contaminer.|Virus mode needs at least {n} players: there must be enough people to infect.
+996|Nombre invalide pour {role}.|Invalid number for {role}.
+997|{role} : {n} au maximum.|{role}: {n} at most.
+998|Plus de rôles spéciaux que de joueurs.|More special roles than players.
+999|À {players} joueurs, {n} rôle spécial au maximum pour que la partie reste lisible ({chosen} choisis).|With {players} players, {n} special role at most to keep the game readable ({chosen} chosen).
+1000|À {players} joueurs, {n} rôles spéciaux au maximum pour que la partie reste lisible ({chosen} choisis).|With {players} players, {n} special roles at most to keep the game readable ({chosen} chosen).
+1001|Le Maire a besoin du vote secret : sa voix compte double sans que personne ne le sache. Activez le vote secret dans les options, ou retirez le Maire.|The Mayor needs the secret vote: their vote counts double without anyone knowing. Turn on the secret vote in the options, or remove the Mayor.
+1002|Le Voyant connaît le nombre de suspects : il ne sert que si ce nombre est inconnu. Passez en mode Chaos ou ajoutez un Caméléon.|The Seer knows how many suspects there are: only useful when that number is unknown. Switch to Chaos mode or add a Chameleon.
+1003|Nombre d’intrus invalide.|Invalid number of intruders.
+1004|Il faut au moins un intrus ou un Imposteur : le Caméléon pourrait rejoindre la majorité et laisser la partie sans suspect. Pour jouer avec zéro intrus possible, choisissez le mode Chaos.|You need at least one intruder or Impostor: the Chameleon could join the majority and leave the game without a suspect. To play with zero intruders possible, choose Chaos mode.
+1005|Le Traître a la question de la majorité : il faut aussi au moins un intrus, un Imposteur ou un Illusionniste.|The Traitor has the majority’s question: you also need at least one intruder, Impostor or Illusionist.
+1006|Il faut au moins un intrus (ou un Imposteur). Pour jouer avec zéro intrus possible, choisissez le mode Chaos.|You need at least one intruder (or an Impostor). To play with zero intruders possible, choose Chaos mode.
+1007|À {players} joueurs, il peut y avoir au plus {n} suspect (intrus, rôles adverses et Caméléons compris) pour qu’une majorité reste identifiable. Configuration actuelle : jusqu’à {current}.|With {players} players, there can be at most {n} suspect (intruders, opposing roles and Chameleons included) so a majority stays identifiable. Current setup: up to {current}.
+1008|À {players} joueurs, il peut y avoir au plus {n} suspects (intrus, rôles adverses et Caméléons compris) pour qu’une majorité reste identifiable. Configuration actuelle : jusqu’à {current}.|With {players} players, there can be at most {n} suspects (intruders, opposing roles and Chameleons included) so a majority stays identifiable. Current setup: up to {current}.
+1009|Avec ces rôles, une seule personne pourrait se retrouver dans le camp de la majorité. Retirez un rôle neutre (Bouffon, Joueur) ou un suspect, ou ajoutez des joueurs.|With these roles, only one person could end up on the majority’s side. Remove a neutral role (Jester, Gambler) or a suspect, or add players.
+1010|La distribution du mode Chaos ne permet aucun tirage.|The Chaos mode distribution allows no draw.
+1011|Le mode Blitz a besoin d’un chrono de réponse et d’un chrono de débat.|Blitz mode needs an answer timer and a debate timer.
+1012|Choisissez au moins un pack de questions.|Choose at least one question pack.
+1013|{role} est retiré : le nombre de suspects est désormais connu.|{role} is removed: the number of suspects is now known.
+1014|{role} est retiré : il a besoin du vote secret.|{role} is removed: it needs the secret vote.
+1015|Un intrus en moins pour garder une majorité.|One intruder fewer to keep a majority.
+1016|{role} est retiré pour garder une partie équilibrée.|{role} is removed to keep the game balanced.
+1017|information pour la majorité|info for the majority
+1018|voix double au vote|double vote
+1019|indice sur l’autre question|clue about the other question
+1020|mot-clé de l’autre question|keyword from the other question
+1021|sans question, il improvise|no question, improvises
+1022|la bonne question, le mauvais camp|right question, wrong side
+1023|intrus mieux camouflé|better-hidden intruder
+1024|sans question, mais avec trois indices|no question, but three clues
+1025|fausse piste|red herring
+1026|fausse piste imposée|forced red herring
+1027|camp incertain|uncertain side
+1028|Beaucoup de suspects pour le groupe|Many suspects for the group
+1029|Peu de suspects pour le groupe|Few suspects for the group
+1030|Nombre de suspects adapté|Right number of suspects
+1031|Grand groupe : plus de bruit dans les réponses|Big group: more noise in the answers
+1032|Petit groupe : chaque réponse compte|Small group: every answer counts
+1033|Questions faciles|Easy questions
+1034|Questions expertes|Expert questions
+1035|Manches miroir fréquentes|Frequent mirror rounds
+1036|Pas de manche miroir|No mirror rounds
+1037|Mode Aveugle : question cachée jusqu’au vote|Blind mode: question hidden until the vote
+1038|Revanche : question cachée jusqu’au vote|Revenge: question hidden until the vote
+1039|Vote secret : moins de coordination|Secret vote: less coordination
+1040|Débat très court|Very short debate
+1041|Nombre d’intrus inconnu|Unknown number of intruders
+1042|Virus : les contaminés changent de réponse en cours de partie|Virus: the infected switch answers mid-game
+1043|{role} : {reason}|{role}: {reason}
+1044|Votre groupe démasque souvent les intrus|Your group often unmasks the intruders
+1045|Votre groupe se fait souvent piéger|Your group often gets fooled
+1046|Sur {n} partie, la majorité de ce groupe réussit environ {pct} % du temps.|Over {n} game, this group’s majority wins about {pct}% of the time.
+1047|Sur {n} parties, la majorité de ce groupe réussit environ {pct} % du temps.|Over {n} games, this group’s majority wins about {pct}% of the time.
+1048|Partie équilibrée|Balanced game
+1049|Avantage à la majorité|Edge to the majority
+1050|Avantage aux intrus|Edge to the intruders
+1051|Choisissez des questions expertes.|Choose expert questions.
+1052|Activez la variante Aveugle.|Turn on the Blind variant.
+1053|Choisissez des questions faciles.|Choose easy questions.
+1054|Désactivez la variante Aveugle.|Turn off the Blind variant.
+1055|Ajoutez un intrus.|Add an intruder.
+1056|Essayez le mode Aveugle : la question reste cachée jusqu’au vote.|Try Blind mode: the question stays hidden until the vote.
+1057|Réglez les manches miroir sur « Souvent ».|Set mirror rounds to “Often”.
+1058|Retirez un rôle d’indice (Voyant, Oracle, Alchimiste).|Remove a clue role (Seer, Oracle, Alchemist).
+1059|Ajoutez un Traître : il protège les intrus.|Add a Traitor: they protect the intruders.
+1060|Ajoutez un Bouffon pour brouiller les pistes.|Add a Jester to muddy the waters.
+1061|Activez les rôles : un Bouffon brouille les pistes.|Turn on roles: a Jester muddies the waters.
+1062|Retirez un intrus.|Remove an intruder.
+1063|Retirez le Traître.|Remove the Traitor.
+1064|Repassez en mode Normal : la question sera montrée au débat.|Go back to Normal mode: the question will be shown during the debate.
+1065|Retirez le Bouffon.|Remove the Jester.
+1066|Ajoutez un Oracle ou un Alchimiste : ils ont un indice.|Add an Oracle or an Alchemist: they get a clue.
+1067|Ajoutez un Voyant : il connaît le nombre de suspects.|Add a Seer: they know how many suspects there are.
+1068|Allongez le débat.|Make the debate longer.
+1069|{n} intrus pour {players} joueurs.|Intruders: {n} for {players} players.
+1070|Votre groupe gagne souvent : un intrus de plus et des questions plus subtiles.|Your group often wins: one more intruder and subtler questions.
+1071|Votre groupe se fait souvent piéger : un intrus de moins et des questions plus simples.|Your group often gets fooled: one intruder fewer and simpler questions.
+1072|Débat de {n} s : chacun a le temps de parler.|{n}s debate: everyone has time to speak.
+1073|Vote collectif conseillé : le vote secret serait long à faire tourner.|Voting together recommended: a secret vote would take long to pass around.
+1074|Imposteur|Impostor
+1075|Caméléon et Voyant|Chameleon and Seer
+1076|Un intrus de plus|One more intruder
+1077|Un intrus de moins|One intruder fewer
+1078|Chaos « {preset} »|Chaos “{preset}”
+1079|Questions de tous niveaux|Questions of all levels
+1080|Questions moyennes|Medium questions
+1081|Manches miroir : jamais|Mirror rounds: never
+1082|Manches miroir : normale|Mirror rounds: normal
+1083|Manches miroir : souvent|Mirror rounds: often
+1084|Sans la variante Aveugle|Without the Blind variant
+1085|Variante Aveugle|Blind variant
+1086|Sans revanche|Without Revenge
+1087|Avec revanche|With Revenge
+1088|Débat plus long|Longer debate
+1089|Retirer {role}|Remove {role}
+1090|Ajouter {role}|Add {role}
+1091|Session terminée.|Session over.
+1092|Aucune paire de questions disponible avec ces filtres.|No question pair available with these filters.
+1093|Désignez {n} suspect.|Pick {n} suspect.
+1094|Désignez {n} suspects.|Pick {n} suspects.
+1095|Désignez {n} suspect, ou déclarez « Aucun intrus ».|Pick {n} suspect, or declare “No intruder”.
+1096|Désignez {n} suspects, ou déclarez « Aucun intrus ».|Pick {n} suspects, or declare “No intruder”.
+1097|Désignez entre {min} et {max} suspects, ou déclarez « Aucun intrus ».|Pick between {min} and {max} suspects, or declare “No intruder”.
+1098|Désignez entre {min} et {max} suspects.|Pick between {min} and {max} suspects.
+1099|Chacun choisit jusqu’à {n} suspect. Les joueur le plus voté est accusé. Égalité à la limite : le doute profite aux accusés.|Everyone picks up to {n} suspect. The most-voted player is accused. Tie at the cutoff: the accused get the benefit of the doubt.
+1100|Chacun choisit jusqu’à {n} suspects. Les {n} joueurs les plus votés sont accusés. Égalité à la limite : le doute profite aux accusés.|Everyone picks up to {n} suspects. The {n} most-voted players are accused. Tie at the cutoff: the accused get the benefit of the doubt.
+1101|Chacun choisit ses suspects (jusqu’à {max}) ou « Aucun intrus ». Est accusé tout joueur désigné par plus de la moitié des votants qui s’expriment.|Everyone picks their suspects (up to {max}) or “No intruder”. Any player named by more than half of those who vote is accused.
+1102|Chacun choisit ses suspects (jusqu’à {max}). Est accusé tout joueur désigné par plus de la moitié des votants qui s’expriment.|Everyone picks their suspects (up to {max}). Any player named by more than half of those who vote is accused.
+1103|« Aucun intrus » n’est pas possible dans cette partie.|“No intruder” isn’t possible in this game.
+1104|Choisissez des suspects OU « Aucun intrus », pas les deux.|Choose suspects OR “No intruder”, not both.
+1105|Un joueur est sélectionné deux fois.|A player is selected twice.
+1106|Joueur inconnu.|Unknown player.
+1107|Il faut désigner exactement {n} suspect.|You must pick exactly {n} suspect.
+1108|Il faut désigner exactement {n} suspects.|You must pick exactly {n} suspects.
+1109|Désignez au moins {n} suspect.|Pick at least {n} suspect.
+1110|Désignez au moins {n} suspects.|Pick at least {n} suspects.
+1111|{n} suspect au maximum.|{n} suspect at most.
+1112|L’abstention est désactivée.|Abstaining is turned off.
+1113|Abstention : aucun choix ne doit être sélectionné.|Abstaining: nothing should be selected.
+1114|Choisissez des suspects OU « Aucun intrus ».|Choose suspects OR “No intruder”.
+1115|Choisissez au moins un suspect.|Choose at least one suspect.
+1116|Tu ne peux pas voter contre toi-même.|You can’t vote against yourself.
+1117|{n} bulletin exprimé|{n} ballot cast
+1118|{n} bulletins exprimés|{n} ballots cast
+1119|{n} abstention|{n} abstention
+1120|{n} abstentions|{n} abstentions
+1121|La voix du Maire compte double : {n} voix au total.|The Mayor’s vote counts double: {n} votes in total.
+1122|Égalité à {n} voix à la limite : le doute profite aux ex æquo.|Tie at the cutoff (votes each: {n}): the tied players get the benefit of the doubt.
+1123|Personne ne s’est exprimé : aucune accusation.|Nobody voted: no accusation.
+1124|Les {n} joueur les plus votés sont accusés.|The most-voted player is accused.
+1125|Les {n} joueurs les plus votés sont accusés.|The {n} most-voted players are accused.
+1126|Seuil d’accusation : {threshold} voix (plus de la moitié de {expressed}).|Votes needed to accuse: {threshold} (over half of {expressed}).
+1127|Minimum non atteint et égalité en tête : pas d’accusation supplémentaire.|Minimum not reached and a tie at the top: no extra accusation.
+1128|Minimum de suspects annoncé non atteint : le joueur le plus voté restant est accusé.|Announced minimum of suspects not reached: the most-voted remaining player is accused.
+1129|« Aucun intrus » : {n} voix.|Votes for “No intruder”: {n}.
+1130|Le groupe déclare : aucun intrus.|The group declares: no intruder.
+1131|Décision collective du groupe.|Group decision.
+1132|40 paires autour de la table.|40 pairs around the table.
+1133|30 paires sur le travail et les études.|30 pairs about work and studies.
+1134|40 paires pour partir loin.|40 pairs to get away.
+1135|40 paires de soirée.|40 party pairs.
+1136|20 paires qui font hésiter.|20 pairs that make you hesitate.
+1137|20 paires complètement à côté.|20 totally off-the-wall pairs.
+1138|30 paires presque identiques.|30 nearly identical pairs.
+1139|30 paires de stade et de vestiaire.|30 pairs from the stadium and locker room.
+1140|30 paires pour cinéphiles et sérivores.|30 pairs for film buffs and binge-watchers.
+1141|30 paires qui ont du rythme.|30 pairs with rhythm.
+1142|30 paires de souvenirs de récré.|30 pairs of playground memories.
+1143|30 paires de chez soi.|30 pairs from home.
+1144|30 paires connectées.|30 connected pairs.
+1145|30 paires au grand air.|30 open-air pairs.
+1146|30 paires simples à jouer avec des enfants.|30 simple pairs to play with kids.
+1147|30 paires de Noël à l’été.|30 pairs from Christmas to summer.
+1148|30 paires manette en main.|30 pairs, controller in hand.
+1149|30 paires de métro et de quartiers.|30 pairs of subways and neighbourhoods.
+1150|30 paires d’imaginaire.|30 pairs of imagination.
+1151|30 paires de films, séries, stars et Internet.|30 pairs of films, series, stars and the internet.
+1152|30 paires qui sentent le goûter d’autrefois.|30 pairs that smell like childhood snacks.
+1153|40 consignes éclair, parfaites en Blitz.|40 lightning prompts, perfect for Blitz.
+1154|Créez vos propres paires.|Create your own pairs.
+1155|Sans pub|No ads
+1156|Retire les publicités de fin de partie.|Removes the end-of-game ads.
+1157|Tous les packs premium, actuels et futurs, les collections saisonnières toute l’année, et Mes questions. N’inclut pas « Sans pub ».|All premium packs, current and future, the seasonal collections all year round, and My questions. Doesn’t include “No ads”.
+1158|Transition interdite : {from} → {to}|Forbidden transition: {from} → {to}
+1159|Action impossible en phase {phase} (attendu : {expected}).|Action not allowed in phase {phase} (expected: {expected}).
+1160|Impossible : tous les joueurs sont Imposteurs.|Impossible: every player is an Impostor.
+1161|Un Caméléon n’a pas encore choisi son camp.|A Chameleon hasn’t picked a side yet.
+1162|Ce n’est pas le tour de ce joueur.|It’s not this player’s turn.
+1163|Impossible de revoir sa carte en phase {phase}.|You can’t see your card again in phase {phase}.
+1164|Indice sur la question des intrus|Hint about the intruders’ question
+1165|Mot-clé de la question des intrus|Keyword from the intruders’ question
+1166|Indice sur la question des autres|Hint about the others’ question
+1167|Choix de camp impossible.|Can’t pick a side.
+1168|Le Caméléon doit d’abord choisir.|The Chameleon must choose first.
+1169|Transcription hors phase de réponse.|Transcript outside the answer phase.
+1170|Patient zéro démasqué au dépistage de la manche {round}, avant toute contamination.|Patient zero caught at the round {round} screening, before infecting anyone.
+1171|Pas de virus dans cette partie.|No virus in this game.
+1172|Ce joueur ne peut pas être contaminé.|This player can’t be infected.
+1173|La partie est en vote secret.|This game uses the secret vote.
+1174|Le vote est déjà clos.|The vote is already closed.
+1175|La partie est en vote collectif.|This game uses vote together.
+1176|Ce n’est pas le tour de ce votant.|It’s not this voter’s turn.
+1177|Le patient zéro, démasqué au dépistage de la manche {round}, compte parmi les accusés.|Patient zero, caught at the round {round} screening, counts among the accused.
+1178|1 fois suspect sans être démasqué|got away once as a suspect
+1179|{n} fois suspect sans être démasqué|got away {n} times as a suspect
+1180|accusé 1 fois|accused once
+1181|accusé {n} fois|accused {n} times
+1182|LE DÉTECTIVE|THE DETECTIVE
+1183|{n} vote juste|{n} correct vote
+1184|{n} votes justes|{n} correct votes
+1185|LE ROI DU BLUFF|THE BLUFF KING
+1186|LE PLUS SUSPECT|THE PRIME SUSPECT
+1187|LE FANTÔME|THE GHOST
+1188|{n} partie sans être accusé|{n} game without being accused
+1189|{n} parties sans être accusé|{n} games without being accused
+1190|LE BOUFFON PARFAIT|THE PERFECT JESTER
+1191|{n} réussite en Bouffon|{n} win as the Jester
+1192|{n} réussites en Bouffon|{n} wins as the Jester
+1193|L'INNOCENT ACCUSÉ|THE WRONGLY ACCUSED
+1194|accusé à tort 1 fois|wrongly accused once
+1195|accusé à tort {n} fois|wrongly accused {n} times
+1196|LE MAÎTRE DU CHAOS|THE CHAOS MASTER
+1197|1 parties en mode Chaos|1 game in Chaos mode
+1198|{n} parties en mode Chaos|{n} games in Chaos mode
+1199|Star de la soirée|Star of the night
+1200|{n} point|{n} point
+1201|{n} points|{n} points
+1202|Meilleur intrus|Best intruder
+1203|Meilleur enquêteur|Best investigator
+1204|{n} point gagné dans la majorité|{n} point won in the majority
+1205|{n} points gagnés dans la majorité|{n} points won in the majority
+1206|Le plus accusé|Most accused
+1207|Meilleur Bouffon|Best Jester
+1208|{n} réussite|{n} win
+1209|{n} réussites|{n} wins
+1210|Le plus discret|Most discreet
+1211|Résultat demandé sans vote.|Result requested without a vote.
+1212|+1 : personne n’était hors sujet, bien vu|+1: nobody was off-topic, well spotted
+1213|+{n} : suspect démasqué|+{n}: suspect unmasked
+1214|+{n} : suspects démasqués|+{n}: suspects unmasked
+1215|+1 : tu as vu qu’il n’y avait aucun intrus|+1: you saw there was no intruder
+1216|+{n} : vote juste|+{n}: correct vote
+1217|+{n} : votes justes|+{n}: correct votes
+1218|+2 : pas démasqué|+2: not unmasked
+1219|+{n} : innocent accusé à tort|+{n}: innocent wrongly accused
+1220|+{n} : innocents accusés à tort|+{n}: innocents wrongly accused
+1221|+1 : revanche réussie|+1: Revenge succeeded
+1222|+3 : le Pantin a dit sa réponse imposée sans se faire accuser|+3: the Puppet gave the forced answer without being accused
+1223|+3 : le Bouffon a réussi à se faire accuser|+3: the Jester managed to get accused
+1224|+{n} : dépistage raté par le groupe|+{n}: screening missed by the group
+1225|+{n} : dépistages ratés par le groupe|+{n}: screenings missed by the group
+1226|+{n} : contaminé jamais démasqué|+{n}: infected player never unmasked
+1227|+{n} : contaminés jamais démasqués|+{n}: infected players never unmasked
+1228|0 point|0 points
+1229|Personne n’était hors sujet… et vous l’avez vu !|Nobody was off-topic… and you saw it!
+1230|Il n’y avait aucun intrus. Vous avez accusé des innocents !|There was no intruder. You accused innocent people!
+1231|Tous les suspects sont démasqués !|All the suspects are unmasked!
+1232|Le suspect est démasqué !|The suspect is unmasked!
+1233|{n} suspect sur {total} démasqué, mais des innocents trinquent.|{n} of {total} suspects unmasked, but innocents paid the price.
+1234|{n} suspects sur {total} démasqués, mais des innocents trinquent.|{n} of {total} suspects unmasked, but innocents paid the price.
+1235|{n} suspect sur {total} démasqué.|{n} of {total} suspects unmasked.
+1236|{n} suspects sur {total} démasqués.|{n} of {total} suspects unmasked.
+1237|Les suspects s’en sortent !|The suspects get away with it!
+1238|Le suspect s’en sort !|The suspect gets away with it!
+1239|La différence tient à un tout petit mot. Écoute les nuances.|The difference is one tiny word. Listen for the nuances.
+1240|Un mot commençant par « {letter} », en {n} lettres.|A word starting with “{letter}”, {n} letters long.
+1241|« {word} »|“{word}”
+1242|Thème : {theme}. Réponse attendue : {kind}.|Theme: {theme}. Expected answer: {kind}.
+1243|Réponse attendue : {kind}.|Expected answer: {kind}.
+1244|La majorité répond par {kind}. La différence avec ta question est très subtile.|The majority answers with {kind}. The difference from your question is very subtle.
+1245|La majorité répond par {kind}. Un mot de sa question commence par « {letter} ».|The majority answers with {kind}. A word in their question starts with “{letter}”.
+1246|3 et demi|three and a half
+1247|2 minutes|2 minutes
+1248|95 minutes|95 minutes
+1249|une seconde|one second
+1250|3 heures|3 hours
+1251|4 h du matin|4 a.m.
+1252|15 h 47|3:47 p.m.
+1253|midi pile|noon on the dot
+1254|minuit et demi|half past midnight
+1255|l’Islande|Iceland
+1256|la Mongolie|Mongolia
+1257|le Pérou|Peru
+1258|la Finlande|Finland
+1259|Reykjavik|Reykjavik
+1260|Tombouctou|Timbuktu
+1261|Vierzon|Slough
+1262|Oulan-Bator|Ulaanbaatar
+1263|dans un phare|in a lighthouse
+1264|au sommet d’une grue|on top of a crane
+1265|dans une cabane|in a shed
+1266|sur un bateau|on a boat
+1267|un tabouret|a stool
+1268|une passoire|a colander
+1269|un parapluie|an umbrella
+1270|une boussole|a compass
+1271|des sardines|sardines
+1272|un artichaut|an artichoke
+1273|de la soupe froide|cold soup
+1274|un radis|a radish
+1275|le curling|curling
+1276|la poterie|pottery
+1277|le yodel|yodelling
+1278|le tir à l’arc|archery
+1279|un lama|a llama
+1280|un hérisson|a hedgehog
+1281|une méduse|a jellyfish
+1282|un paresseux|a sloth
+1283|beige|beige
+1284|vert pomme|apple green
+1285|mauve|mauve
+1286|gris souris|mouse grey
+1287|un poncho|a poncho
+1288|des sabots|clogs
+1289|un bonnet à pompon|a bobble hat
+1290|une cape|a cape
+1291|dresseur de dauphins|dolphin trainer
+1292|gardien de phare|lighthouse keeper
+1293|souffleur de verre|glassblower
+1294|astronaute|astronaut
+1295|3 ans|3 years old
+1296|67 ans|67 years old
+1297|12 ans|12 years old
+1298|45 ans|45 years old
+1299|2 euros|2 dollars
+1300|500 euros|500 dollars
+1301|30 centimes|30 cents
+1302|99 euros|99 dollars
+1303|la calculatrice|the calculator
+1304|la boussole|the compass
+1305|la météo|the weather app
+1306|la lampe torche|the flashlight
+1307|une marque inconnue|a brand nobody knows
+1308|celle du supermarché|the supermarket’s own brand
+1309|une marque suédoise|a Swedish brand
+1310|ma voisine|the lady next door
+1311|un pompier|a firefighter
+1312|le facteur|the postman
+1313|un magicien|a magician
+1314|Gaston|Nigel
+1315|Bernadette|Gertrude
+1316|Kiwi|Kiwi
+1317|Patapouf|Mr Fluffles
+1318|un documentaire sur les manchots|a documentary about penguins
+1319|un vieux western|an old western
+1320|un film muet|a silent film
+1321|de l’accordéon|accordion music
+1322|un chant de baleine|whale song
+1323|du yodel|yodelling
+1324|une fanfare|a brass band
+1325|à l’aube|at dawn
+1326|en pleine nuit|in the middle of the night
+1327|le mardi|on Tuesdays
+1328|en novembre|in November
+1329|« Sapristi ! »|“Good heavens!”
+1330|« Ça alors ! »|“Well, I never!”
+1331|« Pas de bol ! »|“Tough luck!”
+1332|« Bigre ! »|“Crikey!”
+1333|je ne sais pas trop|not really sure
+1334|ça dépend des jours|depends on the day
+1335|aucune idée|no idea
+1336|Classique|Classic
+1337|Le quotidien de tout le monde. Idéal pour commencer.|Everyday life for everyone. Perfect to start with.
+1338|Bouffe|Food
+1339|Ça parle cuisine, grignotage et plats de famille.|Cooking, snacking and family dishes.
+1340|Réunions, e-mails et pauses café.|Meetings, emails and coffee breaks.
+1341|Voyage|Travel
+1342|Valises, aéroports et destinations de rêve.|Suitcases, airports and dream destinations.
+1343|Soirée entre potes|Night with friends
+1344|Apéros, karaokés et retours tardifs.|Drinks, karaoke and late trips home.
+1345|Dilemmes|Dilemmas
+1346|Plutôt ceci ou cela ? Le contexte change tout.|This or that? Context changes everything.
+1347|Absurde|Absurd
+1348|Des questions complètement à côté de la plaque.|Questions that are completely off the wall.
+1349|Un seul détail change. Bonne chance.|Just one detail changes. Good luck.
+1350|Stades, baskets et séances qu’on repousse.|Stadiums, sneakers and workouts we put off.
+1351|Cinéma & séries|Movies & TV
+1352|Répliques, sagas et soirées canapé.|Famous lines, sagas and couch nights.
+1353|Musique|Music
+1354|Refrains, concerts et chansons honteuses.|Choruses, concerts and guilty-pleasure songs.
+1355|Enfance & école|Childhood & school
+1356|Cantine, récré et cartables.|School lunches, recess and backpacks.
+1357|Maison & déco|Home & decor
+1358|Canapés, tiroirs à bazar et bricolage.|Sofas, junk drawers and DIY.
+1359|Tech & réseaux|Tech & social media
+1360|Batterie, notifications et émojis.|Batteries, notifications and emojis.
+1361|Nature & animaux|Nature & animals
+1362|Forêts, océans et bêtes curieuses.|Forests, oceans and curious creatures.
+1363|Famille (tous âges)|Family (all ages)
+1364|Des questions simples, à jouer avec les enfants.|Simple questions to play with kids.
+1365|Fêtes & saisons|Holidays & seasons
+1366|Noël, galettes, feux d’artifice et vacances.|Christmas, king cakes, fireworks and holidays.
+1367|Jeux vidéo|Video games
+1368|Consoles, boss et parties perdues.|Consoles, bosses and lost games.
+1369|Ville & transports|City & transport
+1370|Métro, quartiers et places de parking.|Subway, neighbourhoods and parking spots.
+1371|Et si… ?|What if…?
+1372|Super-pouvoirs, génies et voyages dans le temps.|Superpowers, genies and time travel.
+1373|Pop culture|Pop culture
+1374|Films, séries, jeux, musique, célébrités et Internet.|Movies, TV, games, music, celebrities and the Internet.
+1375|Nostalgie|Nostalgia
+1376|Dessins animés, goûters et vieux téléphones.|Cartoons, after-school snacks and old phones.
+1377|Des consignes éclair : idéal en Blitz.|Lightning-fast prompts: perfect for Blitz.
+1378|Nombre|Number
+1379|Minutes|Minutes
+1380|Heure / durée|Time / duration
+1381|Pays|Country
+1382|Ville|City
+1383|Objet|Object
+1384|Activité|Activity
+1385|Aliment|Food item
+1386|Application|App
+1387|Marque|Brand
+1388|Animal|Animal
+1389|Couleur|Colour
+1390|Nom|Name
+1391|Expression|Expression
+1392|Lieu|Place
+1393|Âge|Age
+1394|Prix|Price
+1395|Film / série|Movie / show
+1396|Vêtement|Clothing
+1397|Métier|Job
+1398|Moment|Moment
+1399|Frissons, citrouilles et bonbons.|Chills, pumpkins and candy.
+1400|Sapins, cadeaux et repas qui durent.|Trees, presents and never-ending meals.
+1401|Glaces, plages et soirées qui finissent tard.|Ice cream, beaches and late nights.
+1402|Agendas neufs et bonnes résolutions.|New planners and good resolutions.
+1403|Ski, chocolats et grasses matinées.|Skiing, chocolate and lie-ins.
+1404|du {from} au {to}|from {from} to {to}
+1405|{a} et {b}|{a} and {b}
+1406|Vos propres paires.|Your own pairs.
+1407|L’Oracle a besoin de questions avec réponses d’exemple : ajoutez le pack Classique (gratuit).|The Oracle needs questions with sample answers: add the Classic pack (free).
+1408|Aucune question disponible avec ces packs et ce niveau. Ajoutez un pack ou changez la difficulté.|No questions available with these packs and this level. Add a pack or change the difficulty.
+1409|Aucune session Survie en cours.|No Survival session in progress.
+1410|Chaque question doit faire au moins 8 caractères.|Each question must be at least 8 characters long.
+1411|140 caractères maximum par question.|140 characters max per question.
+1412|Terminez chaque question par un point d’interrogation.|End each question with a question mark.
+1413|Les deux questions sont identiques : changez au moins un détail.|Both questions are identical: change at least one detail.
+1414|Cette paire existe déjà.|This pair already exists.
+1415|Questions bientôt dans cette langue|Questions coming soon in this language
+1416|Ce navigateur ne propose pas de synthèse vocale : la voix reste muette.|This browser has no text-to-speech, so the voice stays silent.
+1417|Aucune voix pour cette langue n’est installée sur ce téléphone : la voix reste muette. Vous pouvez en ajouter dans les réglages du téléphone (synthèse vocale).|No voice for this language is installed on this phone, so the voice stays silent. You can add one in your phone settings (text-to-speech).
+1418|Utilise la voix intégrée au téléphone, sans Internet.|Uses your phone’s built-in voice, no internet needed.
+1419|Voix de l’animateur|Host voice
+1420|Lire les consignes à voix haute|Read instructions aloud
+1421|« Passe le téléphone à Léa », « Tout le monde ferme les yeux », « Fin du débat »… Jamais le contenu d’une carte ni d’un vote.|“Pass the phone to Lea”, “Everyone close your eyes”, “Debate over”… Never what’s on a card or in a vote.
+1422|Vitesse|Speed
+1423|Lente|Slow
+1424|Rapide|Fast
+1425|Vitesse de la voix|Voice speed
+1426|Tester la voix|Test the voice
+1427|Léa|Lea
+1428|Passe le téléphone à {name}.|Pass the phone to {name}.
+1429|La synthèse vocale n’est pas disponible sur cet appareil.|Text-to-speech isn’t available on this device.
+1430|Voix de l’animateur : le téléphone peut lire les consignes à voix haute (« Passe le téléphone à Léa », « Tout le monde ferme les yeux »…). Jamais le contenu d’une carte ni d’un vote. À régler dans les Paramètres.|Host voice: the phone can read the instructions aloud (“Pass the phone to Lea”, “Everyone close your eyes”…). Never what’s on a card or in a vote. Set it up in Settings.
+1431|Intrus complices|Partner intruders
+1432|Dès 7 joueurs, avec au moins deux intrus à rôle.|From 7 players, with at least two role intruders.
+1433|Les intrus à rôle (Imposteur, Traître, Illusionniste, Oracle) se connaissent dès la distribution : leur carte affiche le prénom de leurs complices. Ils peuvent se couvrir pendant le débat, sans se faire repérer.|Role intruders (Impostor, Traitor, Illusionist, Oracle) know each other from the start: their card shows their partners’ names. They can cover for each other during the debate without getting caught.
+1434|Si aucun complice n’est démasqué, chacun gagne +1 en plus de ses points habituels.|If none of the partners is unmasked, each one gets +1 on top of their usual points.
+1435|Ton complice|Your partner
+1436|Tes complices|Your partners
+1437|Même camp que toi. Couvrez-vous sans vous faire repérer : si aucun de vous n’est démasqué, +1 chacun.|Same side as you. Cover for each other without getting caught: if none of you is unmasked, +1 each.
+1438|Place aux réponses. {name}, à toi.|Time for answers. {name}, you’re up.
+1439|{name}, à toi.|{name}, your turn.
+1440|Fin de la manche. Qui est le patient zéro ?|End of the round. Who is patient zero?
+1441|Tout le monde ferme les yeux. Patient zéro, ouvre les yeux et prends le téléphone.|Everyone close your eyes. Patient zero, open your eyes and take the phone.
+1442|Patient zéro, repose le téléphone et ferme les yeux.|Patient zero, put the phone down and close your eyes.
+1443|Tout le monde rouvre les yeux. Chacun va revoir sa carte.|Everyone open your eyes. Each of you will check your card again.
+1444|Temps écoulé. Passez au vote.|Time’s up. On to the vote.
+1445|Plus que dix secondes.|Ten seconds left.
+1446|Débat ! Trouvez qui était hors sujet.|Debate! Find out who was off topic.
+1447|À vous de voter : qui était hors sujet ?|Your turn to vote: who was off topic?
+1448|Passe le téléphone à {name} pour voter.|Pass the phone to {name} to vote.
+1449|Le groupe a accusé {names}.|The group accused {names}.
+1450|Personne n’est accusé.|Nobody is accused.
+1451|Les complices {names} n’ont pas été démasqués (+1 chacun).|The partners {names} were never unmasked (+1 each).
+1452|Les complices {names} ont été repérés.|The partners {names} got caught.
+1453|complices|partners
+1454|À partir de {n} joueurs.|From {n} players.
+1455|Inactif : ajoutez au moins deux intrus à rôle pour qu’ils se connaissent.|Inactive: add at least two role intruders so they can know each other.
+1456|Les intrus à rôle se connaissent dès le départ et peuvent se couvrir, comme les loups-garous.|Role intruders know each other from the start and can cover for each other, like werewolves.
+1457|Bientôt dans cette langue|Coming soon in this language
+1458|{n} de plus|{n} more
+1459|Ce pack n’est pas encore traduit dans cette langue. Il arrive bientôt.|This pack isn’t translated into this language yet. It’s coming soon.
+1460|Intrus complices : ils se connaissent et se couvrent|Partner intruders: they know each other and cover for each other
+1461|+1 : aucun complice démasqué|+1: no partner unmasked
+1462|Changer de question|Change question
+1463|Changer de question ?|Change the question?
+1464|Tout le monde reçoit une nouvelle question. Mêmes joueurs, mêmes règles : on repasse juste le téléphone.|Everyone gets a new question. Same players, same rules: just pass the phone around again.
+1465|Nouvelle question|New question
+1466|Nouvelle question ! Repassez le téléphone.|New question! Pass the phone around again.
+1467|Réponse|Answer
+1468|Changer de langue|Change language
+1469|Crush, rendez-vous et confidences. Réservé aux adultes.|Crushes, dates and confessions. Adults only.
+1470|Argent & Shopping|Money & Shopping
+1471|Soldes, budgets et achats impulsifs.|Sales, budgets and impulse buys.
+1472|Psychologie & Personnalité|Psychology & Personality
+1473|Habitudes, limites et petites manies.|Habits, limits and little quirks.
+1474|La vie à deux, ses rituels et ses désaccords.|Life as a couple, its rituals and its rows.
+1475|Coiffeur, look et salle de bain.|Hairdressers, style and the bathroom.
+1476|Petits mensonges et grandes excuses.|Little lies and big excuses.
+1477|Soirées, potes et confidences.|Parties, mates and secrets.
+1478|Cuisine, grignotage, restos et serveurs.|Cooking, snacking, restaurants and waiters.
+1479|Films, séries, pop culture et playlists.|Films, series, pop culture and playlists.
+1480|Consoles, applis, batterie et notifications.|Consoles, apps, battery life and notifications.
+1481|Valises, trains, métro et grandes villes.|Suitcases, trains, the Tube and big cities.
+1482|Grand air, jardins et animaux de compagnie.|Fresh air, gardens and pets.
+1483|Repas de famille, souvenirs d’enfance et nostalgie.|Family meals, childhood memories and nostalgia.
+1484|Papiers, démarches et galères du quotidien.|Paperwork, admin and everyday hassles.
+1485|Soldes, budgets, palaces et vie de rêve.|Sales, budgets, palaces and the dream life.
+1486|La vie à deux, les rendez-vous et les mariages.|Life as a couple, dates and weddings.
+1487|Manies, peurs et traits de caractère.|Quirks, fears and personality traits.
+1488|Anniversaires, fêtes et surprises.|Birthdays, celebrations and surprises.
+1489|Récré, cours, examens et vie étudiante.|Break time, lessons, exams and student life.
+1490|Super-pouvoirs, vies rêvées et choix impossibles.|Superpowers, dream lives and impossible choices.
+1491|Lot En famille|Family Bundle
+1492|Tous les packs à jouer en famille, ados compris, et les thèmes à venir.|All the packs to play as a family, teens included, plus the themes to come.
+1493|Lot Entre potes|Friends Bundle
+1494|Tous les packs pour les soirées entre potes, et les thèmes à venir.|All the packs for nights in with friends, plus the themes to come.
+1495|Lot Adultes (18+)|Adults Bundle (18+)
+1496|Les 4 packs réservés aux adultes : boulot, vie d’adulte, couple et Spicy.|The 4 adults-only packs: work, grown-up life, couples and Spicy.
+1497|Lots par public|Bundles by audience
+1498|Tous les packs d’un même public, moins cher qu’à l’unité.|All the packs for one audience, cheaper than buying them one by one.
+1499|Des moins de 18 ans jouent ?|Anyone under 18 playing?
+1500|Packs et questions pour adultes masqués.|Adult packs and questions are hidden.
+1501|Toutes les questions sont disponibles.|All questions are available.
+1502|Réservé aux adultes|Adults only
+1503|Matchs, clubs, maillots et soirées foot.|Matches, clubs, jerseys and football nights.
+1504|Paniers, NBA, sneakers et playgrounds.|Hoops, the NBA, sneakers and playgrounds.
+1505|Raquettes, tournois et échanges interminables.|Rackets, tournaments and endless rallies.
+1506|Grands Prix, écuries et arrêts au stand.|Grands Prix, teams and pit stops.
+1507|Salle, séances, protéines et records perso.|The gym, workouts, protein and personal bests.
+1508|Innovations, gadgets et appareils.|Innovations, gadgets and devices.
+1509|Robots, IA et nouvelles technologies.|Robots, AI and new technologies.
+1510|Marques et objets prestigieux.|Prestigious brands and objects.
+1511|Richesse, dépenses absurdes et vie de rêve.|Wealth, absurd spending and the dream life.
+1512|Vêtements et tendances.|Clothes and trends.
+1513|Histoire, sciences et espace.|History, science and space.
+1514|Époques et événements.|Eras and events.
+1515|Découvertes et phénomènes.|Discoveries and phenomena.
+1516|Planètes, fusées et astronautes.|Planets, rockets and astronauts.
+1517|Des années 80 à la génération Z.|From the 80s to Gen Z.
+1518|La nostalgie des années 80.|80s nostalgia.
+1519|La culture des années 90.|90s culture.
+1520|Enfance et références des années 2000.|Childhood and 2000s references.
+1521|Musique et tendances des années 2010.|2010s music and trends.
+1522|Références générationnelles.|Generational references.
+1523|Jeux, goûters et souvenirs d’enfance.|Games, after-school snacks and childhood memories.
+1524|Bises, pourboires, retards et savoir-vivre.|Greetings, tipping, being late and etiquette.
+1525|Séries animées, mangas et conventions.|Anime series, manga and conventions.
+1526|Entrepreneuriat et entreprises.|Entrepreneurship and companies.
+1527|Feux rouges, amendes et petits écarts.|Red lights, fines and little slip-ups.
+1528|Comportements étranges, gênants ou mal vus.|Weird, awkward or frowned-upon behaviour.
+1529|Des questions qui se répondent avec une somme d’argent.|Questions you answer with an amount of money.
+1530|Des réponses qui lancent des débats sans fin.|Answers that start endless debates.
+1531|Déco, ménage, objets, habitudes et voisinage.|Decor, chores, objects, habits and neighbours.
+1532|Produits, magasins, pubs et achats.|Products, shops, ads and purchases.
+1533|Parcs d’attractions, spectacles, festivals et activités.|Theme parks, shows, festivals and activities.
+1534|Les réponses sont les joueurs autour de la table.|The answers are the players around the table.
+1535|Interdit de bien répondre : on répond volontairement à côté.|No right answers allowed: answer badly on purpose.
+1536|Des phrases normales qui deviennent hilarantes ailleurs.|Normal sentences that become hilarious somewhere else.
+1537|Avis, commentaires et expériences ratées.|Reviews, comments and experiences gone wrong.
+1538|Débats, controverses, comportements et valeurs.|Debates, controversies, behaviour and values.
+1539|Magasins, promos, achats compulsifs, vendeurs et clients.|Shops, sales, impulse buys, sellers and customers.
+1540|Inconnus, conversations et premières impressions.|Strangers, conversations and first impressions.
+1541|Questions bientôt|Questions coming soon
+1542|Les questions de ce thème arrivent bientôt.|Questions for this theme are coming soon.
+1543|Inclus avec le pack {p}|Included with the {p} pack
+1544|Thèmes à venir|Coming soon
+1545|Bientôt|Soon
+1546|{n} pack|{n} pack
+1547|{n} packs|{n} packs
+1548|Choisir une photo|Choose a photo
+1549|Prendre un selfie|Take a selfie
+1550|Impossible d’utiliser cette photo.|Couldn't use this photo.
+1551|La photo reste sur ce téléphone.|The photo stays on this phone.
+1552|Vie quotidienne|Everyday life
+1553|Soirées en famille|Family nights
+1554|Sorties & évasion|Outings & getaways
+1555|Shopping|Shopping
+1556|Savoirs & époques|Knowledge & eras
+1557|Entre nous|Between us
+1558|Formats spéciaux|Special formats
+1559|Débats|Debates
+1560|Loisirs & pop culture|Hobbies & pop culture
+1561|Argent & style|Money & style
+1562|Boulot & vie d’adulte|Work & grown-up life
+1563|Couple & séduction|Love & flirting
+1564|Arrêter le mode en ligne|Stop online mode
+1565|Code de la partie|Game code
+1566|Connexion au serveur…|Connecting to the server…
+1567|Connexion impossible. Vérifie le code et ta connexion internet.|Can't connect. Check the code and your internet connection.
+1568|Connexion perdue.|Connection lost.
+1569|Connexion…|Connecting…
+1570|Copier le lien|Copy link
+1571|C’est au tour de {name}.|It's {name}'s turn.
+1572|En attente du lancement par l’hôte…|Waiting for the host to start…
+1573|En ligne|Online
+1574|Impossible de créer la partie en ligne. Vérifie ta connexion internet, ou ouvre le jeu depuis son lien internet.|Can't create the online game. Check your internet connection, or open the game from its web link.
+1575|Impossible de rejoindre|Can't join
+1576|Jouer chacun sur son téléphone|Everyone plays on their own phone
+1577|Joueurs connectés|Connected players
+1578|La partie a déjà commencé.|The game has already started.
+1579|La partie est pleine.|The game is full.
+1580|Le mode en ligne n’est pas disponible ici.|Online mode isn't available here.
+1581|Le patient zéro choisit sur son téléphone.|Patient zero picks on their phone.
+1582|Lien copié.|Link copied.
+1583|Partie en ligne|Online game
+1584|Partie introuvable. Vérifie le code.|Game not found. Check the code.
+1585|Pas de téléphone ? Jouer ici|No phone? Play here
+1586|Patiente un instant|Hang on a sec
+1587|Personne n’est encore connecté.|Nobody's connected yet.
+1588|Regarde le téléphone de l’hôte.|Look at the host's phone.
+1589|Rejoindre|Join
+1590|Rejoindre la partie|Join the game
+1591|Réessayer|Try again
+1592|Scanne le QR code avec l’appareil photo, ou ouvre le lien et entre le code.|Scan the QR code with your camera, or open the link and enter the code.
+1593|Sur son téléphone|On their phone
+1594|Ta réponse|Your answer
+1595|Ton avatar|Your avatar
+1596|Ton prénom|Your first name
+1597|Tu es dans la partie !|You're in the game!
+1598|Tu écriras ta réponse sur ton téléphone, sans recopier ta question.|You'll write your answer on your phone, without copying your question.
+1599|{name} a rejoint la partie.|{name} joined the game.
+1600|{name} est déconnecté.|{name} disconnected.
+1601|{name} joue sur son téléphone.|{name} is playing on their phone.
+1602|{n} téléphone connecté|{n} phone connected
+1603|{n} téléphones connectés|{n} phones connected
+1604|Écris ta réponse, sans recopier ta question.|Write your answer, without copying your question.
+1605|Écris ton prénom.|Write your first name.
+1606|Afficher sur une TV|Show on a TV
+1607|Chacun découvre sa carte sur son téléphone.|Everyone looks at their card on their phone.
+1608|Copier le lien TV|Copy TV link
+1609|Couleur {n}|Colour {n}
+1610|Dessin|Drawing
+1611|Dessin de {name}|{name}’s drawing
+1612|Diffuser avec Chromecast|Cast with Chromecast
+1613|Diffusion impossible depuis ce navigateur. Ouvre le lien TV sur la télé.|Can’t cast from this browser. Open the TV link on the TV.
+1614|Diffusion lancée.|Casting started.
+1615|Distribution des cartes|Dealing the cards
+1616|En attente|Waiting
+1617|Envoyé !|Sent!
+1618|J’ai fini|I’m done
+1619|La galerie|The gallery
+1620|Ne recopie pas l’écran de ton téléphone sur la télé : les questions secrètes seraient visibles.|Don’t mirror your phone screen to the TV: the secret questions would be visible.
+1621|Nouvelle tentative dans quelques secondes…|Retrying in a few seconds…
+1622|On répond en dessinant.|Answer by drawing.
+1623|Ouvre ce lien sur la télé (son navigateur) ou sur un appareil branché à la télé : ordinateur ou tablette, en AirPlay ou Chromecast. Le vote et la révélation s’affichent en grand ; les questions restent secrètes sur les téléphones.|Open this link on the TV (its browser) or on a device connected to the TV: a computer or tablet, via AirPlay or Chromecast. The vote and the reveal appear big; the questions stay secret on the phones.
+1624|Prêt|Ready
+1625|Temps pour dessiner|Drawing time
+1626|Télé connectée|TV connected
+1627|Télé connectée.|TV connected.
+1628|Télé déconnectée.|TV disconnected.
+1629|Zone de dessin|Drawing area
+1630|{n} s|{n} s
+1631|À toi de dessiner|Your turn to draw
+1632|Autre couleur|Other colour
+1633|Cercle|Circle
+1634|Continuer sans attendre|Continue without waiting
+1635|Continuer sans attendre ?|Continue without waiting?
+1636|Continuer sans {name}|Continue without {name}
+1637|Envoyer mon dessin|Send my drawing
+1638|Formes pleines|Filled shapes
+1639|Gomme|Eraser
+1640|Joue sans pub|Play ad-free
+1641|Les dessins arrivent sur l’écran de l’hôte.|The drawings are arriving on the host’s screen.
+1642|Les dessins pas encore envoyés ne seront pas dans la galerie.|Drawings not sent yet won’t be in the gallery.
+1643|Ligne|Line
+1644|Pot de peinture|Paint bucket
+1645|Rectangle|Rectangle
+1646|Rétablir|Redo
+1647|Stylo|Pen
+1648|Taille du stylo|Pen size
+1649|Tout le monde dessine en même temps…|Everyone is drawing at the same time…
+1650|Triangle|Triangle
+1651|Voir la galerie|See the gallery
+1652|secondes|seconds
+1653|{name} n’a pas de téléphone connecté : il dessine ici.|{name} has no phone connected: they draw here.
+1654|Chacun dessine sa réponse, chrono en main : le téléphone tourne, ou tout le monde dessine en même temps en ligne. La galerie s’affiche au débat. Parfait si tout le monde ne parle pas la même langue.|Everyone draws their answer against the clock: pass the phone around, or everyone draws at once online. The gallery appears in the debate. Perfect if not everyone speaks the same language.
+1655|Chacun reçoit une question en secret. La majorité a la même ; un ou plusieurs intrus en ont une autre, sans le savoir.|Everyone gets a secret question. The majority share the same one; one or more intruders get a different one without knowing it.
+1656|Comme le mode Normal, mais le nombre d’intrus est tiré au sort et reste secret : peut-être aucun, peut-être plusieurs.|Like Normal mode, but the number of intruders is random and secret: maybe none, maybe several.
+1657|Comme le mode Normal, mais on répond en dessinant au lieu de parler.|Like Normal mode, but you answer by drawing instead of talking.
+1658|Démasquez le patient zéro pour stopper l’épidémie. Dès 5 joueurs.|Unmask patient zero to stop the outbreak. From 5 players.
+1659|En ligne, tout le monde dessine en même temps sur son téléphone. Sinon, le téléphone tourne et chacun dessine à son tour.|Online, everyone draws at the same time on their phone. Otherwise, the phone goes around and each player draws in turn.
+1660|Entre les manches, il transmet sa question en secret à un autre joueur, qui devient contaminé.|Between rounds, they secretly pass their question to another player, who becomes infected.
+1661|La majorité gagne quand toute la meute est éliminée. La meute gagne quand elle est aussi nombreuse que les autres.|The majority wins when the whole pack is eliminated. The pack wins when it is as numerous as the others.
+1662|La nuit, dès la 2e manche : le téléphone fait le tour, la meute choisit une victime, les autres touchent le prénom d’un suspect.|At night, from round 2: the phone goes around the table, the pack picks a victim, the others tap a suspect’s name.
+1663|La question de la majorité n’est jamais montrée avant le vote.|The majority’s question is never shown before the vote.
+1664|Le dernier survivant gagne.|The last survivor wins.
+1665|Le jour : nouvelle paire de questions, réponses, débat puis vote. Le plus désigné est éliminé et son rôle révélé.|By day: a new pair of questions, answers, debate, then a vote. The most-voted player is eliminated and their role revealed.
+1666|Le mode Normal en accéléré : 5 secondes pour répondre et 20 secondes pour débattre.|Normal mode on fast-forward: 5 seconds to answer and 20 seconds to debate.
+1667|Les dessins sont réunis dans une galerie pour le débat. Pas de questions de prix dans ce mode.|The drawings are gathered in a gallery for the debate. No price questions in this mode.
+1668|Les durées se règlent dans les options.|Durations can be adjusted in the options.
+1669|Les éliminés deviennent des fantômes : ils voient tous les rôles mais ne parlent plus.|Eliminated players become ghosts: they see every role but can no longer talk.
+1670|Même les intrus ne savent pas qu’ils le sont : on se fie uniquement aux réponses et à la discussion.|Even the intruders don’t know they are: you rely only on the answers and the discussion.
+1671|On vote pour démasquer les intrus. Leur nombre est annoncé.|You vote to unmask the intruders. Their number is announced.
+1672|Plusieurs parties s’enchaînent. Chaque joueur a 3 vies.|Several games in a row. Each player has 3 lives.
+1673|Sans le mode en ligne, le téléphone tourne et chacun dessine à son tour. En ligne, tout le monde dessine en même temps sur son téléphone.|Without online mode, the phone goes around and each player draws in turn. Online, everyone draws at the same time on their phone.
+1674|Tout le monde répond à voix haute, puis on débat.|Everyone answers out loud, then you debate.
+1675|Un seul intrus au départ : le patient zéro.|A single intruder at the start: patient zero.
+1676|Être accusé au vote fait perdre une vie, que l’on soit intrus ou non.|Being accused in the vote costs a life, whether you’re an intruder or not.
+1677|Aucune réponse|No answer
+1678|Bonne réponse ?|Correct?
+1679|Cette nuit, la Meute a éliminé {name}.|Last night, the Pack eliminated {name}.
+1680|Cette nuit, personne n’a été éliminé.|Last night, no one was eliminated.
+1681|Choisir|Choose
+1682|Comment jouer ?|How to play?
+1683|Compris|Got it
+1684|C’est bon|All good
+1685|Dernier Souffle|Last Breath
+1686|Dernier Souffle : les autres, on détourne les yeux.|Last Breath: everyone else, look away.
+1687|Dernier Souffle : {name} a 15 secondes pour deviner la question de la majorité.|Last Breath: {name} has 15 seconds to guess the majority’s question.
+1688|Dernier Souffle réussi|Last Breath succeeded
+1689|Duo|Duo
+1690|Fantômes|Ghosts
+1691|Fin de partie|Game over
+1692|La Meute|The Pack
+1693|La Meute en cours|Pack game in progress
+1694|La Meute gagne !|The Pack wins!
+1695|La majorité gagne !|The majority wins!
+1696|La nuit|Night
+1697|La nuit tombe. Chacun garde le téléphone quelques secondes, puis le passe.|Night falls. Everyone holds the phone for a few seconds, then passes it on.
+1698|La nuit · manche {n}|Night · round {n}
+1699|La proposition de {name}|{name}’s guess
+1700|La question de la majorité…|The majority’s question…
+1701|Le classique|The classic
+1702|Le jour · manche {n}|Day · round {n}
+1703|Le matin|Morning
+1704|Les autres, on ne regarde pas : surprise à la galerie !|Everyone else, no peeking: it’s a surprise for the gallery!
+1705|Les fantômes voient les rôles|Ghosts see the roles
+1706|Les rôles|The roles
+1707|Les éliminés restent à table et voient tous les rôles, mais ne parlent plus. Qui es-tu ?|Eliminated players stay at the table and see every role, but no longer talk. Who are you?
+1708|Manche {n}|Round {n}
+1709|Meute|Pack
+1710|Meute : choisissez votre victime.|Pack: choose your victim.
+1711|On revote une fois entre {names}.|One more vote between {names}.
+1712|Personne ne sort cette manche.|No one leaves this round.
+1713|Personne ne voit ton choix.|No one sees your choice.
+1714|Proposition de la meute : {name}. Confirme ou change.|Pack’s proposal: {name}. Confirm or change.
+1715|Qui veux-tu éliminer ?|Who do you want to eliminate?
+1716|Retirer les pubs|Remove ads
+1717|Revote|Revote
+1718|Revote entre les ex æquo|Revote between the tied players
+1719|Revoter|Vote again
+1720|Réservé aux fantômes|Ghosts only
+1721|Résultat du vote|Vote result
+1722|Si tu la trouves, tu entraînes un joueur de ton choix dans ta chute.|If you get it, you take a player of your choice down with you.
+1723|Ta question (intruse)|Your question (intruder)
+1724|Taille de la meute|Pack size
+1725|Tes complices :|Your accomplices:
+1726|Ton vote reste secret jusqu’au dépouillement.|Your vote stays secret until the count.
+1727|Touche le prénom de ton suspect.|Tap your suspect’s name.
+1728|Toute la meute est éliminée.|The whole pack is eliminated.
+1729|Trouvé|Got it
+1730|Tu es dans la majorité|You are in the majority
+1731|Tu es le premier : propose une victime.|You’re first: propose a victim.
+1732|Tu es un fantôme|You are a ghost
+1733|Tu fais partie de la Meute|You are part of the Pack
+1734|Tu ne vois pas celle des autres : devine le sujet en écoutant les premières réponses.|You can’t see the others’ question: guess the topic by listening to the first answers.
+1735|Tu vois tous les rôles, mais tu ne parles plus.|You see every role, but you can no longer talk.
+1736|Valider|Confirm
+1737|Vote secret : les autres, on détourne les yeux.|Secret vote: everyone else, look away.
+1738|Voter|Vote
+1739|{name} entraîne {victim} dans sa chute !|{name} takes {victim} down with them!
+1740|{name} est éliminé.|{name} is eliminated.
+1741|{name} était dans la Meute !|{name} was in the Pack!
+1742|{name} était dans la majorité.|{name} was in the majority.
+1743|{name}, devine la question de la majorité.|{name}, guess the majority’s question.
+1744|{name}, qui entraînes-tu dans ta chute ?|{name}, who are you taking down with you?
+1745|{n} en vie|{n} alive
+1746|{n} méchant|{n} villain
+1747|{n} méchants|{n} villains
+1748|{n} voix|{n} votes
+1749|Égalité !|Tie!
+1750|Égalité persistante|Still a tie
+1751|éliminé|eliminated
+1752|Pinceau|Brush
+1753|Formes|Shapes
+1754|Tampons|Stamps
+1755|Feutre|Marker
+1756|Crayon|Pencil
+1757|Surligneur|Highlighter
+1758|Bombe|Spray
+1759|Néon|Neon
+1760|Étoile|Star
+1761|Cœur|Heart
+1762|Flèche|Arrow
+1763|Symétrie|Mirror
+1764|Départ|Start
+1765|Tribunal|Court
+1766|Scénario|Scenario
+1767|Image|Picture
+1768|Toi|You
+1769|IA|AI
+1770|Commencer|Start
+1771|1 minute, interactif|1 minute, interactive
+1772|Arrivent bientôt|Coming soon
+1773|Aucun intrus|No intruder
+1774|Bien vu !|Well spotted!
+1775|Code du salon|Room code
+1776|Contamination : {name}|Infection: {name}
+1777|Créer ou rejoindre un salon privé|Create or join a private room
+1778|Créer un salon|Create a room
+1779|Dernier Souffle de {name} : raté.|{name}’s Last Breath: missed.
+1780|Dernier Souffle de {name} : réussi.|{name}’s Last Breath: success.
+1781|Dès 4 joueurs|From 4 players
+1782|Dépistage : personne.|Screening: no one.
+1783|Dépistage : {name}, raté.|Screening: {name}, missed.
+1784|Dépistage : {name}, trouvé !|Screening: {name}, found!
+1785|Entre deux manches, le patient zéro contamine un joueur.|Between rounds, patient zero infects a player.
+1786|Entre le code du salon.|Enter the room code.
+1787|Entre le code à 6 caractères de ton ami|Enter your friend’s 6-character code
+1788|Essayer une partie test|Try a test game
+1789|Exemple de partie|Example game
+1790|Bientôt : parties publiques selon ta langue.|Coming soon: public games in your language.
+1791|Ce mode arrive bientôt, dès que les images seront ajoutées.|This mode is coming soon, as soon as the pictures are added.
+1792|Chacun défend une cause en une seule phrase. L’intrus défend une autre cause, sans se faire démasquer.|Everyone defends a cause in a single sentence. The intruder defends another cause without getting caught.
+1793|Chacun joue sur son téléphone, dans la même pièce. Les questions restent secrètes.|Everyone plays on their own phone, in the same room. The questions stay secret.
+1794|Chacun reçoit une image et une question. L’intrus a une autre image. Bientôt disponible.|Everyone gets a picture and a question. The intruder has another picture. Coming soon.
+1795|Chaque joueur reçoit une image et une question sur une situation. L’intrus reçoit une autre image et doit répondre sans se faire repérer.|Each player gets a picture and a question about a situation. The intruder gets another picture and must answer without being spotted.
+1796|Des situations folles : invente une excuse, imagine ta réaction. L’intrus a une autre situation.|Crazy situations: invent an excuse, imagine your reaction. The intruder has another situation.
+1797|Ici, tu joues avec trois joueurs imaginaires.|Here, you play with three imaginary players.
+1798|Jouer avec mes amis|Play with my friends
+1799|Jouer en ligne|Play online
+1800|Jouer en local|Play locally
+1801|Jouer pour de vrai|Play for real
+1802|Joueurs du monde entier|Players worldwide
+1803|La Meute se joue dès 4 joueurs. Vous êtes {n}.|The Pack is played from 4 players. You are {n}.
+1804|La taille se règle avec le curseur.|Adjust the size with the slider.
+1805|Le déroulé|How it went
+1806|Les intrus|The intruders
+1807|L’intrus était Sam.|The intruder was Sam.
+1808|Mode Image|Picture mode
+1809|Nombre de manches|Number of rounds
+1810|Nuit : la Meute a éliminé {name}.|Night: the Pack eliminated {name}.
+1811|Nuit : personne n’a été éliminé.|Night: no one was eliminated.
+1812|On répond à une image.|Answer a picture.
+1813|Patient zéro : {name}|Patient zero: {name}
+1814|Personne d’autre ne voit ta carte. Tu ne sais pas si tu es l’intrus : il faut écouter les autres.|No one else sees your card. You don’t know whether you’re the intruder: listen to the others.
+1815|Personne ne voit qui a voté pour qui, même à la fin.|No one sees who voted for whom, even at the end.
+1816|Plus il y a de joueurs, plus on peut jouer de manches.|The more players, the more rounds you can play.
+1817|Pourquoi faudrait-il interdire les devoirs à l’école ?|Why should homework be banned at school?
+1818|Question de la majorité : {q}|Majority question: {q}
+1819|Question de la meute : {q}|Pack question: {q}
+1820|Qui a voté pour qui|Who voted for whom
+1821|Qui est l’intrus ?|Who is the intruder?
+1822|Raté…|Missed…
+1823|Rejoindre un salon|Join a room
+1824|Ta carte|Your card
+1825|Ton vote sera dévoilé à la fin, sauf en vote anonyme.|Your vote will be revealed at the end, unless you vote anonymously.
+1826|Touche une zone pour la remplir.|Tap an area to fill it.
+1827|Tour de réponses|Round of answers
+1828|Tu choisis les règles, les autres scannent le QR code|You choose the rules, the others scan the QR code
+1829|Tu viens de gagner 10 millions d’euros : quelle est la première chose que tu fais ?|You’ve just won 10 million euros: what’s the first thing you do?
+1830|Un seul téléphone pour tout le monde|One phone for everyone
+1831|Voir un exemple de partie|See an example game
+1832|Vote : personne n’est éliminé.|Vote: no one is eliminated.
+1833|Vote : {name} est éliminé.|Vote: {name} is eliminated.
+1834|Vote anonyme|Anonymous vote
+1835|Votes anonymes|Anonymous votes
+1836|pas démasqué|not unmasked
+1837|{name} est emporté dans sa chute.|{name} is taken down too.
+1838|{n} intrus conseillé|{n} intruder recommended
+1839|{n} intrus conseillés|{n} intruders recommended
+1840|À toi : réponds sans dire ta question.|Your turn: answer without saying your question.
+1841|Comment on marque|How scoring works
+1842|Il fallait au moins 3 voix sur 4 pour accuser quelqu’un.|At least 3 votes out of 4 were needed to accuse someone.
+1843|Les autres votent en même temps que toi. Il faut au moins 3 voix sur 4 pour accuser quelqu’un.|The others vote at the same time as you. At least 3 votes out of 4 are needed to accuse someone.
+1844|Les points s’additionnent d’une manche à l’autre : le classement s’affiche à la fin de la soirée.|Points add up from one round to the next: the ranking is shown at the end of the evening.
+1845|Les voix se sont dispersées : l’intrus en profite.|The votes were split: the intruder gets away with it.
+1846|Pas de point cette fois|No points this time
+1847|Sam a été démasqué avec 3 voix sur 4.|Sam was unmasked with 3 votes out of 4.
+1848|Voir les points|See the points
+1849|par vote juste contre un intrus|per correct vote against an intruder
+1850|pour l’intrus qui n’est pas démasqué|for an intruder who isn’t unmasked
+1851|Au débat, la question de la majorité est dévoilée :|During the debate, the majority’s question is revealed:
+1852|Aucun intrus !|No intruder!
+1853|Bien vu : en Chaos, « Aucun intrus » peut être la bonne réponse.|Well spotted: in Chaos, “No intruder” can be the right answer.
+1854|Blitz : 5 secondes chacun pour répondre. Pas le temps d’hésiter !|Blitz: 5 seconds each to answer. No time to hesitate!
+1855|C’est Léa qui est louche, pas moi !|Léa is the shady one, not me!
+1856|Dessine ta réponse sans recopier ta question. Temps : {d}.|Draw your answer without copying your question. Time: {d}.
+1857|Dessine ta réponse, sans écrire de mots. Quand le temps est écoulé, le téléphone passe au joueur suivant.|Draw your answer, no words allowed. When time’s up, the phone goes to the next player.
+1858|Dessiner|Draw
+1859|Emporté dans la chute|Taken down with them
+1860|En Aveugle, la question de la majorité n’est dévoilée qu’ici, après le vote.|In Blind mode, the majority’s question is only revealed here, after the vote.
+1861|En Aveugle, la question de la majorité reste cachée jusqu’au vote.|In Blind mode, the majority’s question stays hidden until the vote.
+1862|En Chaos, personne ne sait combien il y a d’intrus : peut-être un… peut-être aucun !|In Chaos, nobody knows how many intruders there are: maybe one… maybe none!
+1863|Et toi, tu n’as rien dit… louche !|And you didn’t say anything… shady!
+1864|Gagnants|Winners
+1865|Ici, on te montre ta question. Ce qui s’affiche sur la carte dépend du mode : rôle secret, chrono, dessin, meute…|This is where you see your question. What the card shows depends on the mode: secret role, timer, drawing, pack…
+1866|Ici, tu joues avec quatre joueurs imaginaires.|Here, you play with four imaginary players.
+1867|Il faisait partie de la meute !|He was part of the pack!
+1868|Il faut au moins 3 voix sur 5 pour accuser quelqu’un.|At least 3 votes out of 5 are needed to accuse someone.
+1869|Il reste 3 joueurs : si la meute survit à ce vote, elle sera aussi nombreuse que vous.|3 players left: if the pack survives this vote, it will be as many as you.
+1870|Il reste {n} joueurs.|{n} players left.
+1871|Jour {n}|Day {n}
+1872|La meute choisit sa victime…|The pack chooses its victim…
+1873|La meute connaît ses membres… mais pas la question de la majorité.|The pack knows its members… but not the majority’s question.
+1874|La meute se connaît et sait qu’elle a une autre question. Toi, tu sais seulement combien ils sont.|The pack knows each other and knows it has a different question. You only know how many they are.
+1875|Le bon équilibre|The sweet spot
+1876|Le joueur le plus désigné quitte la partie et son rôle est révélé.|The player with the most votes leaves the game and their role is revealed.
+1877|Le jour se lève|Day breaks
+1878|Le vernissage|The art show
+1879|Léa était innocente : le virus gagne.|Léa was innocent: the virus wins.
+1880|Max hésite : il vient peut-être d’être contaminé. Mais qui est le patient zéro ?|Max hesitates: he may have just been infected. But who is patient zero?
+1881|Moi, je trouve ça logique, en fait.|Actually, I think it makes sense.
+1882|Nuit {n}|Night {n}
+1883|Ouvrir les yeux|Open your eyes
+1884|Pas de dessin|No drawing
+1885|Pas de réponse à temps : les autres te trouvent suspect !|No answer in time: the others find you suspicious!
+1886|Patient zéro démasqué !|Patient zero unmasked!
+1887|Personne n’est accusé : personne ne perd de vie.|Nobody is accused: nobody loses a life.
+1888|Pour les vrais artistes|For true artists
+1889|Qui doit quitter la partie ?|Who should leave the game?
+1890|Raté : personne n’est emporté dans sa chute.|Missed: nobody is taken down with him.
+1891|Sa réponse : « {q} »|His guess: “{q}”
+1892|Sam a 15 secondes pour deviner la question de la majorité.|Sam has 15 seconds to guess the majority’s question.
+1893|Sam a été démasqué avec 3 voix sur 5.|Sam was unmasked with 3 votes out of 5.
+1894|Sam perd une vie. La partie suivante commence avec ces vies.|Sam loses a life. The next game starts with these lives.
+1895|Sam vient de découvrir qu’il était hors sujet : maintenant, il bluffe.|Sam just realised he was off topic: now he’s bluffing.
+1896|Sam était innocent : en Chaos, « Aucun intrus » peut être la bonne réponse.|Sam was innocent: in Chaos, “No intruder” can be the right answer.
+1897|Survivant|Survivor
+1898|Ta nouvelle question|Your new question
+1899|Temps écoulé !|Time’s up!
+1900|Touche le prénom d’un suspect.|Tap the name of a suspect.
+1901|Touche un dessin pour l’agrandir.|Tap a drawing to enlarge it.
+1902|Tous les dessins, dévoilés|Every drawing, revealed
+1903|Tout le monde avait la même question. Sam était juste original.|Everyone had the same question. Sam was just being original.
+1904|Tout le monde ferme les yeux…|Everyone closes their eyes…
+1905|Trop tard !|Too late!
+1906|Tu fais partie de la majorité|You’re part of the majority
+1907|Tu vas dessiner ta réponse, sans écrire ta question.|You’ll draw your answer, without writing your question.
+1908|Un croquis express|A quick sketch
+1909|Un joueur a peut-être changé de question… écoute bien les réponses.|A player may have switched questions… listen closely to the answers.
+1910|Un patient zéro se cache parmi vous. Entre les manches, il contaminera quelqu’un en secret.|A patient zero is hiding among you. Between rounds, they’ll secretly infect someone.
+1911|Voir l’exemple d’un autre mode|See another mode’s example
+1912|pour le patient zéro, par contaminé jamais démasqué|for patient zero, per infected player never unmasked
+1913|si tu votes « Aucun intrus » quand il n’y en a pas|if you vote “No intruder” when there are none
+1914|{m} min|{m} min
+1915|{m} min {s}|{m} min {s}
+1916|{name} quitte la partie.|{name} leaves the game.
+1917|Éliminé au vote|Voted out
+1918|Éliminé la nuit|Eliminated at night
+1919|Au vote, « Aucun intrus » est une réponse possible.|When voting, “No intruder” is a valid answer.
+1920|Chacun répond|Everyone answers
+1921|La nuit tombe|Night falls
+1922|Tout le monde|Everyone
+1923|Voir un exemple|See an example
+1924|A sauté à l’égalité|Blew at the tie
+1925|Agrandit la meute|Grows the pack
+1926|Aident à démasquer la meute|Help unmask the pack
+1927|Alchimiste : tes potions|Alchemist: your potions
+1928|Au début de la partie, lie deux joueurs. Si l’un est éliminé, l’autre le suit aussitôt.|At the start of the game, link two players. If one is eliminated, the other follows at once.
+1929|Au lieu de l’éliminer, elle rejoint la meute. Une seule fois.|Instead of being eliminated, they join the pack. Once only.
+1930|Bluff, nuits et éliminations.|Bluffs, nights and eliminations.
+1931|Camp de la Meute|Pack’s side
+1932|Camp de la majorité|Majority’s side
+1933|Cette nuit, un joueur est tombé.|Tonight, one player fell.
+1934|Cette nuit, {n} joueurs sont tombés.|Tonight, {n} players fell.
+1935|Chaque nuit, choisis un joueur : tu découvres s’il fait partie de la meute.|Each night, choose a player: you find out whether they’re in the pack.
+1936|Chaque nuit, désigne un joueur : il commence le vote suivant avec une voix contre lui.|Each night, name a player: they start the next vote with one vote against them.
+1937|Chaque nuit, protège un joueur : la meute ne peut pas l’éliminer. Jamais deux nuits de suite le même.|Each night, protect a player: the pack can’t eliminate them. Never the same one two nights in a row.
+1938|Connaît un innocent|Knows an innocent
+1939|C’était l’Innocent : il reste en jeu, mais ne votera plus.|It was the Innocent: they stay in the game but can’t vote anymore.
+1940|Deux potions|Two potions
+1941|Dont 1 voix du Délateur contre {name}.|Including 1 vote from the Informer against {name}.
+1942|Délateur : qui désignes-tu ?|Informer: who do you point at?
+1943|Dépistages|Screenings
+1944|Désigne un suspect|Points at a suspect
+1945|Empoisonné|Poisoned
+1946|Emporter ce joueur|Take this player down
+1947|Emporté par le Vengeur|Taken by the Avenger
+1948|En cas d’égalité au vote, c’est toi qui es éliminé, sans revote.|If the vote is tied, you’re the one eliminated, with no revote.
+1949|Explication|Explanation
+1950|Facultatif. Chaque rôle est donné en secret à un joueur.|Optional. Each role is secretly given to one player.
+1951|Gardien : qui protèges-tu cette nuit ?|Guardian: who do you protect tonight?
+1952|Gracié une fois|Spared once
+1953|Il commencera le prochain vote avec une voix contre lui.|They’ll start the next vote with one vote against them.
+1954|Invisible pour l’Oracle|Invisible to the Oracle
+1955|Joue seul|Plays alone
+1956|Jouent avec la meute|Play with the pack
+1957|Jouent pour eux-mêmes|Play for themselves
+1958|La meute a attaqué… mais sa victime a résisté !|The pack attacked… but its victim held on!
+1959|La meute a attaqué… mais sa victime a été sauvée !|The pack attacked… but its victim was saved!
+1960|La meute a recruté un nouveau membre !|The pack recruited a new member!
+1961|La première attaque de la meute ne t’élimine pas.|The pack’s first attack doesn’t eliminate you.
+1962|La première nuit, tu découvres le prénom d’un joueur qui n’est pas dans la meute.|On the first night, you learn the name of a player who isn’t in the pack.
+1963|Le Bouffon a gagné son pari : +5 points !|The Jester won the bet: +5 points!
+1964|Le Doyen|The Elder
+1965|Le Délateur|The Informer
+1966|Le Délateur désigne {name} : une voix contre lui au prochain vote.|The Informer points at {name}: one vote against them at the next vote.
+1967|Le Fusible|The Fuse
+1968|Le Gardien|The Guardian
+1969|Le Marieur|The Matchmaker
+1970|Le Recruteur|The Recruiter
+1971|Le Sage|The Sage
+1972|Le Témoin|The Witness
+1973|Le Vengeur|The Avenger
+1974|Le Vengeur emporte {name} !|The Avenger takes {name} down!
+1975|Le bilan de l’épidémie|The outbreak report
+1976|Lie deux destins|Links two fates
+1977|Lie deux joueurs|Link two players
+1978|Lier ces deux joueurs|Link these two players
+1979|Lire les règles|Read the rules
+1980|L’Innocent|The Innocent
+1981|L’Ombre|The Shadow
+1982|L’épidémie s’est propagée…|The outbreak spread…
+1983|Ne part jamais seul|Never goes alone
+1984|Négatif|Negative
+1985|Oracle : qui veux-tu sonder ?|Oracle: who do you want to probe?
+1986|Parti avec son âme liée|Left with their linked soul
+1987|Pas {name} : tu l’as protégé la nuit dernière.|Not {name}: you protected them last night.
+1988|Plus de place pour ce rôle : ajoute des joueurs ou retire un rôle.|No room for this role: add players or remove a role.
+1989|Positif|Positive
+1990|Potion de poison|Poison potion
+1991|Potion de poison : touche un joueur pour l’éliminer, ou rien.|Poison potion: tap a player to eliminate them, or nothing.
+1992|Potion de vie|Life potion
+1993|Protège la nuit|Protects at night
+1994|Quand tu es éliminé, de jour comme de nuit, tu emportes aussitôt un joueur de ton choix.|When you’re eliminated, day or night, you immediately take a player of your choice down with you.
+1995|Recruter la victime|Recruit the victim
+1996|Résiste une fois|Survives once
+1997|Rôles spéciaux|Special roles
+1998|Saute en cas d’égalité|Blows on a tie
+1999|Sauve la victime de la meute cette nuit, quelle qu’elle soit.|Saves the pack’s victim tonight, whoever it is.
+2000|Si le vote te désigne, ton rôle est révélé et tu restes en jeu… mais tu ne votes plus.|If the vote picks you, your role is revealed and you stay in the game… but you can’t vote anymore.
+2001|Si l’un est éliminé, l’autre le suit aussitôt. Ils le découvriront en revoyant leur carte.|If one is eliminated, the other follows at once. They’ll find out when they look at their card again.
+2002|Sonde un joueur chaque nuit|Probes a player each night
+2003|Sonder|Probe
+2004|Ta voix compte double au vote du jour.|Your vote counts double in the day vote.
+2005|Ton destin est lié à {name} : si l’un tombe, l’autre aussi.|Your fate is linked to {name}: if one falls, so does the other.
+2006|Tu as été gracié : tu ne votes plus.|You were spared: you no longer vote.
+2007|Tu fais partie de la meute, mais l’Oracle et le Témoin te voient comme un joueur de la majorité.|You’re part of the pack, but the Oracle and the Witness see you as a majority player.
+2008|Tu fais partie de la meute. Une fois dans la partie, la nuit, tu peux recruter la victime au lieu de l’éliminer : elle rejoint la meute.|You’re part of the pack. Once per game, at night, you can recruit the victim instead of eliminating them: they join the pack.
+2009|Tu joues seul. Si le vote du jour t’élimine, tu gagnes 5 points. La partie continue sans toi.|You play alone. If the day vote eliminates you, you win 5 points. The game goes on without you.
+2010|Tu peux te protéger toi-même.|You can protect yourself.
+2011|Témoin : un joueur de confiance|Witness: a trusted player
+2012|Une potion de vie : sauve la victime de la meute cette nuit, quelle qu’elle soit. Une potion de poison : élimine le joueur de ton choix. Chacune ne sert qu’une fois.|A life potion: saves the pack’s victim tonight, whoever it is. A poison potion: eliminates the player of your choice. Each works only once.
+2013|Veut être éliminé|Wants to be voted out
+2014|Voir l’exemple interactif|See the interactive example
+2015|Voix double|Double vote
+2016|{name} a été empoisonné.|{name} was poisoned.
+2017|{name} est gracié !|{name} is spared!
+2018|{name} fait partie de la meute !|{name} is in the pack!
+2019|{name} n’est pas dans la meute.|{name} isn’t in the pack.
+2020|{name} suit son âme liée.|{name} follows their linked soul.
+2021|{name} était le Vengeur : qui emporte-t-il ?|{name} was the Avenger: who do they take down?
+2022|Égalité : le Fusible saute !|Tie: the Fuse blows!
+2023|Épidémie stoppée !|Outbreak stopped!
+2024|Cadeaux faits main et grands repas.|Handmade gifts and big family meals.
+2025|Chasse aux œufs, cloches et chocolat.|Egg hunts, bells and chocolate.
+2026|Fête des mères et des pères|Mother’s & Father’s Day
+2027|Gratuite du {from} au {to}|Free from {from} to {to}
+2028|Nouvelle année|New Year
+2029|Nouvelles collections à venir|New collections coming soon
+2030|Petits mots, dîners et cœurs en chocolat.|Love notes, dinners and chocolate hearts.
+2031|Pistes, raclettes et chocolats chauds au chalet.|Slopes, raclette and hot chocolate in the chalet.
+2032|Pâques|Easter
+2033|Retour à la partie|Back to the game
+2034|Résolutions, galette des rois et soldes d’hiver.|Resolutions, king cake and winter sales.
+2035|Saint-Valentin|Valentine’s Day
+2036|Ski & montagne|Ski & mountains
+2037|Tous les packs de la collection, moins cher qu’à l’unité.|Every pack in the collection, cheaper than buying them one by one.
+2038|Toute la collection|The whole collection
+2039|(dessin)|(drawing)
+2040|Astronaute !|An astronaut!
+2041|Astuce d’intrus : donne une réponse qui colle aux deux questions.|Intruder tip: give an answer that fits both questions.
+2042|Au cinéma|At the cinema
+2043|Avec Max, choisissez votre victime.|With Max, choose your victim.
+2044|Ben quoi ? Ils savent tout ce qui se passe en ville !|What? They know everything going on in town!
+2045|Ben… ça arrive, d’éternuer quand on se fait gronder !|Well… it happens, sneezing while you get told off!
+2046|Bien joué : ta réponse collait aux deux questions.|Well played: your answer fitted both questions.
+2047|Bien trouvé ! Qui emportes-tu dans ta chute ?|Got it! Who are you taking down with you?
+2048|Chacun revoit sa carte, à tour de rôle. Le contaminé découvre la question du virus… et joue désormais pour lui. Les autres voient la même question qu’avant.|Everyone looks at their card again, one by one. The infected player discovers the virus question… and now plays for it. The others see the same question as before.
+2049|Chez le dentiste|At the dentist's
+2050|Choisis quelqu’un qui pourra bluffer facilement : s’il n’est pas démasqué, tu gagnes un point de plus.|Pick someone who can bluff easily: if they aren't caught, you score one more point.
+2051|Choisis ton camp pour cet exemple|Pick your side for this example
+2052|C’est logique, non ?|Makes sense, right?
+2053|De la crème solaire|Sunscreen
+2054|Des bouchons d’oreilles|Earplugs
+2055|Des boutons de manchette|Cufflinks
+2056|Des chaussures vernies|Patent leather shoes
+2057|Des escarpins|High heels
+2058|Des guimauves|Marshmallows
+2059|Des huîtres|Oysters
+2060|Des pâtes… euh, un rôti !|Pasta… er, a roast!
+2061|Devenir invisible|Turning invisible
+2062|Démasqué !|Caught!
+2063|En mangeant du tiramisu|While eating tiramisu
+2064|En mettant du mascara|While putting on mascara
+2065|Entre les manches : la contamination|Between rounds: the infection
+2066|Et toi, « {answer} » ? C’est louche aussi…|And you, “{answer}”? That’s fishy too…
+2067|Et « {answer} », Sam ? Bizarre aussi.|And “{answer}”, Sam? Weird too.
+2068|Euh… c’est pour dormir malgré les vagues !|Er… it’s to sleep despite the waves!
+2069|Euh… je change ma réponse.|Er… I’m changing my answer.
+2070|Euh… la piscine de la résidence, bien sûr !|Er… the building’s pool, of course!
+2071|Euh… un gâteau au petit-déj, c’est permis le dimanche !|Er… cake for breakfast is allowed on Sundays!
+2072|Euh… un masque ?|Er… a mask?
+2073|Hmm… je n’y crois pas trop, Sam.|Hmm… I don’t really buy it, Sam.
+2074|Hmm… les réponses des autres ne ressemblent pas à ce que tu aurais dit. Choisis bien la tienne !|Hmm… the others’ answers aren’t what you would have said. Choose yours carefully!
+2075|Il y avait 2 intrus : toi et Sam !|There were 2 intruders: you and Sam!
+2076|Inclus dans la collection, ou à l’unité|Included in the collection, or sold separately
+2077|Inclus dans ta collection|Included in your collection
+2078|Indice : les autres ont parlé de lampe torche, de sac de couchage et de guimauves…|Hint: the others talked about a torch, a sleeping bag and marshmallows…
+2079|Inès était innocente : la meute est passée inaperçue.|Inès was innocent: the pack went unnoticed.
+2080|Je cherche la piscine !|I look for the pool!
+2081|Je cherche la plage|I look for the beach
+2082|Je câline mon chat|I cuddle my cat
+2083|Je défais ma valise|I unpack my suitcase
+2084|Je file à la douche|I jump in the shower
+2085|Je me mets en pyjama|I put my pyjamas on
+2086|Je m’affale sur le lit|I flop onto the bed
+2087|Je réserve une excursion|I book a day trip
+2088|Je vote pour toi, c’est sûr.|I’m voting for you, for sure.
+2089|Je vous surveille tous.|I’m watching all of you.
+2090|J’enlève mes chaussures|I take my shoes off
+2091|J’ouvre le frigo|I open the fridge
+2092|La collection|Collection
+2093|La meute a choisi sa victime…|The pack has chosen its victim…
+2094|Le code du wifi|The wifi password
+2095|Le contaminé joue pour toi : s’il n’est pas démasqué, tu gagnes un point de plus.|The infected player plays for you: if they aren’t caught, you score one more point.
+2096|Le patient zéro reprend le téléphone et touche le prénom d’un joueur : celui-ci est contaminé.|Patient zero takes the phone and taps a player’s name: that player is infected.
+2097|Lire dans les pensées|Reading minds
+2098|Me téléporter|Teleporting
+2099|Mon bracelet VIP|My VIP wristband
+2100|Mon peignoir|My bathrobe
+2101|Mon peignoir !|My bathrobe!
+2102|Parler aux pigeons !|Talking to pigeons!
+2103|Pendant une dispute|During an argument
+2104|Pendant une minute de silence|During a minute’s silence
+2105|Pendant une photo de groupe|During a group photo
+2106|Personne ne sait qui a été contaminé : à vous de repérer qui a changé de discours !|Nobody knows who was infected: spot who has changed their tune!
+2107|Personne n’a parlé de ça, Sam !|Nobody mentioned that, Sam!
+2108|Pompier|Firefighter
+2109|Pour ne pas rater le lever du soleil !|So I don’t miss the sunrise!
+2110|Pour pimenter encore plus la soirée, ajoute des rôles secrets : choisis « Avec rôles » ou « Surprise » à l’étape « Qui joue contre qui ? ».|To spice up the evening even more, add secret roles: choose “With roles” or “Surprise” at the “Who plays against whom?” step.
+2111|Pour pimenter encore plus la soirée, ajoute des rôles spéciaux (Oracle, Gardien, Alchimiste…) à l’étape « La Meute ».|To spice up the evening even more, add special roles (Oracle, Guardian, Alchemist…) at “The Pack” step.
+2112|Quand le prof te gronde|When the teacher tells you off
+2113|Quand on se fait gronder|When you’re being told off
+2114|Que fais-tu en premier en arrivant en vacances ?|What’s the first thing you do when you arrive on holiday?
+2115|Que fais-tu en premier en rentrant chez toi ?|What’s the first thing you do when you get home?
+2116|Que manges-tu un lundi soir ?|What do you eat on a Monday night?
+2117|Que portes-tu pour un mariage ?|What do you wear to a wedding?
+2118|Que portes-tu pour une soirée déguisée ?|What do you wear to a costume party?
+2119|Quel animal aimerais-tu avoir à la maison ?|Which animal would you like to have at home?
+2120|Quel animal te ferait fuir en courant ?|Which animal would make you run away?
+2121|Quel est le pire moment pour avoir le fou rire ?|What’s the worst moment to get the giggles?
+2122|Quel est le pire moment pour éternuer ?|What’s the worst moment to sneeze?
+2123|Quel est ton dessert préféré ?|What’s your favourite dessert?
+2124|Quel est ton petit-déjeuner idéal ?|What’s your ideal breakfast?
+2125|Quel est ton plat de fête préféré ?|What’s your favourite holiday dish?
+2126|Quel métier rêvais-tu de faire enfant ?|What job did you dream of as a kid?
+2127|Quel super-pouvoir aimerais-tu avoir ?|Which superpower would you like to have?
+2128|Quelque chose de très coloré|Something really colourful
+2129|Quelqu’un a changé de discours depuis la manche 1…|Someone has changed their tune since round 1…
+2130|Quoi ? On est très bien en peignoir !|What? A bathrobe is super comfy!
+2131|Quoi ? Ça fait peur, un crocodile, non ?|What? A crocodile is scary, isn’t it?
+2132|Qu’emportes-tu pour un voyage en avion ?|What do you take on a plane trip?
+2133|Qu’emportes-tu pour un week-end au ski ?|What do you take for a ski weekend?
+2134|Qu’emportes-tu pour une nuit chez des amis ?|What do you take for a night at friends’ place?
+2135|Qu’emportes-tu pour une nuit en camping ?|What do you take for a night of camping?
+2136|Qu’emportes-tu pour une nuit à l’hôtel ?|What do you take for a night in a hotel?
+2137|Qu’emportes-tu sur une île déserte ?|What do you take to a desert island?
+2138|Qu’emportes-tu à un festival de musique ?|What do you take to a music festival?
+2139|Sam n’a jamais su qu’il était l’intrus : sa réponse l’a trahi.|Sam never knew he was the intruder: his answer gave him away.
+2140|Sam se trahit sans le savoir : en Aveugle, il ignore toujours qu’il est l’intrus.|Sam gives himself away without knowing it: in Blind mode, he still doesn’t know he’s the intruder.
+2141|Sam, ta réponse ne colle pas du tout.|Sam, your answer doesn’t fit at all.
+2142|Seulement {n} voix contre toi : il en fallait {need}.|Only {n} votes against you: {need} were needed.
+2143|Super-héros|Superhero
+2144|Surprise : c’était toi l’intrus, sans le savoir !|Surprise: you were the intruder without knowing it!
+2145|Surprise : la question de la majorité n’est pas la tienne. C’est toi l’intrus ! Défends-toi sans te trahir.|Surprise: the majority question isn’t yours. You’re the intruder! Defend yourself without giving yourself away.
+2146|Ta question est différente de celle des autres, et tu le sais. Bluffe pour passer inaperçu !|Your question is different from the others’, and you know it. Bluff to go unnoticed!
+2147|Ta réponse a semé le doute : des voix sont parties sur toi.|Your answer raised doubts: some votes went to you.
+2148|Ta réponse colle mal à la question : les autres vont te trouver suspect !|Your answer doesn’t really fit the question: the others will find you suspicious!
+2149|Ta réponse t’a trahi. Mais il te reste ton Dernier Souffle !|Your answer gave you away. But you still have your Last Breath!
+2150|Ton complice : {name}|Your accomplice: {name}
+2151|Tout le monde ferme les yeux.|Everyone closes their eyes.
+2152|Toutes les réponses se ressemblent… quelqu’un bluffe bien.|All the answers look alike… someone’s bluffing well.
+2153|Tu as 15 secondes : devine la question de la majorité. Si tu trouves, tu emportes quelqu’un avec toi !|You have 15 seconds: guess the majority question. If you get it, you take someone down with you!
+2154|Tu connais la question de la majorité ? Non ! Choisis une réponse qui pourrait coller aux deux questions.|Do you know the majority question? No! Pick an answer that could fit both questions.
+2155|Tu connais ton complice : votez ensemble contre un innocent pour détourner les soupçons.|You know your accomplice: vote together against an innocent player to divert suspicion.
+2156|Tu es dans la majorité : démasque la meute.|You’re in the majority: unmask the pack.
+2157|Tu es dans la majorité : démasque l’intrus.|You’re in the majority: unmask the intruder.
+2158|Tu es démasqué !|You’ve been caught!
+2159|Tu es le patient zéro : contamine les autres en secret.|You’re patient zero: secretly infect the others.
+2160|Tu es le patient zéro : touche le prénom du joueur à contaminer.|You’re patient zero: tap the name of the player to infect.
+2161|Tu es le patient zéro. Entre les manches, c’est toi qui contamineras un joueur en secret.|You’re patient zero. Between rounds, you’ll secretly infect a player.
+2162|Tu es l’intrus, et tu ne le découvriras qu’à la fin.|You’re the intruder, and you’ll only find out at the end.
+2163|Tu es l’intrus… sans le savoir au début.|You’re the intruder… without knowing it at first.
+2164|Tu es l’un des intrus… mais combien êtes-vous ?|You’re one of the intruders… but how many of you are there?
+2165|Tu es sain : trouve le patient zéro.|You’re healthy: find patient zero.
+2166|Tu fais partie de la meute !|You’re part of the pack!
+2167|Tu fais partie de la meute : élimine les autres sans te faire prendre.|You’re part of the pack: eliminate the others without getting caught.
+2168|Tu ne le sais pas encore, mais ta question est différente de celle des autres… Écoute bien leurs réponses.|You don’t know it yet, but your question is different from the others’… Listen carefully to their answers.
+2169|Tu ne le sais pas, mais ta question est différente de celle des autres… et en Aveugle, tu ne le découvriras qu’à la fin !|You don’t know it, but your question is different from the others’… and in Blind mode, you’ll only find out at the end!
+2170|Tu ne sais toujours pas que tu es l’intrus… mais ta réponse détonne peut-être.|You still don’t know you’re the intruder… but your answer might stand out.
+2171|Tu perds une vie. La partie suivante commence avec ces vies.|You lose a life. The next game starts with these lives.
+2172|Tu t’en sors !|You got away with it!
+2173|Un anti-moustique|Mosquito repellent
+2174|Un bon livre|A good book
+2175|Un briquet|A lighter
+2176|Un chapeau|A hat
+2177|Un chapeau élégant|A smart hat
+2178|Un chat|A cat
+2179|Un chien|A dog
+2180|Un costume|A suit
+2181|Un costume trois-pièces|A three-piece suit
+2182|Un couteau suisse|A Swiss army knife
+2183|Un crocodile !|A crocodile!
+2184|Un gratin dauphinois|Potato gratin
+2185|Un hamster|A hamster
+2186|Un joli bracelet|A pretty bracelet
+2187|Un lapin nain|A dwarf rabbit
+2188|Un masque de pirate|A pirate eye patch
+2189|Un nœud papillon|A bow tie
+2190|Un oreiller moelleux|A fluffy pillow
+2191|Un ours|A bear
+2192|Un perroquet|A parrot
+2193|Un requin|A shark
+2194|Un réveil|An alarm clock
+2195|Un sac de couchage|A sleeping bag
+2196|Un serpent|A snake
+2197|Une araignée géante|A giant spider
+2198|Une belle chemise|A nice shirt
+2199|Une brosse à dents|A toothbrush
+2200|Une bûche glacée|An ice-cream yule log
+2201|Une canne à pêche|A fishing rod
+2202|Une cape de super-héros|A superhero cape
+2203|Une cravate|A tie
+2204|Une dinde aux marrons|Turkey with chestnuts
+2205|Une enceinte pour faire la fête|A speaker to party
+2206|Une lampe torche|A torch
+2207|Une montre|A watch
+2208|Une montre élégante|A smart watch
+2209|Une perruque fluo|A neon wig
+2210|Une pochette assortie|A matching pocket square
+2211|Une robe de soirée|An evening dress
+2212|Une robe longue|A long dress
+2213|Une tente|A tent
+2214|Une trousse de toilette|A toiletry bag
+2215|Une veste à paillettes|A sequinned jacket
+2216|Voir la fin|See the ending
+2217|Voler|Flying
+2218|Vote aussi : qui accuses-tu pour détourner les soupçons ?|Vote too: who do you accuse to divert suspicion?
+2219|Vous manquez d’imagination !|You lot lack imagination!
+2220|Vétérinaire|Vet
+2221|ton dessin|your drawing
+2222|un gâteau|a cake
+2223|{name} a découvert ta question en revoyant sa carte. Écoute sa réponse…|{name} discovered your question when looking at their card again. Listen to their answer…
+2224|{name} est contaminé ! Il découvrira ta question en revoyant sa carte.|{name} is infected! They’ll discover your question when looking at their card again.
+2225|{n} voix contre toi : la majorité t’a eu.|{n} votes against you: the majority got you.
+2226|« {answer} » ? Bizarre, non ?|“{answer}”? Weird, right?
+2227|« {answer} » ? Drôle d’idée…|“{answer}”? Funny idea…
+2228|« {answer} » ? Ça n’a aucun rapport !|“{answer}”? That has nothing to do with it!
+2229|« {answer} », Inès ? Pour quoi faire ?|“{answer}”, Inès? What for?
+2230|« {answer} », Max ? Pour une fête ?|“{answer}”, Max? For a celebration?
+2231|À toi de te défendre :|Your turn to defend yourself:
+2232|À une blague nulle|At a lame joke
+2233|Être pompier|Being a firefighter
+2234|Les Initiés|The Insiders
+2235|Les Sains|The Healthy
+2236|L’Intrus|The Intruder
+2237|Les Intrus|The Intruders
+2238|Rejouer dans l’autre camp|Play again on the other side
+2239|{n} membre de la Meute se cache parmi vous.|{n} Pack member is hiding among you.
+2240|{n} membres de la Meute se cachent parmi vous.|{n} Pack members are hiding among you.
+2241|Astuce de la Meute : donne une réponse qui colle aux deux questions.|Pack tip: give an answer that fits both questions.
+2242|Max a voté contre Sam pour paraître innocent. Il reste 1 membre de la Meute.|Max voted against Sam to look innocent. 1 Pack member is left.
+2243|Tout le monde touche l’écran à son tour, Meute comprise : impossible de deviner qui en fait partie.|Everyone taps the screen in turn, the Pack included: no way to guess who’s in it.
+2244|Vous êtes 2 dans la Meute sur 3 joueurs : la Meute est aussi nombreuse que les Initiés !|You’re 2 in the Pack out of 3 players: the Pack is as big as the Insiders!
+2245|Meute de {n}|Pack of {n}
+2246|{n} membre de la Meute en jeu|{n} Pack member in play
+2247|{n} membres de la Meute en jeu|{n} Pack members in play
+2248|Camp gagnant : 3 points par survivant, 1 par éliminé. +1 par vote juste contre un membre de la Meute. +2 pour un Dernier Souffle réussi.|Winning side: 3 points per survivor, 1 per eliminated player. +1 per correct vote against a Pack member. +2 for a successful Last Breath.
+2249|La Meute est aussi nombreuse que les Initiés.|The Pack is now as big as the Insiders.
+2250|La Meute joue contre les Initiés sur plusieurs manches. Le jour, on vote ; la nuit, la Meute frappe. Dès 4 joueurs.|The Pack plays against the Insiders over several rounds. By day, everyone votes; by night, the Pack strikes. From 4 players.
+2251|Les membres de la Meute se connaissent. Les Initiés savent seulement combien ils sont.|Pack members know each other. The Insiders only know how many there are.
+2252|Un membre de la Meute éliminé a droit à son Dernier Souffle : 15 secondes pour deviner la question de la majorité. S’il la trouve, il entraîne un joueur dans sa chute.|An eliminated Pack member gets a Last Breath: 15 seconds to guess the majority’s question. If they get it, they take a player down with them.
+2253|Combien de joueurs dans la Meute ?|How many players in the Pack?
+2254|Les Initiés savent seulement combien de membres de la Meute se cachent parmi eux.|The Insiders only know how many Pack members are hiding among them.
+2255|Le calendrier des saisons|The seasons calendar
+2256|{n} saison disponible|{n} season available
+2257|{n} saisons disponibles|{n} seasons available
+2258|{n} à venir|{n} coming soon
+2259|Gratuite en saison|Free in season
+2260|Dans l’ordre du calendrier|In calendar order
+2261|Meilleure affaire|Best deal
+2262|Aussi inclus dans « Tout débloquer »|Also included in “Unlock everything”
+2263|Bientôt dans la collection|Coming soon to this collection
+2264|Les 6 modes (Normal, Chaos, Blitz, Survie, Aveugle, Virus), jusqu’à 16 joueurs, les 11 rôles, l’équilibrage et le rééquilibrage, le vote secret, la revanche, les passeports, le bilan de soirée, les 244 paires du pack Classique et la collection de la saison en cours.|All 6 modes (Normal, Chaos, Blitz, Survival, Blind, Virus), up to 16 players, the 11 roles, balancing and rebalancing, the secret vote, Revenge, passports, the evening recap, the 244 pairs of the Classic pack and the current season’s collection.

@@ -1,0 +1,404 @@
+@eu
+101|Itsu modua
+102|Galdera sekretua
+103|Inork ez du galdera ikusiko bozketaren aurretik.
+104|Ezkutuan geratzen da bozketa amaitu arte.
+105|Fidatu erantzunez eta eztabaidaz bakarrik. Sartzaileek berek ere ez dakite sartzaile direnik.
+106|Mendekua aktibo: agerian utzitako susmagileek asmatzen saia daitezke.
+107|Etenaldia
+108|Salatu, defendatu, arrazoitu zuen erantzunak. Bozkatu prest zaudetenean.
+109|Denbora amaitu da: bozketara.
+110|Bozketara joan
+111|Jarraitu
+112|Nire galdera berriro ikusi
+113|Nork nahi du bere galdera berriro ikusi?
+114|Bakarrik begiratzen du, besteek ez.
+115|Utzi
+116|Zure galdera berriro ikusi
+117|Nire txartela berriro ikusi
+118|Ukitu zure txartela berriro ikusteko.
+119|Ados, ezkutatu
+120|zu
+121|Susmagilea
+122|Inor ez da sartzailea
+123|Gehienez {n} susmagile.
+124|Berretsi: sartzailerik ez
+125|Salatu
+126|Taldeko bozketa
+127|Nor zegoen gaitik kanpo?
+128|Botoa {i} / {n}
+129|Bozketa sekretua · pasa telefonoa honi:
+130|Inork ez du zure botoa ikusiko.
+131|Botoa gordeta
+132|Itzuli telefonoa.
+133|Aukeratu zure susmagileak
+134|Aukeratu zure susmagilea
+135|Boto batek bikoitza balio du: Alkatearenak.
+136|Abstenitzen naiz
+137|Nire botoa berretsi
+138|Mendekua {i} / {n}
+139|Mendekua
+140|Agerian utzia
+141|Azken aukera
+142|{name}, zein zen besteen galdera?
+143|Nola erantzun
+144|Ozen
+145|Idatziz
+146|Zure apustua
+147|Uste dut hau zela…
+148|Esan zure apustua ozen. Taldeak erabakiko du agerian jarri ondoren.
+149|Apustua eginda
+150|Mendekuaren epaia
+151|Gehiengoaren galdera hau zen
+152|Taldeak erabakitzen du: nahikoa hurbil dago apustua?
+153|Ahozko erantzuna
+154|Huts
+155|Asmatuta
+156|{n}. jokalaria
+157|Aukeratu galderak dituen pakete desblokeatu bat gutxienez.
+158|Arauak
+159|Nor ari da jokatzen?
+160|Jokalariak
+161|{min}tik {max}ra
+162|Jokalari kopurua
+163|Aldatu {name}(r)en avatarra
+164|{n}. jokalariaren izena
+165|Ausazko avatarrak
+166|Izenak eta avatarrak telefono honetan geratzen dira hurrengorako.
+167|Jarraitu
+168|Aukeratu zure avatarra
+169|{n}. avatarra (hartuta, trukatu egingo da)
+170|{n}. avatarra
+171|Dagoeneko hartuta dagoen avatarra beste jokalariarekin trukatzen da.
+172|Itxi
+173|Normala
+174|Oinarrizko jokoa.
+175|Sartzaile kopurua iragartzen da. Erraza eta azkarra.
+176|Kaosa
+177|Zenbat sartzaile? Misterioa.
+178|Agian bat ere ez, agian batzuk. «Sartzailerik ez» erantzun baliozkoa bihurtzen da.
+179|Blitz
+180|Dena azkar doa.
+181|5 segundo erantzuteko, 20 eztabaidatzeko. Doigarria.
+182|Biziraupena
+183|3 bizitza bakoitzak.
+184|Jarraian jokatzen diren partida sorta. Azken bizirauleak irabazten du.
+185|Salatu segurtasun-sarerik gabe.
+186|Gehiengoaren galdera ez da inoiz erakusten bozketaren aurretik. Erantzunek eta eztabaidak bakarrik balio dute.
+187|Sartzaileak kutsatu egiten du.
+188|Hasieran sartzaile bakarra. Txanden artean, bere galdera ezkutuan pasatzen du. 5 jokalaritik aurrera.
+189|Zein modu?
+190|Joko modua
+191|Rola duten sartzaileak
+192|Badakite sartzaileak direla.
+193|Ikertzaileak
+194|Gehiengoari laguntzen diote.
+195|Bakartiak
+196|Beren kabuz jokatzen dute.
+197|Aldea ezkutuan aukeratzen du.
+198|sartzaileak: 0tik {max}ra, ausaz
+199|{n} sartzaile
+200|{count} sartzaile
+@eo
+101|Blinda reĝimo
+102|Sekreta demando
+103|Neniu vidos la demandon antaŭ la voĉdono.
+104|Ĝi restas kaŝita ĝis post la voĉdono.
+105|Fidu nur la respondojn kaj la diskuton. Eĉ la entruduloj ne scias, ke ili estas tiaj.
+106|Venĝo ŝaltita: malkaŝitaj suspektatoj povas provi diveni ĝin.
+107|Paŭzo
+108|Akuzu, defendu vin, pravigu viajn respondojn. Voĉdonu, kiam vi pretas.
+109|La tempo finiĝis: al la voĉdono.
+110|Al la voĉdono
+111|Daŭrigi
+112|Revidi mian demandon
+113|Kiu volas revidi sian demandon?
+114|Ri rigardas sola, ĉiuj aliaj forrigardas.
+115|Nuligi
+116|Revidi vian demandon
+117|Revidi mian karton
+118|Tuŝetu por revidi vian karton.
+119|Bone, kaŝi ĝin
+120|vi
+121|Suspektato
+122|Neniu estas entrudulo
+123|Maksimume {n} suspektatoj.
+124|Konfirmi: neniu entrudulo
+125|Akuzi
+126|Grupa voĉdono
+127|Kiu estis ekster la temo?
+128|Voĉdono {i} / {n}
+129|Sekreta voĉdono · donu la telefonon al
+130|Neniu vidos vian voĉdonon.
+131|Voĉdono konservita
+132|Redonu la telefonon.
+133|Elektu viajn suspektatojn
+134|Elektu vian suspektaton
+135|Unu voĉdono kalkuliĝas duoble: tiu de la Urbestro.
+136|Mi sindetenas
+137|Konfirmi mian voĉdonon
+138|Venĝo {i} / {n}
+139|Venĝo
+140|Malkaŝita
+141|Lasta ŝanco
+142|{name}, kio estis la demando de la aliaj?
+143|Kiel respondi
+144|Laŭte
+145|Skribe
+146|Via diveno
+147|Mi pensas, ke ĝi estis…
+148|Diru vian divenon laŭte. La grupo juĝos post la malkaŝo.
+149|Diveno farita
+150|Verdikto de la venĝo
+151|La demando de la plimulto estis
+152|La grupo decidas: ĉu la diveno estas sufiĉe proksima?
+153|Parola respondo
+154|Maltrafis
+155|Ĝuste
+156|Ludanto {n}
+157|Elektu almenaŭ unu malŝlositan pakon, kiu enhavas demandojn.
+158|Reguloj
+159|Kiu ludas?
+160|Ludantoj
+161|De {min} ĝis {max}
+162|Nombro de ludantoj
+163|Ŝanĝi la avataron de {name}
+164|Antaŭnomo de ludanto {n}
+165|Hazardaj avataroj
+166|Nomoj kaj avataroj restas en ĉi tiu telefono por la venonta fojo.
+167|Daŭrigi
+168|Elektu vian avataron
+169|Avataro {n} (okupita, estos interŝanĝita)
+170|Avataro {n}
+171|Jam okupita avataro estas interŝanĝata kun la alia ludanto.
+172|Fermi
+173|Normala
+174|La baza ludo.
+175|La nombro de entruduloj estas anoncata. Simple kaj rapide.
+176|Kaoso
+177|Kiom da entruduloj? Mistero.
+178|Eble neniu, eble pluraj. „Neniu entrudulo“ fariĝas valida respondo.
+179|Blitz
+180|Ĉio iras rapide.
+181|5 sekundoj por respondi, 20 por debati. Agordebla.
+182|Postvivado
+183|Po 3 vivoj.
+184|Serio da ludoj unu post la alia. Venkas la lasta postvivanto.
+185|Akuzu sen sekurreto.
+186|La demando de la plimulto neniam montriĝas antaŭ la voĉdono. Nur la respondoj kaj la diskuto gravas.
+187|La entrudulo infektas.
+188|Komence nur unu entrudulo. Inter la raŭndoj, ri sekrete transdonas sian demandon. Ekde 5 ludantoj.
+189|Kiu reĝimo?
+190|Luda reĝimo
+191|Entruduloj kun rolo
+192|Ili scias, ke ili estas entruduloj.
+193|Enketistoj
+194|Ili helpas la plimulton.
+195|Solludantoj
+196|Ili ludas por si mem.
+197|Elektas flankon sekrete.
+198|entruduloj: de 0 ĝis {max}, hazarde
+199|{n} entrudulo
+200|{count} entruduloj
+@fo
+101|Blindur háttur
+102|Loyniligur spurningur
+103|Eingin sær spurningin áðrenn atkvøðugreiðsluna.
+104|Hann er fjaldur til eftir atkvøðugreiðsluna.
+105|Lítið bert á svarini og orðaskiftið. Ikki eingang átrokararnir vita, at teir eru tað.
+106|Hevnd tendrað: avdúkaðir grunaðir kunnu royna at gita hann.
+107|Steðga
+108|Skuldsetið, verjið tykkum, grundgevið fyri svarunum. Atkvøðið, tá ið tit eru klár.
+109|Tíðin er úti: til atkvøðugreiðslu.
+110|Far til atkvøðugreiðslu
+111|Halt fram
+112|Sí mín spurning aftur
+113|Hvør vil síggja sín spurning aftur?
+114|Viðkomandi hyggur einsamallur, hinir hyggja burtur.
+115|Angra
+116|Sí tín spurning aftur
+117|Sí mítt kort aftur
+118|Trýst fyri at síggja títt kort aftur.
+119|Í lagi, fjal tað
+120|tú
+121|Grunaður
+122|Eingin er átrokari
+123|Í mesta lagi {n} grunaðir.
+124|Vátta: eingin átrokari
+125|Skulda
+126|Bólkaatkvøðugreiðsla
+127|Hvør var uttan fyri evnið?
+128|Atkvøða {i} / {n}
+129|Loynilig atkvøðugreiðsla · gev telefonina til
+130|Eingin sær tína atkvøðu.
+131|Atkvøða goymd
+132|Lat telefonina aftur.
+133|Vel tínar grunaðu
+134|Vel tín grunaða
+135|Ein atkvøða telur dupult: Borgarstjórans.
+136|Eg havi meg aftur
+137|Vátta mína atkvøðu
+138|Hevnd {i} / {n}
+139|Hevnd
+140|Avdúkaður
+141|Seinasti møguleiki
+142|{name}, hvør var spurningurin hjá hinum?
+143|Hvussu tú svarar
+144|Hart
+145|Skrivliga
+146|Títt git
+147|Eg haldi, at tað var…
+148|Sig títt git hart. Bólkurin dømir eftir avdúkingina.
+149|Gitt
+150|Dómur hevndarinnar
+151|Spurningur meirilutans var
+152|Bólkurin avger: er gitið nóg tætt?
+153|Munnligt svar
+154|Skeivt
+155|Rætt
+156|Spælari {n}
+157|Vel minst ein upplatnan pakka, sum hevur spurningar.
+158|Reglur
+159|Hvør spælir?
+160|Spælarar
+161|{min} til {max}
+162|Tal av spælarum
+163|Broyt avataran hjá {name}
+164|Fornavn hjá spælara {n}
+165|Tilvildarligir avatarar
+166|Nøvn og avatarar verða verandi á hesi telefonini til næstu ferð.
+167|Halt fram
+168|Vel tín avatar
+169|Avatar {n} (tikin, verður býttur)
+170|Avatar {n}
+171|Ein avatar, sum longu er tikin, verður býttur við hin spælaran.
+172|Lat aftur
+173|Vanligur
+174|Grundspælið.
+175|Talið av átrokarum verður kunngjørt. Einfalt og skjótt.
+176|Kaos
+177|Hvussu nógvir átrokarar? Tað er ein gáta.
+178|Kanska eingin, kanska fleiri. „Eingin átrokari“ verður eitt gilt svar.
+179|Blitz
+180|Alt gongur skjótt.
+181|5 sekund at svara, 20 at kjakast. Kann stillast.
+182|Yvirliving
+183|3 lív hvør.
+184|Ein røð av spælum í senn. Tann seinasti, ið yvirlivir, vinnur.
+185|Skuldsetið uttan trygdarnet.
+186|Spurningur meirilutans verður ongantíð vístur áðrenn atkvøðugreiðsluna. Bert svarini og orðaskiftið telja.
+187|Átrokarin smittar.
+188|Bert ein átrokari í byrjanini. Millum umførini gevur hann loyniliga sín spurning víðari. Frá 5 spælarum.
+189|Hvør háttur?
+190|Spælháttur
+191|Átrokarar við leikluti
+192|Teir vita, at teir eru átrokarar.
+193|Kannarar
+194|Teir hjálpa meirilutanum.
+195|Einkispælarar
+196|Teir spæla fyri seg sjálvar.
+197|Velur lið í loyndum.
+198|átrokarar: 0 til {max}, av tilvild
+199|{n} átrokari
+200|{count} átrokarar
+@fa
+101|حالت کور
+102|سؤال مخفی
+103|هیچ‌کس قبل از رأی‌گیری سؤال را نمی‌بیند.
+104|تا بعد از رأی‌گیری پنهان می‌ماند.
+105|فقط به جواب‌ها و بحث تکیه کنید. حتی نفوذی‌ها هم نمی‌دانند نفوذی‌اند.
+106|انتقام فعال است: مظنون‌های افشاشده می‌توانند حدسش بزنند.
+107|مکث
+108|متهم کنید، دفاع کنید، جواب‌هایتان را توجیه کنید. هر وقت آماده بودید رأی بدهید.
+109|وقت تمام شد: برویم سراغ رأی‌گیری.
+110|رفتن به رأی‌گیری
+111|ادامه
+112|دوباره دیدن سؤالم
+113|چه کسی می‌خواهد سؤالش را دوباره ببیند؟
+114|خودش تنهایی نگاه می‌کند، بقیه نگاه نمی‌کنند.
+115|لغو
+116|دوباره دیدن سؤالت
+117|دوباره دیدن کارتم
+118|برای دیدن دوبارهٔ کارتت ضربه بزن.
+119|باشه، پنهانش کن
+120|تو
+121|مظنون
+122|هیچ‌کس نفوذی نیست
+123|حداکثر {n} مظنون.
+124|تأیید: نفوذی‌ای نیست
+125|متهم کردن
+126|رأی‌گیری گروهی
+127|چه کسی پرت بود؟
+128|رأی {i} / {n}
+129|رأی مخفی · گوشی را بده به
+130|هیچ‌کس رأی تو را نمی‌بیند.
+131|رأی ثبت شد
+132|گوشی را برگردان.
+133|مظنون‌هایت را انتخاب کن
+134|مظنونت را انتخاب کن
+135|یک رأی دو برابر حساب می‌شود: رأی شهردار.
+136|رأی ممتنع
+137|تأیید رأی من
+138|انتقام {i} / {n}
+139|انتقام
+140|افشاشده
+141|آخرین فرصت
+142|{name}، سؤال بقیه چه بود؟
+143|چطور جواب بدهی
+144|با صدای بلند
+145|کتبی
+146|حدس تو
+147|فکر کنم این بود…
+148|حدست را بلند بگو. گروه بعد از افشا قضاوت می‌کند.
+149|حدس ثبت شد
+150|حکم انتقام
+151|سؤال اکثریت این بود
+152|گروه تصمیم می‌گیرد: حدس به اندازهٔ کافی نزدیک است؟
+153|جواب شفاهی
+154|اشتباه
+155|درست
+156|بازیکن {n}
+157|دست‌کم یک بستهٔ بازشده که سؤال دارد انتخاب کن.
+158|قوانین
+159|چه کسانی بازی می‌کنند؟
+160|بازیکنان
+161|از {min} تا {max}
+162|تعداد بازیکنان
+163|تغییر آواتار {name}
+164|نام بازیکن {n}
+165|آواتارهای تصادفی
+166|نام‌ها و آواتارها برای دفعهٔ بعد روی همین گوشی می‌مانند.
+167|ادامه
+168|آواتارت را انتخاب کن
+169|آواتار {n} (گرفته‌شده، جابه‌جا می‌شود)
+170|آواتار {n}
+171|آواتاری که قبلاً گرفته شده با بازیکن دیگر جابه‌جا می‌شود.
+172|بستن
+173|عادی
+174|بازی پایه.
+175|تعداد نفوذی‌ها اعلام می‌شود. ساده و سریع.
+176|آشوب
+177|چند نفوذی؟ معماست.
+178|شاید هیچ، شاید چند نفر. «نفوذی‌ای نیست» هم جواب معتبری می‌شود.
+179|برق‌آسا
+180|همه‌چیز سریع پیش می‌رود.
+181|۵ ثانیه برای جواب، ۲۰ ثانیه برای بحث. قابل تنظیم.
+182|بقا
+183|هر نفر ۳ جان.
+184|یک سری بازی پشت سر هم. آخرین بازمانده برنده است.
+185|بدون تور ایمنی متهم کنید.
+186|سؤال اکثریت هیچ‌وقت پیش از رأی‌گیری نشان داده نمی‌شود. فقط جواب‌ها و بحث مهم‌اند.
+187|نفوذی آلوده می‌کند.
+188|در شروع فقط یک نفوذی هست. بین دورها، سؤالش را مخفیانه منتقل می‌کند. از ۵ بازیکن.
+189|کدام حالت؟
+190|حالت بازی
+191|نفوذی‌های نقش‌دار
+192|می‌دانند که نفوذی‌اند.
+193|کارآگاه‌ها
+194|به اکثریت کمک می‌کنند.
+195|تک‌روها
+196|برای خودشان بازی می‌کنند.
+197|مخفیانه طرف انتخاب می‌کند.
+198|نفوذی‌ها: از ۰ تا {max}، تصادفی
+199|{n} نفوذی
+200|{count} نفوذی

@@ -1485,6 +1485,9 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
 # 7. Les 23 langues de la V19 : questions traduites ; interface en anglais (sauf noms des packs et des univers) en attendant
 V19 = json.load(open(f'{W}/v19/new.json', encoding='utf8'))
 _en = open(f'{OUT}/lang/en.js', encoding='utf8').read()
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location('tr23check', f'{W}/tr23/check.py'); _m = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_m)
+TR23, TR23_SRC = _m.load_all(), _m.SRC  # traductions d'interface des 23 langues (tr23/out)
 EN_FULL_UI = json.loads(_en[_en.index(',') + 1:_en.rindex(')')])['ui']
 for l, _n, _lc, tab in L23:
     ui = dict(EN_FULL_UI)
@@ -1492,6 +1495,8 @@ for l, _n, _lc, tab in L23:
     for fr_t, loc in list(G['packs'].items()) + list(G['univers'].items()):
         if loc and str(loc).strip():
             ui[fr_t] = str(loc).strip()
+    for n, txt in TR23.get(l, {}).items():
+        ui[TR23_SRC[n - 1][0]] = txt
     packs = {}
     for rid, qa, qb in V19['tabs'][tab]:
         qa, qb = str(qa or '').replace('|', '/').replace('\n', ' ').strip(), str(qb or '').replace('|', '/').replace('\n', ' ').strip()
