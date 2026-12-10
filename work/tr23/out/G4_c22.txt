@@ -1,0 +1,404 @@
+@eu
+2101|Nire bainu-txabusina!
+2102|Usoekin hitz egitea!
+2103|Liskar batean
+2104|Isilune-minutu batean
+2105|Taldeko argazki batean
+2106|Inork ez daki nor kutsatu den: aurkitu nork aldatu duen doinua!
+2107|Inork ez du horretaz hitz egin, Sam!
+2108|Suhiltzailea
+2109|Egunsentia gal ez dezadan!
+2110|Gaua are biziago egiteko, gehitu rol sekretuak: aukeratu «Rolekin» edo «Ezustekoa» «Nor jokatzen du noren aurka?» urratsean.
+2111|Gaua are biziago egiteko, gehitu rol bereziak (Orakulua, Zaindaria, Alkimista…) «Otsaldea» urratsean.
+2112|Irakasleak errieta egiten dizunean
+2113|Errieta egiten dizutenean
+2114|Zer da oporretara iristean egiten duzun lehen gauza?
+2115|Zer da etxera iristean egiten duzun lehen gauza?
+2116|Zer jaten duzu astelehen gauean?
+2117|Zer janzten duzu ezkontza baterako?
+2118|Zer janzten duzu mozorro-festa baterako?
+2119|Zer animalia izan nahiko zenuke etxean?
+2120|Zer animaliaren aurrean egingo zenuke ihes?
+2121|Zein da barre-algara batentzako unerik txarrena?
+2122|Zein da doministiku egiteko unerik txarrena?
+2123|Zein da zure postre gogokoena?
+2124|Zein da zure gosari ideala?
+2125|Zein da jaietako zure plater gogokoena?
+2126|Zer lanbide amesten zenuen txikitan?
+2127|Zer superbotere izan nahiko zenuke?
+2128|Zerbait oso koloretsua
+2129|Norbaitek doinua aldatu du 1. txandaz geroztik…
+2130|Zer? Bainu-txabusina oso erosoa da!
+2131|Zer? Krokodiloak beldurra ematen du, ezta?
+2132|Zer eramaten duzu hegazkinez bidaiatzeko?
+2133|Zer eramaten duzu eski-asteburu baterako?
+2134|Zer eramaten duzu lagunen etxean lo egiteko?
+2135|Zer eramaten duzu kanpin-gau baterako?
+2136|Zer eramaten duzu hoteleko gau baterako?
+2137|Zer eramaten duzu uharte huts batera?
+2138|Zer eramaten duzu musika-jaialdi batera?
+2139|Samek ez zuen inoiz jakin sartzailea zela: bere erantzunak salatu zuen.
+2140|Sam jakin gabe salatzen da: Itsu moduan, oraindik ez daki sartzailea dela.
+2141|Sam, zure erantzuna ez dator batere bat.
+2142|{n} boto bakarrik zure aurka: {need} behar ziren.
+2143|Superheroia
+2144|Ezustekoa: sartzailea zinen jakin gabe!
+2145|Ezustekoa: gehiengoaren galdera ez da zurea. Zu zara sartzailea! Defendatu zeure burua, agerian geratu gabe.
+2146|Zure galdera besteena ez bezalakoa da, eta badakizu. Egin farol oharkabean pasatzeko!
+2147|Zure erantzunak zalantzak sortu ditu: boto batzuk zuregana joan dira.
+2148|Zure erantzuna ez dator oso bat galderarekin: besteek susmagarri ikusiko zaituzte!
+2149|Zure erantzunak salatu zaitu. Baina oraindik baduzu zure Azken Arnasa!
+2150|Zure konplizea: {name}
+2151|Denek begiak ixten dituzte.
+2152|Erantzun guztiak antzekoak dira… norbaitek ondo egiten du farol.
+2153|15 segundo dituzu: asmatu gehiengoaren galdera. Asmatzen baduzu, norbait eramango duzu zurekin!
+2154|Badakizu gehiengoaren galdera? Ez! Aukeratu bi galderei egokitu dakiekeen erantzun bat.
+2155|Zure konplizea ezagutzen duzu: bozkatu elkarrekin errugabe baten aurka susmoak desbideratzeko.
+2156|Gehiengoan zaude: agerian utzi otsaldea.
+2157|Gehiengoan zaude: agerian utzi sartzailea.
+2158|Harrapatu zaituzte!
+2159|Zero gaixoa zara: kutsatu besteak isilpean.
+2160|Zero gaixoa zara: ukitu kutsatu nahi duzun jokalariaren izena.
+2161|Zero gaixoa zara. Txanden artean, jokalari bat kutsatuko duzu isilpean.
+2162|Sartzailea zara, eta amaieran baino ez duzu jakingo.
+2163|Sartzailea zara… hasieran jakin gabe.
+2164|Sartzaileetako bat zara… baina zenbat zarete?
+2165|Osasuntsu zaude: aurkitu zero gaixoa.
+2166|Otsaldeko kidea zara!
+2167|Otsaldeko kidea zara: kanporatu besteak harrapatu gabe.
+2168|Oraindik ez dakizu, baina zure galdera besteena ez bezalakoa da… Entzun arretaz haien erantzunak.
+2169|Ez dakizu, baina zure galdera besteena ez bezalakoa da… eta Itsu moduan, amaieran baino ez duzu jakingo!
+2170|Oraindik ez dakizu sartzailea zarenik… baina zure erantzuna nabarmendu daiteke.
+2171|Bizitza bat galtzen duzu. Hurrengo partida bizitza hauekin hasten da.
+2172|Libratu zara!
+2173|Eltxoen aurkako produktua
+2174|Liburu on bat
+2175|Metxero bat
+2176|Txapel bat
+2177|Txapel dotore bat
+2178|Katu bat
+2179|Txakur bat
+2180|Traje bat
+2181|Hiru piezako traje bat
+2182|Suitzar labana bat
+2183|Krokodilo bat!
+2184|Patata-gratina
+2185|Hamster bat
+2186|Eskumuturreko polit bat
+2187|Untxi nano bat
+2188|Pirata-begiestalki bat
+2189|Papiloi bat
+2190|Burko leun bat
+2191|Hartz bat
+2192|Loro bat
+2193|Marrazo bat
+2194|Iratzargailu bat
+2195|Lo-zaku bat
+2196|Suge bat
+2197|Armiarma erraldoi bat
+2198|Alkandora polit bat
+2199|Hortzetako eskuila bat
+2200|Izozkizko Gabon-enbor bat
+@eo
+2101|Mia banmantelo!
+2102|Paroli kun la kolomboj!
+2103|Dum kverelo
+2104|Dum minuto da silento
+2105|Dum grupa foto
+2106|Neniu scias, kiu estis infektita: trovu, kiu ŝanĝis sian kanton!
+2107|Neniu parolis pri tio, Sam!
+2108|Fajrobrigadisto
+2109|Por ne maltrafi la sunleviĝon!
+2110|Por ankoraŭ pli spici la vesperon, aldonu sekretajn rolojn: elektu «Kun roloj» aŭ «Surprizo» ĉe la paŝo «Kiu ludas kontraŭ kiu?».
+2111|Por ankoraŭ pli spici la vesperon, aldonu specialajn rolojn (Orakolo, Gardisto, Alkemiisto…) ĉe la paŝo «La Aro».
+2112|Kiam la instruisto riproĉas vin
+2113|Kiam oni riproĉas vin
+2114|Kion vi faras unue, kiam vi alvenas ferie?
+2115|Kion vi faras unue, kiam vi revenas hejmen?
+2116|Kion vi manĝas lundon vespere?
+2117|Kion vi surmetas por geedziĝa festo?
+2118|Kion vi surmetas por kostumfesto?
+2119|Kiun beston vi ŝatus havi hejme?
+2120|Kiu besto igus vin forkuri?
+2121|Kio estas la plej malbona momento por ekridegi?
+2122|Kio estas la plej malbona momento por terni?
+2123|Kio estas via plej ŝatata deserto?
+2124|Kio estas via ideala matenmanĝo?
+2125|Kio estas via plej ŝatata festa plado?
+2126|Pri kiu profesio vi revis infane?
+2127|Kiun superpovon vi ŝatus havi?
+2128|Io tre kolorplena
+2129|Iu ŝanĝis sian kanton ekde la raŭndo 1…
+2130|Kio? Banmantelo estas tre komforta!
+2131|Kio? Krokodilo ja timigas, ĉu ne?
+2132|Kion vi kunportas por aviadila vojaĝo?
+2133|Kion vi kunportas por skia semajnfino?
+2134|Kion vi kunportas por tranokti ĉe amikoj?
+2135|Kion vi kunportas por nokto en tendo?
+2136|Kion vi kunportas por nokto en hotelo?
+2137|Kion vi kunportas al dezerta insulo?
+2138|Kion vi kunportas al muzika festivalo?
+2139|Sam neniam sciis, ke li estas la entrudulo: lia respondo perfidis lin.
+2140|Sam perfidas sin senscie: en Blinda reĝimo, li ankoraŭ ne scias, ke li estas la entrudulo.
+2141|Sam, via respondo tute ne taŭgas.
+2142|Nur {n} voĉdonoj kontraŭ vi: necesis {need}.
+2143|Superheroo
+2144|Surprizo: vi estis la entrudulo senscie!
+2145|Surprizo: la demando de la plimulto ne estas la via. Vi estas la entrudulo! Defendu vin sen perfidi vin.
+2146|Via demando diferencas de tiu de la aliaj, kaj vi scias tion. Blufu por resti nerimarkita!
+2147|Via respondo vekis dubojn: kelkaj voĉdonoj iris al vi.
+2148|Via respondo ne vere taŭgas por la demando: la aliaj trovos vin suspektinda!
+2149|Via respondo perfidis vin. Sed vi ankoraŭ havas vian Lastan Spiron!
+2150|Via komplico: {name}
+2151|Ĉiuj fermas la okulojn.
+2152|Ĉiuj respondoj similas… iu bone blufas.
+2153|Vi havas 15 sekundojn: divenu la demandon de la plimulto. Se vi trafas, vi kuntrenas iun!
+2154|Ĉu vi scias la demandon de la plimulto? Ne! Elektu respondon, kiu povus taŭgi por ambaŭ demandoj.
+2155|Vi konas vian komplicon: voĉdonu kune kontraŭ senkulpulo por deturni la suspektojn.
+2156|Vi estas en la plimulto: malkaŝu la aron.
+2157|Vi estas en la plimulto: malkaŝu la entrudulon.
+2158|Vi estas kaptita!
+2159|Vi estas la paciento nulo: sekrete infektu la aliajn.
+2160|Vi estas la paciento nulo: tuŝetu la nomon de la ludanto infektota.
+2161|Vi estas la paciento nulo. Inter la raŭndoj, vi sekrete infektos ludanton.
+2162|Vi estas la entrudulo, kaj vi ekscios nur je la fino.
+2163|Vi estas la entrudulo… sen scii tion komence.
+2164|Vi estas unu el la entruduloj… sed kiom vi estas?
+2165|Vi estas sana: trovu la pacienton nulo.
+2166|Vi apartenas al la aro!
+2167|Vi apartenas al la aro: eliminu la aliajn sen esti kaptita.
+2168|Vi ankoraŭ ne scias, sed via demando diferencas de tiu de la aliaj… Atente aŭskultu iliajn respondojn.
+2169|Vi ne scias, sed via demando diferencas de tiu de la aliaj… kaj en Blinda reĝimo vi ekscios nur je la fino!
+2170|Vi ankoraŭ ne scias, ke vi estas la entrudulo… sed via respondo eble elstaros.
+2171|Vi perdas vivon. La sekva ludo komenciĝas kun ĉi tiuj vivoj.
+2172|Vi sukcese eskapis!
+2173|Kontraŭkulika ŝprucaĵo
+2174|Bona libro
+2175|Fajrilo
+2176|Ĉapelo
+2177|Eleganta ĉapelo
+2178|Kato
+2179|Hundo
+2180|Kostumo
+2181|Tripeca kostumo
+2182|Svisa tranĉilo
+2183|Krokodilo!
+2184|Terpoma gratenaĵo
+2185|Hamstro
+2186|Bela brakringo
+2187|Nana kuniklo
+2188|Pirata okulŝirmilo
+2189|Papilia kravato
+2190|Mola kuseno
+2191|Urso
+2192|Papago
+2193|Ŝarko
+2194|Vekhorloĝo
+2195|Dormosako
+2196|Serpento
+2197|Giganta araneo
+2198|Bela ĉemizo
+2199|Dentobroso
+2200|Glaciaĵa kristnaska trunko
+@fo
+2101|Baðikápan hjá mær!
+2102|At tosa við dúgvurnar!
+2103|Undir einum skeldingi
+2104|Undir einum minutti í tøgn
+2105|Undir eini bólkamynd
+2106|Eingin veit, hvør varð smittaður: finn út av, hvør hevur skift lag!
+2107|Eingin hevur tosað um tað, Sam!
+2108|Sløkkiliðsmaður
+2109|So eg ikki missi sólarrisið!
+2110|Vilt tú geva kvøldinum enn meira krydd? Legg loyniligar leiklutir afturat: vel „Við leiklutum“ ella „Óvænta“ í stigginum „Hvør spælir móti hvørjum?“.
+2111|Vilt tú geva kvøldinum enn meira krydd? Legg serligar leiklutir afturat (Orakkul, Verji, Alkymistur…) í stigginum „Flokkurin“.
+2112|Tá ið lærarin skeldar teg
+2113|Tá ið tú fært skeldsorð
+2114|Hvat er tað fyrsta, tú gert, tá ið tú kemur í frí?
+2115|Hvat er tað fyrsta, tú gert, tá ið tú kemur heim?
+2116|Hvat etur tú ein mánadagskvøld?
+2117|Hvat fert tú í til eitt brúdleyp?
+2118|Hvat fert tú í til eina klædnaveitslu?
+2119|Hvat djór vildi tú havt heima?
+2120|Hvat djór fekk teg at renna avstað?
+2121|Nær er versta løtan at fáa flentikreppu?
+2122|Nær er versta løtan at nýsa?
+2123|Hvør er tín yndisdessertur?
+2124|Hvør er tín ideelli morgunmatur?
+2125|Hvør er tín yndisréttur í høgtíðini?
+2126|Hvat arbeiði droymdi tú um sum barn?
+2127|Hvønn superkraft vildi tú havt?
+2128|Okkurt sera litríkt
+2129|Onkur hevur skift lag síðan umfar 1…
+2130|Hvat? Ein baðikápa er ofbæra góð!
+2131|Hvat? Ein krokodilla er jú ræðandi, ikki?
+2132|Hvat tekur tú við á flogferð?
+2133|Hvat tekur tú við í eitt skíðavikuskifti?
+2134|Hvat tekur tú við, tá ið tú sovnar hjá vinum?
+2135|Hvat tekur tú við til eina nátt í tjaldi?
+2136|Hvat tekur tú við til eina nátt á hotelli?
+2137|Hvat tekur tú við til eina oyðuoyggj?
+2138|Hvat tekur tú við til ein tónleikafestival?
+2139|Sam visti ongantíð, at hann var átrokarin: svarið hjá honum kom upp um hann.
+2140|Sam kemur upp um seg uttan at vita tað: í Blindum hátti veit hann enn ikki, at hann er átrokarin.
+2141|Sam, svarið hjá tær hóskar als ikki.
+2142|Bara {n} atkvøður ímóti tær: {need} vóru neyðugar.
+2143|Ofurhetja
+2144|Óvænta: tú vart átrokarin uttan at vita tað!
+2145|Óvænta: spurningur meirilutans er ikki tín. Tú ert átrokarin! Verja teg uttan at koma upp um teg.
+2146|Spurningurin hjá tær er ein annar enn hjá hinum, og tað veitst tú. Bluffa fyri at sleppa óséddur framvið!
+2147|Svarið hjá tær vakti iva: nakrar atkvøður fóru til tín.
+2148|Svarið hjá tær hóskar ikki rættiliga til spurningin: hinir fara at halda teg vera grunsaman!
+2149|Svarið hjá tær kom upp um teg. Men tú hevur enn tín Seinasta Andadrátt!
+2150|Samsekur tín: {name}
+2151|Øll lata eyguni aftur.
+2152|Øll svarini líkjast… onkur bluffar væl.
+2153|Tú hevur 15 sekund: gita spurning meirilutans. Hittir tú, tekur tú onkran við tær!
+2154|Veitst tú spurning meirilutans? Nei! Vel eitt svar, sum kundi hóskað til báðar spurningarnar.
+2155|Tú kennir tín samsekan: atkvøðið saman ímóti einum sakleysum fyri at leiða grunin burtur.
+2156|Tú ert í meirilutanum: avdúka flokkin.
+2157|Tú ert í meirilutanum: avdúka átrokaran.
+2158|Tú ert fangaður!
+2159|Tú ert sjúklingur null: smitta hinar loyniliga.
+2160|Tú ert sjúklingur null: trýst á navnið á spælaranum, tú vilt smitta.
+2161|Tú ert sjúklingur null. Millum umførini fert tú loyniliga at smitta ein spælara.
+2162|Tú ert átrokarin, og tað fært tú fyrst at vita til endans.
+2163|Tú ert átrokarin… uttan at vita tað í fyrstuni.
+2164|Tú ert ein av átrokarunum… men hvussu nógv eru tit?
+2165|Tú ert frískur: finn sjúkling null.
+2166|Tú ert í flokkinum!
+2167|Tú ert í flokkinum: bein hinar út uttan at verða fangaður.
+2168|Tú veitst tað ikki enn, men spurningurin hjá tær er ein annar enn hjá hinum… Lurta væl eftir svarunum hjá teimum.
+2169|Tú veitst tað ikki, men spurningurin hjá tær er ein annar enn hjá hinum… og í Blindum hátti fært tú tað fyrst at vita til endans!
+2170|Tú veitst enn ikki, at tú ert átrokarin… men svarið hjá tær kann stinga seg út.
+2171|Tú missir eitt lív. Næsta spæl byrjar við hesum lívunum.
+2172|Tú slapst undan!
+2173|Mýggjasprey
+2174|Ein góð bók
+2175|Ein kveikjari
+2176|Ein hattur
+2177|Ein fínur hattur
+2178|Ein ketta
+2179|Ein hundur
+2180|Ein klædningur
+2181|Ein tríparta klædningur
+2182|Ein sveisiskur knívur
+2183|Ein krokodilla!
+2184|Epligratin
+2185|Ein hamstur
+2186|Eitt pent armband
+2187|Ein dvørgakanin
+2188|Eitt sjórænaraeygnalepp
+2189|Ein slípa
+2190|Ein blíð høvuðsdýna
+2191|Ein bjørn
+2192|Ein papegoyja
+2193|Ein hávur
+2194|Ein vekjari
+2195|Ein sovipose
+2196|Ein ormur
+2197|Ein risavaksin kongurvavari
+2198|Ein pen skjúrta
+2199|Ein tannbust
+2200|Ein ískøka-jólastubbi
+@fa
+2101|حوله‌تن‌پوشم!
+2102|حرف زدن با کبوترها!
+2103|وسط دعوا
+2104|وسط یک دقیقه سکوت
+2105|وسط عکس دسته‌جمعی
+2106|هیچ‌کس نمی‌داند چه کسی آلوده شده: پیدا کن چه کسی حرفش را عوض کرده!
+2107|هیچ‌کس از این حرف نزد، سام!
+2108|آتش‌نشان
+2109|که طلوع آفتاب را از دست ندهم!
+2110|برای هیجان بیشتر در شب‌نشینی، نقش‌های مخفی اضافه کن: در مرحلهٔ «چه کسی مقابل چه کسی بازی می‌کند؟» گزینهٔ «با نقش‌ها» یا «غافلگیری» را انتخاب کن.
+2111|برای هیجان بیشتر در شب‌نشینی، نقش‌های ویژه (هاتف، نگهبان، کیمیاگر…) را در مرحلهٔ «گله» اضافه کن.
+2112|وقتی معلم دعوایت می‌کند
+2113|وقتی دعوایت می‌کنند
+2114|وقتی به سفر تعطیلات می‌رسی، اولین کاری که می‌کنی چیست؟
+2115|وقتی به خانه می‌رسی، اولین کاری که می‌کنی چیست؟
+2116|دوشنبه شب‌ها چه می‌خوری؟
+2117|برای عروسی چه می‌پوشی؟
+2118|برای مهمانی لباس مبدل چه می‌پوشی؟
+2119|دوست داری چه حیوانی در خانه داشته باشی؟
+2120|کدام حیوان تو را فراری می‌دهد؟
+2121|بدترین لحظه برای زدن زیر خنده کی است؟
+2122|بدترین لحظه برای عطسه کردن کی است؟
+2123|دسر مورد علاقه‌ات چیست؟
+2124|صبحانهٔ ایده‌آلت چیست؟
+2125|غذای جشن مورد علاقه‌ات چیست؟
+2126|بچه که بودی آرزوی چه شغلی را داشتی؟
+2127|دوست داری چه ابرقدرتی داشته باشی؟
+2128|یک چیز خیلی رنگارنگ
+2129|کسی از دور ۱ حرفش را عوض کرده…
+2130|چی؟ حوله‌تن‌پوش خیلی راحت است!
+2131|چی؟ تمساح ترسناک است، نه؟
+2132|برای سفر با هواپیما چه می‌بری؟
+2133|برای آخر هفتهٔ اسکی چه می‌بری؟
+2134|برای خوابیدن خانهٔ دوستان چه می‌بری؟
+2135|برای یک شب کمپینگ چه می‌بری؟
+2136|برای یک شب در هتل چه می‌بری؟
+2137|به یک جزیرهٔ متروک چه می‌بری؟
+2138|به یک جشنوارهٔ موسیقی چه می‌بری؟
+2139|سام هرگز نفهمید که نفوذی است: جوابش او را لو داد.
+2140|سام بی‌آنکه بداند خودش را لو می‌دهد: در حالت کور، هنوز نمی‌داند که نفوذی است.
+2141|سام، جوابت اصلاً جور درنمی‌آید.
+2142|فقط {n} رأی علیه تو: {need} رأی لازم بود.
+2143|ابرقهرمان
+2144|غافلگیری: بی‌آنکه بدانی نفوذی بودی!
+2145|غافلگیری: سؤال اکثریت مال تو نیست. تو نفوذی هستی! از خودت دفاع کن بی‌آنکه لو بروی.
+2146|سؤال تو با سؤال بقیه فرق دارد و این را می‌دانی. بلوف بزن تا دیده نشوی!
+2147|جوابت شک برانگیخت: چند رأی به سمت تو رفت.
+2148|جوابت زیاد به سؤال نمی‌خورد: بقیه به تو مشکوک می‌شوند!
+2149|جوابت تو را لو داد. اما هنوز آخرین نفست را داری!
+2150|همدستت: {name}
+2151|همه چشم‌هایشان را می‌بندند.
+2152|همهٔ جواب‌ها شبیه هم‌اند… یکی خوب بلوف می‌زند.
+2153|۱۵ ثانیه وقت داری: سؤال اکثریت را حدس بزن. اگر درست بگویی، کسی را با خودت می‌بری!
+2154|سؤال اکثریت را می‌دانی؟ نه! جوابی انتخاب کن که به هر دو سؤال بخورد.
+2155|همدستت را می‌شناسی: با هم علیه یک بی‌گناه رأی بدهید تا شک‌ها را منحرف کنید.
+2156|تو در اکثریتی: گله را لو بده.
+2157|تو در اکثریتی: نفوذی را لو بده.
+2158|گیر افتادی!
+2159|تو بیمار صفری: مخفیانه بقیه را آلوده کن.
+2160|تو بیمار صفری: روی نام بازیکنی که می‌خواهی آلوده کنی بزن.
+2161|تو بیمار صفری. بین دورها، مخفیانه یک بازیکن را آلوده می‌کنی.
+2162|تو نفوذی هستی و فقط در پایان می‌فهمی.
+2163|تو نفوذی هستی… بی‌آنکه اول بدانی.
+2164|تو یکی از نفوذی‌هایی… اما چند نفرید؟
+2165|تو سالمی: بیمار صفر را پیدا کن.
+2166|تو عضو گله‌ای!
+2167|تو عضو گله‌ای: بقیه را حذف کن بی‌آنکه گیر بیفتی.
+2168|هنوز نمی‌دانی، اما سؤالت با سؤال بقیه فرق دارد… با دقت به جواب‌هایشان گوش بده.
+2169|نمی‌دانی، اما سؤالت با سؤال بقیه فرق دارد… و در حالت کور، فقط در پایان می‌فهمی!
+2170|هنوز نمی‌دانی که نفوذی هستی… اما جوابت ممکن است تابلو باشد.
+2171|یک جان از دست می‌دهی. بازی بعدی با همین جان‌ها شروع می‌شود.
+2172|قسر در رفتی!
+2173|اسپری ضدپشه
+2174|یک کتاب خوب
+2175|یک فندک
+2176|یک کلاه
+2177|یک کلاه شیک
+2178|یک گربه
+2179|یک سگ
+2180|یک کت‌وشلوار
+2181|یک کت‌وشلوار سه‌تکه
+2182|یک چاقوی سوئیسی
+2183|یک تمساح!
+2184|گراتن سیب‌زمینی
+2185|یک همستر
+2186|یک دستبند قشنگ
+2187|یک خرگوش مینیاتوری
+2188|یک چشم‌بند دزد دریایی
+2189|یک پاپیون
+2190|یک بالش نرم
+2191|یک خرس
+2192|یک طوطی
+2193|یک کوسه
+2194|یک ساعت زنگ‌دار
+2195|یک کیسه‌خواب
+2196|یک مار
+2197|یک عنکبوت غول‌پیکر
+2198|یک پیراهن قشنگ
+2199|یک مسواک
+2200|یک کیک بستنی کریسمسی

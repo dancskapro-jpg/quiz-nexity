@@ -1,0 +1,404 @@
+@bg
+2101|Моят халат!
+2102|Да говоря с гълъбите!
+2103|По време на скандал
+2104|По време на минута мълчание
+2105|По време на групова снимка
+2106|Никой не знае кой е заразен: открий кой е сменил тона!
+2107|Никой не е говорил за това, Сам!
+2108|Пожарникар
+2109|За да не изпусна изгрева!
+2110|За още повече веселба вечерта добави тайни роли: избери „С роли“ или „Изненада“ на стъпката „Кой играе срещу кого?“.
+2111|За още повече веселба вечерта добави специални роли (Оракул, Пазител, Алхимик…) на стъпката „Глутницата“.
+2112|Когато учителят те кара
+2113|Когато те карат
+2114|Кое е първото нещо, което правиш, когато пристигнеш на почивка?
+2115|Кое е първото нещо, което правиш, когато се прибереш?
+2116|Какво ядеш в понеделник вечер?
+2117|Какво обличаш за сватба?
+2118|Какво обличаш за костюмирано парти?
+2119|Какво животно би искал да имаш вкъщи?
+2120|От кое животно би избягал?
+2121|Кой е най-лошият момент да те напуши смях?
+2122|Кой е най-лошият момент да кихнеш?
+2123|Кой е любимият ти десерт?
+2124|Каква е идеалната ти закуска?
+2125|Кое е любимото ти празнично ястие?
+2126|За каква професия мечтаеше като дете?
+2127|Каква суперсила би искал да имаш?
+2128|Нещо много шарено
+2129|Някой е сменил тона от рунд 1…
+2130|Какво? Халатът е супер удобен!
+2131|Какво? Крокодилът е страшен, нали?
+2132|Какво взимаш за пътуване със самолет?
+2133|Какво взимаш за ски уикенд?
+2134|Какво взимаш, когато спиш у приятели?
+2135|Какво взимаш за нощ на палатка?
+2136|Какво взимаш за нощ в хотел?
+2137|Какво взимаш на необитаем остров?
+2138|Какво взимаш на музикален фестивал?
+2139|Сам така и не разбра, че е натрапникът: отговорът му го издаде.
+2140|Сам се издава, без да знае: в режим „Наслепо“ още не знае, че е натрапникът.
+2141|Сам, отговорът ти изобщо не пасва.
+2142|Само {n} гласа срещу теб: трябваха {need}.
+2143|Супергерой
+2144|Изненада: ти беше натрапникът, без да знаеш!
+2145|Изненада: въпросът на мнозинството не е твоят. Ти си натрапникът! Защитавай се, без да се издадеш.
+2146|Въпросът ти е различен от този на другите и го знаеш. Блъфирай, за да минеш незабелязано!
+2147|Отговорът ти пося съмнения: няколко гласа отидоха към теб.
+2148|Отговорът ти не пасва много на въпроса: другите ще те сметнат за подозрителен!
+2149|Отговорът ти те издаде. Но още имаш своя Последен Дъх!
+2150|Твоят съучастник: {name}
+2151|Всички затварят очи.
+2152|Всички отговори си приличат… някой блъфира добре.
+2153|Имаш 15 секунди: познай въпроса на мнозинството. Ако уцелиш, отнасяш някого със себе си!
+2154|Знаеш ли въпроса на мнозинството? Не! Избери отговор, който може да пасне и на двата въпроса.
+2155|Познаваш съучастника си: гласувайте заедно срещу невинен, за да отклоните подозренията.
+2156|Ти си от мнозинството: разкрий глутницата.
+2157|Ти си от мнозинството: разкрий натрапника.
+2158|Хванаха те!
+2159|Ти си нулевият пациент: заразявай другите тайно.
+2160|Ти си нулевият пациент: докосни името на играча, когото искаш да заразиш.
+2161|Ти си нулевият пациент. Между рундовете тайно ще заразиш един играч.
+2162|Ти си натрапникът и ще разбереш едва накрая.
+2163|Ти си натрапникът… без да знаеш в началото.
+2164|Ти си един от натрапниците… но колко сте?
+2165|Здрав си: намери нулевия пациент.
+2166|Ти си от глутницата!
+2167|Ти си от глутницата: елиминирай другите, без да те хванат.
+2168|Още не го знаеш, но въпросът ти е различен от този на другите… Слушай внимателно отговорите им.
+2169|Не го знаеш, но въпросът ти е различен от този на другите… а в режим „Наслепо“ ще разбереш едва накрая!
+2170|Още не знаеш, че си натрапникът… но отговорът ти може да изпъкне.
+2171|Губиш един живот. Следващата игра започва с тези животи.
+2172|Измъкна се!
+2173|Препарат против комари
+2174|Хубава книга
+2175|Запалка
+2176|Шапка
+2177|Елегантна шапка
+2178|Котка
+2179|Куче
+2180|Костюм
+2181|Костюм от три части
+2182|Швейцарско ножче
+2183|Крокодил!
+2184|Картофен огретен
+2185|Хамстер
+2186|Красива гривна
+2187|Джудже зайче
+2188|Пиратска превръзка за око
+2189|Папийонка
+2190|Пухкава възглавница
+2191|Мечка
+2192|Папагал
+2193|Акула
+2194|Будилник
+2195|Спален чувал
+2196|Змия
+2197|Гигантски паяк
+2198|Хубава риза
+2199|Четка за зъби
+2200|Сладоледен коледен пън
+@he
+2101|החלוק שלי!
+2102|לדבר עם יונים!
+2103|באמצע ויכוח
+2104|באמצע דקת דומייה
+2105|באמצע תמונה קבוצתית
+2106|אף אחד לא יודע מי נדבק: גלו מי שינה את הטון!
+2107|אף אחד לא דיבר על זה, סאם!
+2108|כבאי
+2109|כדי לא לפספס את הזריחה!
+2110|כדי להקפיץ את הערב עוד יותר, הוסיפו תפקידים סודיים: בחרו „עם תפקידים” או „הפתעה” בשלב „מי משחק נגד מי?”.
+2111|כדי להקפיץ את הערב עוד יותר, הוסיפו תפקידים מיוחדים (אורקל, שומר, אלכימאי…) בשלב „הלהקה”.
+2112|כשהמורה נוזף בך
+2113|כשנוזפים בך
+2114|מה הדבר הראשון שאתה עושה כשאתה מגיע לחופשה?
+2115|מה הדבר הראשון שאתה עושה כשאתה מגיע הביתה?
+2116|מה אתה אוכל ביום שני בערב?
+2117|מה אתה לובש לחתונה?
+2118|מה אתה לובש למסיבת תחפושות?
+2119|איזו חיה היית רוצה שתהיה לך בבית?
+2120|איזו חיה הייתה גורמת לך לברוח?
+2121|מה הרגע הכי גרוע לקבל התקף צחוק?
+2122|מה הרגע הכי גרוע להתעטש?
+2123|מה הקינוח האהוב עליך?
+2124|מה ארוחת הבוקר האידיאלית שלך?
+2125|מה המנה החגיגית האהובה עליך?
+2126|על איזה מקצוע חלמת כשהיית ילד?
+2127|איזה כוח־על היית רוצה?
+2128|משהו צבעוני מאוד
+2129|מישהו שינה את הטון מאז סיבוב 1…
+2130|מה? חלוק זה סופר נוח!
+2131|מה? תנין זה מפחיד, לא?
+2132|מה אתה לוקח לטיסה?
+2133|מה אתה לוקח לסוף שבוע של סקי?
+2134|מה אתה לוקח ללינה אצל חברים?
+2135|מה אתה לוקח ללילה באוהל?
+2136|מה אתה לוקח ללילה במלון?
+2137|מה אתה לוקח לאי בודד?
+2138|מה אתה לוקח לפסטיבל מוזיקה?
+2139|סאם לא ידע אף פעם שהוא הפולש: התשובה שלו הסגירה אותו.
+2140|סאם מסגיר את עצמו בלי לדעת: במצב עיוור, הוא עדיין לא יודע שהוא הפולש.
+2141|סאם, התשובה שלך בכלל לא מתאימה.
+2142|רק {n} קולות נגדך: נדרשו {need}.
+2143|גיבור־על
+2144|הפתעה: היית הפולש בלי לדעת!
+2145|הפתעה: שאלת הרוב היא לא שלך. אתה הפולש! תגן על עצמך בלי להסגיר את עצמך.
+2146|השאלה שלך שונה משל האחרים, ואתה יודע את זה. תבלף כדי לא לבלוט!
+2147|התשובה שלך עוררה ספקות: כמה קולות הלכו אליך.
+2148|התשובה שלך לא ממש מתאימה לשאלה: האחרים יחשבו שאתה חשוד!
+2149|התשובה שלך הסגירה אותך. אבל עוד יש לך את הנשימה האחרונה שלך!
+2150|השותף שלך: {name}
+2151|כולם עוצמים עיניים.
+2152|כל התשובות דומות… מישהו מבלף טוב.
+2153|יש לך 15 שניות: נחש את שאלת הרוב. אם תצליח, תיקח מישהו איתך!
+2154|אתה יודע מה שאלת הרוב? לא! בחר תשובה שיכולה להתאים לשתי השאלות.
+2155|אתה מכיר את השותף שלך: הצביעו יחד נגד חף מפשע כדי להסיט את החשד.
+2156|אתה ברוב: חשוף את הלהקה.
+2157|אתה ברוב: חשוף את הפולש.
+2158|נתפסת!
+2159|אתה חולה אפס: הדבק את האחרים בסתר.
+2160|אתה חולה אפס: הקש על שם השחקן שאתה רוצה להדביק.
+2161|אתה חולה אפס. בין הסיבובים תדביק בסתר שחקן אחד.
+2162|אתה הפולש, ותגלה את זה רק בסוף.
+2163|אתה הפולש… בלי לדעת את זה בהתחלה.
+2164|אתה אחד הפולשים… אבל כמה אתם?
+2165|אתה בריא: מצא את חולה אפס.
+2166|אתה חלק מהלהקה!
+2167|אתה חלק מהלהקה: הדח את האחרים בלי להיתפס.
+2168|אתה עוד לא יודע, אבל השאלה שלך שונה משל האחרים… הקשב היטב לתשובות שלהם.
+2169|אתה לא יודע, אבל השאלה שלך שונה משל האחרים… ובמצב עיוור, תגלה את זה רק בסוף!
+2170|אתה עדיין לא יודע שאתה הפולש… אבל התשובה שלך עלולה לבלוט.
+2171|אתה מאבד חיים. המשחק הבא מתחיל עם החיים האלה.
+2172|יצאת מזה!
+2173|דוחה יתושים
+2174|ספר טוב
+2175|מצית
+2176|כובע
+2177|כובע אלגנטי
+2178|חתול
+2179|כלב
+2180|חליפה
+2181|חליפת שלושה חלקים
+2182|אולר שוויצרי
+2183|תנין!
+2184|גרטן תפוחי אדמה
+2185|אוגר
+2186|צמיד יפה
+2187|ארנב ננסי
+2188|רטייה של פיראט
+2189|פפיון
+2190|כרית רכה
+2191|דוב
+2192|תוכי
+2193|כריש
+2194|שעון מעורר
+2195|שק שינה
+2196|נחש
+2197|עכביש ענק
+2198|חולצה יפה
+2199|מברשת שיניים
+2200|עוגת גלידה בצורת בול עץ
+@sq
+2101|Rroba ime e banjës!
+2102|Të flas me pëllumbat!
+2103|Gjatë një grindjeje
+2104|Gjatë një minute heshtjeje
+2105|Gjatë një fotoje grupi
+2106|Askush nuk e di kush u infektua: zbulo kush e ka ndërruar avazin!
+2107|Askush nuk foli për këtë, Sam!
+2108|Zjarrfikës
+2109|Që të mos e humbas lindjen e diellit!
+2110|Për ta gjallëruar edhe më shumë mbrëmjen, shto role të fshehta: zgjidh «Me role» ose «Surprizë» te hapi «Kush luan kundër kujt?».
+2111|Për ta gjallëruar edhe më shumë mbrëmjen, shto role të veçanta (Orakulli, Rojtari, Alkimisti…) te hapi «Tufa».
+2112|Kur mësuesi të qorton
+2113|Kur të qortojnë
+2114|Cila është gjëja e parë që bën kur mbërrin me pushime?
+2115|Cila është gjëja e parë që bën kur kthehesh në shtëpi?
+2116|Çfarë ha të hënën në darkë?
+2117|Çfarë vesh në një dasmë?
+2118|Çfarë vesh në një festë me kostume?
+2119|Cilën kafshë do të doje të kishe në shtëpi?
+2120|Cila kafshë do të të bënte të ikje me vrap?
+2121|Cili është momenti më i keq për të të zënë e qeshura?
+2122|Cili është momenti më i keq për të teshtitur?
+2123|Cila është ëmbëlsira jote e preferuar?
+2124|Cili është mëngjesi yt ideal?
+2125|Cila është gjella jote e preferuar e festave?
+2126|Për çfarë pune ëndërroje kur ishe i vogël?
+2127|Cilën superfuqi do të doje të kishe?
+2128|Diçka shumë shumëngjyrëshe
+2129|Dikush e ka ndërruar avazin që nga raundi 1…
+2130|Çfarë? Rroba e banjës është super e rehatshme!
+2131|Çfarë? Krokodili të frikëson, apo jo?
+2132|Çfarë merr me vete për një udhëtim me avion?
+2133|Çfarë merr me vete për një fundjavë skijimi?
+2134|Çfarë merr me vete kur fle te shokët?
+2135|Çfarë merr me vete për një natë në kamping?
+2136|Çfarë merr me vete për një natë në hotel?
+2137|Çfarë merr me vete në një ishull të shkretë?
+2138|Çfarë merr me vete në një festival muzike?
+2139|Sami nuk e mori vesh kurrë që ishte ndërhyrësi: përgjigjja e tij e tradhtoi.
+2140|Sami tradhtohet pa e ditur: në modalitetin Verbërisht, ende nuk e di që është ndërhyrësi.
+2141|Sam, përgjigjja jote nuk përshtatet fare.
+2142|Vetëm {n} vota kundër teje: duheshin {need}.
+2143|Superhero
+2144|Surprizë: ishe ndërhyrësi pa e ditur!
+2145|Surprizë: pyetja e shumicës nuk është jotja. Ti je ndërhyrësi! Mbrohu pa e tradhtuar veten.
+2146|Pyetja jote është ndryshe nga e të tjerëve, dhe e di. Blofo që të kalosh pa u vënë re!
+2147|Përgjigjja jote ngjalli dyshime: disa vota shkuan te ti.
+2148|Përgjigjja jote nuk i përshtatet shumë pyetjes: të tjerët do të të shohin si të dyshimtë!
+2149|Përgjigjja jote të tradhtoi. Por ende e ke Frymën e Fundit!
+2150|Bashkëpunëtori yt: {name}
+2151|Të gjithë mbyllin sytë.
+2152|Të gjitha përgjigjet ngjajnë… dikush po blofon mirë.
+2153|Ke 15 sekonda: gjej pyetjen e shumicës. Nëse e qëllon, merr dikë me vete!
+2154|E di pyetjen e shumicës? Jo! Zgjidh një përgjigje që mund t’u përshtatet të dyja pyetjeve.
+2155|E njeh bashkëpunëtorin tënd: votoni bashkë kundër një të pafajshmi për të shmangur dyshimet.
+2156|Je në shumicë: zbulo tufën.
+2157|Je në shumicë: zbulo ndërhyrësin.
+2158|Të kapën!
+2159|Je pacienti zero: infekto të tjerët fshehurazi.
+2160|Je pacienti zero: prek emrin e lojtarit që do të infektosh.
+2161|Je pacienti zero. Midis raundeve, do të infektosh fshehurazi një lojtar.
+2162|Je ndërhyrësi, dhe do ta marrësh vesh vetëm në fund.
+2163|Je ndërhyrësi… pa e ditur në fillim.
+2164|Je një nga ndërhyrësit… por sa jeni?
+2165|Je i shëndetshëm: gjej pacientin zero.
+2166|Je pjesë e tufës!
+2167|Je pjesë e tufës: elimino të tjerët pa u kapur.
+2168|Ende nuk e di, por pyetja jote është ndryshe nga e të tjerëve… Dëgjoji me vëmendje përgjigjet e tyre.
+2169|Nuk e di, por pyetja jote është ndryshe nga e të tjerëve… dhe në modalitetin Verbërisht do ta marrësh vesh vetëm në fund!
+2170|Ende nuk e di që je ndërhyrësi… por përgjigjja jote mund të bjerë në sy.
+2171|Humb një jetë. Loja tjetër fillon me këto jetë.
+2172|Ia dole!
+2173|Kundër mushkonjave
+2174|Një libër i mirë
+2175|Një çakmak
+2176|Një kapelë
+2177|Një kapelë elegante
+2178|Një mace
+2179|Një qen
+2180|Një kostum
+2181|Një kostum me tre pjesë
+2182|Një biçak zviceran
+2183|Një krokodil!
+2184|Patate në furrë me djathë
+2185|Një hamster
+2186|Një byzylyk i bukur
+2187|Një lepur xhuxh
+2188|Një fasho piratësh për syrin
+2189|Një papion
+2190|Një jastëk i butë
+2191|Një ari
+2192|Një papagall
+2193|Një peshkaqen
+2194|Një orë me zile
+2195|Një thes gjumi
+2196|Një gjarpër
+2197|Një merimangë gjigante
+2198|Një këmishë e bukur
+2199|Një furçë dhëmbësh
+2200|Një tortë-trung me akullore
+@bs
+2101|Moj bade-mantil!
+2102|Pričati s golubovima!
+2103|Tokom svađe
+2104|Tokom minute šutnje
+2105|Tokom grupne fotografije
+2106|Niko ne zna ko je zaražen: otkrij ko je promijenio ploču!
+2107|Niko to nije spomenuo, Sam!
+2108|Vatrogasac
+2109|Da ne propustim izlazak sunca!
+2110|Da još više začiniš veče, dodaj tajne uloge: izaberi „S ulogama“ ili „Iznenađenje“ u koraku „Ko igra protiv koga?“.
+2111|Da još više začiniš veče, dodaj posebne uloge (Proročište, Čuvar, Alhemičar…) u koraku „Čopor“.
+2112|Kad te nastavnik izgrdi
+2113|Kad te grde
+2114|Šta je prvo što uradiš kad stigneš na odmor?
+2115|Šta je prvo što uradiš kad dođeš kući?
+2116|Šta jedeš ponedjeljkom navečer?
+2117|Šta obučeš za vjenčanje?
+2118|Šta obučeš za maskenbal?
+2119|Koju životinju bi volio imati kod kuće?
+2120|Od koje životinje bi pobjegao?
+2121|Koji je najgori trenutak za napad smijeha?
+2122|Koji je najgori trenutak za kihanje?
+2123|Koji je tvoj omiljeni desert?
+2124|Kakav je tvoj idealni doručak?
+2125|Koje je tvoje omiljeno praznično jelo?
+2126|O kojem poslu si sanjao kao dijete?
+2127|Koju supermoć bi volio imati?
+2128|Nešto jako šareno
+2129|Neko je promijenio ploču od 1. runde…
+2130|Šta? Bade-mantil je super udoban!
+2131|Šta? Krokodil je strašan, zar ne?
+2132|Šta nosiš na putovanje avionom?
+2133|Šta nosiš za skijaški vikend?
+2134|Šta nosiš kad spavaš kod prijatelja?
+2135|Šta nosiš za noć pod šatorom?
+2136|Šta nosiš za noć u hotelu?
+2137|Šta nosiš na pusto ostrvo?
+2138|Šta nosiš na muzički festival?
+2139|Sam nikad nije saznao da je uljez: odao ga je njegov odgovor.
+2140|Sam se odaje a da to ne zna: u načinu naslijepo i dalje ne zna da je uljez.
+2141|Sam, tvoj odgovor uopšte ne odgovara.
+2142|Samo {n} glasova protiv tebe: trebalo je {need}.
+2143|Superheroj
+2144|Iznenađenje: bio si uljez, a da to nisi znao!
+2145|Iznenađenje: pitanje većine nije tvoje. Ti si uljez! Brani se, a da se ne odaš.
+2146|Tvoje pitanje je drugačije od pitanja ostalih i ti to znaš. Blefiraj da prođeš neprimijećeno!
+2147|Tvoj odgovor je izazvao sumnju: nekoliko glasova je otišlo na tebe.
+2148|Tvoj odgovor baš i ne odgovara pitanju: ostali će te smatrati sumnjivim!
+2149|Tvoj odgovor te je odao. Ali još imaš svoj Posljednji Dah!
+2150|Tvoj saučesnik: {name}
+2151|Svi zatvaraju oči.
+2152|Svi odgovori su slični… neko dobro blefira.
+2153|Imaš 15 sekundi: pogodi pitanje većine. Ako pogodiš, povlačiš nekoga sa sobom!
+2154|Znaš li pitanje većine? Ne! Izaberi odgovor koji bi mogao odgovarati za oba pitanja.
+2155|Znaš svog saučesnika: glasajte zajedno protiv nevinog da odvratite sumnju.
+2156|Ti si u većini: razotkrij čopor.
+2157|Ti si u većini: razotkrij uljeza.
+2158|Uhvaćen si!
+2159|Ti si nulti pacijent: tajno zarazi ostale.
+2160|Ti si nulti pacijent: dodirni ime igrača kojeg želiš zaraziti.
+2161|Ti si nulti pacijent. Između rundi tajno ćeš zaraziti jednog igrača.
+2162|Ti si uljez, a saznat ćeš to tek na kraju.
+2163|Ti si uljez… a da to na početku ne znaš.
+2164|Ti si jedan od uljeza… ali koliko vas je?
+2165|Zdrav si: pronađi nultog pacijenta.
+2166|Dio si čopora!
+2167|Dio si čopora: eliminiši ostale, a da te ne uhvate.
+2168|Još ne znaš, ali tvoje pitanje je drugačije od pitanja ostalih… Pažljivo slušaj njihove odgovore.
+2169|Ne znaš, ali tvoje pitanje je drugačije od pitanja ostalih… a u načinu naslijepo saznat ćeš to tek na kraju!
+2170|Još ne znaš da si uljez… ali tvoj odgovor bi mogao štrcati.
+2171|Gubiš život. Sljedeća igra počinje s ovim životima.
+2172|Izvukao si se!
+2173|Sprej protiv komaraca
+2174|Dobra knjiga
+2175|Upaljač
+2176|Šešir
+2177|Elegantan šešir
+2178|Mačka
+2179|Pas
+2180|Odijelo
+2181|Odijelo s prslukom
+2182|Švicarski nožić
+2183|Krokodil!
+2184|Zapečeni krompir
+2185|Hrčak
+2186|Lijepa narukvica
+2187|Patuljasti zec
+2188|Piratski povez za oko
+2189|Leptir-mašna
+2190|Mekani jastuk
+2191|Medvjed
+2192|Papagaj
+2193|Ajkula
+2194|Budilnik
+2195|Vreća za spavanje
+2196|Zmija
+2197|Divovski pauk
+2198|Lijepa košulja
+2199|Četkica za zube
+2200|Ledeni božićni kolač

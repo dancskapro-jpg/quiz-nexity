@@ -1,0 +1,404 @@
+@ca
+2101|El meu barnús!
+2102|Parlar amb els coloms!
+2103|Durant una discussió
+2104|Durant un minut de silenci
+2105|Durant una foto de grup
+2106|Ningú no sap qui ha estat contagiat: descobreix qui ha canviat de discurs!
+2107|Ningú no n’ha parlat, Sam!
+2108|Bomber
+2109|Per no perdre’m la sortida del sol!
+2110|Per animar encara més la vetllada, afegeix rols secrets: tria «Amb rols» o «Sorpresa» al pas «Qui juga contra qui?».
+2111|Per animar encara més la vetllada, afegeix rols especials (Oracle, Guardià, Alquimista…) al pas «La Manada».
+2112|Quan el professor et renya
+2113|Quan et renyen
+2114|Què és el primer que fas quan arribes de vacances?
+2115|Què és el primer que fas quan arribes a casa?
+2116|Què menges un dilluns al vespre?
+2117|Què et poses per anar a un casament?
+2118|Què et poses per anar a una festa de disfresses?
+2119|Quin animal t’agradaria tenir a casa?
+2120|Quin animal et faria fugir corrents?
+2121|Quin és el pitjor moment per tenir un atac de riure?
+2122|Quin és el pitjor moment per esternudar?
+2123|Quines són les teves postres preferides?
+2124|Quin és el teu esmorzar ideal?
+2125|Quin és el teu plat de festes preferit?
+2126|Quina feina somiaves de petit?
+2127|Quin superpoder t’agradaria tenir?
+2128|Una cosa molt colorida
+2129|Algú ha canviat de discurs des de la ronda 1…
+2130|Què? Un barnús és supercòmode!
+2131|Què? Un cocodril fa por, no?
+2132|Què t’emportes en un viatge amb avió?
+2133|Què t’emportes per a un cap de setmana d’esquí?
+2134|Què t’emportes per dormir a casa d’uns amics?
+2135|Què t’emportes per a una nit d’acampada?
+2136|Què t’emportes per a una nit d’hotel?
+2137|Què t’emportes a una illa deserta?
+2138|Què t’emportes a un festival de música?
+2139|En Sam mai no va saber que era l’intrús: la seva resposta el va delatar.
+2140|En Sam es delata sense saber-ho: en el mode a cegues, encara no sap que és l’intrús.
+2141|Sam, la teva resposta no encaixa gens.
+2142|Només {n} vots contra tu: en calien {need}.
+2143|Superheroi
+2144|Sorpresa: eres l’intrús sense saber-ho!
+2145|Sorpresa: la pregunta de la majoria no és la teva. Ets l’intrús! Defensa’t sense delatar-te.
+2146|La teva pregunta és diferent de la dels altres, i ho saps. Fes el farol per passar desapercebut!
+2147|La teva resposta ha fet dubtar: alguns vots han anat cap a tu.
+2148|La teva resposta no encaixa gaire amb la pregunta: els altres et trobaran sospitós!
+2149|La teva resposta t’ha delatat. Però encara tens el teu Últim Alè!
+2150|El teu còmplice: {name}
+2151|Tothom tanca els ulls.
+2152|Totes les respostes s’assemblen… algú fa bé el farol.
+2153|Tens 15 segons: endevina la pregunta de la majoria. Si l’encertes, t’emportes algú amb tu!
+2154|Saps la pregunta de la majoria? No! Tria una resposta que pugui encaixar amb les dues preguntes.
+2155|Coneixes el teu còmplice: voteu junts contra un innocent per desviar les sospites.
+2156|Ets de la majoria: desemmascara la manada.
+2157|Ets de la majoria: desemmascara l’intrús.
+2158|T’han enxampat!
+2159|Ets el pacient zero: contagia els altres en secret.
+2160|Ets el pacient zero: toca el nom del jugador que vols contagiar.
+2161|Ets el pacient zero. Entre rondes, contagiaràs un jugador en secret.
+2162|Ets l’intrús, i només ho descobriràs al final.
+2163|Ets l’intrús… sense saber-ho al principi.
+2164|Ets un dels intrusos… però quants en sou?
+2165|Estàs sa: troba el pacient zero.
+2166|Formes part de la manada!
+2167|Formes part de la manada: elimina els altres sense que t’enxampin.
+2168|Encara no ho saps, però la teva pregunta és diferent de la dels altres… Escolta bé les seves respostes.
+2169|No ho saps, però la teva pregunta és diferent de la dels altres… i en el mode a cegues, només ho descobriràs al final!
+2170|Encara no saps que ets l’intrús… però la teva resposta podria destacar.
+2171|Perds una vida. La partida següent comença amb aquestes vides.
+2172|Te n’has sortit!
+2173|Antimosquits
+2174|Un bon llibre
+2175|Un encenedor
+2176|Un barret
+2177|Un barret elegant
+2178|Un gat
+2179|Un gos
+2180|Un vestit
+2181|Un vestit de tres peces
+2182|Una navalla suïssa
+2183|Un cocodril!
+2184|Gratinat de patates
+2185|Un hàmster
+2186|Una polsera bonica
+2187|Un conill nan
+2188|Un pegat de pirata
+2189|Un corbatí
+2190|Un coixí ben tou
+2191|Un ós
+2192|Un lloro
+2193|Un tauró
+2194|Un despertador
+2195|Un sac de dormir
+2196|Una serp
+2197|Una aranya gegant
+2198|Una camisa maca
+2199|Un raspall de dents
+2200|Un tronc de Nadal gelat
+@ro
+2101|Halatul meu de baie!
+2102|Să vorbesc cu porumbeii!
+2103|În timpul unei certe
+2104|În timpul unui minut de reculegere
+2105|În timpul unei poze de grup
+2106|Nimeni nu știe cine a fost infectat: descoperă cine și-a schimbat placa!
+2107|Nimeni n-a vorbit despre asta, Sam!
+2108|Pompier
+2109|Ca să nu ratez răsăritul!
+2110|Ca să condimentezi și mai mult seara, adaugă roluri secrete: alege „Cu roluri” sau „Surpriză” la pasul „Cine joacă împotriva cui?”.
+2111|Ca să condimentezi și mai mult seara, adaugă roluri speciale (Oracol, Gardian, Alchimist…) la pasul „Haita”.
+2112|Când te ceartă profesorul
+2113|Când ești certat
+2114|Care e primul lucru pe care îl faci când ajungi în vacanță?
+2115|Care e primul lucru pe care îl faci când ajungi acasă?
+2116|Ce mănânci lunea seara?
+2117|Ce porți la o nuntă?
+2118|Ce porți la o petrecere costumată?
+2119|Ce animal ți-ar plăcea să ai acasă?
+2120|Ce animal te-ar face s-o iei la fugă?
+2121|Care e cel mai prost moment să te apuce râsul?
+2122|Care e cel mai prost moment să strănuți?
+2123|Care e desertul tău preferat?
+2124|Care e micul tău dejun ideal?
+2125|Care e felul tău preferat de sărbători?
+2126|Ce meserie visai când erai mic?
+2127|Ce superputere ți-ar plăcea să ai?
+2128|Ceva foarte colorat
+2129|Cineva și-a schimbat placa din runda 1…
+2130|Ce? Un halat de baie e super comod!
+2131|Ce? Un crocodil e înfricoșător, nu?
+2132|Ce iei cu tine într-o călătorie cu avionul?
+2133|Ce iei cu tine pentru un weekend la schi?
+2134|Ce iei cu tine când dormi la prieteni?
+2135|Ce iei cu tine pentru o noapte la cort?
+2136|Ce iei cu tine pentru o noapte la hotel?
+2137|Ce iei cu tine pe o insulă pustie?
+2138|Ce iei cu tine la un festival de muzică?
+2139|Sam n-a știut niciodată că era intrusul: răspunsul lui l-a dat de gol.
+2140|Sam se dă de gol fără să știe: în modul Orb, încă nu știe că e intrusul.
+2141|Sam, răspunsul tău nu se potrivește deloc.
+2142|Doar {n} voturi împotriva ta: erau necesare {need}.
+2143|Supererou
+2144|Surpriză: erai intrusul fără să știi!
+2145|Surpriză: întrebarea majorității nu e a ta. Tu ești intrusul! Apără-te fără să te dai de gol.
+2146|Întrebarea ta e diferită de a celorlalți și știi asta. Blufează ca să treci neobservat!
+2147|Răspunsul tău a stârnit îndoieli: câteva voturi au mers spre tine.
+2148|Răspunsul tău nu prea se potrivește cu întrebarea: ceilalți te vor găsi suspect!
+2149|Răspunsul tău te-a dat de gol. Dar încă ai Ultima Suflare!
+2150|Complicele tău: {name}
+2151|Toată lumea închide ochii.
+2152|Toate răspunsurile seamănă… cineva blufează bine.
+2153|Ai 15 secunde: ghicește întrebarea majorității. Dacă o nimerești, iei pe cineva cu tine!
+2154|Știi întrebarea majorității? Nu! Alege un răspuns care s-ar potrivi la ambele întrebări.
+2155|Îți cunoști complicele: votați împreună împotriva unui nevinovat ca să abateți bănuielile.
+2156|Faci parte din majoritate: demaschează haita.
+2157|Faci parte din majoritate: demaschează intrusul.
+2158|Ai fost prins!
+2159|Ești pacientul zero: infectează-i pe ceilalți în secret.
+2160|Ești pacientul zero: atinge numele jucătorului pe care vrei să-l infectezi.
+2161|Ești pacientul zero. Între runde, vei infecta în secret un jucător.
+2162|Ești intrusul și vei afla abia la final.
+2163|Ești intrusul… fără să știi la început.
+2164|Ești unul dintre intruși… dar câți sunteți?
+2165|Ești sănătos: găsește pacientul zero.
+2166|Faci parte din haită!
+2167|Faci parte din haită: elimină-i pe ceilalți fără să fii prins.
+2168|Încă nu știi, dar întrebarea ta e diferită de a celorlalți… Ascultă atent răspunsurile lor.
+2169|Nu știi, dar întrebarea ta e diferită de a celorlalți… iar în modul Orb vei afla abia la final!
+2170|Încă nu știi că ești intrusul… dar răspunsul tău ar putea ieși în evidență.
+2171|Pierzi o viață. Următorul joc începe cu aceste vieți.
+2172|Ai scăpat!
+2173|Spray anti-țânțari
+2174|O carte bună
+2175|O brichetă
+2176|O pălărie
+2177|O pălărie elegantă
+2178|O pisică
+2179|Un câine
+2180|Un costum
+2181|Un costum din trei piese
+2182|Un briceag elvețian
+2183|Un crocodil!
+2184|Gratin de cartofi
+2185|Un hamster
+2186|O brățară drăguță
+2187|Un iepure pitic
+2188|Un petic de pirat
+2189|Un papion
+2190|O pernă pufoasă
+2191|Un urs
+2192|Un papagal
+2193|Un rechin
+2194|Un ceas deșteptător
+2195|Un sac de dormit
+2196|Un șarpe
+2197|Un păianjen uriaș
+2198|O cămașă frumoasă
+2199|O periuță de dinți
+2200|Un tort-buștean cu înghețată
+@cs
+2101|Můj župan!
+2102|Mluvit s holuby!
+2103|Během hádky
+2104|Během minuty ticha
+2105|Během skupinové fotky
+2106|Nikdo neví, kdo byl nakažen: odhal, kdo změnil notu!
+2107|O tom nikdo nemluvil, Same!
+2108|Hasič
+2109|Abych nepropásl východ slunce!
+2110|Chceš večer ještě okořenit? Přidej tajné role: v kroku „Kdo hraje proti komu?“ zvol „S rolemi“ nebo „Překvapení“.
+2111|Chceš večer ještě okořenit? Přidej zvláštní role (Orákulum, Strážce, Alchymista…) v kroku „Smečka“.
+2112|Když ti učitel vynadá
+2113|Když ti někdo nadává
+2114|Co uděláš jako první, když přijedeš na dovolenou?
+2115|Co uděláš jako první, když přijdeš domů?
+2116|Co jíš v pondělí večer?
+2117|Co si vezmeš na svatbu?
+2118|Co si vezmeš na maškarní večírek?
+2119|Jaké zvíře bys chtěl mít doma?
+2120|Před jakým zvířetem bys utekl?
+2121|Kdy je nejhorší chvíle dostat záchvat smíchu?
+2122|Kdy je nejhorší chvíle kýchnout?
+2123|Jaký je tvůj oblíbený dezert?
+2124|Jaká je tvoje ideální snídaně?
+2125|Jaké je tvoje oblíbené sváteční jídlo?
+2126|O jaké práci jsi snil jako dítě?
+2127|Jakou superschopnost bys chtěl mít?
+2128|Něco hodně barevného
+2129|Někdo od 1. kola změnil notu…
+2130|Cože? Župan je superpohodlný!
+2131|Cože? Krokodýl je přece strašidelný, ne?
+2132|Co si bereš na cestu letadlem?
+2133|Co si bereš na lyžařský víkend?
+2134|Co si bereš na přespání u kamarádů?
+2135|Co si bereš na noc pod stanem?
+2136|Co si bereš na noc v hotelu?
+2137|Co si vezmeš na pustý ostrov?
+2138|Co si bereš na hudební festival?
+2139|Sam nikdy nevěděl, že je vetřelec: prozradila ho jeho odpověď.
+2140|Sam se prozrazuje, aniž by to věděl: v režimu naslepo pořád neví, že je vetřelec.
+2141|Same, tvoje odpověď vůbec nesedí.
+2142|Jen {n} hlasů proti tobě: bylo jich potřeba {need}.
+2143|Superhrdina
+2144|Překvapení: byl jsi vetřelec, aniž bys to věděl!
+2145|Překvapení: otázka většiny není tvoje. Ty jsi vetřelec! Braň se, ale neprozraď se.
+2146|Tvoje otázka je jiná než ostatních a ty to víš. Blafuj, ať projdeš bez povšimnutí!
+2147|Tvoje odpověď vzbudila pochybnosti: pár hlasů šlo na tebe.
+2148|Tvoje odpověď k otázce moc nesedí: ostatním budeš připadat podezřelý!
+2149|Tvoje odpověď tě prozradila. Ale ještě máš svůj Poslední Dech!
+2150|Tvůj spojenec: {name}
+2151|Všichni zavřou oči.
+2152|Všechny odpovědi jsou si podobné… někdo dobře blafuje.
+2153|Máš 15 sekund: uhádni otázku většiny. Když se trefíš, vezmeš někoho s sebou!
+2154|Znáš otázku většiny? Ne! Vyber odpověď, která by mohla sedět na obě otázky.
+2155|Znáš svého spojence: hlasujte spolu proti nevinnému, abyste odvedli podezření.
+2156|Patříš k většině: odhal smečku.
+2157|Patříš k většině: odhal vetřelce.
+2158|Chytili tě!
+2159|Jsi pacient nula: tajně nakaz ostatní.
+2160|Jsi pacient nula: ťukni na jméno hráče, kterého chceš nakazit.
+2161|Jsi pacient nula. Mezi koly tajně nakazíš jednoho hráče.
+2162|Jsi vetřelec a dozvíš se to až na konci.
+2163|Jsi vetřelec… a zpočátku o tom nevíš.
+2164|Jsi jeden z vetřelců… ale kolik vás je?
+2165|Jsi zdravý: najdi pacienta nula.
+2166|Patříš ke smečce!
+2167|Patříš ke smečce: vyřazuj ostatní, aniž by tě chytili.
+2168|Ještě to nevíš, ale tvoje otázka je jiná než ostatních… Pozorně poslouchej jejich odpovědi.
+2169|Nevíš to, ale tvoje otázka je jiná než ostatních… a v režimu naslepo se to dozvíš až na konci!
+2170|Ještě nevíš, že jsi vetřelec… ale tvoje odpověď by mohla vyčnívat.
+2171|Přicházíš o život. Další hra začne s těmito životy.
+2172|Vyvázl jsi!
+2173|Repelent proti komárům
+2174|Dobrá kniha
+2175|Zapalovač
+2176|Klobouk
+2177|Elegantní klobouk
+2178|Kočka
+2179|Pes
+2180|Oblek
+2181|Třídílný oblek
+2182|Švýcarský nůž
+2183|Krokodýl!
+2184|Bramborový gratin
+2185|Křeček
+2186|Hezký náramek
+2187|Zakrslý králík
+2188|Pirátská páska přes oko
+2189|Motýlek
+2190|Nadýchaný polštář
+2191|Medvěd
+2192|Papoušek
+2193|Žralok
+2194|Budík
+2195|Spacák
+2196|Had
+2197|Obří pavouk
+2198|Hezká košile
+2199|Kartáček na zuby
+2200|Zmrzlinové vánoční poleno
+@da
+2101|Min badekåbe!
+2102|At tale med duerne!
+2103|Under et skænderi
+2104|Under et minuts stilhed
+2105|Under et gruppebillede
+2106|Ingen ved, hvem der blev smittet: find ud af, hvem der har skiftet melodi!
+2107|Det har ingen talt om, Sam!
+2108|Brandmand
+2109|Så jeg ikke går glip af solopgangen!
+2110|Vil du krydre aftenen endnu mere? Tilføj hemmelige roller: vælg „Med roller“ eller „Overraskelse“ ved trinnet „Hvem spiller mod hvem?“.
+2111|Vil du krydre aftenen endnu mere? Tilføj særlige roller (Orakel, Vogter, Alkymist…) ved trinnet „Flokken“.
+2112|Når læreren skælder dig ud
+2113|Når du får skæld ud
+2114|Hvad er det første, du gør, når du kommer på ferie?
+2115|Hvad er det første, du gør, når du kommer hjem?
+2116|Hvad spiser du en mandag aften?
+2117|Hvad tager du på til et bryllup?
+2118|Hvad tager du på til en udklædningsfest?
+2119|Hvilket dyr kunne du tænke dig at have derhjemme?
+2120|Hvilket dyr ville få dig til at løbe væk?
+2121|Hvad er det værste tidspunkt at få et grineflip?
+2122|Hvad er det værste tidspunkt at nyse?
+2123|Hvad er din yndlingsdessert?
+2124|Hvad er din ideelle morgenmad?
+2125|Hvad er din yndlingsret i højtiden?
+2126|Hvilket job drømte du om som barn?
+2127|Hvilken superkraft kunne du tænke dig?
+2128|Noget meget farverigt
+2129|Nogen har skiftet melodi siden runde 1…
+2130|Hvad? En badekåbe er superbehagelig!
+2131|Hvad? En krokodille er da skræmmende, ikke?
+2132|Hvad tager du med på en flyrejse?
+2133|Hvad tager du med på en skiweekend?
+2134|Hvad tager du med, når du overnatter hos venner?
+2135|Hvad tager du med på en nat i telt?
+2136|Hvad tager du med på en nat på hotel?
+2137|Hvad tager du med til en øde ø?
+2138|Hvad tager du med til en musikfestival?
+2139|Sam vidste aldrig, at han var den ubudne: hans svar afslørede ham.
+2140|Sam afslører sig uden at vide det: i Blindtilstand ved han stadig ikke, at han er den ubudne.
+2141|Sam, dit svar passer slet ikke.
+2142|Kun {n} stemmer mod dig: der skulle {need} til.
+2143|Superhelt
+2144|Overraskelse: du var den ubudne uden at vide det!
+2145|Overraskelse: flertallets spørgsmål er ikke dit. Du er den ubudne! Forsvar dig uden at afsløre dig.
+2146|Dit spørgsmål er anderledes end de andres, og det ved du. Bluff for at gå ubemærket hen!
+2147|Dit svar skabte tvivl: nogle stemmer gik til dig.
+2148|Dit svar passer ikke rigtig til spørgsmålet: de andre vil synes, du er mistænkelig!
+2149|Dit svar afslørede dig. Men du har stadig dit Sidste Åndedrag!
+2150|Din medskyldige: {name}
+2151|Alle lukker øjnene.
+2152|Alle svarene ligner hinanden… nogen bluffer godt.
+2153|Du har 15 sekunder: gæt flertallets spørgsmål. Gætter du rigtigt, tager du nogen med dig!
+2154|Kender du flertallets spørgsmål? Nej! Vælg et svar, der kunne passe til begge spørgsmål.
+2155|Du kender din medskyldige: stem sammen mod en uskyldig for at aflede mistanken.
+2156|Du er i flertallet: afslør flokken.
+2157|Du er i flertallet: afslør den ubudne.
+2158|Du er blevet fanget!
+2159|Du er patient nul: smit de andre i al hemmelighed.
+2160|Du er patient nul: tryk på navnet på den spiller, du vil smitte.
+2161|Du er patient nul. Mellem runderne smitter du i al hemmelighed en spiller.
+2162|Du er den ubudne, og det finder du først ud af til sidst.
+2163|Du er den ubudne… uden at vide det i starten.
+2164|Du er en af de ubudne… men hvor mange er I?
+2165|Du er rask: find patient nul.
+2166|Du er i flokken!
+2167|Du er i flokken: eliminer de andre uden at blive fanget.
+2168|Du ved det ikke endnu, men dit spørgsmål er anderledes end de andres… Lyt godt efter deres svar.
+2169|Du ved det ikke, men dit spørgsmål er anderledes end de andres… og i Blindtilstand finder du først ud af det til sidst!
+2170|Du ved stadig ikke, at du er den ubudne… men dit svar kan stikke ud.
+2171|Du mister et liv. Næste spil starter med disse liv.
+2172|Du slap fra det!
+2173|Myggespray
+2174|En god bog
+2175|En lighter
+2176|En hat
+2177|En fin hat
+2178|En kat
+2179|En hund
+2180|Et jakkesæt
+2181|Et tredelt jakkesæt
+2182|En schweizerkniv
+2183|En krokodille!
+2184|Kartoffelgratin
+2185|En hamster
+2186|Et pænt armbånd
+2187|En dværgkanin
+2188|En pirat-øjeklap
+2189|En butterfly
+2190|En blød hovedpude
+2191|En bjørn
+2192|En papegøje
+2193|En haj
+2194|Et vækkeur
+2195|En sovepose
+2196|En slange
+2197|En kæmpe edderkop
+2198|En pæn skjorte
+2199|En tandbørste
+2200|En iskage-julestamme

@@ -1,0 +1,404 @@
+@nb
+2101|Badekåpen min!
+2102|Å snakke med duene!
+2103|Under en krangel
+2104|Under et minutts stillhet
+2105|Under et gruppebilde
+2106|Ingen vet hvem som ble smittet: finn ut hvem som har skiftet melodi!
+2107|Ingen har snakket om det, Sam!
+2108|Brannmann
+2109|Så jeg ikke går glipp av soloppgangen!
+2110|Vil du krydre kvelden enda mer? Legg til hemmelige roller: velg «Med roller» eller «Overraskelse» i steget «Hvem spiller mot hvem?».
+2111|Vil du krydre kvelden enda mer? Legg til spesialroller (Orakel, Vokter, Alkymist …) i steget «Flokken».
+2112|Når læreren kjefter på deg
+2113|Når du får kjeft
+2114|Hva er det første du gjør når du kommer frem på ferie?
+2115|Hva er det første du gjør når du kommer hjem?
+2116|Hva spiser du en mandagskveld?
+2117|Hva har du på deg i et bryllup?
+2118|Hva har du på deg på et kostymeparty?
+2119|Hvilket dyr skulle du gjerne hatt hjemme?
+2120|Hvilket dyr ville fått deg til å løpe din vei?
+2121|Hva er det verste øyeblikket å få latterkrampe?
+2122|Hva er det verste øyeblikket å nyse?
+2123|Hva er favorittdesserten din?
+2124|Hva er den ideelle frokosten din?
+2125|Hva er favorittretten din i høytiden?
+2126|Hvilken jobb drømte du om som barn?
+2127|Hvilken superkraft skulle du gjerne hatt?
+2128|Noe veldig fargerikt
+2129|Noen har skiftet melodi siden runde 1 …
+2130|Hva da? En badekåpe er superbehagelig!
+2131|Hva da? En krokodille er jo skummel, ikke sant?
+2132|Hva tar du med på en flytur?
+2133|Hva tar du med på en skihelg?
+2134|Hva tar du med når du sover over hos venner?
+2135|Hva tar du med på en natt i telt?
+2136|Hva tar du med på en natt på hotell?
+2137|Hva tar du med til en øde øy?
+2138|Hva tar du med på en musikkfestival?
+2139|Sam visste aldri at han var inntrengeren: svaret hans avslørte ham.
+2140|Sam avslører seg uten å vite det: i Blindmodus vet han fortsatt ikke at han er inntrengeren.
+2141|Sam, svaret ditt passer ikke i det hele tatt.
+2142|Bare {n} stemmer mot deg: det trengtes {need}.
+2143|Superhelt
+2144|Overraskelse: du var inntrengeren uten å vite det!
+2145|Overraskelse: flertallets spørsmål er ikke ditt. Du er inntrengeren! Forsvar deg uten å avsløre deg.
+2146|Spørsmålet ditt er annerledes enn de andres, og det vet du. Bløff for å gå ubemerket hen!
+2147|Svaret ditt skapte tvil: noen stemmer gikk til deg.
+2148|Svaret ditt passer ikke helt til spørsmålet: de andre kommer til å synes du er mistenkelig!
+2149|Svaret ditt avslørte deg. Men du har fortsatt ditt Siste Åndedrag!
+2150|Din medskyldige: {name}
+2151|Alle lukker øynene.
+2152|Alle svarene ligner hverandre … noen bløffer godt.
+2153|Du har 15 sekunder: gjett flertallets spørsmål. Treffer du, tar du noen med deg!
+2154|Vet du flertallets spørsmål? Nei! Velg et svar som kan passe til begge spørsmålene.
+2155|Du kjenner din medskyldige: stem sammen mot en uskyldig for å avlede mistanken.
+2156|Du er i flertallet: avslør flokken.
+2157|Du er i flertallet: avslør inntrengeren.
+2158|Du ble tatt!
+2159|Du er pasient null: smitt de andre i hemmelighet.
+2160|Du er pasient null: trykk på navnet til spilleren du vil smitte.
+2161|Du er pasient null. Mellom rundene smitter du en spiller i hemmelighet.
+2162|Du er inntrengeren, og det får du først vite på slutten.
+2163|Du er inntrengeren … uten å vite det i starten.
+2164|Du er en av inntrengerne … men hvor mange er dere?
+2165|Du er frisk: finn pasient null.
+2166|Du er i flokken!
+2167|Du er i flokken: eliminer de andre uten å bli tatt.
+2168|Du vet det ikke ennå, men spørsmålet ditt er annerledes enn de andres … Lytt godt til svarene deres.
+2169|Du vet det ikke, men spørsmålet ditt er annerledes enn de andres … og i Blindmodus får du først vite det på slutten!
+2170|Du vet fortsatt ikke at du er inntrengeren … men svaret ditt kan skille seg ut.
+2171|Du mister et liv. Neste spill starter med disse livene.
+2172|Du slapp unna!
+2173|Myggmiddel
+2174|En god bok
+2175|En lighter
+2176|En hatt
+2177|En fin hatt
+2178|En katt
+2179|En hund
+2180|En dress
+2181|En tredelt dress
+2182|En sveitserkniv
+2183|En krokodille!
+2184|Potetgrateng
+2185|En hamster
+2186|Et fint armbånd
+2187|En dvergkanin
+2188|En pirat-øyelapp
+2189|En sløyfe
+2190|En myk pute
+2191|En bjørn
+2192|En papegøye
+2193|En hai
+2194|En vekkerklokke
+2195|En sovepose
+2196|En slange
+2197|En kjempeedderkopp
+2198|En fin skjorte
+2199|En tannbørste
+2200|En iskake-julestubbe
+@fi
+2101|Kylpytakkini!
+2102|Puhua kyyhkysille!
+2103|Riidan aikana
+2104|Hiljaisen minuutin aikana
+2105|Ryhmäkuvan aikana
+2106|Kukaan ei tiedä, kuka sai tartunnan: selvitä, kuka on vaihtanut levyä!
+2107|Kukaan ei puhunut siitä, Sam!
+2108|Palomies
+2109|Jotten missaa auringonnousua!
+2110|Haluatko piristää iltaa vielä lisää? Lisää salaisia rooleja: valitse ”Roolien kanssa” tai ”Yllätys” vaiheessa ”Kuka pelaa ketä vastaan?”.
+2111|Haluatko piristää iltaa vielä lisää? Lisää erikoisrooleja (Oraakkeli, Vartija, Alkemisti…) vaiheessa ”Lauma”.
+2112|Kun opettaja nuhtelee sinua
+2113|Kun saat nuhteita
+2114|Mitä teet ensimmäiseksi, kun saavut lomalle?
+2115|Mitä teet ensimmäiseksi, kun tulet kotiin?
+2116|Mitä syöt maanantai-iltana?
+2117|Mitä puet häihin?
+2118|Mitä puet naamiaisiin?
+2119|Minkä eläimen haluaisit kotiin?
+2120|Mikä eläin saisi sinut juoksemaan karkuun?
+2121|Mikä on pahin hetki saada naurukohtaus?
+2122|Mikä on pahin hetki aivastaa?
+2123|Mikä on lempijälkiruokasi?
+2124|Mikä on ihanneaamiaisesi?
+2125|Mikä on lempijuhlaruokasi?
+2126|Mistä ammatista haaveilit lapsena?
+2127|Minkä supervoiman haluaisit?
+2128|Jotain tosi värikästä
+2129|Joku on vaihtanut levyä kierroksen 1 jälkeen…
+2130|Mitä? Kylpytakki on supermukava!
+2131|Mitä? Krokotiilihan on pelottava, eikö?
+2132|Mitä otat mukaan lentomatkalle?
+2133|Mitä otat mukaan laskettelulomalle?
+2134|Mitä otat mukaan yökylään kavereille?
+2135|Mitä otat mukaan telttayöhön?
+2136|Mitä otat mukaan hotelliyöhön?
+2137|Mitä otat mukaan autiolle saarelle?
+2138|Mitä otat mukaan musiikkifestivaaleille?
+2139|Sam ei koskaan tiennyt olevansa tunkeilija: hänen vastauksensa paljasti hänet.
+2140|Sam paljastaa itsensä tietämättään: Sokkotilassa hän ei vieläkään tiedä olevansa tunkeilija.
+2141|Sam, vastauksesi ei sovi lainkaan.
+2142|Vain {n} ääntä sinua vastaan: tarvittiin {need}.
+2143|Supersankari
+2144|Yllätys: olit tunkeilija tietämättäsi!
+2145|Yllätys: enemmistön kysymys ei ole sinun. Sinä olet tunkeilija! Puolusta itseäsi paljastamatta itseäsi.
+2146|Kysymyksesi on eri kuin muilla, ja tiedät sen. Bluffaa, jotta et herätä huomiota!
+2147|Vastauksesi herätti epäilyjä: osa äänistä meni sinulle.
+2148|Vastauksesi ei oikein sovi kysymykseen: muut pitävät sinua epäilyttävänä!
+2149|Vastauksesi paljasti sinut. Mutta sinulla on vielä Viimeinen Henkäyksesi!
+2150|Rikoskumppanisi: {name}
+2151|Kaikki sulkevat silmänsä.
+2152|Kaikki vastaukset ovat samankaltaisia… joku bluffaa hyvin.
+2153|Sinulla on 15 sekuntia: arvaa enemmistön kysymys. Jos osut oikeaan, viet jonkun mukanasi!
+2154|Tiedätkö enemmistön kysymyksen? Et! Valitse vastaus, joka voisi sopia molempiin kysymyksiin.
+2155|Tunnet rikoskumppanisi: äänestäkää yhdessä viatonta vastaan kääntääksenne epäilykset muualle.
+2156|Kuulut enemmistöön: paljasta lauma.
+2157|Kuulut enemmistöön: paljasta tunkeilija.
+2158|Jäit kiinni!
+2159|Olet potilas nolla: tartuta muut salaa.
+2160|Olet potilas nolla: napauta sen pelaajan nimeä, jonka haluat tartuttaa.
+2161|Olet potilas nolla. Kierrosten välissä tartutat salaa yhden pelaajan.
+2162|Olet tunkeilija, ja saat tietää sen vasta lopussa.
+2163|Olet tunkeilija… tietämättäsi aluksi.
+2164|Olet yksi tunkeilijoista… mutta montako teitä on?
+2165|Olet terve: löydä potilas nolla.
+2166|Kuulut laumaan!
+2167|Kuulut laumaan: pudota muut jäämättä kiinni.
+2168|Et tiedä sitä vielä, mutta kysymyksesi on eri kuin muilla… Kuuntele heidän vastauksiaan tarkasti.
+2169|Et tiedä sitä, mutta kysymyksesi on eri kuin muilla… ja Sokkotilassa saat tietää sen vasta lopussa!
+2170|Et vieläkään tiedä olevasi tunkeilija… mutta vastauksesi saattaa erottua.
+2171|Menetät elämän. Seuraava peli alkaa näillä elämillä.
+2172|Selvisit!
+2173|Hyttyskarkote
+2174|Hyvä kirja
+2175|Sytytin
+2176|Hattu
+2177|Hieno hattu
+2178|Kissa
+2179|Koira
+2180|Puku
+2181|Kolmiosainen puku
+2182|Linkkuveitsi
+2183|Krokotiili!
+2184|Perunagratiini
+2185|Hamsteri
+2186|Kaunis rannekoru
+2187|Kääpiökani
+2188|Merirosvon silmälappu
+2189|Rusetti
+2190|Pehmeä tyyny
+2191|Karhu
+2192|Papukaija
+2193|Hai
+2194|Herätyskello
+2195|Makuupussi
+2196|Käärme
+2197|Jättiläishämähäkki
+2198|Hieno paita
+2199|Hammasharja
+2200|Jäätelöinen joulupölkky
+@hu
+2101|A fürdőköpenyem!
+2102|Galambokkal beszélgetni!
+2103|Egy veszekedés közben
+2104|Egy perc néma csend közben
+2105|Csoportkép készítése közben
+2106|Senki sem tudja, ki fertőződött meg: derítsd ki, ki fújja már másképp!
+2107|Erről senki sem beszélt, Sam!
+2108|Tűzoltó
+2109|Hogy le ne késsem a napfelkeltét!
+2110|Még több izgalom az estére? Adj hozzá titkos szerepeket: válaszd a „Szerepekkel” vagy a „Meglepetés” lehetőséget a „Ki játszik ki ellen?” lépésnél.
+2111|Még több izgalom az estére? Adj hozzá különleges szerepeket (Orákulum, Őrző, Alkimista…) „A Falka” lépésnél.
+2112|Amikor a tanár leszid
+2113|Amikor leszidnak
+2114|Mi az első, amit csinálsz, amikor megérkezel a nyaralásra?
+2115|Mi az első, amit csinálsz, amikor hazaérsz?
+2116|Mit eszel hétfő este?
+2117|Mit veszel fel egy esküvőre?
+2118|Mit veszel fel egy jelmezbálra?
+2119|Milyen állatot tartanál szívesen otthon?
+2120|Melyik állattól futnál el?
+2121|Mi a legrosszabb pillanat egy nevetőgörcsre?
+2122|Mi a legrosszabb pillanat egy tüsszentésre?
+2123|Mi a kedvenc desszerted?
+2124|Milyen az ideális reggelid?
+2125|Mi a kedvenc ünnepi fogásod?
+2126|Milyen munkáról álmodtál gyerekként?
+2127|Milyen szuperképességet szeretnél?
+2128|Valami nagyon színes
+2129|Valaki az 1. kör óta másképp fújja…
+2130|Mi van? A fürdőköpeny szuper kényelmes!
+2131|Mi van? Egy krokodil ijesztő, nem?
+2132|Mit viszel magaddal egy repülőútra?
+2133|Mit viszel magaddal egy síhétvégére?
+2134|Mit viszel magaddal, ha barátoknál alszol?
+2135|Mit viszel magaddal egy sátras éjszakára?
+2136|Mit viszel magaddal egy hotelben töltött éjszakára?
+2137|Mit viszel magaddal egy lakatlan szigetre?
+2138|Mit viszel magaddal egy zenei fesztiválra?
+2139|Sam sosem tudta, hogy ő a betolakodó: a válasza elárulta.
+2140|Sam tudtán kívül elárulja magát: Vak módban még mindig nem tudja, hogy ő a betolakodó.
+2141|Sam, a válaszod egyáltalán nem illik ide.
+2142|Csak {n} szavazat ellened: {need} kellett volna.
+2143|Szuperhős
+2144|Meglepetés: te voltál a betolakodó, és nem is tudtál róla!
+2145|Meglepetés: a többség kérdése nem a tiéd. Te vagy a betolakodó! Védekezz, de ne áruld el magad.
+2146|A kérdésed más, mint a többieké, és ezt tudod. Blöffölj, hogy ne tűnj fel!
+2147|A válaszod kétségeket ébresztett: néhány szavazat rád esett.
+2148|A válaszod nem igazán illik a kérdéshez: a többiek gyanúsnak fognak tartani!
+2149|A válaszod elárult. De még megvan az Utolsó Leheleted!
+2150|A cinkosod: {name}
+2151|Mindenki becsukja a szemét.
+2152|Minden válasz hasonlít… valaki jól blöfföl.
+2153|15 másodperced van: találd ki a többség kérdését. Ha eltalálod, magaddal viszel valakit!
+2154|Tudod a többség kérdését? Nem! Válassz olyan választ, ami mindkét kérdésre illhet.
+2155|Ismered a cinkosodat: szavazzatok együtt egy ártatlan ellen, hogy eltereljétek a gyanút.
+2156|A többséghez tartozol: leplezd le a falkát.
+2157|A többséghez tartozol: leplezd le a betolakodót.
+2158|Lebuktál!
+2159|Te vagy a nulladik páciens: fertőzd meg titokban a többieket.
+2160|Te vagy a nulladik páciens: koppints annak a játékosnak a nevére, akit meg akarsz fertőzni.
+2161|Te vagy a nulladik páciens. A körök között titokban megfertőzöl egy játékost.
+2162|Te vagy a betolakodó, és csak a végén tudod meg.
+2163|Te vagy a betolakodó… de eleinte nem tudsz róla.
+2164|Te vagy az egyik betolakodó… de hányan vagytok?
+2165|Egészséges vagy: találd meg a nulladik pácienst.
+2166|A falkához tartozol!
+2167|A falkához tartozol: ejtsd ki a többieket lebukás nélkül.
+2168|Még nem tudod, de a kérdésed más, mint a többieké… Figyelj jól a válaszaikra.
+2169|Nem tudod, de a kérdésed más, mint a többieké… és Vak módban csak a végén tudod meg!
+2170|Még mindig nem tudod, hogy te vagy a betolakodó… de a válaszod kilóghat.
+2171|Elveszítesz egy életet. A következő játék ezekkel az életekkel indul.
+2172|Megúsztad!
+2173|Szúnyogriasztó
+2174|Egy jó könyv
+2175|Egy öngyújtó
+2176|Egy kalap
+2177|Egy elegáns kalap
+2178|Egy macska
+2179|Egy kutya
+2180|Egy öltöny
+2181|Egy háromrészes öltöny
+2182|Egy svájci bicska
+2183|Egy krokodil!
+2184|Rakott krumpli
+2185|Egy hörcsög
+2186|Egy szép karkötő
+2187|Egy törpenyúl
+2188|Egy kalózszemkötő
+2189|Egy csokornyakkendő
+2190|Egy puha párna
+2191|Egy medve
+2192|Egy papagáj
+2193|Egy cápa
+2194|Egy ébresztőóra
+2195|Egy hálózsák
+2196|Egy kígyó
+2197|Egy óriáspók
+2198|Egy szép ing
+2199|Egy fogkefe
+2200|Egy jégkrémes fatörzstorta
+@el
+2101|Το μπουρνούζι μου!
+2102|Να μιλάω στα περιστέρια!
+2103|Στη διάρκεια ενός καβγά
+2104|Στη διάρκεια ενός λεπτού σιγής
+2105|Στη διάρκεια μιας ομαδικής φωτογραφίας
+2106|Κανείς δεν ξέρει ποιος μολύνθηκε: βρες ποιος άλλαξε τροπάρι!
+2107|Κανείς δεν μίλησε γι’ αυτό, Sam!
+2108|Πυροσβέστης
+2109|Για να μη χάσω την ανατολή!
+2110|Θες να δώσεις κι άλλη νοστιμιά στη βραδιά; Πρόσθεσε μυστικούς ρόλους: διάλεξε «Με ρόλους» ή «Έκπληξη» στο βήμα «Ποιος παίζει εναντίον ποιου;».
+2111|Θες να δώσεις κι άλλη νοστιμιά στη βραδιά; Πρόσθεσε ειδικούς ρόλους (Μαντείο, Φύλακας, Αλχημιστής…) στο βήμα «Η Αγέλη».
+2112|Όταν σε μαλώνει ο δάσκαλος
+2113|Όταν σε μαλώνουν
+2114|Ποιο είναι το πρώτο πράγμα που κάνεις όταν φτάνεις για διακοπές;
+2115|Ποιο είναι το πρώτο πράγμα που κάνεις όταν γυρνάς σπίτι;
+2116|Τι τρως Δευτέρα βράδυ;
+2117|Τι φοράς σε έναν γάμο;
+2118|Τι φοράς σε ένα πάρτι μασκέ;
+2119|Ποιο ζώο θα ήθελες να έχεις στο σπίτι;
+2120|Ποιο ζώο θα σε έκανε να το βάλεις στα πόδια;
+2121|Ποια είναι η χειρότερη στιγμή για να σε πιάσουν τα γέλια;
+2122|Ποια είναι η χειρότερη στιγμή για να φτερνιστείς;
+2123|Ποιο είναι το αγαπημένο σου γλυκό;
+2124|Ποιο είναι το ιδανικό σου πρωινό;
+2125|Ποιο είναι το αγαπημένο σου γιορτινό φαγητό;
+2126|Ποιο επάγγελμα ονειρευόσουν όταν ήσουν παιδί;
+2127|Ποια υπερδύναμη θα ήθελες να έχεις;
+2128|Κάτι πολύ πολύχρωμο
+2129|Κάποιος άλλαξε τροπάρι από τον 1ο γύρο…
+2130|Τι; Ένα μπουρνούζι είναι σούπερ άνετο!
+2131|Τι; Ένας κροκόδειλος τρομάζει, έτσι δεν είναι;
+2132|Τι παίρνεις μαζί σου σε ένα ταξίδι με αεροπλάνο;
+2133|Τι παίρνεις μαζί σου για ένα Σαββατοκύριακο σκι;
+2134|Τι παίρνεις μαζί σου για να κοιμηθείς σε φίλους;
+2135|Τι παίρνεις μαζί σου για μια νύχτα σε σκηνή;
+2136|Τι παίρνεις μαζί σου για μια νύχτα σε ξενοδοχείο;
+2137|Τι παίρνεις μαζί σου σε ένα ερημονήσι;
+2138|Τι παίρνεις μαζί σου σε ένα μουσικό φεστιβάλ;
+2139|Ο Sam δεν έμαθε ποτέ ότι ήταν ο παρείσακτος: η απάντησή του τον πρόδωσε.
+2140|Ο Sam προδίδεται χωρίς να το ξέρει: στη λειτουργία στα τυφλά, ακόμα δεν ξέρει ότι είναι ο παρείσακτος.
+2141|Sam, η απάντησή σου δεν ταιριάζει καθόλου.
+2142|Μόνο {n} ψήφοι εναντίον σου: χρειάζονταν {need}.
+2143|Υπερήρωας
+2144|Έκπληξη: ήσουν ο παρείσακτος χωρίς να το ξέρεις!
+2145|Έκπληξη: η ερώτηση της πλειοψηφίας δεν είναι η δική σου. Εσύ είσαι ο παρείσακτος! Υπερασπίσου τον εαυτό σου χωρίς να προδοθείς.
+2146|Η ερώτησή σου είναι διαφορετική από των άλλων, και το ξέρεις. Μπλόφαρε για να περάσεις απαρατήρητος!
+2147|Η απάντησή σου προκάλεσε αμφιβολίες: κάποιες ψήφοι πήγαν σε σένα.
+2148|Η απάντησή σου δεν ταιριάζει πολύ στην ερώτηση: οι άλλοι θα σε βρουν ύποπτο!
+2149|Η απάντησή σου σε πρόδωσε. Αλλά έχεις ακόμα την Τελευταία Πνοή σου!
+2150|Ο συνένοχός σου: {name}
+2151|Όλοι κλείνουν τα μάτια.
+2152|Όλες οι απαντήσεις μοιάζουν… κάποιος μπλοφάρει καλά.
+2153|Έχεις 15 δευτερόλεπτα: μάντεψε την ερώτηση της πλειοψηφίας. Αν τη βρεις, παίρνεις κάποιον μαζί σου!
+2154|Ξέρεις την ερώτηση της πλειοψηφίας; Όχι! Διάλεξε μια απάντηση που θα ταίριαζε και στις δύο ερωτήσεις.
+2155|Ξέρεις τον συνένοχό σου: ψηφίστε μαζί εναντίον ενός αθώου για να στρέψετε αλλού τις υποψίες.
+2156|Είσαι στην πλειοψηφία: ξεσκέπασε την αγέλη.
+2157|Είσαι στην πλειοψηφία: ξεσκέπασε τον παρείσακτο.
+2158|Σε έπιασαν!
+2159|Είσαι ο ασθενής μηδέν: μόλυνε κρυφά τους άλλους.
+2160|Είσαι ο ασθενής μηδέν: πάτησε το όνομα του παίκτη που θες να μολύνεις.
+2161|Είσαι ο ασθενής μηδέν. Ανάμεσα στους γύρους, θα μολύνεις κρυφά έναν παίκτη.
+2162|Είσαι ο παρείσακτος, και θα το μάθεις μόνο στο τέλος.
+2163|Είσαι ο παρείσακτος… χωρίς να το ξέρεις στην αρχή.
+2164|Είσαι ένας από τους παρείσακτους… αλλά πόσοι είστε;
+2165|Είσαι υγιής: βρες τον ασθενή μηδέν.
+2166|Είσαι μέλος της αγέλης!
+2167|Είσαι μέλος της αγέλης: απόκλεισε τους άλλους χωρίς να σε πιάσουν.
+2168|Δεν το ξέρεις ακόμα, αλλά η ερώτησή σου είναι διαφορετική από των άλλων… Άκου προσεκτικά τις απαντήσεις τους.
+2169|Δεν το ξέρεις, αλλά η ερώτησή σου είναι διαφορετική από των άλλων… και στη λειτουργία στα τυφλά θα το μάθεις μόνο στο τέλος!
+2170|Ακόμα δεν ξέρεις ότι είσαι ο παρείσακτος… αλλά η απάντησή σου ίσως ξεχωρίσει.
+2171|Χάνεις μια ζωή. Το επόμενο παιχνίδι ξεκινά με αυτές τις ζωές.
+2172|Τη γλίτωσες!
+2173|Εντομοαπωθητικό
+2174|Ένα καλό βιβλίο
+2175|Ένας αναπτήρας
+2176|Ένα καπέλο
+2177|Ένα κομψό καπέλο
+2178|Μια γάτα
+2179|Ένας σκύλος
+2180|Ένα κοστούμι
+2181|Ένα κοστούμι τριών κομματιών
+2182|Ένας ελβετικός σουγιάς
+2183|Ένας κροκόδειλος!
+2184|Πατάτες ογκρατέν
+2185|Ένα χάμστερ
+2186|Ένα ωραίο βραχιόλι
+2187|Ένα κουνέλι νάνος
+2188|Ένα πειρατικό κάλυμμα ματιού
+2189|Ένα παπιγιόν
+2190|Ένα αφράτο μαξιλάρι
+2191|Μια αρκούδα
+2192|Ένας παπαγάλος
+2193|Ένας καρχαρίας
+2194|Ένα ξυπνητήρι
+2195|Ένας υπνόσακος
+2196|Ένα φίδι
+2197|Μια γιγάντια αράχνη
+2198|Ένα ωραίο πουκάμισο
+2199|Μια οδοντόβουρτσα
+2200|Ένας κορμός παγωτό
