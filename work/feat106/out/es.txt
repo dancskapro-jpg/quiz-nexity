@@ -1,0 +1,159 @@
+1|Todos los packs, tus propias preguntas, marcos y animaciones exclusivos, estadísticas avanzadas.
+2|Todos los packs de la tienda
+3|Preguntas personalizadas
+4|Marcos y animaciones exclusivos
+5|Estadísticas avanzadas: perfiles detallados y rivalidades
+6|Modos principales
+7|Roles clásicos
+8|Pack Clásico
+9|Partidas ilimitadas
+10|Sala privada con amigos
+11|pago único
+12|Desbloquear HORS SUJET+
+13|Precio de prueba, no definitivo. Versión de prueba: sin pago, el contenido se desbloquea solo en este dispositivo.
+14|En una sala privada, el teléfono del anfitrión dirige la partida: sus invitados juegan con sus packs sin comprar nada.
+15|Incluido en HORS SUJET+
+16|Ver la oferta
+17|Mala
+18|Divertida
+19|Increíble
+20|¿Qué tal esta pareja de preguntas?
+21|¡Gracias! Tu nota se guardó en este teléfono.
+22|Opcional: basta con un toque.
+23|Notas de las parejas
+24|Aún no hay parejas valoradas.
+25|Las notas se quedan en el dispositivo: no se envía nada. Puedes exportarlas para detectar las parejas a revisar y las favoritas.
+26|Exportar (CSV)
+27|Copiar
+28|Veredicto colectivo: había que desenmascarar a todos los intrusos, la mayoría pierde. Cada uno conserva los puntos ganados.
+29|Acusa al menos a un intruso en la votación.
+30|No acuses a ningún inocente.
+31|Que nadie te acuse.
+32|Haz ganar a tu bando.
+33|Cumple el objetivo de tu rol.
+34|Termina la partida sin ser desenmascarado.
+35|Contrato secreto (opcional)
+36|Bonus: +15 XP en tu perfil.
+37|Contratos secretos
+38|Opcional: cada jugador recibe un mini objetivo secreto con su carta. Bonus de XP para su perfil, sin cambiar los puntos de la partida.
+39|Descubrimiento
+40|1 intruso, sin roles. Ideal para una primera partida.
+41|Noche clásica
+42|Intrusos según el número de jugadores, revancha activada.
+43|Roles y faroles
+44|Entran en juego los roles especiales, voto secreto.
+45|Número de intrusos desconocido, a veces cero.
+46|Exprés
+47|Reloj apretado: 5 s para responder, 20 s de debate.
+48|Configuraciones rápidas
+49|Un toque y listo. Todos los ajustes siguen disponibles si continúas.
+50|Mis grupos
+51|Grupo: {name}
+52|Actualizar «{name}» con estos jugadores
+53|Guardar como grupo
+54|Nuevo grupo
+55|Aún no hay grupos
+56|Guarda a tus amigos, tu familia o tus colegas: jugadores, ajustes favoritos, clasificación, historial, récords y rivalidades.
+57|Crear un grupo
+58|Los grupos y sus estadísticas se quedan en este teléfono.
+59|Primero añade al menos 3 jugadores en «¿Quién juega?».
+60|Nombre del grupo
+61|Los amigos
+62|Jugadores: {names}
+63|Los ajustes de la partida actual pasan a ser los ajustes favoritos del grupo.
+64|Crear
+65|Mi grupo
+66|Grupo «{name}» creado.
+67|Mejor puntuación en una partida
+68|Racha de victorias más larga
+69|Intruso nunca descubierto
+70|Más votos acertados
+71|Rivalidad
+72|Victorias en enfrentamiento
+73|Acusaciones correctas al otro
+74|Faroles logrados frente al otro
+75|Todavía no han jugado juntos en este grupo.
+76|Renombrar
+77|Jugar con este grupo
+78|Cambiar jugadores o ajustes
+79|Ajustes favoritos: los de la última partida del grupo.
+80|Ajustes favoritos: se guardan tras la primera partida.
+81|La clasificación se llena con las partidas jugadas con este grupo.
+82|Récords
+83|Rivalidades
+84|Todavía no hay partidas.
+85|Eliminar este grupo
+86|Novato
+87|Curioso
+88|Charlatán
+89|Sabueso
+90|Pico de oro
+91|Zorro astuto
+92|Maestro del farol
+93|Leyenda del despiste
+94|Mito viviente
+95|Sin marco
+96|Plata
+97|Oro
+98|Arcoíris
+99|Llamas
+100|Holográfico
+101|Galaxia
+102|Confeti
+103|Lluvia de estrellas
+104|Fuegos artificiales
+105|Lluvia de oro
+106|Aurora
+107|Farol
+108|Deducción
+109|Discreción
+110|Precisión
+111|niv. {n}
+112|Nivel {n}
+113|{a} / {b} XP
+114|Mejor racha
+115|Estadísticas avanzadas
+116|Personalización
+117|Título
+118|Marco
+119|Animación de victoria
+120|Los niveles desbloquean títulos, marcos y animaciones de victoria. Ninguna ventaja en el juego.
+121|El rey del farol
+122|Sherlock
+123|{p} % de acusaciones correctas
+124|El payaso
+125|La víctima
+126|El intocable
+127|El pringado
+128|El manipulador
+129|{p} % como intruso ({w}/{n})
+130|El peligro público
+131|Crear el póster de la noche
+132|Creando el póster…
+133|No se puede crear el póster en este dispositivo.
+134|Póster de la noche
+135|Compártelo en una historia o mantén pulsada la imagen para guardarla.
+136|Descargar
+137|Mantén pulsada la imagen para guardarla.
+138|Clasificación, récords y rivalidades entre amigos
+139|La descarga está bloqueada aquí: usa «Copiar».
+140|Copiado.
+141|No se puede copiar en este dispositivo.
+142|Grupo actualizado.
+143|Renombrar el grupo
+144|¿Eliminar «{name}»?
+145|El grupo, su clasificación y sus rivalidades desaparecen de este teléfono. Los pasaportes de los jugadores se conservan.
+146|{n} pareja valorada en este teléfono.
+147|{n} parejas valoradas en este teléfono.
+148|{n}×
+149|{n} partida juntos
+150|{n} partidas juntos
+151|{n} pt
+152|{n} contrato cumplido
+153|{n} contratos cumplidos
+154|sin ser descubierto {n}×
+155|engañado {n}×
+156|{n} acusación falsa
+157|{n} acusaciones falsas
+158|{n} grupo guardado
+159|{n} grupos guardados

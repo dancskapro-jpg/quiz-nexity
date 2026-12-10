@@ -1,0 +1,159 @@
+1|Tous les packs, tes propres questions, cadres et animations exclusifs, statistiques avancées.
+2|Tous les packs de la boutique
+3|Questions personnalisées
+4|Cadres et animations exclusifs
+5|Statistiques avancées : profils détaillés et rivalités
+6|Modes principaux
+7|Rôles classiques
+8|Pack Classique
+9|Parties illimitées
+10|Salon privé entre amis
+11|achat unique
+12|Débloquer HORS SUJET+
+13|Prix de test, pas définitif. Version de test : aucun paiement, le contenu est débloqué sur cet appareil uniquement.
+14|Dans un salon privé, c’est le téléphone de l’hôte qui fait tourner la partie : ses invités jouent avec ses packs, sans rien acheter.
+15|Inclus dans HORS SUJET+
+16|Voir l’offre
+17|Nulle
+18|Drôle
+19|Incroyable
+20|Cette paire était comment ?
+21|Merci ! Ta note est enregistrée sur ce téléphone.
+22|Facultatif : une touche suffit.
+23|Notes des paires
+24|Aucune paire notée pour l’instant.
+25|Les notes restent sur l’appareil : rien n’est envoyé. Tu peux les exporter pour repérer les paires à revoir et les préférées.
+26|Exporter (CSV)
+27|Copier
+28|Verdict collectif : il fallait démasquer tous les intrus, la majorité perd. Les points gagnés par chacun restent acquis.
+29|Accuse au moins un intrus au moment du vote.
+30|N’accuse aucun innocent.
+31|Ne reçois aucune accusation.
+32|Fais gagner ton camp.
+33|Réussis l’objectif de ton rôle.
+34|Termine la partie sans être démasqué.
+35|Contrat secret (facultatif)
+36|Bonus : +15 XP sur ton profil.
+37|Contrats secrets
+38|Facultatif : chaque joueur reçoit un mini-objectif secret avec sa carte. Bonus d’XP pour son profil, sans changer les points de la partie.
+39|Découverte
+40|1 intrus, sans rôles. Idéal pour une première partie.
+41|Soirée classique
+42|Intrus selon le nombre de joueurs, revanche activée.
+43|Rôles & bluff
+44|Les rôles spéciaux entrent en jeu, vote secret.
+45|Nombre d’intrus inconnu, parfois zéro.
+46|Express
+47|Chrono serré : 5 s pour répondre, 20 s de débat.
+48|Configurations rapides
+49|Une touche et c’est prêt. Tous les réglages restent disponibles en continuant.
+50|Mes groupes
+51|Groupe : {name}
+52|Mettre à jour « {name} » avec ces joueurs
+53|Enregistrer comme groupe
+54|Nouveau groupe
+55|Aucun groupe pour l’instant
+56|Enregistre tes potes, ta famille ou tes collègues : joueurs, réglages préférés, classement, historique, records et rivalités.
+57|Créer un groupe
+58|Les groupes et leurs statistiques restent sur ce téléphone.
+59|Ajoute d’abord au moins 3 joueurs dans « Qui joue ? ».
+60|Nom du groupe
+61|Les potes
+62|Joueurs : {names}
+63|Les réglages de la partie en cours deviennent les réglages préférés du groupe.
+64|Créer
+65|Mon groupe
+66|Groupe « {name} » créé.
+67|Meilleur score en une partie
+68|Plus longue série de victoires
+69|Intrus jamais démasqué
+70|Le plus de votes justes
+71|Rivalité
+72|Victoires en confrontation
+73|Accusations correctes de l’autre
+74|Bluffs réussis face à l’autre
+75|Pas encore de partie ensemble dans ce groupe.
+76|Renommer
+77|Jouer avec ce groupe
+78|Modifier les joueurs ou les réglages
+79|Réglages préférés : ceux de la dernière partie du groupe.
+80|Réglages préférés : enregistrés après la première partie.
+81|Le classement se remplit au fil des parties jouées avec ce groupe.
+82|Records
+83|Rivalités
+84|Aucune partie pour l’instant.
+85|Supprimer ce groupe
+86|Recrue
+87|Curieux
+88|Bavard
+89|Fin limier
+90|Beau parleur
+91|Renard rusé
+92|Maître du bluff
+93|Légende du hors-sujet
+94|Mythe vivant
+95|Sans cadre
+96|Argent
+97|Or
+98|Arc-en-ciel
+99|Flammes
+100|Holographique
+101|Galaxie
+102|Confettis
+103|Pluie d’étoiles
+104|Feu d’artifice
+105|Pluie d’or
+106|Aurore
+107|Bluff
+108|Déduction
+109|Discrétion
+110|Précision
+111|niv. {n}
+112|Niveau {n}
+113|{a} / {b} XP
+114|Série record
+115|Statistiques avancées
+116|Personnalisation
+117|Titre
+118|Cadre
+119|Animation de victoire
+120|Les niveaux débloquent des titres, des cadres et des animations de victoire. Aucun avantage dans le jeu.
+121|Le roi du bluff
+122|Sherlock
+123|{p} % d’accusations justes
+124|Le clown
+125|La victime
+126|L’intouchable
+127|Le pigeon
+128|Le manipulateur
+129|{p} % en intrus ({w}/{n})
+130|Le danger public
+131|Créer l’affiche de la soirée
+132|Création de l’affiche…
+133|Impossible de créer l’affiche sur cet appareil.
+134|Affiche de la soirée
+135|Partage-la en story, ou fais un appui long sur l’image pour l’enregistrer.
+136|Télécharger
+137|Fais un appui long sur l’image pour l’enregistrer.
+138|Classement, records et rivalités entre amis
+139|Le téléchargement est bloqué ici : utilise « Copier ».
+140|Copié.
+141|Copie impossible sur cet appareil.
+142|Groupe mis à jour.
+143|Renommer le groupe
+144|Supprimer « {name} » ?
+145|Le groupe, son classement et ses rivalités disparaissent de ce téléphone. Les passeports des joueurs sont conservés.
+146|{n} paire notée sur ce téléphone.
+147|{n} paires notées sur ce téléphone.
+148|{n} fois
+149|{n} partie ensemble
+150|{n} parties ensemble
+151|{n} pt
+152|{n} contrat rempli
+153|{n} contrats remplis
+154|{n} fois sans être démasqué
+155|trompé {n} fois
+156|{n} accusation fausse
+157|{n} accusations fausses
+158|{n} groupe enregistré
+159|{n} groupes enregistrés

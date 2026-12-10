@@ -1,0 +1,159 @@
+1|Alle Pakete, eigene Fragen, exklusive Rahmen und Animationen, erweiterte Statistiken.
+2|Alle Pakete im Shop
+3|Eigene Fragen
+4|Exklusive Rahmen und Animationen
+5|Erweiterte Statistiken: ausführliche Profile und Rivalitäten
+6|Hauptmodi
+7|Klassische Rollen
+8|Paket Klassisch
+9|Unbegrenzt spielen
+10|Privater Raum mit Freunden
+11|Einmalkauf
+12|HORS SUJET+ freischalten
+13|Testpreis, nicht endgültig. Testversion: keine Zahlung, der Inhalt wird nur auf diesem Gerät freigeschaltet.
+14|In einem privaten Raum steuert das Handy des Hosts das Spiel: Die Gäste spielen mit seinen Paketen, ohne etwas zu kaufen.
+15|In HORS SUJET+ enthalten
+16|Angebot ansehen
+17|Schlecht
+18|Lustig
+19|Genial
+20|Wie war dieses Fragenpaar?
+21|Danke! Deine Bewertung ist auf diesem Handy gespeichert.
+22|Freiwillig: Ein Tipp genügt.
+23|Bewertungen der Paare
+24|Noch kein Paar bewertet.
+25|Die Bewertungen bleiben auf dem Gerät: Es wird nichts gesendet. Du kannst sie exportieren, um zu überarbeitende und beliebte Paare zu finden.
+26|Exportieren (CSV)
+27|Kopieren
+28|Gemeinsames Urteil: Alle Eindringlinge mussten entlarvt werden, die Mehrheit verliert. Jede und jeder behält die erzielten Punkte.
+29|Beschuldige bei der Abstimmung mindestens einen Eindringling.
+30|Beschuldige keinen Unschuldigen.
+31|Werde von niemandem beschuldigt.
+32|Lass dein Team gewinnen.
+33|Erfülle das Ziel deiner Rolle.
+34|Beende die Partie, ohne entlarvt zu werden.
+35|Geheimer Auftrag (freiwillig)
+36|Bonus: +15 XP für dein Profil.
+37|Geheime Aufträge
+38|Freiwillig: Jede Person bekommt mit ihrer Karte ein geheimes Mini-Ziel. XP-Bonus fürs Profil, die Punkte der Partie bleiben gleich.
+39|Kennenlernen
+40|1 Eindringling, keine Rollen. Ideal für die erste Partie.
+41|Klassischer Abend
+42|Eindringlinge je nach Spielerzahl, Revanche an.
+43|Rollen & Bluff
+44|Die Spezialrollen kommen ins Spiel, geheime Abstimmung.
+45|Anzahl der Eindringlinge unbekannt, manchmal null.
+46|Express
+47|Knappe Zeit: 5 s zum Antworten, 20 s Diskussion.
+48|Schnellstart
+49|Ein Tipp und fertig. Alle Einstellungen bleiben verfügbar, wenn du weitermachst.
+50|Meine Gruppen
+51|Gruppe: {name}
+52|„{name}“ mit diesen Spielern aktualisieren
+53|Als Gruppe speichern
+54|Neue Gruppe
+55|Noch keine Gruppe
+56|Speichere deine Freunde, Familie oder Kollegen: Spieler, Lieblingseinstellungen, Rangliste, Verlauf, Rekorde und Rivalitäten.
+57|Gruppe erstellen
+58|Gruppen und ihre Statistiken bleiben auf diesem Handy.
+59|Füge zuerst mindestens 3 Spieler unter „Wer spielt?“ hinzu.
+60|Name der Gruppe
+61|Die Clique
+62|Spieler: {names}
+63|Die Einstellungen der aktuellen Partie werden zu den Lieblingseinstellungen der Gruppe.
+64|Erstellen
+65|Meine Gruppe
+66|Gruppe „{name}“ erstellt.
+67|Bester Punktestand in einer Partie
+68|Längste Siegesserie
+69|Nie entlarvter Eindringling
+70|Die meisten richtigen Stimmen
+71|Rivalität
+72|Siege im direkten Duell
+73|Richtige Beschuldigungen des anderen
+74|Gelungene Bluffs gegen den anderen
+75|In dieser Gruppe noch keine gemeinsame Partie.
+76|Umbenennen
+77|Mit dieser Gruppe spielen
+78|Spieler oder Einstellungen ändern
+79|Lieblingseinstellungen: die der letzten Partie der Gruppe.
+80|Lieblingseinstellungen: werden nach der ersten Partie gespeichert.
+81|Die Rangliste füllt sich mit den Partien dieser Gruppe.
+82|Rekorde
+83|Rivalitäten
+84|Noch keine Partie.
+85|Diese Gruppe löschen
+86|Neuling
+87|Neugierig
+88|Plaudertasche
+89|Spürnase
+90|Schönredner
+91|Schlauer Fuchs
+92|Meister des Bluffs
+93|Legende des Themaverfehlens
+94|Lebende Legende
+95|Ohne Rahmen
+96|Silber
+97|Gold
+98|Regenbogen
+99|Flammen
+100|Holografisch
+101|Galaxie
+102|Konfetti
+103|Sternenregen
+104|Feuerwerk
+105|Goldregen
+106|Polarlicht
+107|Bluff
+108|Kombination
+109|Unauffälligkeit
+110|Treffsicherheit
+111|Lvl. {n}
+112|Level {n}
+113|{a} / {b} XP
+114|Rekordserie
+115|Erweiterte Statistiken
+116|Personalisierung
+117|Titel
+118|Rahmen
+119|Siegesanimation
+120|Level schalten Titel, Rahmen und Siegesanimationen frei. Kein Vorteil im Spiel.
+121|König des Bluffs
+122|Sherlock
+123|{p} % richtige Beschuldigungen
+124|Der Clown
+125|Das Opfer
+126|Der Unantastbare
+127|Der Gutgläubige
+128|Der Manipulator
+129|{p} % als Eindringling ({w}/{n})
+130|Die öffentliche Gefahr
+131|Plakat des Abends erstellen
+132|Plakat wird erstellt …
+133|Auf diesem Gerät lässt sich kein Plakat erstellen.
+134|Plakat des Abends
+135|Teile es als Story oder halte das Bild gedrückt, um es zu speichern.
+136|Herunterladen
+137|Halte das Bild gedrückt, um es zu speichern.
+138|Rangliste, Rekorde und Rivalitäten unter Freunden
+139|Der Download ist hier blockiert: Nutze „Kopieren“.
+140|Kopiert.
+141|Kopieren auf diesem Gerät nicht möglich.
+142|Gruppe aktualisiert.
+143|Gruppe umbenennen
+144|„{name}“ löschen?
+145|Die Gruppe, ihre Rangliste und Rivalitäten verschwinden von diesem Handy. Die Pässe der Spieler bleiben erhalten.
+146|{n} Paar auf diesem Handy bewertet.
+147|{n} Paare auf diesem Handy bewertet.
+148|{n}×
+149|{n} gemeinsame Partie
+150|{n} gemeinsame Partien
+151|{n} Pkt.
+152|{n} Auftrag erfüllt
+153|{n} Aufträge erfüllt
+154|unentdeckt {n}×
+155|reingelegt {n}×
+156|{n} falsche Beschuldigung
+157|{n} falsche Beschuldigungen
+158|{n} gespeicherte Gruppe
+159|{n} gespeicherte Gruppen

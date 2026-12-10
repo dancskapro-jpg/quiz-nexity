@@ -119,6 +119,19 @@ for _f in glob.glob(f'{W}/audit160/out/*.txt'):
         _n, _a, _b = _ln.split('|')
         AUDIT_TR[_l][_AUD_IDS[int(_n) - 1]] = (_a.strip(), _b.strip())
     assert len(AUDIT_TR[_l]) == 160, _l
+
+# v10.6 : textes des nouvelles fonctionnalités (feat106/out/{langue}.txt : n|texte, n = rang dans feat106/todo.txt)
+_FEAT_SRC = [ln.split('|', 1)[1] for ln in open(f'{W}/feat106/todo.txt', encoding='utf8').read().splitlines()]
+FEAT_TR = {}
+for _f in glob.glob(f'{W}/feat106/out/*.txt'):
+    _l = os.path.basename(_f)[:-4]
+    FEAT_TR[_l] = {}
+    for _ln in open(_f, encoding='utf8').read().strip().splitlines():
+        _n, _x = _ln.split('|', 1)
+        FEAT_TR[_l][_FEAT_SRC[int(_n) - 1]] = _x.strip()
+def apply_feat(l, ui):
+    for k, v in FEAT_TR.get(l, {}).items():
+        ui[k] = v
 AUDIT_DONE = {}
 def apply_audit(l, packs):
     """Remplace dans packs (pack -> ['id|A|B']) les 160 paires auditées par leur nouvelle traduction.
@@ -357,6 +370,7 @@ helpers += open(f'{W}/meute.js', encoding='utf8').read()
 helpers += open(f'{W}/meute2.js', encoding='utf8').read()
 helpers += open(f'{W}/extra95.js', encoding='utf8').read()
 helpers += open(f'{W}/demo.js', encoding='utf8').read()
+helpers += open(f'{W}/v106.js', encoding='utf8').read()
 sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();hsSeasonFix();hsAddColls();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
@@ -1274,6 +1288,7 @@ div.hs-coach { display: block; padding: 0; border: 0; background: none; }
 .hs-reroll:active svg { transform: rotate(-180deg); }
 @media (prefers-reduced-motion: reduce) { .hs-lang-menu { animation: none; } .hs-reroll svg { transition: none; } }
 '''
+css += open(f'{W}/v106.css', encoding='utf8').read()
 sub('\n</style>\n<div id="app"', css + '\n</style>\n<div id="app"')
 
 # Logo : le S de HORS (incliné) était coupé en haut -> marge du viewBox agrandie
@@ -1389,6 +1404,15 @@ assert src.count('o.toLocaleDateString(Ee(),{day:"numeric",month:"long"}):')==1
 src = src.replace('o.toLocaleDateString(Ee(),{day:"numeric",month:"long"}):', 'hsLD(o):')
 assert src.count('new Date(e).toLocaleDateString(Ee(),{day:"numeric",month:"long",year:"numeric"})')==1
 src = src.replace('new Date(e).toLocaleDateString(Ee(),{day:"numeric",month:"long",year:"numeric"})', 'hsLD(new Date(e),1)')
+# v10.6 : notes des paires, verdict collectif, configurations rapides, groupes, contrats, trophées, affiche, profils, HORS SUJET+
+sub('hsAddColls();', 'hsAddColls();hfAddPlus();')
+sub('u=hsPost(hsGBtns(u));', 'u=hsPost(hsGBtns(hfFeat(u)));')
+sub('o.length>0?m="partielle":m="defaite"', 'm="defaite"')
+sub(':e==="partielle"?a?g(s,', ':e!=="victoire"&&s>0?a?g(s,')
+sub('(Q.data.survival=li(Q.data.survival,e.result)),T(!0)}function Cu(', '(Q.data.survival=li(Q.data.survival,e.result)),(()=>{try{hfFinish(e)}catch(_x){console.error(_x)}})(),T(!0)}function Cu(')
+sub('function ga(e,u){var d;', 'function ga(e,u){return hfAwards(e,u);var d;')
+sub('<span class="award-ico">${A("trophy")}</span>', '<span class="award-ico">${s.emoji?`<span class="hf-emo">${s.emoji}</span>`:A("trophy")}</span>')
+sub('s.id==="tout"&&u.startsWith("pack:")', '(s.id==="tout"||s.id==="hs-plus")&&u.startsWith("pack:")')
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
 
@@ -1477,6 +1501,7 @@ for l in LANGS:
         j['ui'][co['title']] = co['i18n'][l]
     for k, v in ONLINE_TR.items():
         j['ui'][k] = v[l]
+    apply_feat(l, j['ui'])
     for k in list(j['ui']):
         if '610 paires du pack Classique' in k:
             j['ui'][k.replace('610', str(NCLASS))] = j['ui'].pop(k).replace('610', str(NCLASS))
@@ -1511,6 +1536,7 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
         ui[co['title']] = co['i18n'][l]
     for k, v in ONLINE_TR.items():
         ui[k] = v[l]
+    apply_feat(l, ui)
     packs, answers, themes = {}, [], {}
     for line in open(f'{T13}/out/{l}.cl.txt', encoding='utf8'):
         q = line.rstrip('\n').split('|')
@@ -1540,6 +1566,7 @@ for l, _n, _lc, tab in L23:
     ui = dict(EN_FULL_UI)
     for n, txt in TR23.get(l, {}).items():
         ui[TR23_SRC[n - 1][0]] = txt
+    apply_feat(l, ui)
     G = V19['gloss'][tab]  # noms de packs/univers du fichier V19 prioritaires (cohérence avec les questions)
     for fr_t, loc in list(G['packs'].items()) + list(G['univers'].items()):
         if loc and str(loc).strip():
