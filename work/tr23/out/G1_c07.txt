@@ -1,0 +1,404 @@
+@ca
+601|Resum de la vetllada
+602|Encara no hi ha res a mostrar
+603|Acabeu una partida: les estadístiques es queden en aquest mòbil, sense cap compte.
+604|Per jugador
+605|Jugador
+606|Partides
+607|Victòries
+608|Punts
+609|Farols
+610|Vots encertats
+611|Bufó
+612|Revenges
+613|Historial
+614|intrús
+615|Esborrar les estadístiques
+616|Esborrar les estadístiques?
+617|Les partides, els títols i l’historial s’esborraran d’aquest dispositiu.
+618|Esborrar
+619|Ajustos
+620|So
+621|Efectes de so
+622|Vibracions
+623|En els mòbils compatibles.
+624|Sense música de fons en aquesta versió.
+625|Accessibilitat
+626|Reduir les animacions
+627|Cartes sense gir en 3D, sense confeti.
+628|Mida del text
+629|Normal
+630|Gran
+631|Molt gran
+632|Contrast alt
+633|Tema de temporada
+634|Decoració de la pantalla d’inici i col·lecció de la temporada (Halloween, Nadal, estiu, tornada a l’escola, vacances).
+635|Partida per defecte
+636|Junts
+637|Vot per defecte
+638|Revenja de l’intrús
+639|Respostes
+640|Temps de resposta
+641|Mode Caos
+642|Repartiment del mode Caos
+643|Tutorial abans de la primera partida
+644|Aquests ajustos s’apliquen a les configuracions noves. L’última configuració es continua recordant.
+645|Oblidar l’última configuració
+646|Dades i privacitat
+647|Mode privat
+648|Les partides no s’afegeixen a les estadístiques ni a l’historial.
+649|Passaports dels jugadors
+650|Un perfil per nom (estadístiques, rols preferits). Desactivat: ja no es creen ni s’actualitzen.
+651|Tot es queda en aquest dispositiu: noms, estadístiques, preguntes, ajustos. Sense compte, sense enviament de dades, sense anuncis i sense analítica en aquesta versió.
+652|Atenció: el navegador bloqueja l’emmagatzematge local, no es guardarà res en tancar.
+653|Reiniciar la rotació de preguntes
+654|Reiniciar l’equilibri dels grups
+655|Oblidar els noms desats
+656|Esborrar totes les dades
+657|Quant a
+658|versió {v} (web, prova) · {pairs} parelles oficials en {packs} packs · de 3 a 16 jugadors.
+659|Regles completes
+660|No hi ha passaports per esborrar.
+661|Última configuració oblidada.
+662|Oblidar els noms?
+663|La llista de jugadors desada s’esborrarà.
+664|Oblidar
+665|Noms oblidats.
+666|Reiniciar l’equilibri?
+667|Els nivells dels grups i el repartiment de rols tornen a començar de zero.
+668|Reiniciar
+669|Equilibri reiniciat.
+670|Reiniciar la rotació?
+671|Les parelles ja jugades poden tornar a sortir a partir de la propera partida.
+672|Rotació reiniciada.
+673|Esborrar totes les dades?
+674|Els noms, les estadístiques, les preguntes personalitzades, el contingut desbloquejat en mode de prova i els ajustos s’esborraran d’aquest dispositiu.
+675|Esborrar-ho tot
+676|S’han esborrat totes les dades.
+677|L’equilibri dels vostres grups
+678|preguntes força fàcils
+679|preguntes força subtils
+680|preguntes de dificultat mitjana
+681|La majoria guanya aproximadament el <strong>{pct}%</strong> · {level}
+682|{n} partida més abans d’ajustar el nivell · {level}
+683|{n} partides més abans d’ajustar el nivell · {level}
+684|Partides recents
+685|victòria
+686|parcial
+687|derrota
+688|MODE CAOS
+689|MODE BLITZ
+690|MODE SUPERVIVÈNCIA
+691|MODE A CEGUES
+692|PARTIDA
+693|LA MAJORIA
+694|NINGÚ NO LA TENIA
+695|Mateixa nit. No la mateixa pregunta.
+696|RESUM DE LA VETLLADA
+697|{n}% d’acusacions encertades
+698|Versió de prova: desbloqueig local, sense pagament
+699|Producte desconegut.
+700|Partida en curs
+@ro
+601|Rezumatul serii
+602|Nimic de afișat deocamdată
+603|Terminați un joc: statisticile rămân pe acest telefon, fără cont.
+604|Pe jucător
+605|Jucător
+606|Jocuri
+607|Victorii
+608|Puncte
+609|Blufuri
+610|Voturi corecte
+611|Bufon
+612|Revanșe
+613|Istoric
+614|intrus
+615|Șterge statisticile
+616|Ștergi statisticile?
+617|Jocurile, titlurile și istoricul vor fi șterse de pe acest dispozitiv.
+618|Șterge
+619|Setări
+620|Sunet
+621|Efecte sonore
+622|Vibrații
+623|Pe telefoanele compatibile.
+624|Fără muzică de fundal în această versiune.
+625|Accesibilitate
+626|Reduce animațiile
+627|Cărți fără întoarcere 3D, fără confetti.
+628|Mărimea textului
+629|Normal
+630|Mare
+631|Foarte mare
+632|Contrast ridicat
+633|Temă de sezon
+634|Decorul ecranului principal și colecția sezonului (Halloween, Crăciun, vară, începutul școlii, vacanțe).
+635|Joc implicit
+636|Împreună
+637|Vot implicit
+638|Revanșa intrusului
+639|Răspunsuri
+640|Timp de răspuns
+641|Modul Haos
+642|Distribuția modului Haos
+643|Tutorial înainte de primul joc
+644|Aceste setări se aplică noilor configurări. Ultima configurare e reținută în continuare.
+645|Uită ultima configurare
+646|Date și confidențialitate
+647|Mod privat
+648|Jocurile nu sunt adăugate în statistici sau în istoric.
+649|Pașapoartele jucătorilor
+650|Un profil pentru fiecare prenume (statistici, roluri preferate). Oprit: nu se mai creează și nu se mai actualizează.
+651|Totul rămâne pe acest dispozitiv: nume, statistici, întrebări, setări. Fără cont, fără trimitere de date, fără reclame și fără analiză în această versiune.
+652|Atenție: stocarea locală e blocată de browser, nu se va păstra nimic după închidere.
+653|Resetează rotația întrebărilor
+654|Resetează echilibrarea grupurilor
+655|Uită numele salvate
+656|Șterge toate datele
+657|Despre
+658|versiunea {v} (web, test) · {pairs} perechi oficiale în {packs} pachete · 3–16 jucători.
+659|Regulile complete
+660|Niciun pașaport de șters.
+661|Ultima configurare a fost uitată.
+662|Uiți numele?
+663|Lista de jucători salvată va fi ștearsă.
+664|Uită
+665|Numele au fost uitate.
+666|Resetezi echilibrarea?
+667|Nivelurile grupurilor și distribuția rolurilor o iau de la zero.
+668|Resetează
+669|Echilibrarea a fost resetată.
+670|Resetezi rotația?
+671|Perechile deja jucate pot reveni de la următorul joc.
+672|Rotația a fost resetată.
+673|Ștergi toate datele?
+674|Numele, statisticile, întrebările personalizate, conținutul deblocat în modul de test și setările vor fi șterse de pe acest dispozitiv.
+675|Șterge tot
+676|Toate datele au fost șterse.
+677|Echilibrarea grupurilor voastre
+678|întrebări destul de ușoare
+679|întrebări destul de subtile
+680|întrebări de dificultate medie
+681|Majoritatea câștigă cam <strong>{pct}%</strong> · {level}
+682|Încă {n} joc până la ajustarea nivelului · {level}
+683|Încă {n} jocuri până la ajustarea nivelului · {level}
+684|Jocuri recente
+685|victorie
+686|parțial
+687|înfrângere
+688|MODUL HAOS
+689|MODUL BLITZ
+690|MODUL SUPRAVIEȚUIRE
+691|MODUL ORB
+692|JOC
+693|MAJORITATEA
+694|N-A AVUT-O NIMENI
+695|Aceeași seară. Nu aceeași întrebare.
+696|REZUMATUL SERII
+697|{n}% acuzații corecte
+698|Versiune de test: deblocare locală, fără plată
+699|Produs necunoscut.
+700|Joc în desfășurare
+@cs
+601|Shrnutí večera
+602|Zatím není co ukázat
+603|Dohrajte hru: statistiky zůstanou v tomto telefonu, bez účtu.
+604|Podle hráče
+605|Hráč
+606|Hry
+607|Výhry
+608|Body
+609|Blafy
+610|Správné hlasy
+611|Šašek
+612|Odvety
+613|Historie
+614|vetřelec
+615|Vymazat statistiky
+616|Vymazat statistiky?
+617|Hry, tituly a historie budou z tohoto zařízení smazány.
+618|Vymazat
+619|Nastavení
+620|Zvuk
+621|Zvukové efekty
+622|Vibrace
+623|Na podporovaných telefonech.
+624|V této verzi není hudba na pozadí.
+625|Přístupnost
+626|Omezit animace
+627|Karty bez 3D otáčení, bez konfet.
+628|Velikost textu
+629|Normální
+630|Velký
+631|Velmi velký
+632|Vysoký kontrast
+633|Sezónní motiv
+634|Dekorace úvodní obrazovky a sezónní kolekce (Halloween, Vánoce, léto, začátek školy, prázdniny).
+635|Výchozí hra
+636|Společně
+637|Výchozí hlasování
+638|Odveta vetřelce
+639|Odpovědi
+640|Čas na odpověď
+641|Režim Chaos
+642|Rozložení režimu Chaos
+643|Návod před první hrou
+644|Toto nastavení platí pro nové hry. Poslední nastavení zůstává uloženo.
+645|Zapomenout poslední nastavení
+646|Data a soukromí
+647|Soukromý režim
+648|Hry se nepřidávají do statistik ani historie.
+649|Pasy hráčů
+650|Jeden profil na jméno (statistiky, oblíbené role). Vypnuto: už se nevytvářejí ani neaktualizují.
+651|Vše zůstává v tomto zařízení: jména, statistiky, otázky, nastavení. V této verzi bez účtu, bez odesílání dat, bez reklam a bez analytiky.
+652|Pozor: prohlížeč blokuje místní úložiště, po zavření se nic neuloží.
+653|Obnovit rotaci otázek
+654|Obnovit vyvážení skupin
+655|Zapomenout uložená jména
+656|Smazat všechna data
+657|O aplikaci
+658|verze {v} (web, test) · {pairs} oficiálních dvojic v {packs} balíčcích · 3 až 16 hráčů.
+659|Úplná pravidla
+660|Žádné pasy ke smazání.
+661|Poslední nastavení zapomenuto.
+662|Zapomenout jména?
+663|Uložený seznam hráčů bude vymazán.
+664|Zapomenout
+665|Jména zapomenuta.
+666|Obnovit vyvážení?
+667|Úrovně skupin a rozdělení rolí začnou znovu od nuly.
+668|Obnovit
+669|Vyvážení obnoveno.
+670|Obnovit rotaci?
+671|Už odehrané dvojice se můžou od příští hry vrátit.
+672|Rotace obnovena.
+673|Smazat všechna data?
+674|Jména, statistiky, vlastní otázky, obsah odemčený v testovacím režimu a nastavení budou z tohoto zařízení smazány.
+675|Smazat vše
+676|Všechna data byla smazána.
+677|Vyvážení vašich skupin
+678|spíše snadné otázky
+679|spíše jemné otázky
+680|středně obtížné otázky
+681|Většina vyhrává zhruba <strong>{pct} %</strong> · {level}
+682|Ještě {n} hra do úpravy úrovně · {level}
+683|Ještě {n} her do úpravy úrovně · {level}
+684|Nedávné hry
+685|výhra
+686|částečně
+687|prohra
+688|REŽIM CHAOS
+689|REŽIM BLITZ
+690|REŽIM PŘEŽITÍ
+691|REŽIM NASLEPO
+692|HRA
+693|VĚTŠINA
+694|NIKDO JI NEMĚL
+695|Stejný večer. Jiná otázka.
+696|SHRNUTÍ VEČERA
+697|{n} % správných obvinění
+698|Testovací verze: místní odemčení, bez platby
+699|Neznámý produkt.
+700|Probíhající hra
+@da
+601|Aftenens oversigt
+602|Intet at vise endnu
+603|Spil et spil færdigt: statistikken bliver på denne telefon, ingen konto nødvendig.
+604|Pr. spiller
+605|Spiller
+606|Spil
+607|Sejre
+608|Point
+609|Bluff
+610|Rigtige stemmer
+611|Narren
+612|Hævne
+613|Historik
+614|ubuden
+615|Ryd statistik
+616|Ryd statistik?
+617|Spil, titler og historik slettes fra denne enhed.
+618|Ryd
+619|Indstillinger
+620|Lyd
+621|Lydeffekter
+622|Vibrationer
+623|På telefoner, der understøtter det.
+624|Ingen baggrundsmusik i denne version.
+625|Tilgængelighed
+626|Færre animationer
+627|Kort uden 3D-vending, ingen konfetti.
+628|Tekststørrelse
+629|Normal
+630|Stor
+631|Ekstra stor
+632|Høj kontrast
+633|Sæsontema
+634|Pynt på startskærmen og sæsonens samling (Halloween, jul, sommer, skolestart, ferie).
+635|Standardspil
+636|Sammen
+637|Standardafstemning
+638|Den ubudnes hævn
+639|Svar
+640|Svartid
+641|Kaostilstand
+642|Fordeling i Kaostilstand
+643|Vejledning før første spil
+644|Disse indstillinger gælder for nye opsætninger. Din seneste opsætning huskes stadig.
+645|Glem seneste opsætning
+646|Data og privatliv
+647|Privat tilstand
+648|Spil tilføjes ikke til statistik eller historik.
+649|Spillerpas
+650|Én profil pr. fornavn (statistik, yndlingsroller). Fra: ingen oprettelse eller opdatering.
+651|Alt bliver på denne enhed: navne, statistik, spørgsmål, indstillinger. Ingen konto, ingen data sendt, ingen reklamer og ingen analyse i denne version.
+652|Advarsel: browseren blokerer lokal lagring, intet gemmes, når du lukker.
+653|Nulstil spørgsmålsrotation
+654|Nulstil gruppebalance
+655|Glem gemte navne
+656|Slet alle data
+657|Om
+658|version {v} (web, test) · {pairs} officielle par i {packs} pakker · 3 til 16 spillere.
+659|Alle regler
+660|Ingen pas at slette.
+661|Seneste opsætning glemt.
+662|Glem navnene?
+663|Den gemte spillerliste ryddes.
+664|Glem
+665|Navnene er glemt.
+666|Nulstil balancen?
+667|Gruppeniveauer og rollefordeling starter forfra.
+668|Nulstil
+669|Balancen er nulstillet.
+670|Nulstil rotationen?
+671|Allerede spillede par kan komme igen fra næste spil.
+672|Rotationen er nulstillet.
+673|Slet alle data?
+674|Navne, statistik, egne spørgsmål, indhold låst op i testtilstand og indstillinger slettes fra denne enhed.
+675|Slet alt
+676|Alle data er slettet.
+677|Jeres gruppers balance
+678|ret lette spørgsmål
+679|ret subtile spørgsmål
+680|middelsvære spørgsmål
+681|Flertallet vinder ca. <strong>{pct} %</strong> · {level}
+682|{n} spil mere før niveauet justeres · {level}
+683|{n} spil mere før niveauet justeres · {level}
+684|Seneste spil
+685|sejr
+686|delvis
+687|nederlag
+688|KAOSTILSTAND
+689|BLITZTILSTAND
+690|OVERLEVELSESTILSTAND
+691|BLINDTILSTAND
+692|SPIL
+693|FLERTALLET
+694|INGEN HAVDE DET
+695|Samme aften. Ikke samme spørgsmål.
+696|AFTENENS RESUMÉ
+697|{n} % rigtige anklager
+698|Testversion: lokal oplåsning, ingen betaling
+699|Ukendt produkt.
+700|Spil i gang

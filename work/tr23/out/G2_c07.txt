@@ -1,0 +1,404 @@
+@nb
+601|Kveldens oppsummering
+602|Ingenting å vise ennå
+603|Spill ferdig et spill: statistikken blir på denne telefonen, ingen konto trengs.
+604|Per spiller
+605|Spiller
+606|Spill
+607|Seiere
+608|Poeng
+609|Bløff
+610|Riktige stemmer
+611|Narren
+612|Hevner
+613|Historikk
+614|inntrenger
+615|Tøm statistikken
+616|Tømme statistikken?
+617|Spill, titler og historikk slettes fra denne enheten.
+618|Tøm
+619|Innstillinger
+620|Lyd
+621|Lydeffekter
+622|Vibrasjon
+623|På telefoner som støtter det.
+624|Ingen bakgrunnsmusikk i denne versjonen.
+625|Tilgjengelighet
+626|Reduser animasjoner
+627|Kort uten 3D-vending, ingen konfetti.
+628|Tekststørrelse
+629|Normal
+630|Stor
+631|Ekstra stor
+632|Høy kontrast
+633|Sesongtema
+634|Pynt på startskjermen og sesongens samling (Halloween, jul, sommer, skolestart, ferie).
+635|Standardspill
+636|Sammen
+637|Standardavstemning
+638|Inntrengerens hevn
+639|Svar
+640|Svartid
+641|Kaosmodus
+642|Fordeling i Kaosmodus
+643|Veiledning før første spill
+644|Disse innstillingene gjelder for nye oppsett. Det siste oppsettet ditt huskes fortsatt.
+645|Glem siste oppsett
+646|Data og personvern
+647|Privat modus
+648|Spill legges ikke til i statistikk eller historikk.
+649|Spillerpass
+650|Én profil per fornavn (statistikk, favorittroller). Av: ingen oppretting eller oppdatering.
+651|Alt blir på denne enheten: navn, statistikk, spørsmål, innstillinger. Ingen konto, ingen data sendt, ingen reklame og ingen analyse i denne versjonen.
+652|Advarsel: nettleseren blokkerer lokal lagring, ingenting lagres etter lukking.
+653|Tilbakestill spørsmålsrotasjon
+654|Tilbakestill gruppebalanse
+655|Glem lagrede navn
+656|Slett alle data
+657|Om
+658|versjon {v} (nett, test) · {pairs} offisielle par i {packs} pakker · 3 til 16 spillere.
+659|Fullstendige regler
+660|Ingen pass å slette.
+661|Siste oppsett glemt.
+662|Glemme navnene?
+663|Den lagrede spillerlisten tømmes.
+664|Glem
+665|Navnene er glemt.
+666|Tilbakestille balansen?
+667|Gruppenivåer og rollefordeling starter på nytt.
+668|Tilbakestill
+669|Balansen er tilbakestilt.
+670|Tilbakestille rotasjonen?
+671|Par som allerede er spilt, kan komme tilbake fra neste spill.
+672|Rotasjonen er tilbakestilt.
+673|Slette alle data?
+674|Navn, statistikk, egne spørsmål, innhold låst opp i testmodus og innstillinger slettes fra denne enheten.
+675|Slett alt
+676|Alle data er slettet.
+677|Gruppenes balanse
+678|ganske lette spørsmål
+679|ganske subtile spørsmål
+680|middels vanskelige spørsmål
+681|Flertallet vinner rundt <strong>{pct} %</strong> · {level}
+682|{n} spill til før nivået justeres · {level}
+683|{n} spill til før nivået justeres · {level}
+684|Nylige spill
+685|seier
+686|delvis
+687|tap
+688|KAOSMODUS
+689|BLITZMODUS
+690|OVERLEVELSESMODUS
+691|BLINDMODUS
+692|SPILL
+693|FLERTALLET
+694|INGEN HADDE DET
+695|Samme kveld. Ikke samme spørsmål.
+696|KVELDENS OPPSUMMERING
+697|{n} % riktige anklager
+698|Testversjon: lokal opplåsing, ingen betaling
+699|Ukjent produkt.
+700|Spill pågår
+@fi
+601|Illan yhteenveto
+602|Ei vielä näytettävää
+603|Pelatkaa peli loppuun: tilastot pysyvät tässä puhelimessa, tiliä ei tarvita.
+604|Pelaajittain
+605|Pelaaja
+606|Pelit
+607|Voitot
+608|Pisteet
+609|Bluffit
+610|Osuneet äänet
+611|Narri
+612|Kostot
+613|Historia
+614|tunkeilija
+615|Tyhjennä tilastot
+616|Tyhjennetäänkö tilastot?
+617|Pelit, tittelit ja historia poistetaan tästä laitteesta.
+618|Tyhjennä
+619|Asetukset
+620|Ääni
+621|Ääniefektit
+622|Värinä
+623|Tukevissa puhelimissa.
+624|Tässä versiossa ei ole taustamusiikkia.
+625|Saavutettavuus
+626|Vähennä animaatioita
+627|Kortit ilman 3D-kääntöä, ei konfetteja.
+628|Tekstin koko
+629|Normaali
+630|Suuri
+631|Erittäin suuri
+632|Suuri kontrasti
+633|Kausiteema
+634|Alkunäytön koristelu ja kauden kokoelma (Halloween, joulu, kesä, koulun alku, lomat).
+635|Oletuspeli
+636|Yhdessä
+637|Oletusäänestys
+638|Tunkeilijan kosto
+639|Vastaukset
+640|Vastausaika
+641|Kaaostila
+642|Kaaostilan jakauma
+643|Opastus ennen ensimmäistä peliä
+644|Nämä asetukset koskevat uusia asetelmia. Viimeisin asetelmasi muistetaan edelleen.
+645|Unohda viimeisin asetelma
+646|Tiedot ja yksityisyys
+647|Yksityinen tila
+648|Pelejä ei lisätä tilastoihin eikä historiaan.
+649|Pelaajapassit
+650|Yksi profiili etunimeä kohden (tilastot, lempiroolit). Pois: ei enää luontia eikä päivitystä.
+651|Kaikki pysyy tässä laitteessa: nimet, tilastot, kysymykset, asetukset. Ei tiliä, ei tiedonsiirtoa, ei mainoksia eikä analytiikkaa tässä versiossa.
+652|Varoitus: selain estää paikallisen tallennuksen, mitään ei säilytetä sulkemisen jälkeen.
+653|Nollaa kysymyskierto
+654|Nollaa ryhmien tasapainotus
+655|Unohda tallennetut nimet
+656|Poista kaikki tiedot
+657|Tietoja
+658|versio {v} (verkko, testi) · {pairs} virallista paria {packs} paketissa · 3–16 pelaajaa.
+659|Täydet säännöt
+660|Ei poistettavia passeja.
+661|Viimeisin asetelma unohdettu.
+662|Unohdetaanko nimet?
+663|Tallennettu pelaajalista tyhjennetään.
+664|Unohda
+665|Nimet unohdettu.
+666|Nollataanko tasapainotus?
+667|Ryhmien tasot ja roolijako alkavat alusta.
+668|Nollaa
+669|Tasapainotus nollattu.
+670|Nollataanko kierto?
+671|Jo pelatut parit voivat palata seuraavasta pelistä alkaen.
+672|Kierto nollattu.
+673|Poistetaanko kaikki tiedot?
+674|Nimet, tilastot, omat kysymykset, testitilassa avattu sisältö ja asetukset poistetaan tästä laitteesta.
+675|Poista kaikki
+676|Kaikki tiedot on poistettu.
+677|Ryhmienne tasapainotus
+678|melko helppoja kysymyksiä
+679|melko hienovaraisia kysymyksiä
+680|keskivaikeita kysymyksiä
+681|Enemmistö voittaa noin <strong>{pct} %</strong> · {level}
+682|Vielä {n} peli ennen tason säätöä · {level}
+683|Vielä {n} peliä ennen tason säätöä · {level}
+684|Viimeisimmät pelit
+685|voitto
+686|osittainen
+687|tappio
+688|KAAOSTILA
+689|BLITZTILA
+690|SELVIYTYMISTILA
+691|SOKKOTILA
+692|PELI
+693|ENEMMISTÖ
+694|KENELLÄKÄÄN EI OLLUT SITÄ
+695|Sama ilta. Eri kysymys.
+696|ILLAN YHTEENVETO
+697|{n} % osuneita syytöksiä
+698|Testiversio: paikallinen avaus, ei maksua
+699|Tuntematon tuote.
+700|Peli käynnissä
+@hu
+601|Az este összefoglalója
+602|Még nincs mit mutatni
+603|Fejezzetek be egy játékot: a statisztika ezen a telefonon marad, fiók nélkül.
+604|Játékosonként
+605|Játékos
+606|Játékok
+607|Győzelmek
+608|Pontok
+609|Blöffök
+610|Helyes szavazatok
+611|Bolond
+612|Visszavágók
+613|Előzmények
+614|betolakodó
+615|Statisztika törlése
+616|Törlöd a statisztikát?
+617|A játékok, címek és előzmények törlődnek erről az eszközről.
+618|Törlés
+619|Beállítások
+620|Hang
+621|Hangeffektek
+622|Rezgés
+623|A támogatott telefonokon.
+624|Ebben a verzióban nincs háttérzene.
+625|Akadálymentesség
+626|Kevesebb animáció
+627|Kártyák 3D-s fordítás nélkül, konfetti nélkül.
+628|Szövegméret
+629|Normál
+630|Nagy
+631|Nagyon nagy
+632|Nagy kontraszt
+633|Szezonális téma
+634|A kezdőképernyő díszítése és a szezon kollekciója (Halloween, karácsony, nyár, iskolakezdés, szünidő).
+635|Alapértelmezett játék
+636|Együtt
+637|Alapértelmezett szavazás
+638|A betolakodó visszavágója
+639|Válaszok
+640|Válaszidő
+641|Káosz mód
+642|A Káosz mód eloszlása
+643|Bemutató az első játék előtt
+644|Ezek a beállítások az új összeállításokra vonatkoznak. A legutóbbi összeállításodat továbbra is megjegyezzük.
+645|Legutóbbi összeállítás elfelejtése
+646|Adatok és adatvédelem
+647|Privát mód
+648|A játékok nem kerülnek a statisztikába és az előzményekbe.
+649|Játékosútlevelek
+650|Keresztnevenként egy profil (statisztika, kedvenc szerepek). Ki: nincs több létrehozás vagy frissítés.
+651|Minden ezen az eszközön marad: nevek, statisztika, kérdések, beállítások. Ebben a verzióban nincs fiók, adatküldés, reklám és elemzés.
+652|Figyelem: a böngésző letiltja a helyi tárolást, bezárás után semmi sem marad meg.
+653|Kérdésrotáció visszaállítása
+654|Csoportkiegyensúlyozás visszaállítása
+655|Mentett nevek elfelejtése
+656|Összes adat törlése
+657|Névjegy
+658|{v} verzió (web, teszt) · {pairs} hivatalos pár {packs} csomagban · 3–16 játékos.
+659|Teljes szabályok
+660|Nincs törölhető útlevél.
+661|A legutóbbi összeállítás elfelejtve.
+662|Elfelejted a neveket?
+663|A mentett játékoslista törlődik.
+664|Elfelejtés
+665|Nevek elfelejtve.
+666|Visszaállítod a kiegyensúlyozást?
+667|A csoportszintek és a szerepelosztás elölről kezdődnek.
+668|Visszaállítás
+669|Kiegyensúlyozás visszaállítva.
+670|Visszaállítod a rotációt?
+671|A már lejátszott párok a következő játéktól visszatérhetnek.
+672|Rotáció visszaállítva.
+673|Törlöd az összes adatot?
+674|A nevek, a statisztika, a saját kérdések, a tesztmódban feloldott tartalom és a beállítások törlődnek erről az eszközről.
+675|Mindent töröl
+676|Minden adat törölve.
+677|A csoportjaitok kiegyensúlyozása
+678|elég könnyű kérdések
+679|elég finom kérdések
+680|közepesen nehéz kérdések
+681|A többség nagyjából <strong>{pct}%</strong>-ban nyer · {level}
+682|Még {n} játék a szint igazításáig · {level}
+683|Még {n} játék a szint igazításáig · {level}
+684|Legutóbbi játékok
+685|győzelem
+686|részleges
+687|vereség
+688|KÁOSZ MÓD
+689|BLITZ MÓD
+690|TÚLÉLÉS MÓD
+691|VAK MÓD
+692|JÁTÉK
+693|A TÖBBSÉG
+694|SENKINÉL SEM VOLT
+695|Ugyanaz az este. Nem ugyanaz a kérdés.
+696|AZ ESTE ÖSSZEFOGLALÓJA
+697|{n}% helyes vád
+698|Tesztverzió: helyi feloldás, fizetés nélkül
+699|Ismeretlen termék.
+700|Játék folyamatban
+@el
+601|Σύνοψη της βραδιάς
+602|Τίποτα να δείξουμε ακόμα
+603|Τελειώστε ένα παιχνίδι: τα στατιστικά μένουν σε αυτό το κινητό, χωρίς λογαριασμό.
+604|Ανά παίκτη
+605|Παίκτης
+606|Παιχνίδια
+607|Νίκες
+608|Πόντοι
+609|Μπλόφες
+610|Σωστές ψήφοι
+611|Γελωτοποιός
+612|Εκδικήσεις
+613|Ιστορικό
+614|παρείσακτος
+615|Διαγραφή στατιστικών
+616|Διαγραφή στατιστικών;
+617|Τα παιχνίδια, οι τίτλοι και το ιστορικό θα διαγραφούν από αυτή τη συσκευή.
+618|Διαγραφή
+619|Ρυθμίσεις
+620|Ήχος
+621|Ηχητικά εφέ
+622|Δονήσεις
+623|Στα κινητά που το υποστηρίζουν.
+624|Χωρίς μουσική υπόκρουση σε αυτή την έκδοση.
+625|Προσβασιμότητα
+626|Λιγότερα κινούμενα εφέ
+627|Κάρτες χωρίς 3D περιστροφή, χωρίς κομφετί.
+628|Μέγεθος κειμένου
+629|Κανονικό
+630|Μεγάλο
+631|Πολύ μεγάλο
+632|Υψηλή αντίθεση
+633|Εποχικό θέμα
+634|Διακόσμηση αρχικής οθόνης και η συλλογή της εποχής (Halloween, Χριστούγεννα, καλοκαίρι, επιστροφή στο σχολείο, διακοπές).
+635|Προεπιλεγμένο παιχνίδι
+636|Μαζί
+637|Προεπιλεγμένη ψηφοφορία
+638|Εκδίκηση του παρείσακτου
+639|Απαντήσεις
+640|Χρόνος απάντησης
+641|Λειτουργία Χάος
+642|Κατανομή στη λειτουργία Χάος
+643|Οδηγός πριν από το πρώτο παιχνίδι
+644|Αυτές οι ρυθμίσεις ισχύουν για νέες διατάξεις. Η τελευταία σου διάταξη εξακολουθεί να θυμάται.
+645|Ξέχνα την τελευταία διάταξη
+646|Δεδομένα και απόρρητο
+647|Ιδιωτική λειτουργία
+648|Τα παιχνίδια δεν προστίθενται στα στατιστικά ή στο ιστορικό.
+649|Διαβατήρια παικτών
+650|Ένα προφίλ ανά όνομα (στατιστικά, αγαπημένοι ρόλοι). Ανενεργό: όχι πια δημιουργία ή ενημέρωση.
+651|Όλα μένουν σε αυτή τη συσκευή: ονόματα, στατιστικά, ερωτήσεις, ρυθμίσεις. Χωρίς λογαριασμό, χωρίς αποστολή δεδομένων, χωρίς διαφημίσεις και χωρίς αναλύσεις σε αυτή την έκδοση.
+652|Προσοχή: ο browser μπλοκάρει την τοπική αποθήκευση, τίποτα δεν θα κρατηθεί μετά το κλείσιμο.
+653|Επαναφορά εναλλαγής ερωτήσεων
+654|Επαναφορά εξισορρόπησης ομάδων
+655|Ξέχνα τα αποθηκευμένα ονόματα
+656|Διαγραφή όλων των δεδομένων
+657|Σχετικά
+658|έκδοση {v} (web, δοκιμαστική) · {pairs} επίσημα ζευγάρια σε {packs} πακέτα · 3 έως 16 παίκτες.
+659|Πλήρεις κανόνες
+660|Δεν υπάρχουν διαβατήρια για διαγραφή.
+661|Η τελευταία διάταξη ξεχάστηκε.
+662|Να ξεχαστούν τα ονόματα;
+663|Η αποθηκευμένη λίστα παικτών θα διαγραφεί.
+664|Ξέχνα
+665|Τα ονόματα ξεχάστηκαν.
+666|Επαναφορά εξισορρόπησης;
+667|Τα επίπεδα των ομάδων και η κατανομή ρόλων ξεκινούν από το μηδέν.
+668|Επαναφορά
+669|Η εξισορρόπηση επανήλθε.
+670|Επαναφορά εναλλαγής;
+671|Ζευγάρια που έχουν ήδη παιχτεί μπορεί να ξαναβγούν από το επόμενο παιχνίδι.
+672|Η εναλλαγή επανήλθε.
+673|Διαγραφή όλων των δεδομένων;
+674|Τα ονόματα, τα στατιστικά, οι δικές σας ερωτήσεις, το περιεχόμενο που ξεκλειδώθηκε σε δοκιμαστική λειτουργία και οι ρυθμίσεις θα διαγραφούν από αυτή τη συσκευή.
+675|Διαγραφή όλων
+676|Όλα τα δεδομένα διαγράφηκαν.
+677|Η εξισορρόπηση των παρεών σας
+678|αρκετά εύκολες ερωτήσεις
+679|αρκετά λεπτές ερωτήσεις
+680|ερωτήσεις μέτριας δυσκολίας
+681|Η πλειοψηφία κερδίζει περίπου <strong>{pct}%</strong> · {level}
+682|Ακόμα {n} παιχνίδι μέχρι την προσαρμογή επιπέδου · {level}
+683|Ακόμα {n} παιχνίδια μέχρι την προσαρμογή επιπέδου · {level}
+684|Πρόσφατα παιχνίδια
+685|νίκη
+686|μερική
+687|ήττα
+688|ΛΕΙΤΟΥΡΓΙΑ ΧΑΟΣ
+689|ΛΕΙΤΟΥΡΓΙΑ BLITZ
+690|ΛΕΙΤΟΥΡΓΙΑ ΕΠΙΒΙΩΣΗΣ
+691|ΣΤΑ ΤΥΦΛΑ
+692|ΠΑΙΧΝΙΔΙ
+693|Η ΠΛΕΙΟΨΗΦΙΑ
+694|ΔΕΝ ΤΗΝ ΕΙΧΕ ΚΑΝΕΙΣ
+695|Ίδια βραδιά. Όχι ίδια ερώτηση.
+696|ΣΥΝΟΨΗ ΒΡΑΔΙΑΣ
+697|{n}% σωστές κατηγορίες
+698|Δοκιμαστική έκδοση: τοπικό ξεκλείδωμα, χωρίς πληρωμή
+699|Άγνωστο προϊόν.
+700|Παιχνίδι σε εξέλιξη

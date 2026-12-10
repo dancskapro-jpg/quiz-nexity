@@ -1,0 +1,404 @@
+@eu
+601|Gauaren laburpena
+602|Oraindik ez dago ezer erakusteko
+603|Amaitu partida bat: estatistikak telefono honetan geratzen dira, konturik gabe.
+604|Jokalariz jokalari
+605|Jokalaria
+606|Partidak
+607|Garaipenak
+608|Puntuak
+609|Faroak
+610|Boto zuzenak
+611|Bufoia
+612|Mendekuak
+613|Historia
+614|sartzailea
+615|Garbitu estatistikak
+616|Estatistikak garbitu?
+617|Partidak, tituluak eta historia gailu honetatik ezabatuko dira.
+618|Garbitu
+619|Ezarpenak
+620|Soinua
+621|Soinu-efektuak
+622|Bibrazioak
+623|Bateragarriak diren telefonoetan.
+624|Bertsio honetan ez dago atzeko musikarik.
+625|Irisgarritasuna
+626|Animazio gutxiago
+627|Txartelak 3D birarik gabe, konfetirik gabe.
+628|Testuaren tamaina
+629|Normala
+630|Handia
+631|Oso handia
+632|Kontraste handia
+633|Denboraldiko gaia
+634|Hasierako pantailaren apaingarriak eta denboraldiko bilduma (Halloween, Gabonak, uda, ikasturte-hasiera, oporrak).
+635|Lehenetsitako partida
+636|Elkarrekin
+637|Lehenetsitako bozketa
+638|Sartzailearen mendekua
+639|Erantzunak
+640|Erantzuteko denbora
+641|Kaos modua
+642|Kaos moduaren banaketa
+643|Tutoriala lehen partidaren aurretik
+644|Ezarpen hauek konfigurazio berriei aplikatzen zaizkie. Zure azken konfigurazioa gogoratzen da oraindik.
+645|Ahaztu azken konfigurazioa
+646|Datuak eta pribatutasuna
+647|Modu pribatua
+648|Partidak ez dira estatistiketara edo historiara gehitzen.
+649|Jokalarien pasaporteak
+650|Profil bat izen bakoitzeko (estatistikak, rol gogokoenak). Desaktibatuta: ez da gehiago sortzen ez eguneratzen.
+651|Dena gailu honetan geratzen da: izenak, estatistikak, galderak, ezarpenak. Bertsio honetan ez dago konturik, ez da daturik bidaltzen, ez dago iragarkirik ez analitikarik.
+652|Kontuz: nabigatzaileak biltegiratze lokala blokeatzen du, ez da ezer gordeko itxi ondoren.
+653|Berrezarri galderen txandaketa
+654|Berrezarri taldeen oreka
+655|Ahaztu gordetako izenak
+656|Ezabatu datu guztiak
+657|Honi buruz
+658|{v} bertsioa (web, proba) · {pairs} bikote ofizial {packs} paketetan · 3 eta 16 jokalari artean.
+659|Arau osoak
+660|Ez dago ezabatzeko pasaporterik.
+661|Azken konfigurazioa ahaztuta.
+662|Izenak ahaztu?
+663|Gordetako jokalari-zerrenda garbituko da.
+664|Ahaztu
+665|Izenak ahaztuta.
+666|Oreka berrezarri?
+667|Taldeen mailak eta rolen banaketa zerotik hasten dira berriro.
+668|Berrezarri
+669|Oreka berrezarrita.
+670|Txandaketa berrezarri?
+671|Jokatutako bikoteak hurrengo partidatik itzul daitezke.
+672|Txandaketa berrezarrita.
+673|Datu guztiak ezabatu?
+674|Izenak, estatistikak, galdera pertsonalak, proba moduan desblokeatutako edukia eta ezarpenak gailu honetatik ezabatuko dira.
+675|Ezabatu dena
+676|Datu guztiak ezabatu dira.
+677|Zuen taldeen oreka
+678|galdera nahiko errazak
+679|galdera nahiko finak
+680|zailtasun ertaineko galderak
+681|Gehiengoak gutxi gorabehera <strong>% {pct}</strong> irabazten du · {level}
+682|Partida {n} gehiago maila doitu aurretik · {level}
+683|{n} partida gehiago maila doitu aurretik · {level}
+684|Azken partidak
+685|garaipena
+686|partziala
+687|porrota
+688|KAOS MODUA
+689|BLITZ MODUA
+690|BIZIRAUPEN MODUA
+691|ITSU MODUA
+692|PARTIDA
+693|GEHIENGOA
+694|INORK EZ ZUEN
+695|Gau bera. Ez galdera bera.
+696|GAUAREN LABURPENA
+697|% {n} salaketa zuzen
+698|Proba-bertsioa: desblokeatze lokala, ordainketarik gabe
+699|Produktu ezezaguna.
+700|Partida abian
+@eo
+601|Resumo de la vespero
+602|Ankoraŭ nenio montrebla
+603|Finu ludon: la statistikoj restas en ĉi tiu telefono, sen konto.
+604|Laŭ ludanto
+605|Ludanto
+606|Ludoj
+607|Venkoj
+608|Poentoj
+609|Blufoj
+610|Ĝustaj voĉdonoj
+611|Bufono
+612|Venĝoj
+613|Historio
+614|entrudulo
+615|Vakigi la statistikojn
+616|Ĉu vakigi la statistikojn?
+617|Ludoj, titoloj kaj historio estos forigitaj el ĉi tiu aparato.
+618|Vakigi
+619|Agordoj
+620|Sono
+621|Sonefektoj
+622|Vibroj
+623|En kongruaj telefonoj.
+624|Neniu fona muziko en ĉi tiu versio.
+625|Alirebleco
+626|Malpli da animacioj
+627|Kartoj sen 3D-turniĝo, sen konfetoj.
+628|Teksta grando
+629|Normala
+630|Granda
+631|Tre granda
+632|Alta kontrasto
+633|Sezona etoso
+634|Ornamo de la hejmekrano kaj la sezona kolekto (Halloween, Kristnasko, somero, lerneja rekomenco, ferioj).
+635|Defaŭlta ludo
+636|Kune
+637|Defaŭlta voĉdono
+638|Venĝo de la entrudulo
+639|Respondoj
+640|Tempo por respondi
+641|Kaosa reĝimo
+642|Distribuo en Kaosa reĝimo
+643|Lernilo antaŭ la unua ludo
+644|Ĉi tiuj agordoj validas por novaj aranĝoj. Via lasta aranĝo restas memorita.
+645|Forgesi la lastan aranĝon
+646|Datumoj kaj privateco
+647|Privata reĝimo
+648|Ludoj ne estas aldonataj al statistikoj aŭ historio.
+649|Pasportoj de ludantoj
+650|Unu profilo por ĉiu antaŭnomo (statistikoj, ŝatataj roloj). Malŝaltita: ne plu kreado aŭ ĝisdatigo.
+651|Ĉio restas en ĉi tiu aparato: nomoj, statistikoj, demandoj, agordoj. En ĉi tiu versio: sen konto, sen sendo de datumoj, sen reklamoj kaj sen analizoj.
+652|Atentu: la retumilo blokas lokan konservadon, nenio restos post fermo.
+653|Rekomencigi la rotacion de demandoj
+654|Rekomencigi la ekvilibrigon de grupoj
+655|Forgesi konservitajn nomojn
+656|Forigi ĉiujn datumojn
+657|Pri
+658|versio {v} (reto, provo) · {pairs} oficialaj paroj en {packs} pakoj · 3 ĝis 16 ludantoj.
+659|Kompletaj reguloj
+660|Neniuj pasportoj forigeblaj.
+661|Lasta aranĝo forgesita.
+662|Ĉu forgesi la nomojn?
+663|La konservita listo de ludantoj estos vakigita.
+664|Forgesi
+665|Nomoj forgesitaj.
+666|Ĉu rekomencigi la ekvilibrigon?
+667|La niveloj de la grupoj kaj la distribuo de roloj rekomenciĝas de nulo.
+668|Rekomencigi
+669|Ekvilibrigo rekomencigita.
+670|Ĉu rekomencigi la rotacion?
+671|Jam luditaj paroj povas reveni ekde la sekva ludo.
+672|Rotacio rekomencigita.
+673|Ĉu forigi ĉiujn datumojn?
+674|Nomoj, statistikoj, propraj demandoj, enhavo malŝlosita en prova reĝimo kaj agordoj estos forigitaj el ĉi tiu aparato.
+675|Forigi ĉion
+676|Ĉiuj datumoj estis forigitaj.
+677|La ekvilibrigo de viaj grupoj
+678|sufiĉe facilaj demandoj
+679|sufiĉe subtilaj demandoj
+680|mezmalfacilaj demandoj
+681|La plimulto venkas ĉirkaŭ <strong>{pct}%</strong> · {level}
+682|Ankoraŭ {n} ludo antaŭ alĝustigo de la nivelo · {level}
+683|Ankoraŭ {n} ludoj antaŭ alĝustigo de la nivelo · {level}
+684|Lastatempaj ludoj
+685|venko
+686|parta
+687|malvenko
+688|KAOSA REĜIMO
+689|BLITZ-REĜIMO
+690|POSTVIVA REĜIMO
+691|BLINDA REĜIMO
+692|LUDO
+693|LA PLIMULTO
+694|NENIU HAVIS ĜIN
+695|Sama vespero. Ne la sama demando.
+696|RESUMO DE LA VESPERO
+697|{n}% ĝustaj akuzoj
+698|Prova versio: loka malŝloso, sen pago
+699|Nekonata produkto.
+700|Ludo okazanta
+@fo
+601|Samandráttur av kvøldinum
+602|Einki at vísa enn
+603|Spælið eitt spæl liðugt: hagtølini verða á hesi telefonini, eingin konta neyðug.
+604|Fyri hvønn spælara
+605|Spælari
+606|Spøl
+607|Sigrar
+608|Stig
+609|Bløff
+610|Røttar atkvøður
+611|Narrurin
+612|Hevndir
+613|Søga
+614|átrokari
+615|Strika hagtøl
+616|Strika hagtølini?
+617|Spøl, heitir og søga verða strikað á hesi eindini.
+618|Strika
+619|Stillingar
+620|Ljóð
+621|Ljóðárin
+622|Skelving
+623|Á telefonum, ið stuðla tí.
+624|Eingin bakgrundstónleikur í hesi útgávuni.
+625|Atkomuligleiki
+626|Færri teknimyndir
+627|Kort uttan 3D-venjing, einki konfetti.
+628|Tekststødd
+629|Vanlig
+630|Stór
+631|Sera stór
+632|Høgur kontrastur
+633|Árstíðartema
+634|Prýði á heimaskíggjanum og savn árstíðarinnar (Halloween, jól, summar, skúlabyrjan, frí).
+635|Vanligt spæl
+636|Saman
+637|Vanlig atkvøðugreiðsla
+638|Hevnd átrokarans
+639|Svar
+640|Svartíð
+641|Kaos-háttur
+642|Býting í Kaos-hátti
+643|Vegleiðing áðrenn fyrsta spæl
+644|Hesar stillingar galda fyri nýggjar uppsetingar. Tín seinasta uppseting verður framvegis minnt.
+645|Gloym seinastu uppseting
+646|Dáta og privatlív
+647|Privatur háttur
+648|Spøl verða ikki løgd afturat hagtølum ella søgu.
+649|Spælarapass
+650|Ein vangi fyri hvørt fornavn (hagtøl, yndisleiklutir). Sløkt: eingin stovnan ella dagføring.
+651|Alt verður á hesi eindini: nøvn, hagtøl, spurningar, stillingar. Eingin konta, eingi dáta send, ongar lýsingar og eingin greining í hesi útgávuni.
+652|Ávaring: kagin forðar fyri lokalari goymslu, einki verður goymt, tá ið stongt verður.
+653|Nullstilla spurningsringrás
+654|Nullstilla javnvág bólkanna
+655|Gloym goymd nøvn
+656|Strika øll dáta
+657|Um
+658|útgáva {v} (vev, roynd) · {pairs} almenn pør í {packs} pakkum · 3 til 16 spælarar.
+659|Fullar reglur
+660|Eingi pass at strika.
+661|Seinasta uppseting gloymd.
+662|Gloyma nøvnini?
+663|Goymdi spælaralistin verður tømdur.
+664|Gloym
+665|Nøvnini eru gloymd.
+666|Nullstilla javnvágina?
+667|Støði bólkanna og býting av leiklutum byrja av nýggjum.
+668|Nullstilla
+669|Javnvágin er nullstillað.
+670|Nullstilla ringrásina?
+671|Pør, ið longu eru spæld, kunnu koma aftur frá næsta spæli.
+672|Ringrásin er nullstillað.
+673|Strika øll dáta?
+674|Nøvn, hagtøl, egnir spurningar, innihald latið upp í royndarhátti og stillingar verða strikað á hesi eindini.
+675|Strika alt
+676|Øll dáta eru strikað.
+677|Javnvágin hjá tykkara bólkum
+678|rættiliga lættir spurningar
+679|rættiliga fínir spurningar
+680|miðal torførir spurningar
+681|Meirilutin vinnur umleið <strong>{pct} %</strong> · {level}
+682|{n} spæl afturat áðrenn støðið verður tillagað · {level}
+683|{n} spøl afturat áðrenn støðið verður tillagað · {level}
+684|Nýggjastu spøl
+685|sigur
+686|partvís
+687|tap
+688|KAOS-HÁTTUR
+689|BLITZ-HÁTTUR
+690|YVIRLIVINGARHÁTTUR
+691|BLINDUR HÁTTUR
+692|SPÆL
+693|MEIRILUTIN
+694|EINGIN HEVÐI HANN
+695|Sama kvøld. Ikki sami spurningur.
+696|SAMANDRÁTTUR AV KVØLDINUM
+697|{n} % røttar skuldsetingar
+698|Royndarútgáva: lokal upplating, eingin gjalding
+699|Ókend vøra.
+700|Spæl í gongd
+@fa
+601|خلاصهٔ شب
+602|هنوز چیزی برای نمایش نیست
+603|یک بازی را تمام کنید: آمار روی همین گوشی می‌ماند، بدون نیاز به حساب.
+604|بر اساس بازیکن
+605|بازیکن
+606|بازی‌ها
+607|بردها
+608|امتیازها
+609|بلوف‌ها
+610|رأی‌های درست
+611|دلقک
+612|انتقام‌ها
+613|تاریخچه
+614|نفوذی
+615|پاک کردن آمار
+616|آمار پاک شود؟
+617|بازی‌ها، عنوان‌ها و تاریخچه از این دستگاه پاک می‌شوند.
+618|پاک کردن
+619|تنظیمات
+620|صدا
+621|جلوه‌های صوتی
+622|لرزش
+623|روی گوشی‌هایی که پشتیبانی می‌کنند.
+624|در این نسخه موسیقی پس‌زمینه نیست.
+625|دسترس‌پذیری
+626|کاهش انیمیشن‌ها
+627|کارت‌ها بدون چرخش سه‌بعدی، بدون کاغذرنگی.
+628|اندازهٔ متن
+629|عادی
+630|بزرگ
+631|خیلی بزرگ
+632|کنتراست بالا
+633|تم فصلی
+634|تزئین صفحهٔ اصلی و مجموعهٔ فصل (هالووین، کریسمس، تابستان، بازگشایی مدارس، تعطیلات).
+635|بازی پیش‌فرض
+636|با هم
+637|رأی پیش‌فرض
+638|انتقام نفوذی
+639|جواب‌ها
+640|زمان جواب
+641|حالت آشوب
+642|توزیع حالت آشوب
+643|آموزش پیش از اولین بازی
+644|این تنظیمات روی پیکربندی‌های تازه اعمال می‌شوند. آخرین پیکربندی‌ات همچنان به خاطر سپرده می‌شود.
+645|فراموش کردن آخرین پیکربندی
+646|داده‌ها و حریم خصوصی
+647|حالت خصوصی
+648|بازی‌ها به آمار یا تاریخچه اضافه نمی‌شوند.
+649|گذرنامهٔ بازیکنان
+650|یک نمایه برای هر نام (آمار، نقش‌های محبوب). خاموش: دیگر ساخته یا به‌روز نمی‌شود.
+651|همه‌چیز روی همین دستگاه می‌ماند: نام‌ها، آمار، سؤال‌ها، تنظیمات. در این نسخه نه حسابی هست، نه ارسال داده، نه تبلیغ و نه تحلیل.
+652|هشدار: مرورگر ذخیره‌سازی محلی را مسدود کرده، بعد از بستن چیزی نگه داشته نمی‌شود.
+653|بازنشانی چرخش سؤال‌ها
+654|بازنشانی متعادل‌سازی گروه‌ها
+655|فراموش کردن نام‌های ذخیره‌شده
+656|حذف همهٔ داده‌ها
+657|درباره
+658|نسخهٔ {v} (وب، آزمایشی) · {pairs} جفت رسمی در {packs} بسته · ۳ تا ۱۶ بازیکن.
+659|قوانین کامل
+660|گذرنامه‌ای برای حذف نیست.
+661|آخرین پیکربندی فراموش شد.
+662|نام‌ها فراموش شوند؟
+663|فهرست ذخیره‌شدهٔ بازیکنان پاک می‌شود.
+664|فراموش کن
+665|نام‌ها فراموش شدند.
+666|متعادل‌سازی بازنشانی شود؟
+667|سطح گروه‌ها و توزیع نقش‌ها از صفر شروع می‌شوند.
+668|بازنشانی
+669|متعادل‌سازی بازنشانی شد.
+670|چرخش بازنشانی شود؟
+671|جفت‌هایی که قبلاً بازی شده‌اند ممکن است از بازی بعد برگردند.
+672|چرخش بازنشانی شد.
+673|همهٔ داده‌ها حذف شوند؟
+674|نام‌ها، آمار، سؤال‌های شخصی، محتوای بازشده در حالت آزمایشی و تنظیمات از این دستگاه حذف می‌شوند.
+675|حذف همه‌چیز
+676|همهٔ داده‌ها حذف شدند.
+677|متعادل‌سازی گروه‌های شما
+678|سؤال‌های نسبتاً آسان
+679|سؤال‌های نسبتاً ظریف
+680|سؤال‌های با سختی متوسط
+681|اکثریت تقریباً <strong>{pct}%</strong> می‌برد · {level}
+682|{n} بازی دیگر تا تنظیم سطح · {level}
+683|{n} بازی دیگر تا تنظیم سطح · {level}
+684|بازی‌های اخیر
+685|برد
+686|نسبی
+687|باخت
+688|حالت آشوب
+689|حالت برق‌آسا
+690|حالت بقا
+691|حالت کور
+692|بازی
+693|اکثریت
+694|هیچ‌کس نداشت
+695|همان شب. نه همان سؤال.
+696|خلاصهٔ شب
+697|{n}% اتهام درست
+698|نسخهٔ آزمایشی: باز کردن محلی، بدون پرداخت
+699|محصول ناشناخته.
+700|بازی در جریان

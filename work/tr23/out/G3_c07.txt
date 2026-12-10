@@ -1,0 +1,404 @@
+@bg
+601|Обобщение на вечерта
+602|Още няма какво да се покаже
+603|Завършете игра: статистиката остава на този телефон, без профил.
+604|По играч
+605|Играч
+606|Игри
+607|Победи
+608|Точки
+609|Блъфове
+610|Верни гласове
+611|Шут
+612|Реванши
+613|История
+614|натрапник
+615|Изчисти статистиката
+616|Да се изчисти ли статистиката?
+617|Игрите, титлите и историята ще бъдат изтрити от това устройство.
+618|Изчисти
+619|Настройки
+620|Звук
+621|Звукови ефекти
+622|Вибрации
+623|На телефоните, които го поддържат.
+624|Без фонова музика в тази версия.
+625|Достъпност
+626|По-малко анимации
+627|Карти без 3D обръщане, без конфети.
+628|Размер на текста
+629|Нормален
+630|Голям
+631|Много голям
+632|Висок контраст
+633|Сезонна тема
+634|Украса на началния екран и колекцията на сезона (Хелоуин, Коледа, лято, начало на учебната година, ваканции).
+635|Игра по подразбиране
+636|Заедно
+637|Гласуване по подразбиране
+638|Реванш на натрапника
+639|Отговори
+640|Време за отговор
+641|Режим „Хаос“
+642|Разпределение в режим „Хаос“
+643|Въведение преди първата игра
+644|Тези настройки важат за новите конфигурации. Последната ти конфигурация остава запомнена.
+645|Забрави последната конфигурация
+646|Данни и поверителност
+647|Частен режим
+648|Игрите не се добавят в статистиката и историята.
+649|Паспорти на играчите
+650|Един профил на име (статистика, любими роли). Изключено: вече без създаване и обновяване.
+651|Всичко остава на това устройство: имена, статистика, въпроси, настройки. Без профил, без изпращане на данни, без реклами и без анализи в тази версия.
+652|Внимание: браузърът блокира локалното съхранение, нищо няма да се запази след затваряне.
+653|Нулирай ротацията на въпросите
+654|Нулирай балансирането на групите
+655|Забрави запазените имена
+656|Изтрий всички данни
+657|Информация
+658|версия {v} (уеб, тест) · {pairs} официални двойки в {packs} пакета · от 3 до 16 играчи.
+659|Пълни правила
+660|Няма паспорти за изтриване.
+661|Последната конфигурация е забравена.
+662|Да се забравят ли имената?
+663|Запазеният списък с играчи ще бъде изчистен.
+664|Забрави
+665|Имената са забравени.
+666|Да се нулира ли балансирането?
+667|Нивата на групите и разпределението на ролите започват отначало.
+668|Нулирай
+669|Балансирането е нулирано.
+670|Да се нулира ли ротацията?
+671|Вече изиграни двойки може да се върнат от следващата игра.
+672|Ротацията е нулирана.
+673|Да се изтрият ли всички данни?
+674|Имената, статистиката, собствените въпроси, съдържанието, отключено в тестов режим, и настройките ще бъдат изтрити от това устройство.
+675|Изтрий всичко
+676|Всички данни са изтрити.
+677|Балансирането на вашите групи
+678|доста лесни въпроси
+679|доста фини въпроси
+680|средно трудни въпроси
+681|Мнозинството печели около <strong>{pct}%</strong> · {level}
+682|Още {n} игра до нагаждане на нивото · {level}
+683|Още {n} игри до нагаждане на нивото · {level}
+684|Последни игри
+685|победа
+686|частично
+687|загуба
+688|РЕЖИМ „ХАОС“
+689|РЕЖИМ „БЛИЦ“
+690|РЕЖИМ „ОЦЕЛЯВАНЕ“
+691|РЕЖИМ „НАСЛЕПО“
+692|ИГРА
+693|МНОЗИНСТВОТО
+694|НИКОЙ НЕ ГО ИМАШЕ
+695|Същата вечер. Не същият въпрос.
+696|ОБОБЩЕНИЕ НА ВЕЧЕРТА
+697|{n}% верни обвинения
+698|Тестова версия: локално отключване, без плащане
+699|Неизвестен продукт.
+700|Игра в ход
+@he
+601|סיכום הערב
+602|עוד אין מה להציג
+603|סיימו משחק: הסטטיסטיקה נשארת בטלפון הזה, בלי צורך בחשבון.
+604|לפי שחקן
+605|שחקן
+606|משחקים
+607|ניצחונות
+608|נקודות
+609|בלופים
+610|הצבעות נכונות
+611|ליצן
+612|נקמות
+613|היסטוריה
+614|פולש
+615|לנקות סטטיסטיקה
+616|לנקות את הסטטיסטיקה?
+617|המשחקים, התארים וההיסטוריה יימחקו מהמכשיר הזה.
+618|ניקוי
+619|הגדרות
+620|צליל
+621|אפקטים קוליים
+622|רטט
+623|בטלפונים שתומכים בזה.
+624|אין מוזיקת רקע בגרסה הזו.
+625|נגישות
+626|פחות אנימציות
+627|קלפים בלי היפוך תלת־ממדי, בלי קונפטי.
+628|גודל טקסט
+629|רגיל
+630|גדול
+631|גדול מאוד
+632|ניגודיות גבוהה
+633|ערכת נושא עונתית
+634|קישוט מסך הבית והאוסף של העונה (ליל כל הקדושים, חג המולד, קיץ, חזרה ללימודים, חופשות).
+635|משחק ברירת מחדל
+636|ביחד
+637|הצבעת ברירת מחדל
+638|הנקמה של הפולש
+639|תשובות
+640|זמן תשובה
+641|מצב כאוס
+642|התפלגות במצב כאוס
+643|הדרכה לפני המשחק הראשון
+644|ההגדרות האלה חלות על הגדרות משחק חדשות. ההגדרה האחרונה שלכם עדיין זכורה.
+645|לשכוח את ההגדרה האחרונה
+646|נתונים ופרטיות
+647|מצב פרטי
+648|משחקים לא נוספים לסטטיסטיקה או להיסטוריה.
+649|דרכוני שחקנים
+650|פרופיל אחד לכל שם פרטי (סטטיסטיקה, תפקידים אהובים). כבוי: אין יותר יצירה או עדכון.
+651|הכול נשאר במכשיר הזה: שמות, סטטיסטיקה, שאלות, הגדרות. בגרסה הזו אין חשבון, אין שליחת נתונים, אין פרסומות ואין ניתוח נתונים.
+652|אזהרה: הדפדפן חוסם אחסון מקומי, שום דבר לא יישמר אחרי הסגירה.
+653|לאפס את סבב השאלות
+654|לאפס את איזון הקבוצות
+655|לשכוח את השמות השמורים
+656|למחוק את כל הנתונים
+657|אודות
+658|גרסה {v} (רשת, ניסיון) · {pairs} זוגות רשמיים ב־{packs} חבילות · 3 עד 16 שחקנים.
+659|החוקים המלאים
+660|אין דרכונים למחיקה.
+661|ההגדרה האחרונה נשכחה.
+662|לשכוח את השמות?
+663|רשימת השחקנים השמורה תימחק.
+664|לשכוח
+665|השמות נשכחו.
+666|לאפס את האיזון?
+667|רמות הקבוצות וחלוקת התפקידים מתחילות מאפס.
+668|איפוס
+669|האיזון אופס.
+670|לאפס את הסבב?
+671|זוגות ששוחקו כבר עשויים לחזור מהמשחק הבא.
+672|הסבב אופס.
+673|למחוק את כל הנתונים?
+674|השמות, הסטטיסטיקה, השאלות האישיות, תוכן שנפתח במצב ניסיון וההגדרות יימחקו מהמכשיר הזה.
+675|למחוק הכול
+676|כל הנתונים נמחקו.
+677|האיזון של הקבוצות שלכם
+678|שאלות די קלות
+679|שאלות די עדינות
+680|שאלות ברמת קושי בינונית
+681|הרוב מנצח בערך <strong>{pct}%</strong> · {level}
+682|עוד משחק {n} עד התאמת הרמה · {level}
+683|עוד {n} משחקים עד התאמת הרמה · {level}
+684|משחקים אחרונים
+685|ניצחון
+686|חלקי
+687|הפסד
+688|מצב כאוס
+689|מצב בליץ
+690|מצב הישרדות
+691|מצב עיוור
+692|משחק
+693|הרוב
+694|לאף אחד לא הייתה
+695|אותו ערב. לא אותה שאלה.
+696|סיכום הערב
+697|{n}% האשמות נכונות
+698|גרסת ניסיון: פתיחה מקומית, בלי תשלום
+699|מוצר לא ידוע.
+700|משחק בעיצומו
+@sq
+601|Përmbledhja e mbrëmjes
+602|Ende s’ka asgjë për të treguar
+603|Mbaroni një lojë: statistikat mbeten në këtë telefon, pa llogari.
+604|Sipas lojtarit
+605|Lojtari
+606|Lojëra
+607|Fitore
+608|Pikë
+609|Blofe
+610|Vota të sakta
+611|Gazmori
+612|Hakmarrje
+613|Historiku
+614|ndërhyrës
+615|Fshi statistikat
+616|Të fshihen statistikat?
+617|Lojërat, titujt dhe historiku do të fshihen nga kjo pajisje.
+618|Fshi
+619|Cilësimet
+620|Zëri
+621|Efekte zanore
+622|Dridhje
+623|Në telefonat që e mbështesin.
+624|Pa muzikë sfondi në këtë version.
+625|Aksesueshmëria
+626|Më pak animacione
+627|Karta pa rrotullim 3D, pa konfeti.
+628|Madhësia e tekstit
+629|Normale
+630|E madhe
+631|Shumë e madhe
+632|Kontrast i lartë
+633|Tema sezonale
+634|Dekori i ekranit kryesor dhe koleksioni i sezonit (Halloween, Krishtlindje, verë, fillimi i shkollës, pushime).
+635|Loja e paracaktuar
+636|Së bashku
+637|Votimi i paracaktuar
+638|Hakmarrja e ndërhyrësit
+639|Përgjigjet
+640|Koha e përgjigjes
+641|Modaliteti Kaos
+642|Shpërndarja në modalitetin Kaos
+643|Udhëzues para lojës së parë
+644|Këto cilësime vlejnë për konfigurimet e reja. Konfigurimi yt i fundit mbahet mend gjithsesi.
+645|Harro konfigurimin e fundit
+646|Të dhënat dhe privatësia
+647|Modaliteti privat
+648|Lojërat nuk shtohen në statistika apo në historik.
+649|Pasaportat e lojtarëve
+650|Një profil për çdo emër (statistika, role të preferuara). Fikur: s’krijohen e s’përditësohen më.
+651|Gjithçka mbetet në këtë pajisje: emra, statistika, pyetje, cilësime. Pa llogari, pa dërgim të dhënash, pa reklama dhe pa analitikë në këtë version.
+652|Kujdes: shfletuesi bllokon ruajtjen lokale, asgjë nuk do të ruhet pas mbylljes.
+653|Rivendos rotacionin e pyetjeve
+654|Rivendos balancimin e grupeve
+655|Harro emrat e ruajtur
+656|Fshi të gjitha të dhënat
+657|Rreth
+658|versioni {v} (web, provë) · {pairs} çifte zyrtare në {packs} paketa · 3 deri 16 lojtarë.
+659|Rregullat e plota
+660|S’ka pasaporta për të fshirë.
+661|Konfigurimi i fundit u harrua.
+662|Të harrohen emrat?
+663|Lista e ruajtur e lojtarëve do të fshihet.
+664|Harro
+665|Emrat u harruan.
+666|Të rivendoset balancimi?
+667|Nivelet e grupeve dhe shpërndarja e roleve nisin nga zero.
+668|Rivendos
+669|Balancimi u rivendos.
+670|Të rivendoset rotacioni?
+671|Çiftet e luajtura mund të rikthehen që nga loja tjetër.
+672|Rotacioni u rivendos.
+673|Të fshihen të gjitha të dhënat?
+674|Emrat, statistikat, pyetjet personale, përmbajtja e zhbllokuar në modalitetin provë dhe cilësimet do të fshihen nga kjo pajisje.
+675|Fshi gjithçka
+676|Të gjitha të dhënat u fshinë.
+677|Balancimi i grupeve tuaja
+678|pyetje mjaft të lehta
+679|pyetje mjaft delikate
+680|pyetje me vështirësi mesatare
+681|Shumica fiton rreth <strong>{pct}%</strong> · {level}
+682|Edhe {n} lojë para përshtatjes së nivelit · {level}
+683|Edhe {n} lojëra para përshtatjes së nivelit · {level}
+684|Lojërat e fundit
+685|fitore
+686|e pjesshme
+687|humbje
+688|MODALITETI KAOS
+689|MODALITETI BLITZ
+690|MODALITETI MBIJETESË
+691|MODALITETI VERBËRISHT
+692|LOJA
+693|SHUMICA
+694|S’E KISHTE ASKUSH
+695|E njëjta mbrëmje. Jo e njëjta pyetje.
+696|PËRMBLEDHJA E MBRËMJES
+697|{n}% akuza të sakta
+698|Version provë: zhbllokim lokal, pa pagesë
+699|Produkt i panjohur.
+700|Lojë në vazhdim
+@bs
+601|Sažetak večeri
+602|Još nema šta prikazati
+603|Završite igru: statistika ostaje na ovom telefonu, bez računa.
+604|Po igraču
+605|Igrač
+606|Igre
+607|Pobjede
+608|Bodovi
+609|Blefovi
+610|Tačni glasovi
+611|Dvorska luda
+612|Osvete
+613|Historija
+614|uljez
+615|Očisti statistiku
+616|Očistiti statistiku?
+617|Igre, titule i historija bit će obrisane s ovog uređaja.
+618|Očisti
+619|Postavke
+620|Zvuk
+621|Zvučni efekti
+622|Vibracije
+623|Na telefonima koji to podržavaju.
+624|Bez muzike u pozadini u ovoj verziji.
+625|Pristupačnost
+626|Manje animacija
+627|Karte bez 3D okretanja, bez konfeta.
+628|Veličina teksta
+629|Normalna
+630|Velika
+631|Vrlo velika
+632|Visok kontrast
+633|Sezonska tema
+634|Ukras početnog ekrana i kolekcija sezone (Noć vještica, Božić, ljeto, povratak u školu, praznici).
+635|Zadana igra
+636|Zajedno
+637|Zadano glasanje
+638|Osveta uljeza
+639|Odgovori
+640|Vrijeme za odgovor
+641|Način Haos
+642|Raspodjela u načinu Haos
+643|Uputstvo prije prve igre
+644|Ove postavke vrijede za nova podešavanja. Tvoje posljednje podešavanje ostaje zapamćeno.
+645|Zaboravi posljednje podešavanje
+646|Podaci i privatnost
+647|Privatni način
+648|Igre se ne dodaju u statistiku ni historiju.
+649|Pasoši igrača
+650|Jedan profil po imenu (statistika, omiljene uloge). Isključeno: nema više kreiranja ni ažuriranja.
+651|Sve ostaje na ovom uređaju: imena, statistika, pitanja, postavke. Bez računa, bez slanja podataka, bez reklama i bez analitike u ovoj verziji.
+652|Pažnja: preglednik blokira lokalnu pohranu, ništa se neće sačuvati nakon zatvaranja.
+653|Resetuj rotaciju pitanja
+654|Resetuj uravnoteženje grupa
+655|Zaboravi sačuvana imena
+656|Obriši sve podatke
+657|O aplikaciji
+658|verzija {v} (web, proba) · {pairs} zvaničnih parova u {packs} paketa · 3 do 16 igrača.
+659|Potpuna pravila
+660|Nema pasoša za brisanje.
+661|Posljednje podešavanje zaboravljeno.
+662|Zaboraviti imena?
+663|Sačuvana lista igrača bit će obrisana.
+664|Zaboravi
+665|Imena zaboravljena.
+666|Resetovati uravnoteženje?
+667|Nivoi grupa i raspodjela uloga kreću ispočetka.
+668|Resetuj
+669|Uravnoteženje resetovano.
+670|Resetovati rotaciju?
+671|Već odigrani parovi mogu se vratiti od sljedeće igre.
+672|Rotacija resetovana.
+673|Obrisati sve podatke?
+674|Imena, statistika, vlastita pitanja, sadržaj otključan u probnom načinu i postavke bit će obrisani s ovog uređaja.
+675|Obriši sve
+676|Svi podaci su obrisani.
+677|Uravnoteženje vaših grupa
+678|prilično laka pitanja
+679|prilično suptilna pitanja
+680|srednje teška pitanja
+681|Većina pobjeđuje u otprilike <strong>{pct}%</strong> · {level}
+682|Još {n} igra do prilagođavanja nivoa · {level}
+683|Još {n} igara do prilagođavanja nivoa · {level}
+684|Nedavne igre
+685|pobjeda
+686|djelimično
+687|poraz
+688|NAČIN HAOS
+689|NAČIN BLITZ
+690|NAČIN PREŽIVLJAVANJE
+691|NAČIN NASLIJEPO
+692|IGRA
+693|VEĆINA
+694|NIKO GA NIJE IMAO
+695|Isto veče. Ne isto pitanje.
+696|SAŽETAK VEČERI
+697|{n}% tačnih optužbi
+698|Probna verzija: lokalno otključavanje, bez plaćanja
+699|Nepoznat proizvod.
+700|Igra u toku
