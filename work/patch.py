@@ -1491,12 +1491,12 @@ TR23, TR23_SRC = _m.load_all(), _m.SRC  # traductions d'interface des 23 langues
 EN_FULL_UI = json.loads(_en[_en.index(',') + 1:_en.rindex(')')])['ui']
 for l, _n, _lc, tab in L23:
     ui = dict(EN_FULL_UI)
-    G = V19['gloss'][tab]
+    for n, txt in TR23.get(l, {}).items():
+        ui[TR23_SRC[n - 1][0]] = txt
+    G = V19['gloss'][tab]  # noms de packs/univers du fichier V19 prioritaires (cohérence avec les questions)
     for fr_t, loc in list(G['packs'].items()) + list(G['univers'].items()):
         if loc and str(loc).strip():
             ui[fr_t] = str(loc).strip()
-    for n, txt in TR23.get(l, {}).items():
-        ui[TR23_SRC[n - 1][0]] = txt
     packs = {}
     for rid, qa, qb in V19['tabs'][tab]:
         qa, qb = str(qa or '').replace('|', '/').replace('\n', ' ').strip(), str(qb or '').replace('|', '/').replace('\n', ' ').strip()

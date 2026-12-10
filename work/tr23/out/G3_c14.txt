@@ -1,0 +1,404 @@
+@bg
+1301|30 цента
+1302|99 евро
+1303|калкулаторът
+1304|компасът
+1305|приложението за времето
+1306|фенерчето
+1307|марка, която никой не знае
+1308|марката на супермаркета
+1309|шведска марка
+1310|съседката
+1311|пожарникар
+1312|пощальонът
+1313|фокусник
+1314|Пенчо
+1315|Гинка
+1316|Киви
+1317|Пухчо
+1318|документален филм за пингвини
+1319|стар уестърн
+1320|ням филм
+1321|музика на акордеон
+1322|песента на китовете
+1323|йоделиране
+1324|духов оркестър
+1325|призори
+1326|посред нощ
+1327|във вторник
+1328|през ноември
+1329|„Божичко!“
+1330|„Я виж ти!“
+1331|„Какъв кофти късмет!“
+1332|„Леле!“
+1333|не съм много сигурен
+1334|зависи от деня
+1335|нямам идея
+1336|Класика
+1337|Ежедневието на всички. Идеален за начало.
+1338|Храна
+1339|Готвене, хапване и семейни ястия.
+1340|Срещи, имейли и кафе паузи.
+1341|Пътуване
+1342|Куфари, летища и мечтани дестинации.
+1343|Вечер с приятели
+1344|Аперитиви, караоке и късни прибирания.
+1345|Дилеми
+1346|Това или онова? Контекстът променя всичко.
+1347|Абсурдно
+1348|Въпроси, които са напълно без връзка.
+1349|Променя се само един детайл. Успех.
+1350|Стадиони, маратонки и тренировки, които отлагаме.
+1351|Филми и сериали
+1352|Известни реплики, саги и вечери на дивана.
+1353|Музика
+1354|Припеви, концерти и срамни любими песни.
+1355|Детство и училище
+1356|Стол, междучасия и раници.
+1357|Дом и обзавеждане
+1358|Дивани, чекмеджета с какво ли не и майсторене.
+1359|Технологии и мрежи
+1360|Батерия, известия и емоджита.
+1361|Природа и животни
+1362|Гори, океани и чудати същества.
+1363|Семейство (всички възрасти)
+1364|Лесни въпроси за игра с деца.
+1365|Празници и сезони
+1366|Коледа, козунаци, фойерверки и ваканции.
+1367|Видеоигри
+1368|Конзоли, босове и загубени игри.
+1369|Град и транспорт
+1370|Метро, квартали и места за паркиране.
+1371|Ами ако…?
+1372|Суперсили, духове и пътуване във времето.
+1373|Поп култура
+1374|Филми, сериали, игри, музика, знаменитости и интернет.
+1375|Носталгия
+1376|Анимации, закуски и стари телефони.
+1377|Светкавични задачи: идеални за Блиц.
+1378|Число
+1379|Минути
+1380|Час / продължителност
+1381|Държава
+1382|Град
+1383|Предмет
+1384|Занимание
+1385|Храна
+1386|Приложение
+1387|Марка
+1388|Животно
+1389|Цвят
+1390|Име
+1391|Израз
+1392|Място
+1393|Възраст
+1394|Цена
+1395|Филм / сериал
+1396|Дреха
+1397|Професия
+1398|Момент
+1399|Тръпки, тикви и бонбони.
+1400|Елхи, подаръци и безкрайни трапези.
+@he
+1301|30 אגורות
+1302|99 שקלים
+1303|המחשבון
+1304|המצפן
+1305|אפליקציית מזג האוויר
+1306|הפנס
+1307|מותג שאף אחד לא מכיר
+1308|המותג הפרטי של הסופר
+1309|מותג שוודי
+1310|השכנה מהדלת ממול
+1311|כבאי
+1312|הדוור
+1313|קוסם
+1314|שמחה
+1315|פנינה
+1316|קיווי
+1317|פלאפי
+1318|סרט תעודה על פינגווינים
+1319|מערבון ישן
+1320|סרט אילם
+1321|מוזיקת אקורדיון
+1322|שירת לווייתנים
+1323|יודל
+1324|תזמורת כלי נשיפה
+1325|עם שחר
+1326|באמצע הלילה
+1327|בימי שלישי
+1328|בנובמבר
+1329|„אוי ואבוי!”
+1330|„נו באמת!”
+1331|„איזה באסה!”
+1332|„וואו!”
+1333|לא ממש בטוח
+1334|תלוי ביום
+1335|אין לי מושג
+1336|קלאסי
+1337|היומיום של כולם. מושלם להתחלה.
+1338|אוכל
+1339|בישול, נשנושים ואוכל של בית.
+1340|ישיבות, מיילים והפסקות קפה.
+1341|טיולים
+1342|מזוודות, שדות תעופה ויעדי חלומות.
+1343|ערב עם חברים
+1344|דרינקים, קריוקי וחזרות מאוחרות.
+1345|דילמות
+1346|זה או זה? ההקשר משנה הכול.
+1347|אבסורד
+1348|שאלות שהן ממש לא קשורות.
+1349|רק פרט אחד משתנה. בהצלחה.
+1350|אצטדיונים, נעלי ספורט ואימונים שדוחים.
+1351|סרטים וסדרות
+1352|ציטוטים מפורסמים, סאגות וערבי ספה.
+1353|מוזיקה
+1354|פזמונים, הופעות ושירים מביכים.
+1355|ילדות ובית ספר
+1356|חדר אוכל, הפסקות ותיקים.
+1357|בית ועיצוב
+1358|ספות, מגירות של הכול ועשה זאת בעצמך.
+1359|טכנולוגיה ורשתות
+1360|סוללה, התראות ואימוג׳ים.
+1361|טבע ובעלי חיים
+1362|יערות, אוקיינוסים ויצורים מוזרים.
+1363|משפחה (לכל הגילים)
+1364|שאלות פשוטות לשחק עם ילדים.
+1365|חגים ועונות
+1366|חגים, עוגות, זיקוקים וחופשות.
+1367|משחקי וידאו
+1368|קונסולות, בוסים ומשחקים שהפסדנו.
+1369|עיר ותחבורה
+1370|רכבת תחתית, שכונות וחניות.
+1371|ומה אם…?
+1372|כוחות על, ג׳ינים ומסע בזמן.
+1373|תרבות פופ
+1374|סרטים, סדרות, משחקים, מוזיקה, סלבס ואינטרנט.
+1375|נוסטלגיה
+1376|סרטים מצוירים, ארוחות עשר וטלפונים ישנים.
+1377|משימות בזק: מושלמות לבליץ.
+1378|מספר
+1379|דקות
+1380|שעה / משך
+1381|מדינה
+1382|עיר
+1383|חפץ
+1384|פעילות
+1385|מאכל
+1386|אפליקציה
+1387|מותג
+1388|חיה
+1389|צבע
+1390|שם
+1391|ביטוי
+1392|מקום
+1393|גיל
+1394|מחיר
+1395|סרט / סדרה
+1396|בגד
+1397|מקצוע
+1398|רגע
+1399|צמרמורת, דלעות וממתקים.
+1400|עצים מקושטים, מתנות וארוחות שלא נגמרות.
+@sq
+1301|30 qindarka
+1302|99 lekë
+1303|makina llogaritëse
+1304|busulla
+1305|aplikacioni i motit
+1306|elektriku i dorës
+1307|një markë që s’e njeh askush
+1308|marka e vetë supermarketit
+1309|një markë suedeze
+1310|komshija ngjitur
+1311|një zjarrfikës
+1312|postieri
+1313|një magjistar
+1314|Qamil
+1315|Bukurie
+1316|Kivi
+1317|Pufi
+1318|një dokumentar për pinguinët
+1319|një vestern i vjetër
+1320|një film pa zë
+1321|muzikë fizarmonike
+1322|kënga e balenave
+1323|jodel
+1324|një bandë frymore
+1325|në agim
+1326|në mes të natës
+1327|të martave
+1328|në nëntor
+1329|„O zot i madh!”
+1330|„Shiko, shiko!”
+1331|„Ç’fat i keq!”
+1332|„Uau!”
+1333|s’jam fort i sigurt
+1334|varet nga dita
+1335|s’kam ide
+1336|Klasike
+1337|Përditshmëria e të gjithëve. Ideale për fillim.
+1338|Ushqim
+1339|Gatim, meze dhe gjellë familjare.
+1340|Mbledhje, e-maile dhe pushime kafeje.
+1341|Udhëtim
+1342|Valixhe, aeroporte dhe destinacione ëndrrash.
+1343|Mbrëmje me shokët
+1344|Aperitivë, karaoke dhe kthime vonë.
+1345|Dilema
+1346|Kjo apo ajo? Konteksti ndryshon gjithçka.
+1347|Absurd
+1348|Pyetje krejt jashtë teme.
+1349|Ndryshon vetëm një detaj. Suksese.
+1350|Stadiume, atlete dhe stërvitje që i shtyjmë.
+1351|Filma & seriale
+1352|Replika të famshme, saga dhe mbrëmje në divan.
+1353|Muzikë
+1354|Refrene, koncerte dhe këngë që të vjen turp.
+1355|Fëmijëri & shkollë
+1356|Mensa, pushime dhe çanta shkolle.
+1357|Shtëpi & dekor
+1358|Divane, sirtarë me gjithçka dhe punë dore.
+1359|Teknologji & rrjete
+1360|Bateri, njoftime dhe emoji.
+1361|Natyrë & kafshë
+1362|Pyje, oqeane dhe krijesa të çuditshme.
+1363|Familje (të gjitha moshat)
+1364|Pyetje të thjeshta për të luajtur me fëmijët.
+1365|Festa & stinë
+1366|Krishtlindje, ëmbëlsira, fishekzjarre dhe pushime.
+1367|Lojëra video
+1368|Konsola, bosë dhe lojëra të humbura.
+1369|Qytet & transport
+1370|Metro, lagje dhe vende parkimi.
+1371|Po sikur…?
+1372|Superfuqi, xhindë dhe udhëtime në kohë.
+1373|Kulturë pop
+1374|Filma, seriale, lojëra, muzikë, të famshëm dhe internet.
+1375|Nostalgji
+1376|Filma vizatimorë, ushqime të vogla dhe telefona të vjetër.
+1377|Udhëzime rrufe: ideale për Blitz.
+1378|Numër
+1379|Minuta
+1380|Orë / kohëzgjatje
+1381|Shtet
+1382|Qytet
+1383|Objekt
+1384|Aktivitet
+1385|Ushqim
+1386|Aplikacion
+1387|Markë
+1388|Kafshë
+1389|Ngjyrë
+1390|Emër
+1391|Shprehje
+1392|Vend
+1393|Moshë
+1394|Çmim
+1395|Film / serial
+1396|Veshje
+1397|Profesion
+1398|Moment
+1399|Drithërima, kunguj dhe karamele.
+1400|Bredha, dhurata dhe darka pa fund.
+@bs
+1301|30 feninga
+1302|99 KM
+1303|digitron
+1304|kompas
+1305|aplikacija za vrijeme
+1306|baterijska lampa
+1307|marka za koju niko nije čuo
+1308|marka samog supermarketa
+1309|švedska marka
+1310|komšinica iz susjednog stana
+1311|vatrogasac
+1312|poštar
+1313|mađioničar
+1314|Sulejman
+1315|Hajrija
+1316|Kivi
+1317|Mrvica
+1318|dokumentarac o pingvinima
+1319|stari vestern
+1320|nijemi film
+1321|harmonika
+1322|pjesma kitova
+1323|jodlanje
+1324|limeni orkestar
+1325|u zoru
+1326|usred noći
+1327|utorkom
+1328|u novembru
+1329|„Bože dragi!“
+1330|„Ma vidi ti to!“
+1331|„Kakav peh!“
+1332|„Ijuju!“
+1333|nisam baš siguran
+1334|zavisi od dana
+1335|pojma nemam
+1336|Klasično
+1337|Svakodnevica svih. Idealno za početak.
+1338|Klopa
+1339|Kuhanje, grickanje i porodična jela.
+1340|Sastanci, mejlovi i pauze za kafu.
+1341|Putovanja
+1342|Koferi, aerodromi i destinacije iz snova.
+1343|Veče s ekipom
+1344|Pića, karaoke i kasni povratci kući.
+1345|Dileme
+1346|Ovo ili ono? Kontekst mijenja sve.
+1347|Apsurd
+1348|Pitanja potpuno mimo teme.
+1349|Mijenja se samo jedan detalj. Sretno.
+1350|Stadioni, patike i treninzi koje odgađamo.
+1351|Filmovi i serije
+1352|Poznate replike, sage i večeri na kauču.
+1353|Muzika
+1354|Refreni, koncerti i pjesme kojih se stidiš.
+1355|Djetinjstvo i škola
+1356|Užina, odmor i školske torbe.
+1357|Dom i uređenje
+1358|Kauči, ladice sa svačim i majstorisanje.
+1359|Tehnologija i mreže
+1360|Baterija, obavještenja i emojiji.
+1361|Priroda i životinje
+1362|Šume, okeani i čudna stvorenja.
+1363|Porodica (svi uzrasti)
+1364|Jednostavna pitanja za igru s djecom.
+1365|Praznici i godišnja doba
+1366|Božić, kolači, vatromet i raspusti.
+1367|Video igre
+1368|Konzole, bosovi i izgubljene partije.
+1369|Grad i prevoz
+1370|Metro, naselja i parking-mjesta.
+1371|A šta ako…?
+1372|Supermoći, duhovi iz lampe i putovanja kroz vrijeme.
+1373|Pop kultura
+1374|Filmovi, serije, igre, muzika, poznati i internet.
+1375|Nostalgija
+1376|Crtani filmovi, užine i stari telefoni.
+1377|Munjeviti zadaci: idealni za Blitz.
+1378|Broj
+1379|Minute
+1380|Vrijeme / trajanje
+1381|Država
+1382|Grad
+1383|Predmet
+1384|Aktivnost
+1385|Namirnica
+1386|Aplikacija
+1387|Marka
+1388|Životinja
+1389|Boja
+1390|Ime
+1391|Izraz
+1392|Mjesto
+1393|Godine
+1394|Cijena
+1395|Film / serija
+1396|Odjeća
+1397|Zanimanje
+1398|Trenutak
+1399|Jeza, bundeve i bombone.
+1400|Jelke, pokloni i obroci koji ne prestaju.
