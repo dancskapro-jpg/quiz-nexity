@@ -1,0 +1,404 @@
+@bg
+2001|Ако единият бъде елиминиран, другият го последва веднага. Ще разберат, когато отново погледнат картата си.
+2002|Проверява играч всяка нощ
+2003|Провери
+2004|Гласът ти се брои двойно в дневното гласуване.
+2005|Съдбата ти е свързана с {name}: ако единият падне, пада и другият.
+2006|Помилван си: вече не гласуваш.
+2007|Ти си от глутницата, но Оракулът и Свидетелят те виждат като играч от мнозинството.
+2008|Ти си от глутницата. Веднъж на игра, през нощта, можеш да вербуваш жертвата, вместо да я елиминираш: тя се присъединява към глутницата.
+2009|Играеш сам. Ако дневното гласуване те елиминира, печелиш 5 точки. Играта продължава без теб.
+2010|Можеш да пазиш и себе си.
+2011|Свидетел: играч, на когото може да се вярва
+2012|Еликсир на живота: спасява жертвата на глутницата тази нощ, която и да е тя. Отрова: елиминира играч по твой избор. Всеки действа само веднъж.
+2013|Иска да го изгонят с гласуване
+2014|Виж интерактивния пример
+2015|Двоен глас
+2016|{name} беше отровен(а).
+2017|{name} е спасен(а)!
+2018|{name} е от глутницата!
+2019|{name} не е от глутницата.
+2020|{name} последва сродната си душа.
+2021|{name} беше Отмъстителят: кого отнася със себе си?
+2022|Равенство: Бушонът изгоря!
+2023|Епидемията е спряна!
+2024|Ръчно направени подаръци и големи семейни трапези.
+2025|Търсене на яйца, камбани и шоколад.
+2026|Ден на майката и Ден на бащата
+2027|Безплатно от {from} до {to}
+2028|Нова година
+2029|Скоро нови колекции
+2030|Любовни бележки, вечери и шоколадови сърца.
+2031|Писти, раклет и горещ шоколад в хижата.
+2032|Великден
+2033|Обратно към играта
+2034|Обещания, баница с късмети и зимни разпродажби.
+2035|Свети Валентин
+2036|Ски и планина
+2037|Всички пакети от колекцията, по-евтино, отколкото поотделно.
+2038|Цялата колекция
+2039|(рисунка)
+2040|Астронавт!
+2041|Съвет за натрапника: дай отговор, който пасва и на двата въпроса.
+2042|На кино
+2043|С Макс избери жертвата.
+2044|Какво? Те знаят всичко, което става в града!
+2045|Ами… случва се, да кихнеш, докато те карат!
+2046|Добре изиграно: отговорът ти пасваше и на двата въпроса.
+2047|Хванат! Кого отнасяш със себе си?
+2048|Всички отново поглеждат картата си, един по един. Зараженият играч открива въпроса на вируса… и вече играе за него. Останалите виждат същия въпрос като преди.
+2049|При зъболекаря
+2050|Избери някого, който блъфира лесно: ако не го хванат, печелиш още една точка.
+2051|Избери страна за този пример
+2052|Има смисъл, нали?
+2053|Слънцезащитен крем
+2054|Тапи за уши
+2055|Ръкавели
+2056|Лачени обувки
+2057|Високи токчета
+2058|Маршмелоу
+2059|Стриди
+2060|Паста… ъъ, печено!
+2061|Да ставам невидим
+2062|Хванат!
+2063|Докато ям тирамису
+2064|Докато си слагам спирала
+2065|Между рундовете: заразяването
+2066|А ти, „{answer}“? И това е подозрително…
+2067|А „{answer}“, Сам? И това е странно.
+2068|Ъъ… за да спя въпреки вълните!
+2069|Ъъ… сменям отговора си.
+2070|Ъъ… басейнът на комплекса, естествено!
+2071|Ъъ… в неделя тортата за закуска е разрешена!
+2072|Ъъ… маска?
+2073|Хм… не ми се вярва много, Сам.
+2074|Хм… отговорите на другите не са това, което ти би казал. Избери своя внимателно!
+2075|Имаше 2 натрапници: ти и Сам!
+2076|Включен в колекцията или продаван отделно
+2077|Включен в твоята колекция
+2078|Подсказка: другите говориха за фенерче, спален чувал и маршмелоу…
+2079|Инес беше невинна: глутницата мина незабелязано.
+2080|Търся басейна!
+2081|Търся плажа
+2082|Гушкам котката си
+2083|Разопаковам куфара
+2084|Скачам под душа
+2085|Обличам пижамата си
+2086|Тръшвам се на леглото
+2087|Резервирам екскурзия
+2088|Гласувам за теб, със сигурност.
+2089|Наблюдавам ви всичките.
+2090|Събувам обувките си
+2091|Отварям хладилника
+2092|Колекция
+2093|Глутницата избра жертвата си…
+2094|Паролата за wifi
+2095|Зараженият играч играе за теб: ако не го хванат, печелиш още една точка.
+2096|Нулевият пациент взима телефона и докосва името на играч: този играч е заразен.
+2097|Да чета мисли
+2098|Да се телепортирам
+2099|Моята VIP гривна
+2100|Моят халат
+@he
+2001|אם אחד מודח, השני מצטרף אליו מיד. הם יגלו את זה כשיסתכלו שוב בקלף שלהם.
+2002|בודק שחקן בכל לילה
+2003|בדיקה
+2004|הקול שלך נספר כפול בהצבעת היום.
+2005|הגורל שלך קשור לזה של {name}: אם אחד נופל, גם השני.
+2006|קיבלת חנינה: אתה כבר לא מצביע.
+2007|אתה חלק מהלהקה, אבל האורקל והעד רואים אותך כשחקן של הרוב.
+2008|אתה חלק מהלהקה. פעם אחת במשחק, בלילה, אתה יכול לגייס את הקורבן במקום להדיח אותו: הוא מצטרף ללהקה.
+2009|אתה משחק לבד. אם הצבעת היום מדיחה אותך, אתה מרוויח 5 נקודות. המשחק ממשיך בלעדיך.
+2010|אתה יכול להגן על עצמך.
+2011|עד: שחקן אמין
+2012|שיקוי חיים: מציל הלילה את קורבן הלהקה, יהיה מי שיהיה. שיקוי רעל: מדיח שחקן לבחירתך. כל אחד עובד פעם אחת בלבד.
+2013|רוצה שידיחו אותו בהצבעה
+2014|צפו בדוגמה האינטראקטיבית
+2015|קול כפול
+2016|{name} הורעל/ה.
+2017|{name} ניצל/ה!
+2018|{name} בלהקה!
+2019|{name} לא בלהקה.
+2020|{name} הולך/ת אחרי הנפש הקשורה.
+2021|{name} היה הנוקם: את מי הוא לוקח איתו?
+2022|תיקו: הנתיך נשרף!
+2023|המגפה נעצרה!
+2024|מתנות בעבודת יד וארוחות משפחתיות גדולות.
+2025|חיפוש ביצים, פעמונים ושוקולד.
+2026|יום האם ויום האב
+2027|בחינם מ־{from} עד {to}
+2028|ראש השנה האזרחית
+2029|אוספים חדשים בקרוב
+2030|פתקי אהבה, ארוחות ערב ולבבות שוקולד.
+2031|מסלולים, ראקלט ושוקו חם בבקתה.
+2032|פסחא
+2033|חזרה למשחק
+2034|החלטות, עוגות חג ומבצעי חורף.
+2035|יום האהבה
+2036|סקי והרים
+2037|כל החבילות באוסף, בזול יותר מאשר לקנות אחת־אחת.
+2038|כל האוסף
+2039|(ציור)
+2040|אסטרונאוט!
+2041|טיפ לפולש: תן תשובה שמתאימה לשתי השאלות.
+2042|בקולנוע
+2043|יחד עם מקס, בחר את הקורבן.
+2044|מה? הם יודעים כל מה שקורה בעיר!
+2045|נו… זה קורה, להתעטש בזמן שנוזפים בך!
+2046|כל הכבוד: התשובה שלך התאימה לשתי השאלות.
+2047|נתפסת! את מי אתה לוקח איתך?
+2048|כולם מסתכלים שוב בקלף שלהם, אחד־אחד. השחקן הנדבק מגלה את שאלת הנגיף… ומעכשיו משחק בשבילה. האחרים רואים את אותה שאלה כמו קודם.
+2049|אצל רופא השיניים
+2050|בחר מישהו שמבלף בקלות: אם לא יתפסו אותו, תקבל עוד נקודה.
+2051|בחר צד לדוגמה הזאת
+2052|הגיוני, לא?
+2053|קרם הגנה
+2054|אטמי אוזניים
+2055|חפתים
+2056|נעלי לכה
+2057|עקבים גבוהים
+2058|מרשמלו
+2059|צדפות
+2060|פסטה… אה, צלי!
+2061|להפוך לבלתי נראה
+2062|נתפסת!
+2063|תוך כדי אכילת טירמיסו
+2064|תוך כדי מריחת מסקרה
+2065|בין הסיבובים: ההדבקה
+2066|ואתה, „{answer}”? גם זה חשוד…
+2067|ו„{answer}”, סאם? גם מוזר.
+2068|אה… זה כדי לישון למרות הגלים!
+2069|אה… אני משנה את התשובה.
+2070|אה… הבריכה של הבניין, ברור!
+2071|אה… בימי ראשון מותר עוגה לארוחת בוקר!
+2072|אה… מסכה?
+2073|הממ… אני לא ממש קונה את זה, סאם.
+2074|הממ… התשובות של האחרים הן לא מה שאתה היית אומר. בחר את שלך בזהירות!
+2075|היו 2 פולשים: אתה וסאם!
+2076|כלול באוסף, או נמכר בנפרד
+2077|כלול באוסף שלך
+2078|רמז: האחרים דיברו על פנס, שק שינה ומרשמלו…
+2079|אינס הייתה חפה מפשע: הלהקה עברה בלי שישימו לב.
+2080|אני מחפש את הבריכה!
+2081|אני מחפש את החוף
+2082|אני מלטף את החתול שלי
+2083|אני פורק את המזוודה
+2084|אני קופץ למקלחת
+2085|אני לובש פיג׳מה
+2086|אני צונח על המיטה
+2087|אני מזמין טיול
+2088|אני מצביע לך, בטוח.
+2089|אני משגיח על כולכם.
+2090|אני חולץ נעליים
+2091|אני פותח את המקרר
+2092|אוסף
+2093|הלהקה בחרה את הקורבן שלה…
+2094|הסיסמה של הוויי־פיי
+2095|השחקן הנדבק משחק בשבילך: אם לא יתפסו אותו, תקבל עוד נקודה.
+2096|חולה אפס לוקח את הטלפון ומקיש על שם של שחקן: השחקן הזה נדבק.
+2097|לקרוא מחשבות
+2098|להשתגר
+2099|צמיד ה־VIP שלי
+2100|החלוק שלי
+@sq
+2001|Nëse njëri eliminohet, tjetri e ndjek menjëherë. Do ta marrin vesh kur ta shohin sërish kartën e tyre.
+2002|Heton një lojtar çdo natë
+2003|Heto
+2004|Vota jote vlen dyfish në votimin e ditës.
+2005|Fati yt është i lidhur me {name}: nëse bie njëri, bie edhe tjetri.
+2006|U fale: nuk voton më.
+2007|Je pjesë e tufës, por Orakulli dhe Dëshmitari të shohin si lojtar të shumicës.
+2008|Je pjesë e tufës. Një herë në lojë, natën, mund ta rekrutosh viktimën në vend që ta eliminosh: i bashkohet tufës.
+2009|Luan vetëm. Nëse votimi i ditës të eliminon, fiton 5 pikë. Loja vazhdon pa ty.
+2010|Mund të mbrosh edhe veten.
+2011|Dëshmitar: një lojtar i besuar
+2012|Një ilaç jete: shpëton viktimën e tufës sonte, kushdo qoftë. Një ilaç helmi: eliminon lojtarin që zgjedh ti. Secili funksionon vetëm një herë.
+2013|Do të nxirret me votë
+2014|Shiko shembullin interaktiv
+2015|Votë e dyfishtë
+2016|{name} u helmua.
+2017|{name} shpëtoi!
+2018|{name} është në tufë!
+2019|{name} nuk është në tufë.
+2020|{name} ndjek shpirtin e lidhur.
+2021|{name} ishte Hakmarrësi: kë merr me vete?
+2022|Barazim: Siguresa digjet!
+2023|Epidemia u ndal!
+2024|Dhurata të bëra me dorë dhe dreka të mëdha familjare.
+2025|Gjueti vezësh, këmbanat dhe çokollatë.
+2026|Dita e Nënës dhe e Babait
+2027|Falas nga {from} deri më {to}
+2028|Viti i Ri
+2029|Koleksione të reja së shpejti
+2030|Shënime dashurie, darka dhe zemra çokollate.
+2031|Pista, raclette dhe çokollatë e nxehtë në shtëpizë.
+2032|Pashkët
+2033|Kthehu në lojë
+2034|Premtime, ëmbëlsira feste dhe ulje dimri.
+2035|Shën Valentini
+2036|Ski dhe mal
+2037|Të gjitha paketat e koleksionit, më lirë se sa t’i blesh një nga një.
+2038|I gjithë koleksioni
+2039|(vizatim)
+2040|Një astronaut!
+2041|Këshillë për ndërhyrësin: jep një përgjigje që u përshtatet të dyja pyetjeve.
+2042|Në kinema
+2043|Me Maxin, zgjidh viktimën.
+2044|Çfarë? Ata e dinë gjithçka që ndodh në qytet!
+2045|Epo… ndodh, të teshtish kur të qortojnë!
+2046|Bravo: përgjigjja jote u përshtatej të dyja pyetjeve.
+2047|U kape! Kë merr me vete?
+2048|Të gjithë e shohin sërish kartën e tyre, një nga një. Lojtari i infektuar zbulon pyetjen e virusit… dhe tani luan për të. Të tjerët shohin të njëjtën pyetje si më parë.
+2049|Te dentisti
+2050|Zgjidh dikë që blofon lehtë: nëse nuk kapet, fiton një pikë më shumë.
+2051|Zgjidh anën tënde për këtë shembull
+2052|Ka kuptim, apo jo?
+2053|Krem dielli
+2054|Tapa veshësh
+2055|Kopsa mansheti
+2056|Këpucë llustrafine
+2057|Taka të larta
+2058|Marshmallow
+2059|Gocat deti
+2060|Makarona… ëë, një rosto!
+2061|Të bëhem i padukshëm
+2062|U kape!
+2063|Duke ngrënë tiramisu
+2064|Duke vënë rimel
+2065|Midis raundeve: infektimi
+2066|Po ti, «{answer}»? Edhe kjo është e dyshimtë…
+2067|Po «{answer}», Sam? Edhe kjo e çuditshme.
+2068|Ëë… është për të fjetur pavarësisht dallgëve!
+2069|Ëë… po e ndryshoj përgjigjen.
+2070|Ëë… pishina e kompleksit, sigurisht!
+2071|Ëë… të dielave lejohet tortë për mëngjes!
+2072|Ëë… një maskë?
+2073|Hmm… nuk ma mbush mendjen, Sam.
+2074|Hmm… përgjigjet e të tjerëve nuk janë ato që do të thoshe ti. Zgjidhe me kujdes tënden!
+2075|Ishin 2 ndërhyrës: ti dhe Sami!
+2076|I përfshirë në koleksion, ose shitet veçmas
+2077|I përfshirë në koleksionin tënd
+2078|Ndihmë: të tjerët folën për një elektrik dore, një thes gjumi dhe marshmallow…
+2079|Inès ishte e pafajshme: tufa kaloi pa u vënë re.
+2080|Kërkoj pishinën!
+2081|Kërkoj plazhin
+2082|Përkëdhel macen
+2083|Zbraz valixhen
+2084|Hidhem në dush
+2085|Vesh pizhamet
+2086|Bie në shtrat
+2087|Rezervoj një ekskursion
+2088|Votoj për ty, me siguri.
+2089|Ju vëzhgoj të gjithëve.
+2090|Heq këpucët
+2091|Hap frigoriferin
+2092|Koleksion
+2093|Tufa zgjodhi viktimën e saj…
+2094|Fjalëkalimi i wifi-t
+2095|Lojtari i infektuar luan për ty: nëse nuk kapet, fiton një pikë më shumë.
+2096|Pacienti zero merr telefonin dhe prek emrin e një lojtari: ai lojtar infektohet.
+2097|Të lexoj mendjet
+2098|Të teleportohem
+2099|Byzylyku im VIP
+2100|Rroba ime e banjës
+@bs
+2001|Ako jedan bude eliminisan, drugi ga odmah slijedi. Saznat će kad ponovo pogledaju svoju kartu.
+2002|Svake noći provjerava jednog igrača
+2003|Provjeri
+2004|Tvoj glas se broji dvostruko na dnevnom glasanju.
+2005|Tvoja sudbina je povezana sa sudbinom igrača {name}: ako jedan padne, pada i drugi.
+2006|Pomilovan si: više ne glasaš.
+2007|Dio si čopora, ali te Proročište i Svjedok vide kao igrača većine.
+2008|Dio si čopora. Jednom po igri, noću, možeš regrutovati žrtvu umjesto da je eliminišeš: pridružuje se čoporu.
+2009|Igraš sam. Ako te dnevno glasanje eliminiše, osvajaš 5 bodova. Igra se nastavlja bez tebe.
+2010|Možeš zaštititi i sebe.
+2011|Svjedok: igrač od povjerenja
+2012|Napitak života: spašava žrtvu čopora noćas, ma ko to bio. Napitak otrova: eliminiše igrača po tvom izboru. Svaki djeluje samo jednom.
+2013|Želi da ga izglasaju
+2014|Pogledaj interaktivni primjer
+2015|Dvostruki glas
+2016|{name} je otrovan(a).
+2017|{name} je spašen(a)!
+2018|{name} je u čoporu!
+2019|{name} nije u čoporu.
+2020|{name} slijedi svoju srodnu dušu.
+2021|{name} je bio Osvetnik: koga povlači sa sobom?
+2022|Neriješeno: Osigurač je pregorio!
+2023|Epidemija zaustavljena!
+2024|Ručno rađeni pokloni i velike porodične gozbe.
+2025|Traženje jaja, zvona i čokolada.
+2026|Majčin i Očev dan
+2027|Besplatno od {from} do {to}
+2028|Nova godina
+2029|Nove kolekcije uskoro
+2030|Ljubavne poruke, večere i čokoladna srca.
+2031|Staze, raclette i topla čokolada u brvnari.
+2032|Uskrs
+2033|Nazad u igru
+2034|Novogodišnje odluke, kolači i zimska sniženja.
+2035|Valentinovo
+2036|Skijanje i planine
+2037|Svi paketi iz kolekcije, jeftinije nego da ih kupuješ jedan po jedan.
+2038|Cijela kolekcija
+2039|(crtež)
+2040|Astronaut!
+2041|Savjet za uljeza: daj odgovor koji odgovara na oba pitanja.
+2042|U kinu
+2043|S Maxom izaberi žrtvu.
+2044|Šta? Oni znaju sve što se dešava u gradu!
+2045|Pa… dešava se, kihnuti dok te grde!
+2046|Dobro odigrano: tvoj odgovor je pasao uz oba pitanja.
+2047|Uhvaćen! Koga povlačiš sa sobom?
+2048|Svi ponovo gledaju svoju kartu, jedan po jedan. Zaraženi igrač otkriva pitanje virusa… i sada igra za njega. Ostali vide isto pitanje kao prije.
+2049|Kod zubara
+2050|Izaberi nekoga ko lako blefira: ako ga ne uhvate, osvajaš bod više.
+2051|Izaberi stranu za ovaj primjer
+2052|Ima smisla, zar ne?
+2053|Krema za sunčanje
+2054|Čepići za uši
+2055|Dugmad za manžete
+2056|Lakovane cipele
+2057|Visoke potpetice
+2058|Marshmallow
+2059|Kamenice
+2060|Tjestenina… ovaj, pečenje!
+2061|Postati nevidljiv
+2062|Uhvaćen!
+2063|Dok jedem tiramisu
+2064|Dok stavljam maskaru
+2065|Između rundi: zaraza
+2066|A ti, „{answer}“? I to je sumnjivo…
+2067|A „{answer}“, Sam? I to je čudno.
+2068|Ovaj… to je da spavam uprkos talasima!
+2069|Ovaj… mijenjam odgovor.
+2070|Ovaj… bazen u naselju, naravno!
+2071|Ovaj… nedjeljom je torta za doručak dozvoljena!
+2072|Ovaj… maska?
+2073|Hmm… baš i ne vjerujem, Sam.
+2074|Hmm… odgovori ostalih nisu ono što bi ti rekao. Pažljivo izaberi svoj!
+2075|Bila su 2 uljeza: ti i Sam!
+2076|Uključeno u kolekciju ili se prodaje zasebno
+2077|Uključeno u tvoju kolekciju
+2078|Trag: ostali su pričali o baterijskoj lampi, vreći za spavanje i marshmallowu…
+2079|Inès je bila nevina: čopor je prošao neprimijećeno.
+2080|Tražim bazen!
+2081|Tražim plažu
+2082|Mazim svoju mačku
+2083|Raspakujem kofer
+2084|Uskačem pod tuš
+2085|Oblačim pidžamu
+2086|Bacam se na krevet
+2087|Rezervišem izlet
+2088|Glasam za tebe, sigurno.
+2089|Pratim vas sve.
+2090|Izuvam cipele
+2091|Otvaram frižider
+2092|Kolekcija
+2093|Čopor je izabrao svoju žrtvu…
+2094|Šifra za wifi
+2095|Zaraženi igrač igra za tebe: ako ga ne uhvate, osvajaš bod više.
+2096|Nulti pacijent uzima telefon i dodiruje ime igrača: taj igrač je zaražen.
+2097|Čitati misli
+2098|Teleportovati se
+2099|Moja VIP narukvica
+2100|Moj bade-mantil

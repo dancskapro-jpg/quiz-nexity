@@ -1,0 +1,404 @@
+@ca
+2001|Si un és eliminat, l’altre el segueix immediatament. Ho descobriran quan tornin a mirar la seva carta.
+2002|Sondeja un jugador cada nit
+2003|Sondejar
+2004|El teu vot compta doble en el vot de dia.
+2005|El teu destí està lligat al de {name}: si un cau, l’altre també.
+2006|T’han indultat: ja no votes.
+2007|Formes part de la manada, però l’Oracle i el Testimoni et veuen com un jugador de la majoria.
+2008|Formes part de la manada. Un cop per partida, de nit, pots reclutar la víctima en lloc d’eliminar-la: s’uneix a la manada.
+2009|Jugues sol. Si el vot de dia t’elimina, guanyes 5 punts. La partida continua sense tu.
+2010|Et pots protegir a tu mateix.
+2011|Testimoni: un jugador de confiança
+2012|Una poció de vida: salva la víctima de la manada aquesta nit, sigui qui sigui. Una poció de verí: elimina el jugador que triïs. Cadascuna funciona només una vegada.
+2013|Vol que el votin
+2014|Veure l’exemple interactiu
+2015|Vot doble
+2016|{name} ha estat enverinat.
+2017|{name} s’ha salvat!
+2018|{name} és de la manada!
+2019|{name} no és de la manada.
+2020|{name} segueix la seva ànima bessona.
+2021|{name} era el Venjador: a qui s’emporta?
+2022|Empat: el Fusible salta!
+2023|Epidèmia aturada!
+2024|Regals fets a mà i grans àpats familiars.
+2025|Caça d’ous, campanes i xocolata.
+2026|Dia de la Mare i del Pare
+2027|Gratis del {from} al {to}
+2028|Cap d’Any
+2029|Noves col·leccions aviat
+2030|Notes d’amor, sopars i cors de xocolata.
+2031|Pistes, raclette i xocolata calenta al xalet.
+2032|Pasqua
+2033|Tornar al joc
+2034|Propòsits, tortell de Reis i rebaixes d’hivern.
+2035|Sant Valentí
+2036|Esquí i muntanya
+2037|Tots els packs de la col·lecció, més barats que comprant-los un per un.
+2038|Tota la col·lecció
+2039|(dibuix)
+2040|Un astronauta!
+2041|Consell d’intrús: dona una resposta que encaixi amb les dues preguntes.
+2042|Al cinema
+2043|Amb en Max, tria la víctima.
+2044|I què? Saben tot el que passa al poble!
+2045|Doncs… passa, esternudar mentre et renyen!
+2046|Ben jugat: la teva resposta encaixava amb les dues preguntes.
+2047|Enxampat! A qui t’emportes amb tu?
+2048|Tothom torna a mirar la seva carta, un per un. El jugador contagiat descobreix la pregunta del virus… i ara juga per ella. Els altres veuen la mateixa pregunta que abans.
+2049|Al dentista
+2050|Tria algú que sàpiga fer el farol amb facilitat: si no l’enxampen, guanyes un punt més.
+2051|Tria el teu bàndol per a aquest exemple
+2052|Té sentit, oi?
+2053|Crema solar
+2054|Taps per a les orelles
+2055|Botons de puny
+2056|Sabates de xarol
+2057|Talons alts
+2058|Núvols de sucre
+2059|Ostres
+2060|Pasta… eh, un rostit!
+2061|Tornar-se invisible
+2062|Enxampat!
+2063|Mentre menjo tiramisú
+2064|Mentre em poso rímel
+2065|Entre rondes: el contagi
+2066|I tu, «{answer}»? També fa sospitar…
+2067|I «{answer}», Sam? També és estrany.
+2068|Eh… és per dormir malgrat les onades!
+2069|Eh… canvio la meva resposta.
+2070|Eh… la piscina de l’edifici, és clar!
+2071|Eh… els diumenges es pot esmorzar pastís!
+2072|Eh… una màscara?
+2073|Mmm… no m’ho acabo de creure, Sam.
+2074|Mmm… les respostes dels altres no són el que tu hauries dit. Tria bé la teva!
+2075|Hi havia 2 intrusos: tu i en Sam!
+2076|Inclòs a la col·lecció, o venut per separat
+2077|Inclòs a la teva col·lecció
+2078|Pista: els altres han parlat d’una llanterna, un sac de dormir i núvols de sucre…
+2079|La Inès era innocent: la manada ha passat desapercebuda.
+2080|Busco la piscina!
+2081|Busco la platja
+2082|Faig carícies al meu gat
+2083|Desfaig la maleta
+2084|Em fico a la dutxa
+2085|Em poso el pijama
+2086|Em deixo caure al llit
+2087|Reservo una excursió
+2088|Et voto a tu, segur.
+2089|Us vigilo a tots.
+2090|Em trec les sabates
+2091|Obro la nevera
+2092|Col·lecció
+2093|La manada ha triat la seva víctima…
+2094|La contrasenya del wifi
+2095|El jugador contagiat juga per tu: si no l’enxampen, guanyes un punt més.
+2096|El pacient zero agafa el mòbil i toca el nom d’un jugador: aquest jugador queda contagiat.
+2097|Llegir la ment
+2098|Teletransportar-se
+2099|La meva polsera VIP
+2100|El meu barnús
+@ro
+2001|Dacă unul e eliminat, celălalt îl urmează imediat. Vor afla când se vor uita din nou la cartea lor.
+2002|Sondează un jucător în fiecare noapte
+2003|Sondează
+2004|Votul tău contează dublu la votul de zi.
+2005|Soarta ta e legată de {name}: dacă unul cade, cade și celălalt.
+2006|Ai fost grațiat: nu mai votezi.
+2007|Faci parte din haită, dar Oracolul și Martorul te văd ca pe un jucător din majoritate.
+2008|Faci parte din haită. O dată pe joc, noaptea, poți recruta victima în loc s-o elimini: se alătură haitei.
+2009|Joci singur. Dacă votul de zi te elimină, câștigi 5 puncte. Jocul continuă fără tine.
+2010|Te poți proteja pe tine însuți.
+2011|Martor: un jucător de încredere
+2012|O poțiune de viață: salvează victima haitei în noaptea asta, oricine ar fi. O poțiune de otravă: elimină jucătorul ales de tine. Fiecare funcționează o singură dată.
+2013|Vrea să fie votat afară
+2014|Vezi exemplul interactiv
+2015|Vot dublu
+2016|{name} a fost otrăvit.
+2017|{name} e salvat!
+2018|{name} face parte din haită!
+2019|{name} nu face parte din haită.
+2020|{name} își urmează sufletul pereche.
+2021|{name} era Răzbunătorul: pe cine ia cu el?
+2022|Egalitate: Siguranța sare!
+2023|Epidemie oprită!
+2024|Cadouri făcute de mână și mese mari în familie.
+2025|Vânătoare de ouă, clopote și ciocolată.
+2026|Ziua Mamei și a Tatălui
+2027|Gratuit între {from} și {to}
+2028|Anul Nou
+2029|Colecții noi în curând
+2030|Bilețele de dragoste, cine și inimioare de ciocolată.
+2031|Pârtii, raclette și ciocolată caldă la cabană.
+2032|Paște
+2033|Înapoi la joc
+2034|Rezoluții, cozonac și reduceri de iarnă.
+2035|Ziua Îndrăgostiților
+2036|Schi și munte
+2037|Toate pachetele din colecție, mai ieftin decât dacă le cumperi pe rând.
+2038|Toată colecția
+2039|(desen)
+2040|Un astronaut!
+2041|Sfat de intrus: dă un răspuns care se potrivește la ambele întrebări.
+2042|La cinema
+2043|Cu Max, alege-ți victima.
+2044|Păi ce? Știu tot ce se întâmplă în oraș!
+2045|Păi… se întâmplă, să strănuți când ești certat!
+2046|Bine jucat: răspunsul tău se potrivea la ambele întrebări.
+2047|Prins! Pe cine iei cu tine?
+2048|Toată lumea se uită din nou la cartea sa, pe rând. Jucătorul infectat descoperă întrebarea virusului… și acum joacă pentru ea. Ceilalți văd aceeași întrebare ca înainte.
+2049|La dentist
+2050|Alege pe cineva care blufează ușor: dacă nu e prins, câștigi un punct în plus.
+2051|Alege-ți tabăra pentru acest exemplu
+2052|Are sens, nu?
+2053|Cremă de soare
+2054|Dopuri de urechi
+2055|Butoni de manșetă
+2056|Pantofi de lac
+2057|Tocuri înalte
+2058|Bezele
+2059|Stridii
+2060|Paste… ăă, o friptură!
+2061|Să devin invizibil
+2062|Prins!
+2063|În timp ce mănânc tiramisu
+2064|În timp ce îmi dau cu rimel
+2065|Între runde: infectarea
+2066|Și tu, „{answer}”? E și asta suspect…
+2067|Și „{answer}”, Sam? Ciudat și asta.
+2068|Ăă… e ca să dorm în ciuda valurilor!
+2069|Ăă… îmi schimb răspunsul.
+2070|Ăă… piscina blocului, evident!
+2071|Ăă… duminica, tortul la micul dejun e permis!
+2072|Ăă… o mască?
+2073|Hmm… nu prea mă convinge, Sam.
+2074|Hmm… răspunsurile celorlalți nu sunt ce ai fi spus tu. Alege-l cu grijă pe al tău!
+2075|Erau 2 intruși: tu și Sam!
+2076|Inclus în colecție sau vândut separat
+2077|Inclus în colecția ta
+2078|Indiciu: ceilalți au vorbit despre o lanternă, un sac de dormit și bezele…
+2079|Inès era nevinovată: haita a trecut neobservată.
+2080|Caut piscina!
+2081|Caut plaja
+2082|Îmi mângâi pisica
+2083|Îmi despachetez valiza
+2084|Sar la duș
+2085|Îmi pun pijamaua
+2086|Mă trântesc pe pat
+2087|Rezerv o excursie
+2088|Votez cu tine, sigur.
+2089|Vă urmăresc pe toți.
+2090|Îmi scot pantofii
+2091|Deschid frigiderul
+2092|Colecție
+2093|Haita și-a ales victima…
+2094|Parola de la wifi
+2095|Jucătorul infectat joacă pentru tine: dacă nu e prins, câștigi un punct în plus.
+2096|Pacientul zero ia telefonul și atinge numele unui jucător: acel jucător e infectat.
+2097|Să citesc gândurile
+2098|Să mă teleportez
+2099|Brățara mea VIP
+2100|Halatul meu de baie
+@cs
+2001|Když je jeden vyřazen, druhý ho okamžitě následuje. Dozví se to, až se znovu podívají na svou kartu.
+2002|Každou noc prověří jednoho hráče
+2003|Prověřit
+2004|Tvůj hlas se v denním hlasování počítá dvakrát.
+2005|Tvůj osud je spojen s hráčem {name}: když padne jeden, padne i druhý.
+2006|Byl jsi omilostněn: už nehlasuješ.
+2007|Patříš ke smečce, ale Orákulum a Svědek tě vidí jako hráče většiny.
+2008|Patříš ke smečce. Jednou za hru můžeš v noci oběť naverbovat místo vyřazení: přidá se ke smečce.
+2009|Hraješ sám. Pokud tě denní hlasování vyřadí, získáš 5 bodů. Hra pokračuje bez tebe.
+2010|Můžeš chránit i sám sebe.
+2011|Svědek: důvěryhodný hráč
+2012|Lektvar života: dnes v noci zachrání oběť smečky, ať je to kdokoli. Lektvar jedu: vyřadí hráče podle tvé volby. Každý funguje jen jednou.
+2013|Chce být vyhlasován
+2014|Zobrazit interaktivní příklad
+2015|Dvojitý hlas
+2016|{name} byl(a) otráven(a).
+2017|{name} je zachráněn(a)!
+2018|{name} patří ke smečce!
+2019|{name} nepatří ke smečce.
+2020|{name} následuje svou spřízněnou duši.
+2021|{name} byl Mstitel: koho vezme s sebou?
+2022|Remíza: Pojistka vyhořela!
+2023|Epidemie zastavena!
+2024|Ručně vyrobené dárky a velké rodinné hostiny.
+2025|Hledání vajíček, zvony a čokoláda.
+2026|Den matek a Den otců
+2027|Zdarma od {from} do {to}
+2028|Nový rok
+2029|Nové kolekce již brzy
+2030|Zamilované vzkazy, večeře a čokoládová srdíčka.
+2031|Sjezdovky, raclette a horká čokoláda na chatě.
+2032|Velikonoce
+2033|Zpět do hry
+2034|Předsevzetí, tříkrálový koláč a zimní výprodeje.
+2035|Valentýn
+2036|Lyže a hory
+2037|Všechny balíčky z kolekce, levněji než při nákupu po jednom.
+2038|Celá kolekce
+2039|(kresba)
+2040|Astronaut!
+2041|Tip pro vetřelce: dej odpověď, která sedí na obě otázky.
+2042|V kině
+2043|S Maxem vyber oběť.
+2044|No a co? Vědí všechno, co se děje ve městě!
+2045|No… stává se, že kýchneš, zatímco ti někdo nadává!
+2046|Dobře zahráno: tvoje odpověď seděla na obě otázky.
+2047|Mám tě! Koho vezmeš s sebou?
+2048|Všichni se jeden po druhém znovu podívají na svou kartu. Nakažený hráč objeví otázku viru… a od teď hraje za ni. Ostatní vidí stejnou otázku jako předtím.
+2049|U zubaře
+2050|Vyber někoho, kdo umí snadno blafovat: když ho nechytí, získáš o bod víc.
+2051|Vyber si stranu pro tento příklad
+2052|Dává to smysl, ne?
+2053|Opalovací krém
+2054|Špunty do uší
+2055|Manžetové knoflíčky
+2056|Lakýrky
+2057|Vysoké podpatky
+2058|Marshmallows
+2059|Ústřice
+2060|Těstoviny… ehm, pečeně!
+2061|Stát se neviditelným
+2062|Chycen!
+2063|Při jídle tiramisu
+2064|Při nanášení řasenky
+2065|Mezi koly: nákaza
+2066|A ty, „{answer}“? To je taky podezřelé…
+2067|A „{answer}“, Same? Taky divné.
+2068|Ehm… to je, abych spal i přes vlny!
+2069|Ehm… měním odpověď.
+2070|Ehm… bazén v domě, samozřejmě!
+2071|Ehm… v neděli je dort k snídani povolený!
+2072|Ehm… maska?
+2073|Hmm… moc tomu nevěřím, Same.
+2074|Hmm… odpovědi ostatních nejsou to, co bys řekl ty. Vyber tu svou pečlivě!
+2075|Byli tu 2 vetřelci: ty a Sam!
+2076|V kolekci, nebo k zakoupení samostatně
+2077|Součást tvé kolekce
+2078|Nápověda: ostatní mluvili o baterce, spacáku a marshmallows…
+2079|Inès byla nevinná: smečka zůstala nepovšimnuta.
+2080|Hledám bazén!
+2081|Hledám pláž
+2082|Pomazlím se s kočkou
+2083|Vybalím kufr
+2084|Skočím do sprchy
+2085|Obléknu si pyžamo
+2086|Padnu na postel
+2087|Zarezervuju si výlet
+2088|Hlasuju pro tebe, jasně.
+2089|Sleduju vás všechny.
+2090|Zuju si boty
+2091|Otevřu lednici
+2092|Kolekce
+2093|Smečka si vybrala oběť…
+2094|Heslo k wifi
+2095|Nakažený hráč hraje za tebe: když ho nechytí, získáš o bod víc.
+2096|Pacient nula vezme telefon a ťukne na jméno hráče: tento hráč je nakažen.
+2097|Číst myšlenky
+2098|Teleportovat se
+2099|Můj VIP náramek
+2100|Můj župan
+@da
+2001|Hvis den ene bliver elimineret, følger den anden straks efter. De finder ud af det, når de kigger på deres kort igen.
+2002|Undersøger en spiller hver nat
+2003|Undersøg
+2004|Din stemme tæller dobbelt ved dagens afstemning.
+2005|Din skæbne er bundet til {name}: hvis den ene falder, gør den anden også.
+2006|Du blev benådet: du stemmer ikke længere.
+2007|Du er i flokken, men Oraklet og Vidnet ser dig som en flertalsspiller.
+2008|Du er i flokken. Én gang pr. spil kan du om natten hverve offeret i stedet for at eliminere det: det slutter sig til flokken.
+2009|Du spiller alene. Hvis dagens afstemning eliminerer dig, vinder du 5 point. Spillet fortsætter uden dig.
+2010|Du kan beskytte dig selv.
+2011|Vidne: en betroet spiller
+2012|En livseliksir: redder flokkens offer i nat, hvem det end er. En gifteliksir: eliminerer en spiller efter dit valg. Hver virker kun én gang.
+2013|Vil gerne stemmes ud
+2014|Se det interaktive eksempel
+2015|Dobbeltstemme
+2016|{name} blev forgiftet.
+2017|{name} er reddet!
+2018|{name} er i flokken!
+2019|{name} er ikke i flokken.
+2020|{name} følger sin forbundne sjæl.
+2021|{name} var Hævneren: hvem tager vedkommende med sig?
+2022|Stemmelighed: Sikringen springer!
+2023|Epidemien er stoppet!
+2024|Hjemmelavede gaver og store familiemåltider.
+2025|Æggejagt, klokker og chokolade.
+2026|Mors dag og Fars dag
+2027|Gratis fra {from} til {to}
+2028|Nytår
+2029|Nye kollektioner på vej
+2030|Kærlighedsbreve, middage og chokoladehjerter.
+2031|Pister, raclette og varm kakao i hytten.
+2032|Påske
+2033|Tilbage til spillet
+2034|Nytårsforsætter, kransekage og vinterudsalg.
+2035|Valentinsdag
+2036|Ski og bjerge
+2037|Alle pakker i kollektionen, billigere end at købe dem én ad gangen.
+2038|Hele kollektionen
+2039|(tegning)
+2040|En astronaut!
+2041|Tip til den ubudne: giv et svar, der passer til begge spørgsmål.
+2042|I biografen
+2043|Vælg jeres offer sammen med Max.
+2044|Hvad så? De ved alt, hvad der sker i byen!
+2045|Tja… det sker, at man nyser, mens man får skæld ud!
+2046|Godt spillet: dit svar passede til begge spørgsmål.
+2047|Fanget! Hvem tager du med dig?
+2048|Alle kigger på deres kort igen, én ad gangen. Den smittede spiller opdager virussens spørgsmål… og spiller nu for det. De andre ser det samme spørgsmål som før.
+2049|Hos tandlægen
+2050|Vælg en, der let kan bluffe: hvis vedkommende ikke bliver fanget, får du et point mere.
+2051|Vælg din side til dette eksempel
+2052|Giver mening, ikke?
+2053|Solcreme
+2054|Ørepropper
+2055|Manchetknapper
+2056|Lakskor
+2057|Høje hæle
+2058|Skumfiduser
+2059|Østers
+2060|Pasta… øh, en steg!
+2061|At blive usynlig
+2062|Fanget!
+2063|Mens jeg spiser tiramisu
+2064|Mens jeg tager mascara på
+2065|Mellem runderne: smitten
+2066|Og du, „{answer}“? Det er også mistænkeligt…
+2067|Og „{answer}“, Sam? Også mærkeligt.
+2068|Øh… det er for at kunne sove trods bølgerne!
+2069|Øh… jeg skifter mit svar.
+2070|Øh… bygningens pool, selvfølgelig!
+2071|Øh… kage til morgenmad er tilladt om søndagen!
+2072|Øh… en maske?
+2073|Hmm… jeg køber den ikke helt, Sam.
+2074|Hmm… de andres svar er ikke det, du ville have sagt. Vælg dit med omhu!
+2075|Der var 2 ubudne: dig og Sam!
+2076|Med i kollektionen eller sælges separat
+2077|Med i din kollektion
+2078|Ledetråd: de andre talte om en lommelygte, en sovepose og skumfiduser…
+2079|Inès var uskyldig: flokken gik ubemærket hen.
+2080|Jeg leder efter poolen!
+2081|Jeg leder efter stranden
+2082|Jeg nusser min kat
+2083|Jeg pakker kufferten ud
+2084|Jeg hopper i bad
+2085|Jeg tager pyjamas på
+2086|Jeg smider mig på sengen
+2087|Jeg booker en udflugt
+2088|Jeg stemmer på dig, helt sikkert.
+2089|Jeg holder øje med jer alle sammen.
+2090|Jeg tager skoene af
+2091|Jeg åbner køleskabet
+2092|Kollektion
+2093|Flokken har valgt sit offer…
+2094|Wifi-koden
+2095|Den smittede spiller spiller for dig: hvis vedkommende ikke bliver fanget, får du et point mere.
+2096|Patient nul tager telefonen og trykker på en spillers navn: den spiller er smittet.
+2097|At læse tanker
+2098|At teleportere
+2099|Mit VIP-armbånd
+2100|Min badekåbe
