@@ -1,0 +1,404 @@
+@eu
+1701|Klasikoa
+1702|Eguna · {n}. txanda
+1703|Goiza
+1704|Besteok, ez begiratu: galeriarako sorpresa da!
+1705|Mamuek rolak ikusten dituzte
+1706|Rolak
+1707|Kanporatuak mahaian geratzen dira eta rol guztiak ikusten dituzte, baina ez dute gehiago hitz egiten. Nor zara?
+1708|{n}. txanda
+1709|Otsaldea
+1710|Otsaldea: aukeratu zuen biktima.
+1711|Beste bozketa bat hauen artean: {names}.
+1712|Txanda honetan ez da inor kanporatzen.
+1713|Inork ez du zure aukera ikusten.
+1714|Otsaldearen proposamena: {name}. Berretsi edo aldatu.
+1715|Nor kanporatu nahi duzu?
+1716|Kendu iragarkiak
+1717|Berriz bozkatu
+1718|Berriz bozkatu berdinduta daudenen artean
+1719|Bozkatu berriz
+1720|Mamuak soilik
+1721|Bozketaren emaitza
+1722|Asmatzen baduzu, nahi duzun jokalari bat eramango duzu zurekin.
+1723|Zure galdera (sartzailea)
+1724|Otsaldearen tamaina
+1725|Zure konplizeak:
+1726|Zure botoa sekretua da zenbaketa arte.
+1727|Ukitu zure susmagilearen izena.
+1728|Otsalde osoa kanporatu da.
+1729|Ulertuta
+1730|Gehiengoan zaude
+1731|Zu zara lehena: proposatu biktima bat.
+1732|Mamua zara
+1733|Otsaldeko kide zara
+1734|Ez duzu besteen galdera ikusten: asmatu gaia lehen erantzunak entzunez.
+1735|Rol guztiak ikusten dituzu, baina ezin duzu gehiago hitz egin.
+1736|Berretsi
+1737|Bozketa sekretua: besteok, begiratu beste aldera.
+1738|Bozkatu
+1739|{name}(e)k berarekin darama {victim}!
+1740|{name} kanporatua da.
+1741|{name} Otsaldekoa zen!
+1742|{name} gehiengokoa zen.
+1743|{name}, asmatu gehiengoaren galdera.
+1744|{name}, nor daramazu zurekin?
+1745|{n} bizirik
+1746|Gaizto {n}
+1747|{n} gaizto
+1748|{n} boto
+1749|Berdinketa!
+1750|Berdinketa oraindik
+1751|kanporatua
+1752|Pintzela
+1753|Formak
+1754|Zigiluak
+1755|Errotuladorea
+1756|Arkatza
+1757|Nabarmentzailea
+1758|Spraya
+1759|Neoia
+1760|Izarra
+1761|Bihotza
+1762|Gezia
+1763|Simetria
+1764|Irteera
+1765|Epaitegia
+1766|Eszenatokia
+1767|Irudia
+1768|Zu
+1769|AA
+1770|Hasi
+1771|Minutu 1, interaktiboa
+1772|Laster
+1773|Sartzailerik ez
+1774|Ondo ikusita!
+1775|Gelaren kodea
+1776|Kutsatzea: {name}
+1777|Sortu gela pribatu bat edo sartu batean
+1778|Sortu gela bat
+1779|{name}(r)en Azken Arnasa: hutsa.
+1780|{name}(r)en Azken Arnasa: lortuta.
+1781|4 jokalaritik aurrera
+1782|Kontrola: inor ez.
+1783|Kontrola: {name}, hutsa.
+1784|Kontrola: {name}, aurkituta!
+1785|Txanden artean, zero gaixoak jokalari bat kutsatzen du.
+1786|Idatzi gelaren kodea.
+1787|Idatzi zure lagunaren 6 karaktereko kodea
+1788|Probatu proba-partida bat
+1789|Adibide-partida
+1790|Laster: partida publikoak zure hizkuntzan.
+1791|Modu hau laster helduko da, irudiak gehitu bezain laster.
+1792|Bakoitzak kausa bat defendatzen du esaldi bakar batean. Sartzaileak beste kausa bat defendatzen du harrapatua izan gabe.
+1793|Bakoitzak bere telefonoan jokatzen du, gela berean. Galderak sekretuan geratzen dira.
+1794|Bakoitzak irudi bat eta galdera bat jasotzen ditu. Sartzaileak beste irudi bat du. Laster.
+1795|Jokalari bakoitzak irudi bat eta egoera bati buruzko galdera bat jasotzen ditu. Sartzaileak beste irudi bat jasotzen du eta erantzun behar du harrapatua izan gabe.
+1796|Egoera zoroak: asmatu aitzakia bat, imajinatu zure erreakzioa. Sartzaileak beste egoera bat du.
+1797|Hemen hiru jokalari irudikaturekin jokatzen duzu.
+1798|Jokatu nire lagunekin
+1799|Jokatu linean
+1800|Jokatu lokalean
+@eo
+1701|La klasikaĵo
+1702|Tago · raŭndo {n}
+1703|Mateno
+1704|Ĉiuj aliaj, ne kaŝrigardu: ĝi estas surprizo por la galerio!
+1705|Fantomoj vidas la rolojn
+1706|La roloj
+1707|Eliminitoj restas ĉe la tablo kaj vidas ĉiujn rolojn, sed ne plu parolas. Kiu vi estas?
+1708|Raŭndo {n}
+1709|Aro
+1710|Aro: elektu vian viktimon.
+1711|Ankoraŭ unu voĉdono inter {names}.
+1712|Neniu foriras en ĉi tiu raŭndo.
+1713|Neniu vidas vian elekton.
+1714|Propono de la Aro: {name}. Konfirmu aŭ ŝanĝu.
+1715|Kiun vi volas elimini?
+1716|Forigi reklamojn
+1717|Revoĉdono
+1718|Revoĉdono inter la egalaj ludantoj
+1719|Voĉdoni denove
+1720|Nur fantomoj
+1721|Rezulto de la voĉdono
+1722|Se vi divenas, vi kunprenas ludanton laŭ via elekto.
+1723|Via demando (entrudulo)
+1724|Grando de la Aro
+1725|Viaj komplicoj:
+1726|Via voĉdono restas sekreta ĝis la kalkulado.
+1727|Tuŝu la nomon de via suspektato.
+1728|La tuta Aro estas eliminita.
+1729|Komprenite
+1730|Vi estas en la plimulto
+1731|Vi estas la unua: proponu viktimon.
+1732|Vi estas fantomo
+1733|Vi estas parto de la Aro
+1734|Vi ne vidas la demandon de la aliaj: divenu la temon aŭskultante la unuajn respondojn.
+1735|Vi vidas ĉiujn rolojn, sed vi ne plu povas paroli.
+1736|Konfirmi
+1737|Sekreta voĉdono: ĉiuj aliaj, rigardu for.
+1738|Voĉdoni
+1739|{name} kunprenas {victim}!
+1740|{name} estas eliminita.
+1741|{name} estis en la Aro!
+1742|{name} estis en la plimulto.
+1743|{name}, divenu la demandon de la plimulto.
+1744|{name}, kiun vi kunprenas?
+1745|{n} vivantaj
+1746|{n} fiulo
+1747|{n} fiuloj
+1748|{n} voĉoj
+1749|Egaleco!
+1750|Ankoraŭ egaleco
+1751|eliminita
+1752|Peniko
+1753|Formoj
+1754|Stampoj
+1755|Feltoplumo
+1756|Krajono
+1757|Markilo
+1758|Ŝprucigilo
+1759|Neono
+1760|Stelo
+1761|Koro
+1762|Sago
+1763|Simetrio
+1764|Starto
+1765|Tribunalo
+1766|Scenaro
+1767|Bildo
+1768|Vi
+1769|AI
+1770|Komenci
+1771|1 minuto, interaga
+1772|Baldaŭ
+1773|Neniu entrudulo
+1774|Bone vidite!
+1775|Ĉambrokodo
+1776|Infekto: {name}
+1777|Kreu aŭ aliĝu al privata ĉambro
+1778|Krei ĉambron
+1779|Lasta Spiro de {name}: maltrafita.
+1780|Lasta Spiro de {name}: sukcesa.
+1781|Ekde 4 ludantoj
+1782|Kontrolo: neniu.
+1783|Kontrolo: {name}, maltrafe.
+1784|Kontrolo: {name}, trovita!
+1785|Inter la raŭndoj, la paciento nulo infektas ludanton.
+1786|Enigu la ĉambrokodon.
+1787|Enigu la 6-signan kodon de via amiko
+1788|Provi testan ludon
+1789|Ekzempla ludo
+1790|Baldaŭ: publikaj ludoj en via lingvo.
+1791|Ĉi tiu reĝimo baldaŭ venos, tuj kiam la bildoj estos aldonitaj.
+1792|Ĉiu defendas aferon per ununura frazo. La entrudulo defendas alian aferon sen esti kaptita.
+1793|Ĉiu ludas per sia propra telefono, en la sama ĉambro. La demandoj restas sekretaj.
+1794|Ĉiu ricevas bildon kaj demandon. La entrudulo havas alian bildon. Baldaŭ.
+1795|Ĉiu ludanto ricevas bildon kaj demandon pri situacio. La entrudulo ricevas alian bildon kaj devas respondi sen esti rimarkita.
+1796|Frenezaj situacioj: elpensu pretekston, imagu vian reagon. La entrudulo havas alian situacion.
+1797|Ĉi tie vi ludas kun tri imagaj ludantoj.
+1798|Ludi kun miaj amikoj
+1799|Ludi rete
+1800|Ludi loke
+@fo
+1701|Klassikarin
+1702|Dagur · umfar {n}
+1703|Morgun
+1704|Hini, ikki kika: tað er ein óvæntur lutur til galleríið!
+1705|Spøkilsini síggja leiklutirnar
+1706|Leiklutirnir
+1707|Strikaðir spælarar verða verandi við borðið og síggja allar leiklutir, men tosa ikki longur. Hvør ert tú?
+1708|Umfar {n}
+1709|Flokkur
+1710|Flokkurin: veljið tykkara offur.
+1711|Ein atkvøðugreiðsla afturat millum {names}.
+1712|Eingin fer úr í hesum umfarinum.
+1713|Eingin sær títt val.
+1714|Uppskot Flokksins: {name}. Vátta ella broyt.
+1715|Hvønn vilt tú strika?
+1716|Tak lýsingar burtur
+1717|Atkvøða umaftur
+1718|Atkvøða umaftur millum tey javnu
+1719|Atkvøð aftur
+1720|Bert spøkilsi
+1721|Úrslit av atkvøðugreiðsluni
+1722|Gitir tú rætt, tekur tú ein spælara eftir tínum vali við tær.
+1723|Tín spurningur (átrokari)
+1724|Stødd Flokksins
+1725|Tínir samseku:
+1726|Tín atkvøða er loynilig til teljingina.
+1727|Trýst á navnið á tínum grunaða.
+1728|Allur Flokkurin er strikaður.
+1729|Skilt
+1730|Tú ert í meirilutanum
+1731|Tú ert fyrstur: skjót upp eitt offur.
+1732|Tú ert eitt spøkilsi
+1733|Tú ert partur av Flokkinum
+1734|Tú sært ikki spurningin hjá hinum: gita evnið við at lurta eftir fyrstu svarunum.
+1735|Tú sært allar leiklutir, men tú kanst ikki tosa longur.
+1736|Vátta
+1737|Loynilig atkvøðugreiðsla: hini, hyggið aðrastaðni.
+1738|Atkvøð
+1739|{name} tekur {victim} við sær!
+1740|{name} er strikaður.
+1741|{name} var í Flokkinum!
+1742|{name} var í meirilutanum.
+1743|{name}, gita spurning meirilutans.
+1744|{name}, hvønn tekur tú við tær?
+1745|{n} á lívi
+1746|{n} illgerðamaður
+1747|{n} illgerðamenn
+1748|{n} atkvøður
+1749|Javnt!
+1750|Enn javnt
+1751|strikaður
+1752|Pensil
+1753|Skapir
+1754|Stemplar
+1755|Tusjur
+1756|Blýantur
+1757|Merkipenni
+1758|Sprey
+1759|Neon
+1760|Stjørna
+1761|Hjarta
+1762|Pílur
+1763|Symmetri
+1764|Byrjan
+1765|Rættarsalur
+1766|Útgangsstøða
+1767|Mynd
+1768|Tú
+1769|KV
+1770|Byrja
+1771|1 minuttur, samvirkin
+1772|Kemur skjótt
+1773|Eingin átrokari
+1774|Væl sæð!
+1775|Rúmkota
+1776|Smitta: {name}
+1777|Stovna ella ver við í einum privatum rúmi
+1778|Stovna eitt rúm
+1779|Seinasti Andadráttur hjá {name}: mistókst.
+1780|Seinasti Andadráttur hjá {name}: eydnaðist.
+1781|Frá 4 spælarum
+1782|Kanning: eingin.
+1783|Kanning: {name}, skeivt.
+1784|Kanning: {name}, funnin!
+1785|Millum umførini smittar sjúklingur null ein spælara.
+1786|Skriva rúmkotuna.
+1787|Skriva 6-tekna kotuna hjá vini tínum
+1788|Royn eitt royndarspæl
+1789|Dømisspæl
+1790|Kemur skjótt: almenn spøl á tínum máli.
+1791|Hesin hátturin kemur skjótt, so skjótt sum myndirnar eru lagdar afturat.
+1792|Hvør verjir eina sák við einum einasta setningi. Átrokarin verjir eina aðra sák uttan at verða fangaður.
+1793|Hvør spælir á sína egnu telefon í sama rúmi. Spurningarnir verða verandi loyniligir.
+1794|Hvør fær eina mynd og ein spurning. Átrokarin hevur eina aðra mynd. Kemur skjótt.
+1795|Hvør spælari fær eina mynd og ein spurning um eina støðu. Átrokarin fær eina aðra mynd og má svara uttan at verða varnaður.
+1796|Ørvitisligar støður: finn upp á eina umbering, ímynda tær, hvussu tú vildi brugðist við. Átrokarin hevur eina aðra støðu.
+1797|Her spælir tú við trimum hugsaðum spælarum.
+1798|Spæl við vinum mínum
+1799|Spæl online
+1800|Spæl lokalt
+@fa
+1701|کلاسیک
+1702|روز · دور {n}
+1703|صبح
+1704|بقیه، دزدکی نگاه نکنید: سورپرایز گالری است!
+1705|شبح‌ها نقش‌ها را می‌بینند
+1706|نقش‌ها
+1707|حذف‌شده‌ها سر میز می‌مانند و همهٔ نقش‌ها را می‌بینند، اما دیگر حرف نمی‌زنند. تو کی هستی؟
+1708|دور {n}
+1709|گله
+1710|گله: قربانی‌تان را انتخاب کنید.
+1711|یک رأی‌گیری دیگر بین {names}.
+1712|در این دور کسی بیرون نمی‌رود.
+1713|هیچ‌کس انتخابت را نمی‌بیند.
+1714|پیشنهاد گله: {name}. تأیید کن یا عوض کن.
+1715|می‌خواهی چه کسی را حذف کنی؟
+1716|حذف تبلیغ‌ها
+1717|رأی‌گیری دوباره
+1718|رأی‌گیری دوباره بین بازیکن‌های مساوی
+1719|دوباره رأی بده
+1720|فقط شبح‌ها
+1721|نتیجهٔ رأی‌گیری
+1722|اگر درست حدس بزنی، یک بازیکن دلخواه را با خودت می‌بری.
+1723|سؤال تو (نفوذی)
+1724|اندازهٔ گله
+1725|همدست‌هایت:
+1726|رأی‌ات تا شمارش مخفی می‌ماند.
+1727|روی اسم مظنونت بزن.
+1728|کل گله حذف شد.
+1729|فهمیدم
+1730|تو در اکثریتی
+1731|تو اولی: یک قربانی پیشنهاد کن.
+1732|تو شبحی
+1733|تو عضو گله‌ای
+1734|سؤال بقیه را نمی‌بینی: با گوش دادن به اولین جواب‌ها موضوع را حدس بزن.
+1735|همهٔ نقش‌ها را می‌بینی، اما دیگر نمی‌توانی حرف بزنی.
+1736|تأیید
+1737|رأی‌گیری مخفی: بقیه، نگاهتان را برگردانید.
+1738|رأی بده
+1739|{name} {victim} را با خودش می‌برد!
+1740|{name} حذف شد.
+1741|{name} عضو گله بود!
+1742|{name} در اکثریت بود.
+1743|{name}، سؤال اکثریت را حدس بزن.
+1744|{name}، چه کسی را با خودت می‌بری؟
+1745|{n} زنده
+1746|{n} بدجنس
+1747|{n} بدجنس
+1748|{n} رأی
+1749|تساوی!
+1750|هنوز مساوی
+1751|حذف‌شده
+1752|قلم‌مو
+1753|شکل‌ها
+1754|مهرها
+1755|ماژیک
+1756|مداد
+1757|ماژیک هایلایت
+1758|اسپری
+1759|نئون
+1760|ستاره
+1761|قلب
+1762|پیکان
+1763|قرینه
+1764|شروع
+1765|دادگاه
+1766|سناریو
+1767|تصویر
+1768|تو
+1769|هوش مصنوعی
+1770|شروع کن
+1771|۱ دقیقه، تعاملی
+1772|به‌زودی
+1773|هیچ نفوذی‌ای نیست
+1774|خوب دیدی!
+1775|کد اتاق
+1776|آلودگی: {name}
+1777|یک اتاق خصوصی بساز یا به یکی بپیوند
+1778|ساختن اتاق
+1779|آخرین نفس {name}: ناموفق.
+1780|آخرین نفس {name}: موفق.
+1781|از ۴ بازیکن
+1782|بازرسی: هیچ‌کس.
+1783|بازرسی: {name}، اشتباه.
+1784|بازرسی: {name}، پیدا شد!
+1785|بین دورها، بیمار صفر یک بازیکن را آلوده می‌کند.
+1786|کد اتاق را وارد کن.
+1787|کد ۶ نویسه‌ای دوستت را وارد کن
+1788|یک بازی آزمایشی امتحان کن
+1789|بازی نمونه
+1790|به‌زودی: بازی‌های عمومی به زبان تو.
+1791|این حالت به‌زودی می‌آید، به محض اینکه تصویرها اضافه شوند.
+1792|هر کس با یک جمله از یک هدف دفاع می‌کند. نفوذی از هدف دیگری دفاع می‌کند بی‌آنکه لو برود.
+1793|هر کس روی گوشی خودش بازی می‌کند، در یک اتاق. سؤال‌ها مخفی می‌مانند.
+1794|هر کس یک تصویر و یک سؤال می‌گیرد. نفوذی تصویر دیگری دارد. به‌زودی.
+1795|هر بازیکن یک تصویر و یک سؤال دربارهٔ یک موقعیت می‌گیرد. نفوذی تصویر دیگری می‌گیرد و باید بدون لو رفتن جواب بدهد.
+1796|موقعیت‌های دیوانه‌وار: بهانه بساز، واکنشت را تصور کن. نفوذی موقعیت دیگری دارد.
+1797|اینجا با سه بازیکن خیالی بازی می‌کنی.
+1798|بازی با دوستانم
+1799|بازی آنلاین
+1800|بازی محلی

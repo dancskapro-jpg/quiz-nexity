@@ -1,0 +1,404 @@
+@nb
+1701|Klassikeren
+1702|Dag · runde {n}
+1703|Morgen
+1704|Alle andre, ingen titting: det er en overraskelse til galleriet!
+1705|Spøkelser ser rollene
+1706|Rollene
+1707|Eliminerte spillere blir ved bordet og ser alle rollene, men snakker ikke lenger. Hvem er du?
+1708|Runde {n}
+1709|Flokk
+1710|Flokken: velg offeret deres.
+1711|Én avstemning til mellom {names}.
+1712|Ingen forlater spillet denne runden.
+1713|Ingen ser valget ditt.
+1714|Flokkens forslag: {name}. Bekreft eller endre.
+1715|Hvem vil du eliminere?
+1716|Fjern reklame
+1717|Ny avstemning
+1718|Ny avstemning mellom dem som står likt
+1719|Stem på nytt
+1720|Bare spøkelser
+1721|Resultat av avstemningen
+1722|Hvis du gjetter riktig, tar du med deg en valgfri spiller i fallet.
+1723|Spørsmålet ditt (inntrenger)
+1724|Flokkens størrelse
+1725|Dine medskyldige:
+1726|Stemmen din er hemmelig til opptellingen.
+1727|Trykk på navnet til den du mistenker.
+1728|Hele Flokken er eliminert.
+1729|Skjønner
+1730|Du er i flertallet
+1731|Du er først: foreslå et offer.
+1732|Du er et spøkelse
+1733|Du er en del av Flokken
+1734|Du ser ikke de andres spørsmål: gjett temaet ved å lytte til de første svarene.
+1735|Du ser alle rollene, men kan ikke lenger snakke.
+1736|Bekreft
+1737|Hemmelig avstemning: alle andre, se bort.
+1738|Stem
+1739|{name} tar med seg {victim} i fallet!
+1740|{name} er eliminert.
+1741|{name} var i Flokken!
+1742|{name} var i flertallet.
+1743|{name}, gjett flertallets spørsmål.
+1744|{name}, hvem tar du med deg i fallet?
+1745|{n} i live
+1746|{n} skurk
+1747|{n} skurker
+1748|{n} stemmer
+1749|Uavgjort!
+1750|Fortsatt uavgjort
+1751|eliminert
+1752|Pensel
+1753|Former
+1754|Stempler
+1755|Tusj
+1756|Blyant
+1757|Merkepenn
+1758|Spray
+1759|Neon
+1760|Stjerne
+1761|Hjerte
+1762|Pil
+1763|Symmetri
+1764|Start
+1765|Rettssal
+1766|Scenario
+1767|Bilde
+1768|Deg
+1769|KI
+1770|Start
+1771|1 minutt, interaktiv
+1772|Kommer snart
+1773|Ingen inntrenger
+1774|Godt sett!
+1775|Romkode
+1776|Smitte: {name}
+1777|Opprett eller bli med i et privat rom
+1778|Opprett et rom
+1779|{name} sitt Siste Åndedrag: bom.
+1780|{name} sitt Siste Åndedrag: lyktes.
+1781|Fra 4 spillere
+1782|Kontroll: ingen.
+1783|Kontroll: {name}, bom.
+1784|Kontroll: {name}, funnet!
+1785|Mellom rundene smitter pasient null en spiller.
+1786|Skriv inn romkoden.
+1787|Skriv inn vennens kode på 6 tegn
+1788|Prøv et testspill
+1789|Eksempelspill
+1790|Kommer snart: offentlige spill på ditt språk.
+1791|Denne modusen kommer snart, så fort bildene er lagt til.
+1792|Alle forsvarer en sak med én setning. Inntrengeren forsvarer en annen sak uten å bli tatt.
+1793|Alle spiller på sin egen telefon, i samme rom. Spørsmålene forblir hemmelige.
+1794|Alle får et bilde og et spørsmål. Inntrengeren har et annet bilde. Kommer snart.
+1795|Hver spiller får et bilde og et spørsmål om en situasjon. Inntrengeren får et annet bilde og må svare uten å bli avslørt.
+1796|Sprø situasjoner: finn på en unnskyldning, tenk deg reaksjonen din. Inntrengeren har en annen situasjon.
+1797|Her spiller du med tre oppdiktede spillere.
+1798|Spill med vennene mine
+1799|Spill på nett
+1800|Spill lokalt
+@fi
+1701|Klassikko
+1702|Päivä · kierros {n}
+1703|Aamu
+1704|Muut, ei kurkkimista: se on yllätys galleriaan!
+1705|Aaveet näkevät roolit
+1706|Roolit
+1707|Pudonneet jäävät pöytään ja näkevät kaikki roolit, mutta eivät enää puhu. Kuka olet?
+1708|Kierros {n}
+1709|Lauma
+1710|Lauma: valitkaa uhrinne.
+1711|Vielä yksi äänestys: {names}.
+1712|Kukaan ei putoa tällä kierroksella.
+1713|Kukaan ei näe valintaasi.
+1714|Lauman ehdotus: {name}. Vahvista tai vaihda.
+1715|Kenet haluat eliminoida?
+1716|Poista mainokset
+1717|Uusintaäänestys
+1718|Uusintaäänestys tasapisteissä olevien kesken
+1719|Äänestä uudelleen
+1720|Vain aaveet
+1721|Äänestyksen tulos
+1722|Jos arvaat oikein, viet mukanasi valitsemasi pelaajan.
+1723|Kysymyksesi (tunkeilija)
+1724|Lauman koko
+1725|Rikoskumppanisi:
+1726|Äänesi pysyy salassa ääntenlaskentaan asti.
+1727|Napauta epäillysi nimeä.
+1728|Koko Lauma on eliminoitu.
+1729|Selvä
+1730|Kuulut enemmistöön
+1731|Olet ensimmäinen: ehdota uhria.
+1732|Olet aave
+1733|Kuulut Laumaan
+1734|Et näe muiden kysymystä: arvaa aihe kuuntelemalla ensimmäisiä vastauksia.
+1735|Näet kaikki roolit, mutta et voi enää puhua.
+1736|Vahvista
+1737|Salainen äänestys: muut, katsokaa poispäin.
+1738|Äänestä
+1739|{name} vie mukanaan pelaajan {victim}!
+1740|{name} on eliminoitu.
+1741|{name} kuului Laumaan!
+1742|{name} kuului enemmistöön.
+1743|{name}, arvaa enemmistön kysymys.
+1744|{name}, kenet viet mukanasi?
+1745|{n} elossa
+1746|{n} pahis
+1747|{n} pahista
+1748|{n} ääntä
+1749|Tasapeli!
+1750|Yhä tasapeli
+1751|eliminoitu
+1752|Sivellin
+1753|Muodot
+1754|Leimat
+1755|Tussi
+1756|Lyijykynä
+1757|Korostuskynä
+1758|Spray
+1759|Neon
+1760|Tähti
+1761|Sydän
+1762|Nuoli
+1763|Symmetria
+1764|Lähtö
+1765|Oikeussali
+1766|Skenaario
+1767|Kuva
+1768|Sinä
+1769|Tekoäly
+1770|Aloita
+1771|1 minuutti, interaktiivinen
+1772|Tulossa pian
+1773|Ei tunkeilijaa
+1774|Hyvin huomattu!
+1775|Huoneen koodi
+1776|Tartunta: {name}
+1777|Luo yksityinen huone tai liity sellaiseen
+1778|Luo huone
+1779|Pelaajan {name} Viimeinen Henkäys: ohi.
+1780|Pelaajan {name} Viimeinen Henkäys: onnistui.
+1781|Vähintään 4 pelaajaa
+1782|Tarkastus: ei ketään.
+1783|Tarkastus: {name}, ohi.
+1784|Tarkastus: {name}, löytyi!
+1785|Kierrosten välissä potilas nolla tartuttaa pelaajan.
+1786|Syötä huoneen koodi.
+1787|Syötä kaverisi 6-merkkinen koodi
+1788|Kokeile testipeliä
+1789|Esimerkkipeli
+1790|Tulossa pian: julkisia pelejä omalla kielelläsi.
+1791|Tämä tila tulee pian, kun kuvat on lisätty.
+1792|Jokainen puolustaa jotakin asiaa yhdellä lauseella. Tunkeilija puolustaa toista asiaa jäämättä kiinni.
+1793|Jokainen pelaa omalla puhelimellaan samassa huoneessa. Kysymykset pysyvät salassa.
+1794|Jokainen saa kuvan ja kysymyksen. Tunkeilijalla on eri kuva. Tulossa pian.
+1795|Jokainen pelaaja saa kuvan ja kysymyksen tilanteesta. Tunkeilija saa eri kuvan ja hänen on vastattava paljastumatta.
+1796|Hulluja tilanteita: keksi tekosyy, kuvittele reaktiosi. Tunkeilijalla on eri tilanne.
+1797|Täällä pelaat kolmen kuvitteellisen pelaajan kanssa.
+1798|Pelaa kavereiden kanssa
+1799|Pelaa verkossa
+1800|Pelaa paikallisesti
+@hu
+1701|A klasszikus
+1702|Nappal · {n}. kör
+1703|Reggel
+1704|A többiek ne lessenek: meglepetés a galériába!
+1705|A szellemek látják a szerepeket
+1706|A szerepek
+1707|A kiesettek az asztalnál maradnak és minden szerepet látnak, de már nem beszélnek. Ki vagy?
+1708|{n}. kör
+1709|Falka
+1710|Falka: válasszátok ki az áldozatot.
+1711|Még egy szavazás köztük: {names}.
+1712|Ebben a körben senki sem esik ki.
+1713|A választásodat senki sem látja.
+1714|A Falka javaslata: {name}. Erősítsd meg, vagy változtass.
+1715|Kit akarsz kiejteni?
+1716|Reklámok eltávolítása
+1717|Újraszavazás
+1718|Újraszavazás a holtversenyben lévők között
+1719|Szavazz újra
+1720|Csak szellemek
+1721|A szavazás eredménye
+1722|Ha eltalálod, magaddal viszel egy általad választott játékost.
+1723|A kérdésed (betolakodó)
+1724|A Falka mérete
+1725|A cinkosaid:
+1726|A szavazatod a számlálásig titkos marad.
+1727|Koppints a gyanúsítottad nevére.
+1728|Az egész Falka kiesett.
+1729|Értem
+1730|A többséghez tartozol
+1731|Te vagy az első: javasolj egy áldozatot.
+1732|Szellem vagy
+1733|A Falka tagja vagy
+1734|Nem látod a többiek kérdését: találd ki a témát az első válaszokat hallgatva.
+1735|Minden szerepet látsz, de már nem beszélhetsz.
+1736|Megerősítés
+1737|Titkos szavazás: a többiek forduljanak el.
+1738|Szavazás
+1739|{name} magával viszi: {victim}!
+1740|{name} kiesett.
+1741|{name} a Falkához tartozott!
+1742|{name} a többséghez tartozott.
+1743|{name}, találd ki a többség kérdését.
+1744|{name}, kit viszel magaddal?
+1745|{n} életben
+1746|{n} gonosz
+1747|{n} gonosz
+1748|{n} szavazat
+1749|Döntetlen!
+1750|Még mindig döntetlen
+1751|kiesett
+1752|Ecset
+1753|Alakzatok
+1754|Pecsétek
+1755|Filc
+1756|Ceruza
+1757|Szövegkiemelő
+1758|Spray
+1759|Neon
+1760|Csillag
+1761|Szív
+1762|Nyíl
+1763|Szimmetria
+1764|Rajt
+1765|Bíróság
+1766|Forgatókönyv
+1767|Kép
+1768|Te
+1769|MI
+1770|Kezdés
+1771|1 perc, interaktív
+1772|Hamarosan
+1773|Nincs betolakodó
+1774|Jól láttad!
+1775|Szobakód
+1776|Fertőzés: {name}
+1777|Hozz létre privát szobát, vagy csatlakozz egyhez
+1778|Szoba létrehozása
+1779|{name} Utolsó Lehelete: nem sikerült.
+1780|{name} Utolsó Lehelete: sikerült.
+1781|4 játékostól
+1782|Szűrés: senki.
+1783|Szűrés: {name}, mellé.
+1784|Szűrés: {name}, megvan!
+1785|A körök között a nulladik páciens megfertőz egy játékost.
+1786|Írd be a szoba kódját.
+1787|Írd be a barátod 6 karakteres kódját
+1788|Próbajáték kipróbálása
+1789|Példajáték
+1790|Hamarosan: nyilvános játékok a nyelveden.
+1791|Ez a mód hamarosan érkezik, amint felkerülnek a képek.
+1792|Mindenki egyetlen mondattal kiáll egy ügy mellett. A betolakodó egy másik ügyet véd, úgy, hogy ne bukjon le.
+1793|Mindenki a saját telefonján játszik, ugyanabban a szobában. A kérdések titokban maradnak.
+1794|Mindenki kap egy képet és egy kérdést. A betolakodónak más képe van. Hamarosan.
+1795|Minden játékos kap egy képet és egy kérdést egy helyzetről. A betolakodó más képet kap, és úgy kell válaszolnia, hogy ne leplezzék le.
+1796|Őrült helyzetek: találj ki kifogást, képzeld el a reakciódat. A betolakodónak más a helyzete.
+1797|Itt három képzeletbeli játékossal játszol.
+1798|Játék a barátaimmal
+1799|Online játék
+1800|Helyi játék
+@el
+1701|Το κλασικό
+1702|Μέρα · γύρος {n}
+1703|Πρωί
+1704|Οι υπόλοιποι, μην κρυφοκοιτάτε: είναι έκπληξη για τη γκαλερί!
+1705|Τα φαντάσματα βλέπουν τους ρόλους
+1706|Οι ρόλοι
+1707|Όσοι αποκλείστηκαν μένουν στο τραπέζι και βλέπουν όλους τους ρόλους, αλλά δεν μιλούν πια. Ποιος είσαι;
+1708|Γύρος {n}
+1709|Αγέλη
+1710|Αγέλη: διαλέξτε το θύμα σας.
+1711|Μία ψηφοφορία ακόμα ανάμεσα σε: {names}.
+1712|Κανείς δεν φεύγει σε αυτόν τον γύρο.
+1713|Κανείς δεν βλέπει την επιλογή σου.
+1714|Πρόταση της Αγέλης: {name}. Επιβεβαίωσε ή άλλαξε.
+1715|Ποιον θέλεις να αποκλείσεις;
+1716|Αφαίρεση διαφημίσεων
+1717|Νέα ψηφοφορία
+1718|Νέα ψηφοφορία ανάμεσα στους ισόψηφους
+1719|Ψήφισε ξανά
+1720|Μόνο φαντάσματα
+1721|Αποτέλεσμα ψηφοφορίας
+1722|Αν το βρεις, παίρνεις μαζί σου έναν παίκτη της επιλογής σου.
+1723|Η ερώτησή σου (παρείσακτος)
+1724|Μέγεθος Αγέλης
+1725|Οι συνένοχοί σου:
+1726|Η ψήφος σου μένει μυστική ως την καταμέτρηση.
+1727|Πάτησε το όνομα του υπόπτου σου.
+1728|Όλη η Αγέλη αποκλείστηκε.
+1729|Κατάλαβα
+1730|Είσαι στην πλειοψηφία
+1731|Είσαι πρώτος: πρότεινε ένα θύμα.
+1732|Είσαι φάντασμα
+1733|Ανήκεις στην Αγέλη
+1734|Δεν βλέπεις την ερώτηση των άλλων: μάντεψε το θέμα ακούγοντας τις πρώτες απαντήσεις.
+1735|Βλέπεις όλους τους ρόλους, αλλά δεν μπορείς πια να μιλήσεις.
+1736|Επιβεβαίωση
+1737|Μυστική ψηφοφορία: οι υπόλοιποι, κοιτάξτε αλλού.
+1738|Ψήφισε
+1739|Ο/Η {name} παίρνει μαζί του/της τον/την {victim}!
+1740|Ο/Η {name} αποκλείστηκε.
+1741|Ο/Η {name} ήταν στην Αγέλη!
+1742|Ο/Η {name} ήταν στην πλειοψηφία.
+1743|{name}, μάντεψε την ερώτηση της πλειοψηφίας.
+1744|{name}, ποιον παίρνεις μαζί σου;
+1745|{n} ζωντανοί
+1746|{n} κακός
+1747|{n} κακοί
+1748|{n} ψήφοι
+1749|Ισοπαλία!
+1750|Ακόμα ισοπαλία
+1751|αποκλείστηκε
+1752|Πινέλο
+1753|Σχήματα
+1754|Σφραγίδες
+1755|Μαρκαδόρος
+1756|Μολύβι
+1757|Μαρκαδόρος υπογράμμισης
+1758|Σπρέι
+1759|Νέον
+1760|Αστέρι
+1761|Καρδιά
+1762|Βέλος
+1763|Συμμετρία
+1764|Αφετηρία
+1765|Δικαστήριο
+1766|Σενάριο
+1767|Εικόνα
+1768|Εσύ
+1769|ΤΝ
+1770|Ξεκίνα
+1771|1 λεπτό, διαδραστικό
+1772|Σύντομα
+1773|Κανένας παρείσακτος
+1774|Καλά το είδες!
+1775|Κωδικός δωματίου
+1776|Μόλυνση: {name}
+1777|Δημιούργησε ή μπες σε ιδιωτικό δωμάτιο
+1778|Δημιουργία δωματίου
+1779|Τελευταία Πνοή του/της {name}: αποτυχία.
+1780|Τελευταία Πνοή του/της {name}: επιτυχία.
+1781|Από 4 παίκτες
+1782|Έλεγχος: κανείς.
+1783|Έλεγχος: {name}, άστοχο.
+1784|Έλεγχος: {name}, βρέθηκε!
+1785|Ανάμεσα στους γύρους, ο ασθενής μηδέν μολύνει έναν παίκτη.
+1786|Πληκτρολόγησε τον κωδικό δωματίου.
+1787|Πληκτρολόγησε τον εξαψήφιο κωδικό του φίλου σου
+1788|Δοκίμασε ένα δοκιμαστικό παιχνίδι
+1789|Παράδειγμα παιχνιδιού
+1790|Σύντομα: δημόσια παιχνίδια στη γλώσσα σου.
+1791|Αυτή η λειτουργία έρχεται σύντομα, μόλις προστεθούν οι εικόνες.
+1792|Ο καθένας υπερασπίζεται μια υπόθεση με μία μόνο φράση. Ο παρείσακτος υπερασπίζεται άλλη υπόθεση χωρίς να πιαστεί.
+1793|Ο καθένας παίζει στο δικό του κινητό, στο ίδιο δωμάτιο. Οι ερωτήσεις μένουν μυστικές.
+1794|Ο καθένας παίρνει μια εικόνα και μια ερώτηση. Ο παρείσακτος έχει άλλη εικόνα. Σύντομα.
+1795|Κάθε παίκτης παίρνει μια εικόνα και μια ερώτηση για μια κατάσταση. Ο παρείσακτος παίρνει άλλη εικόνα και πρέπει να απαντήσει χωρίς να εντοπιστεί.
+1796|Τρελές καταστάσεις: σκέψου μια δικαιολογία, φαντάσου την αντίδρασή σου. Ο παρείσακτος έχει άλλη κατάσταση.
+1797|Εδώ παίζεις με τρεις φανταστικούς παίκτες.
+1798|Παίζω με τους φίλους μου
+1799|Παίξε online
+1800|Παίξε τοπικά

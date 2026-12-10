@@ -1,0 +1,404 @@
+@ca
+1701|El clàssic
+1702|Dia · ronda {n}
+1703|Matí
+1704|Els altres, no mireu: és una sorpresa per a la galeria!
+1705|Els fantasmes veuen els rols
+1706|Els rols
+1707|Els eliminats es queden a la taula i veuen tots els rols, però ja no parlen. Qui ets?
+1708|Ronda {n}
+1709|Manada
+1710|Manada: trieu la víctima.
+1711|Un vot més entre {names}.
+1712|Ningú no surt en aquesta ronda.
+1713|Ningú no veu la teva tria.
+1714|Proposta de la Manada: {name}. Confirma o canvia.
+1715|A qui vols eliminar?
+1716|Treure els anuncis
+1717|Tornar a votar
+1718|Tornar a votar entre els empatats
+1719|Votar de nou
+1720|Només fantasmes
+1721|Resultat del vot
+1722|Si l’encertes, t’emportes un jugador a la teva elecció.
+1723|La teva pregunta (intrús)
+1724|Mida de la Manada
+1725|Els teus còmplices:
+1726|El teu vot és secret fins al recompte.
+1727|Toca el nom del teu sospitós.
+1728|Tota la Manada ha estat eliminada.
+1729|Entesos
+1730|Ets de la majoria
+1731|Ets el primer: proposa una víctima.
+1732|Ets un fantasma
+1733|Formes part de la Manada
+1734|No veus la pregunta dels altres: endevina el tema escoltant les primeres respostes.
+1735|Veus tots els rols, però ja no pots parlar.
+1736|Confirmar
+1737|Vot secret: els altres, aparteu la mirada.
+1738|Votar
+1739|{name} s’emporta {victim}!
+1740|{name} queda eliminat.
+1741|{name} era de la Manada!
+1742|{name} era de la majoria.
+1743|{name}, endevina la pregunta de la majoria.
+1744|{name}, a qui t’emportes?
+1745|{n} en joc
+1746|{n} dolent
+1747|{n} dolents
+1748|{n} vots
+1749|Empat!
+1750|Encara empat
+1751|eliminat
+1752|Pinzell
+1753|Formes
+1754|Segells
+1755|Retolador
+1756|Llapis
+1757|Subratllador
+1758|Esprai
+1759|Neó
+1760|Estrella
+1761|Cor
+1762|Fletxa
+1763|Simetria
+1764|Sortida
+1765|Tribunal
+1766|Escenari
+1767|Imatge
+1768|Tu
+1769|IA
+1770|Començar
+1771|1 minut, interactiu
+1772|Aviat
+1773|Cap intrús
+1774|Ben vist!
+1775|Codi de la sala
+1776|Contagi: {name}
+1777|Crea o uneix-te a una sala privada
+1778|Crear una sala
+1779|Últim Alè de {name}: fallat.
+1780|Últim Alè de {name}: encertat.
+1781|A partir de 4 jugadors
+1782|Control: ningú.
+1783|Control: {name}, fallat.
+1784|Control: {name}, trobat!
+1785|Entre rondes, el pacient zero contagia un jugador.
+1786|Introdueix el codi de la sala.
+1787|Introdueix el codi de 6 caràcters del teu amic
+1788|Provar una partida de prova
+1789|Partida d’exemple
+1790|Aviat: partides públiques en el teu idioma.
+1791|Aquest mode arribarà aviat, quan s’afegeixin les imatges.
+1792|Cadascú defensa una causa en una sola frase. L’intrús en defensa una altra sense que l’enxampin.
+1793|Cadascú juga amb el seu mòbil, a la mateixa sala. Les preguntes queden secretes.
+1794|Cadascú rep una imatge i una pregunta. L’intrús té una altra imatge. Aviat.
+1795|Cada jugador rep una imatge i una pregunta sobre una situació. L’intrús en rep una altra i ha de respondre sense que el descobreixin.
+1796|Situacions boges: inventa una excusa, imagina la teva reacció. L’intrús té una altra situació.
+1797|Aquí jugues amb tres jugadors imaginaris.
+1798|Jugar amb els meus amics
+1799|Jugar en línia
+1800|Jugar en local
+@ro
+1701|Clasicul
+1702|Zi · runda {n}
+1703|Dimineață
+1704|Ceilalți, nu vă uitați: e o surpriză pentru galerie!
+1705|Fantomele văd rolurile
+1706|Rolurile
+1707|Cei eliminați rămân la masă și văd toate rolurile, dar nu mai vorbesc. Cine ești?
+1708|Runda {n}
+1709|Haita
+1710|Haita: alegeți victima.
+1711|Încă un vot între {names}.
+1712|Nimeni nu iese în această rundă.
+1713|Nimeni nu-ți vede alegerea.
+1714|Propunerea Haitei: {name}. Confirmă sau schimbă.
+1715|Pe cine vrei să elimini?
+1716|Elimină reclamele
+1717|Revot
+1718|Revot între jucătorii la egalitate
+1719|Votează din nou
+1720|Doar fantome
+1721|Rezultatul votului
+1722|Dacă ghicești, iei cu tine un jucător ales de tine.
+1723|Întrebarea ta (intrus)
+1724|Mărimea Haitei
+1725|Complicii tăi:
+1726|Votul tău rămâne secret până la numărătoare.
+1727|Atinge numele suspectului tău.
+1728|Toată Haita e eliminată.
+1729|Am înțeles
+1730|Ești în majoritate
+1731|Ești primul: propune o victimă.
+1732|Ești o fantomă
+1733|Faci parte din Haită
+1734|Nu vezi întrebarea celorlalți: ghicește tema ascultând primele răspunsuri.
+1735|Vezi toate rolurile, dar nu mai poți vorbi.
+1736|Confirmă
+1737|Vot secret: ceilalți, întoarceți privirea.
+1738|Votează
+1739|{name} îl ia cu el pe {victim}!
+1740|{name} e eliminat.
+1741|{name} era în Haită!
+1742|{name} era în majoritate.
+1743|{name}, ghicește întrebarea majorității.
+1744|{name}, pe cine iei cu tine?
+1745|{n} în viață
+1746|{n} rău
+1747|{n} răi
+1748|{n} voturi
+1749|Egalitate!
+1750|Tot egalitate
+1751|eliminat
+1752|Pensulă
+1753|Forme
+1754|Ștampile
+1755|Carioca
+1756|Creion
+1757|Marker
+1758|Spray
+1759|Neon
+1760|Stea
+1761|Inimă
+1762|Săgeată
+1763|Simetrie
+1764|Start
+1765|Tribunal
+1766|Scenariu
+1767|Imagine
+1768|Tu
+1769|IA
+1770|Începe
+1771|1 minut, interactiv
+1772|În curând
+1773|Niciun intrus
+1774|Bine văzut!
+1775|Codul camerei
+1776|Infectare: {name}
+1777|Creează sau intră într-o cameră privată
+1778|Creează o cameră
+1779|Ultima Suflare a lui {name}: ratată.
+1780|Ultima Suflare a lui {name}: reușită.
+1781|De la 4 jucători
+1782|Control: nimeni.
+1783|Control: {name}, ratat.
+1784|Control: {name}, găsit!
+1785|Între runde, pacientul zero infectează un jucător.
+1786|Introdu codul camerei.
+1787|Introdu codul de 6 caractere al prietenului tău
+1788|Încearcă un joc de probă
+1789|Joc demonstrativ
+1790|În curând: jocuri publice în limba ta.
+1791|Acest mod vine în curând, imediat ce se adaugă imaginile.
+1792|Fiecare apără o cauză într-o singură frază. Intrusul apără altă cauză fără să fie prins.
+1793|Fiecare joacă pe telefonul lui, în aceeași cameră. Întrebările rămân secrete.
+1794|Fiecare primește o imagine și o întrebare. Intrusul are altă imagine. În curând.
+1795|Fiecare jucător primește o imagine și o întrebare despre o situație. Intrusul primește altă imagine și trebuie să răspundă fără să fie descoperit.
+1796|Situații nebunești: inventează o scuză, imaginează-ți reacția. Intrusul are altă situație.
+1797|Aici joci cu trei jucători imaginari.
+1798|Joacă cu prietenii mei
+1799|Joacă online
+1800|Joacă local
+@cs
+1701|Klasika
+1702|Den · kolo {n}
+1703|Ráno
+1704|Ostatní nekoukat: je to překvapení do galerie!
+1705|Duchové vidí role
+1706|Role
+1707|Vyřazení zůstávají u stolu a vidí všechny role, ale už nemluví. Kdo jsi?
+1708|Kolo {n}
+1709|Smečka
+1710|Smečko, vyberte oběť.
+1711|Ještě jedno hlasování mezi: {names}.
+1712|V tomto kole nikdo neodchází.
+1713|Tvou volbu nikdo nevidí.
+1714|Návrh Smečky: {name}. Potvrď, nebo změň.
+1715|Koho chceš vyřadit?
+1716|Odstranit reklamy
+1717|Nové hlasování
+1718|Nové hlasování mezi nerozhodnutými
+1719|Hlasovat znovu
+1720|Jen duchové
+1721|Výsledek hlasování
+1722|Pokud uhodneš, vezmeš s sebou hráče podle svého výběru.
+1723|Tvoje otázka (vetřelec)
+1724|Velikost Smečky
+1725|Tví spojenci:
+1726|Tvůj hlas zůstane tajný až do sčítání.
+1727|Ťukni na jméno svého podezřelého.
+1728|Celá Smečka je vyřazena.
+1729|Rozumím
+1730|Patříš k většině
+1731|Jsi první: navrhni oběť.
+1732|Jsi duch
+1733|Patříš ke Smečce
+1734|Nevidíš otázku ostatních: uhádni téma podle prvních odpovědí.
+1735|Vidíš všechny role, ale už nesmíš mluvit.
+1736|Potvrdit
+1737|Tajné hlasování: ostatní, odvraťte zrak.
+1738|Hlasovat
+1739|{name} bere s sebou hráče {victim}!
+1740|{name} je vyřazen(a).
+1741|{name} patřil(a) ke Smečce!
+1742|{name} patřil(a) k většině.
+1743|{name}, uhádni otázku většiny.
+1744|{name}, koho bereš s sebou?
+1745|{n} ve hře
+1746|{n} padouch
+1747|{n} padouchů
+1748|{n} hlasů
+1749|Remíza!
+1750|Stále remíza
+1751|vyřazen
+1752|Štětec
+1753|Tvary
+1754|Razítka
+1755|Fix
+1756|Pastelka
+1757|Zvýrazňovač
+1758|Sprej
+1759|Neon
+1760|Hvězda
+1761|Srdce
+1762|Šipka
+1763|Symetrie
+1764|Start
+1765|Soud
+1766|Scénář
+1767|Obrázek
+1768|Ty
+1769|AI
+1770|Začít
+1771|1 minuta, interaktivní
+1772|Brzy
+1773|Žádný vetřelec
+1774|Dobrý postřeh!
+1775|Kód místnosti
+1776|Nákaza: {name}
+1777|Vytvoř soukromou místnost nebo se k ní připoj
+1778|Vytvořit místnost
+1779|Poslední Dech hráče {name}: nevyšel.
+1780|Poslední Dech hráče {name}: vyšel.
+1781|Od 4 hráčů
+1782|Kontrola: nikdo.
+1783|Kontrola: {name}, vedle.
+1784|Kontrola: {name}, nalezen!
+1785|Mezi koly pacient nula nakazí hráče.
+1786|Zadej kód místnosti.
+1787|Zadej 6místný kód od kamaráda
+1788|Vyzkoušet zkušební hru
+1789|Ukázková hra
+1790|Brzy: veřejné hry ve tvém jazyce.
+1791|Tento režim bude brzy, jakmile přibudou obrázky.
+1792|Každý hájí jednu věc jedinou větou. Vetřelec hájí jinou, aniž by ho prokoukli.
+1793|Každý hraje na svém telefonu, ve stejné místnosti. Otázky zůstávají tajné.
+1794|Každý dostane obrázek a otázku. Vetřelec má jiný obrázek. Brzy.
+1795|Každý hráč dostane obrázek a otázku k situaci. Vetřelec dostane jiný obrázek a musí odpovědět, aniž by ho odhalili.
+1796|Šílené situace: vymysli výmluvu, představ si svou reakci. Vetřelec má jinou situaci.
+1797|Tady hraješ se třemi vymyšlenými hráči.
+1798|Hrát s kamarády
+1799|Hrát online
+1800|Hrát lokálně
+@da
+1701|Klassikeren
+1702|Dag · runde {n}
+1703|Morgen
+1704|Alle andre, ingen kiggen: det er en overraskelse til galleriet!
+1705|Spøgelser ser rollerne
+1706|Rollerne
+1707|Eliminerede spillere bliver ved bordet og ser alle roller, men taler ikke længere. Hvem er du?
+1708|Runde {n}
+1709|Flok
+1710|Flokken: vælg jeres offer.
+1711|Én afstemning mere mellem {names}.
+1712|Ingen forlader spillet i denne runde.
+1713|Ingen ser dit valg.
+1714|Flokkens forslag: {name}. Bekræft eller skift.
+1715|Hvem vil du eliminere?
+1716|Fjern reklamer
+1717|Omvalg
+1718|Omvalg mellem de lige spillere
+1719|Stem igen
+1720|Kun spøgelser
+1721|Afstemningens resultat
+1722|Hvis du gætter rigtigt, tager du en valgfri spiller med dig i faldet.
+1723|Dit spørgsmål (ubuden)
+1724|Flokkens størrelse
+1725|Dine medskyldige:
+1726|Din stemme forbliver hemmelig indtil optællingen.
+1727|Tryk på din mistænktes navn.
+1728|Hele Flokken er elimineret.
+1729|Forstået
+1730|Du er i flertallet
+1731|Du er først: foreslå et offer.
+1732|Du er et spøgelse
+1733|Du er en del af Flokken
+1734|Du kan ikke se de andres spørgsmål: gæt emnet ved at lytte til de første svar.
+1735|Du ser alle roller, men du må ikke længere tale.
+1736|Bekræft
+1737|Hemmelig afstemning: alle andre, kig væk.
+1738|Stem
+1739|{name} tager {victim} med i faldet!
+1740|{name} er elimineret.
+1741|{name} var i Flokken!
+1742|{name} var i flertallet.
+1743|{name}, gæt flertallets spørgsmål.
+1744|{name}, hvem tager du med i faldet?
+1745|{n} i live
+1746|{n} skurk
+1747|{n} skurke
+1748|{n} stemmer
+1749|Uafgjort!
+1750|Stadig uafgjort
+1751|elimineret
+1752|Pensel
+1753|Former
+1754|Stempler
+1755|Tusch
+1756|Blyant
+1757|Overstregningspen
+1758|Spray
+1759|Neon
+1760|Stjerne
+1761|Hjerte
+1762|Pil
+1763|Symmetri
+1764|Start
+1765|Retssal
+1766|Scenarie
+1767|Billede
+1768|Dig
+1769|AI
+1770|Start
+1771|1 minut, interaktiv
+1772|Kommer snart
+1773|Ingen ubuden
+1774|Godt set!
+1775|Rumkode
+1776|Smitte: {name}
+1777|Opret eller deltag i et privat rum
+1778|Opret et rum
+1779|{name}s Sidste Åndedrag: forbier.
+1780|{name}s Sidste Åndedrag: lykkedes.
+1781|Fra 4 spillere
+1782|Kontrol: ingen.
+1783|Kontrol: {name}, forbier.
+1784|Kontrol: {name}, fundet!
+1785|Mellem runderne smitter patient nul en spiller.
+1786|Indtast rummets kode.
+1787|Indtast din vens kode på 6 tegn
+1788|Prøv et testspil
+1789|Eksempelspil
+1790|Kommer snart: offentlige spil på dit sprog.
+1791|Denne tilstand kommer snart, så snart billederne er tilføjet.
+1792|Alle forsvarer en sag med én enkelt sætning. Den ubudne forsvarer en anden sag uden at blive opdaget.
+1793|Alle spiller på deres egen telefon i samme rum. Spørgsmålene forbliver hemmelige.
+1794|Alle får et billede og et spørgsmål. Den ubudne har et andet billede. Kommer snart.
+1795|Hver spiller får et billede og et spørgsmål om en situation. Den ubudne får et andet billede og skal svare uden at blive opdaget.
+1796|Skøre situationer: find på en undskyldning, forestil dig din reaktion. Den ubudne har en anden situation.
+1797|Her spiller du med tre fantasispillere.
+1798|Spil med mine venner
+1799|Spil online
+1800|Spil lokalt

@@ -1,0 +1,404 @@
+@bg
+1701|Класиката
+1702|Ден · рунд {n}
+1703|Сутрин
+1704|Останалите, не надничайте: изненада е за галерията!
+1705|Призраците виждат ролите
+1706|Ролите
+1707|Отпадналите остават на масата и виждат всички роли, но вече не говорят. Кой си ти?
+1708|Рунд {n}
+1709|Глутница
+1710|Глутница: изберете жертвата си.
+1711|Още едно гласуване между {names}.
+1712|Никой не отпада в този рунд.
+1713|Никой не вижда избора ти.
+1714|Предложение на Глутницата: {name}. Потвърди или смени.
+1715|Кого искаш да елиминираш?
+1716|Премахни рекламите
+1717|Ново гласуване
+1718|Ново гласуване между равните
+1719|Гласувай отново
+1720|Само призраци
+1721|Резултат от гласуването
+1722|Ако познаеш, взимаш със себе си играч по избор.
+1723|Твоят въпрос (натрапник)
+1724|Размер на Глутницата
+1725|Твоите съучастници:
+1726|Гласът ти остава таен до преброяването.
+1727|Докосни името на своя заподозрян.
+1728|Цялата Глутница е елиминирана.
+1729|Ясно
+1730|Ти си от мнозинството
+1731|Ти си пръв: предложи жертва.
+1732|Ти си призрак
+1733|Ти си от Глутницата
+1734|Не виждаш въпроса на другите: отгатни темата, като слушаш първите отговори.
+1735|Виждаш всички роли, но вече не можеш да говориш.
+1736|Потвърди
+1737|Тайно гласуване: останалите, гледайте встрани.
+1738|Гласувай
+1739|{name} взима със себе си {victim}!
+1740|{name} е елиминиран.
+1741|{name} беше от Глутницата!
+1742|{name} беше от мнозинството.
+1743|{name}, познай въпроса на мнозинството.
+1744|{name}, кого взимаш със себе си?
+1745|{n} живи
+1746|{n} злодей
+1747|{n} злодеи
+1748|{n} гласа
+1749|Равенство!
+1750|Пак равенство
+1751|елиминиран
+1752|Четка
+1753|Фигури
+1754|Печати
+1755|Флумастер
+1756|Молив
+1757|Маркер
+1758|Спрей
+1759|Неон
+1760|Звезда
+1761|Сърце
+1762|Стрелка
+1763|Симетрия
+1764|Старт
+1765|Съд
+1766|Сценарий
+1767|Картина
+1768|Ти
+1769|ИИ
+1770|Започни
+1771|1 минута, интерактивно
+1772|Скоро
+1773|Няма натрапник
+1774|Браво!
+1775|Код на стаята
+1776|Заразяване: {name}
+1777|Създай частна стая или влез в такава
+1778|Създай стая
+1779|Последният Дъх на {name}: неуспешен.
+1780|Последният Дъх на {name}: успешен.
+1781|От 4 играчи
+1782|Проверка: никой.
+1783|Проверка: {name}, пропуск.
+1784|Проверка: {name}, открит!
+1785|Между рундовете нулевият пациент заразява играч.
+1786|Въведи кода на стаята.
+1787|Въведи 6-символния код на приятеля си
+1788|Пробвай тестова игра
+1789|Примерна игра
+1790|Скоро: публични игри на твоя език.
+1791|Този режим идва скоро, щом бъдат добавени картините.
+1792|Всеки защитава кауза с едно изречение. Натрапникът защитава друга кауза, без да го хванат.
+1793|Всеки играе на своя телефон, в една и съща стая. Въпросите остават тайни.
+1794|Всеки получава картина и въпрос. Натрапникът има друга картина. Скоро.
+1795|Всеки играч получава картина и въпрос за ситуация. Натрапникът получава друга картина и трябва да отговори, без да го забележат.
+1796|Луди ситуации: измисли оправдание, представи си реакцията си. Натрапникът има друга ситуация.
+1797|Тук играеш с трима въображаеми играчи.
+1798|Играй с приятелите ми
+1799|Играй онлайн
+1800|Играй локално
+@he
+1701|הקלאסיקה
+1702|יום · סיבוב {n}
+1703|בוקר
+1704|כל השאר, בלי להציץ: זו הפתעה לגלריה!
+1705|רוחות הרפאים רואות את התפקידים
+1706|התפקידים
+1707|המודחים נשארים ליד השולחן ורואים את כל התפקידים, אבל כבר לא מדברים. מי אתה?
+1708|סיבוב {n}
+1709|להקה
+1710|להקה: בחרו את הקורבן שלכם.
+1711|עוד הצבעה אחת בין {names}.
+1712|אף אחד לא יוצא בסיבוב הזה.
+1713|אף אחד לא רואה את הבחירה שלך.
+1714|הצעת הלהקה: {name}. אשרו או שנו.
+1715|את מי אתה רוצה להדיח?
+1716|הסרת פרסומות
+1717|הצבעה חוזרת
+1718|הצבעה חוזרת בין השחקנים בתיקו
+1719|להצביע שוב
+1720|רק רוחות רפאים
+1721|תוצאת ההצבעה
+1722|אם תנחש נכון, תיקח איתך שחקן לבחירתך.
+1723|השאלה שלך (פולש)
+1724|גודל הלהקה
+1725|השותפים שלך:
+1726|ההצבעה שלך סודית עד הספירה.
+1727|לחצו על שם החשוד שלכם.
+1728|כל הלהקה הודחה.
+1729|הבנתי
+1730|אתה ברוב
+1731|אתה ראשון: הצע קורבן.
+1732|אתה רוח רפאים
+1733|אתה חלק מהלהקה
+1734|אתה לא רואה את השאלה של האחרים: נחש את הנושא מהתשובות הראשונות.
+1735|אתה רואה את כל התפקידים, אבל כבר לא יכול לדבר.
+1736|אישור
+1737|הצבעה סודית: כל השאר, תסתכלו הצידה.
+1738|הצבעה
+1739|{name} לוקח איתו את {victim}!
+1740|{name} הודח.
+1741|{name} היה בלהקה!
+1742|{name} היה ברוב.
+1743|{name}, נחש את השאלה של הרוב.
+1744|{name}, את מי אתה לוקח איתך?
+1745|{n} בחיים
+1746|{n} נבל
+1747|{n} נבלים
+1748|{n} קולות
+1749|תיקו!
+1750|עדיין תיקו
+1751|הודח
+1752|מכחול
+1753|צורות
+1754|חותמות
+1755|טוש
+1756|עיפרון
+1757|מרקר
+1758|ספריי
+1759|ניאון
+1760|כוכב
+1761|לב
+1762|חץ
+1763|סימטריה
+1764|התחלה
+1765|בית משפט
+1766|תרחיש
+1767|תמונה
+1768|אתה
+1769|AI
+1770|להתחיל
+1771|דקה אחת, אינטראקטיבי
+1772|בקרוב
+1773|אין פולש
+1774|יפה זיהית!
+1775|קוד החדר
+1776|הדבקה: {name}
+1777|צרו חדר פרטי או הצטרפו לאחד
+1778|יצירת חדר
+1779|הנשימה האחרונה של {name}: פספוס.
+1780|הנשימה האחרונה של {name}: הצלחה.
+1781|מ־4 שחקנים
+1782|בדיקה: אף אחד.
+1783|בדיקה: {name}, פספוס.
+1784|בדיקה: {name}, נמצא!
+1785|בין הסיבובים, חולה אפס מדביק שחקן.
+1786|הקלידו את קוד החדר.
+1787|הקלידו את הקוד בן 6 התווים של החבר שלכם
+1788|לנסות משחק ניסיון
+1789|משחק לדוגמה
+1790|בקרוב: משחקים ציבוריים בשפה שלך.
+1791|המצב הזה יגיע בקרוב, ברגע שיתווספו התמונות.
+1792|כל אחד מגן על עניין במשפט אחד. הפולש מגן על עניין אחר בלי להיתפס.
+1793|כל אחד משחק בטלפון שלו, באותו חדר. השאלות נשארות סודיות.
+1794|כל אחד מקבל תמונה ושאלה. לפולש יש תמונה אחרת. בקרוב.
+1795|כל שחקן מקבל תמונה ושאלה על מצב. הפולש מקבל תמונה אחרת וצריך לענות בלי להתגלות.
+1796|מצבים מטורפים: תמציאו תירוץ, דמיינו את התגובה שלכם. לפולש יש מצב אחר.
+1797|כאן אתה משחק עם שלושה שחקנים דמיוניים.
+1798|לשחק עם החברים שלי
+1799|לשחק אונליין
+1800|לשחק מקומית
+@sq
+1701|Klasikja
+1702|Ditë · raundi {n}
+1703|Mëngjes
+1704|Të tjerët, mos përgjoni: është surprizë për galerinë!
+1705|Fantazmat shohin rolet
+1706|Rolet
+1707|Të eliminuarit mbeten në tryezë dhe shohin të gjitha rolet, por nuk flasin më. Kush je?
+1708|Raundi {n}
+1709|Tufa
+1710|Tufa: zgjidhni viktimën tuaj.
+1711|Edhe një votim mes {names}.
+1712|Askush nuk largohet në këtë raund.
+1713|Askush nuk e sheh zgjedhjen tënde.
+1714|Propozimi i Tufës: {name}. Konfirmo ose ndrysho.
+1715|Kë do të eliminosh?
+1716|Hiq reklamat
+1717|Rivotim
+1718|Rivotim mes lojtarëve në barazim
+1719|Voto sërish
+1720|Vetëm fantazma
+1721|Rezultati i votimit
+1722|Nëse e gjen, merr me vete një lojtar sipas zgjedhjes tënde.
+1723|Pyetja jote (ndërhyrës)
+1724|Madhësia e Tufës
+1725|Bashkëpunëtorët e tu:
+1726|Vota jote mbetet sekrete deri te numërimi.
+1727|Prek emrin e të dyshuarit tënd.
+1728|E gjithë Tufa u eliminua.
+1729|E kuptova
+1730|Je në shumicë
+1731|Je i pari: propozo një viktimë.
+1732|Je fantazmë
+1733|Je pjesë e Tufës
+1734|Nuk e sheh pyetjen e të tjerëve: gjej temën duke dëgjuar përgjigjet e para.
+1735|I sheh të gjitha rolet, por nuk mund të flasësh më.
+1736|Konfirmo
+1737|Votim i fshehtë: të tjerët, kthejeni shikimin.
+1738|Voto
+1739|{name} merr me vete {victim}!
+1740|{name} u eliminua.
+1741|{name} ishte në Tufë!
+1742|{name} ishte në shumicë.
+1743|{name}, gjej pyetjen e shumicës.
+1744|{name}, kë merr me vete?
+1745|{n} gjallë
+1746|{n} i lig
+1747|{n} të ligj
+1748|{n} vota
+1749|Barazim!
+1750|Ende barazim
+1751|eliminuar
+1752|Penel
+1753|Forma
+1754|Vula
+1755|Markues
+1756|Laps
+1757|Theksues
+1758|Spërkatës
+1759|Neon
+1760|Yll
+1761|Zemër
+1762|Shigjetë
+1763|Simetri
+1764|Nisja
+1765|Gjykata
+1766|Skenari
+1767|Imazh
+1768|Ti
+1769|IA
+1770|Fillo
+1771|1 minutë, interaktiv
+1772|Së shpejti
+1773|Asnjë ndërhyrës
+1774|Bravo!
+1775|Kodi i dhomës
+1776|Infektim: {name}
+1777|Krijo ose bashkohu në një dhomë private
+1778|Krijo një dhomë
+1779|Fryma e Fundit e {name}: dështoi.
+1780|Fryma e Fundit e {name}: ia doli.
+1781|Nga 4 lojtarë
+1782|Kontroll: askush.
+1783|Kontroll: {name}, gabim.
+1784|Kontroll: {name}, u gjet!
+1785|Midis raundeve, pacienti zero infekton një lojtar.
+1786|Fut kodin e dhomës.
+1787|Fut kodin 6-shifror të shokut
+1788|Provo një lojë prove
+1789|Lojë shembull
+1790|Së shpejti: lojëra publike në gjuhën tënde.
+1791|Ky modalitet vjen së shpejti, sapo të shtohen imazhet.
+1792|Secili mbron një kauzë me një fjali të vetme. Ndërhyrësi mbron një kauzë tjetër pa u kapur.
+1793|Secili luan në telefonin e vet, në të njëjtën dhomë. Pyetjet mbeten sekrete.
+1794|Secili merr një imazh dhe një pyetje. Ndërhyrësi ka një imazh tjetër. Së shpejti.
+1795|Çdo lojtar merr një imazh dhe një pyetje për një situatë. Ndërhyrësi merr një imazh tjetër dhe duhet të përgjigjet pa u diktuar.
+1796|Situata të çmendura: shpik një justifikim, imagjino reagimin tënd. Ndërhyrësi ka një situatë tjetër.
+1797|Këtu luan me tre lojtarë imagjinarë.
+1798|Luaj me shokët e mi
+1799|Luaj online
+1800|Luaj lokalisht
+@bs
+1701|Klasik
+1702|Dan · runda {n}
+1703|Jutro
+1704|Ostali, ne virite: to je iznenađenje za galeriju!
+1705|Duhovi vide uloge
+1706|Uloge
+1707|Eliminisani ostaju za stolom i vide sve uloge, ali više ne govore. Ko si ti?
+1708|Runda {n}
+1709|Čopor
+1710|Čopore, izaberite žrtvu.
+1711|Još jedno glasanje između: {names}.
+1712|Niko ne ispada u ovoj rundi.
+1713|Niko ne vidi tvoj izbor.
+1714|Prijedlog Čopora: {name}. Potvrdi ili promijeni.
+1715|Koga želiš eliminisati?
+1716|Ukloni reklame
+1717|Ponovno glasanje
+1718|Ponovno glasanje između izjednačenih
+1719|Glasaj ponovo
+1720|Samo duhovi
+1721|Rezultat glasanja
+1722|Ako pogodiš, sa sobom vodiš igrača po izboru.
+1723|Tvoje pitanje (uljez)
+1724|Veličina Čopora
+1725|Tvoji saučesnici:
+1726|Tvoj glas ostaje tajan do prebrojavanja.
+1727|Dodirni ime svog osumnjičenog.
+1728|Cijeli Čopor je eliminisan.
+1729|Razumijem
+1730|Ti si u većini
+1731|Ti si prvi: predloži žrtvu.
+1732|Ti si duh
+1733|Dio si Čopora
+1734|Ne vidiš pitanje ostalih: pogodi temu slušajući prve odgovore.
+1735|Vidiš sve uloge, ali više ne možeš govoriti.
+1736|Potvrdi
+1737|Tajno glasanje: ostali, skrenite pogled.
+1738|Glasaj
+1739|{name} sa sobom vodi igrača {victim}!
+1740|{name} je eliminisan.
+1741|{name} je bio u Čoporu!
+1742|{name} je bio u većini.
+1743|{name}, pogodi pitanje većine.
+1744|{name}, koga vodiš sa sobom?
+1745|{n} živih
+1746|{n} negativac
+1747|{n} negativaca
+1748|{n} glasova
+1749|Neriješeno!
+1750|I dalje neriješeno
+1751|eliminisan
+1752|Kist
+1753|Oblici
+1754|Pečati
+1755|Flomaster
+1756|Olovka
+1757|Marker
+1758|Sprej
+1759|Neon
+1760|Zvijezda
+1761|Srce
+1762|Strelica
+1763|Simetrija
+1764|Start
+1765|Sud
+1766|Scenarij
+1767|Slika
+1768|Ti
+1769|AI
+1770|Počni
+1771|1 minuta, interaktivno
+1772|Uskoro
+1773|Nema uljeza
+1774|Dobro uočeno!
+1775|Kod sobe
+1776|Zaraza: {name}
+1777|Napravi privatnu sobu ili joj se pridruži
+1778|Napravi sobu
+1779|Posljednji Dah igrača {name}: promašen.
+1780|Posljednji Dah igrača {name}: uspješan.
+1781|Od 4 igrača
+1782|Kontrola: niko.
+1783|Kontrola: {name}, promašaj.
+1784|Kontrola: {name}, pronađen!
+1785|Između rundi nulti pacijent zarazi igrača.
+1786|Unesi kod sobe.
+1787|Unesi prijateljev kod od 6 znakova
+1788|Isprobaj probnu partiju
+1789|Primjer partije
+1790|Uskoro: javne partije na tvom jeziku.
+1791|Ovaj način stiže uskoro, čim se dodaju slike.
+1792|Svako brani jedan cilj jednom rečenicom. Uljez brani drugi cilj, a da ga ne uhvate.
+1793|Svako igra na svom telefonu, u istoj prostoriji. Pitanja ostaju tajna.
+1794|Svako dobija sliku i pitanje. Uljez ima drugu sliku. Uskoro.
+1795|Svaki igrač dobija sliku i pitanje o situaciji. Uljez dobija drugu sliku i mora odgovoriti, a da ga ne otkriju.
+1796|Lude situacije: smisli izgovor, zamisli svoju reakciju. Uljez ima drugu situaciju.
+1797|Ovdje igraš s tri izmišljena igrača.
+1798|Igraj s prijateljima
+1799|Igraj online
+1800|Igraj lokalno
