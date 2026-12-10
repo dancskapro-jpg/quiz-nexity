@@ -1,0 +1,404 @@
+@nb
+1401|Is, strender og sene kvelder.
+1402|Nye kalendere og gode forsetter.
+1403|Ski, sjokolade og lange morgener.
+1404|fra {from} til {to}
+1405|{a} og {b}
+1406|Dine egne par.
+1407|Orakelet krever spørsmål med eksempelsvar: legg til pakken Klassisk (gratis).
+1408|Ingen spørsmål tilgjengelig med disse pakkene og dette nivået. Legg til en pakke eller endre vanskelighetsgraden.
+1409|Ingen Overlevelse-økt pågår.
+1410|Hvert spørsmål må ha minst 8 tegn.
+1411|Maks 140 tegn per spørsmål.
+1412|Avslutt hvert spørsmål med spørsmålstegn.
+1413|De to spørsmålene er like: endre minst én detalj.
+1414|Dette paret finnes allerede.
+1415|Spørsmål på dette språket kommer snart
+1416|Denne nettleseren har ikke opplesning, så stemmen forblir stille.
+1417|Ingen stemme for dette språket er installert på telefonen, så stemmen forblir stille. Du kan legge til en i telefonens innstillinger (tekst til tale).
+1418|Bruker telefonens innebygde stemme, uten internett.
+1419|Programlederstemme
+1420|Les instruksjoner høyt
+1421|«Gi telefonen til Léa», «Alle lukker øynene», «Debatten er over» … Aldri innholdet på et kort eller i en avstemning.
+1422|Hastighet
+1423|Sakte
+1424|Rask
+1425|Stemmehastighet
+1426|Test stemmen
+1427|Léa
+1428|Gi telefonen til {name}.
+1429|Opplesning er ikke tilgjengelig på denne enheten.
+1430|Programlederstemme: telefonen kan lese instruksjonene høyt («Gi telefonen til Léa», «Alle lukker øynene» …). Aldri innholdet på et kort eller i en avstemning. Stilles inn under Innstillinger.
+1431|Medskyldige inntrengere
+1432|Fra 7 spillere, med minst to inntrengere med rolle.
+1433|Inntrengere med rolle (Bedrager, Forræder, Illusjonist, Orakel) kjenner hverandre fra starten: kortet viser navnene på de medskyldige. De kan dekke for hverandre i debatten uten å bli oppdaget.
+1434|Hvis ingen av de medskyldige blir avslørt, får hver +1 i tillegg til de vanlige poengene.
+1435|Din medskyldige
+1436|Dine medskyldige
+1437|Samme side som deg. Dekk for hverandre uten å bli oppdaget: hvis ingen av dere blir avslørt, +1 hver.
+1438|Tid for svar. {name}, det er din tur.
+1439|{name}, din tur.
+1440|Slutt på runden. Hvem er pasient null?
+1441|Alle lukker øynene. Pasient null, åpne øynene og ta telefonen.
+1442|Pasient null, legg fra deg telefonen og lukk øynene.
+1443|Alle åpner øynene. Hver av dere sjekker kortet sitt igjen.
+1444|Tiden er ute. Videre til avstemningen.
+1445|Ti sekunder igjen.
+1446|Debatt! Finn ut hvem som var på jordet.
+1447|Din tur til å stemme: hvem var på jordet?
+1448|Gi telefonen til {name} for å stemme.
+1449|Gruppen anklaget {names}.
+1450|Ingen blir anklaget.
+1451|De medskyldige {names} ble aldri avslørt (+1 hver).
+1452|De medskyldige {names} ble tatt.
+1453|medskyldige
+1454|Fra {n} spillere.
+1455|Inaktiv: legg til minst to inntrengere med rolle så de kan kjenne hverandre.
+1456|Inntrengere med rolle kjenner hverandre fra starten og kan dekke for hverandre, som varulver.
+1457|Kommer snart på dette språket
+1458|{n} til
+1459|Denne pakken er ikke oversatt til dette språket ennå. Den kommer snart.
+1460|Medskyldige inntrengere: de kjenner hverandre og dekker for hverandre
+1461|+1: ingen medskyldig avslørt
+1462|Bytt spørsmål
+1463|Bytte spørsmålet?
+1464|Alle får et nytt spørsmål. Samme spillere, samme regler: bare send telefonen rundt igjen.
+1465|Nytt spørsmål
+1466|Nytt spørsmål! Send telefonen rundt igjen.
+1467|Svar
+1468|Bytt språk
+1469|Crusher, dater og fortrolige tilståelser. Bare for voksne.
+1470|Penger & shopping
+1471|Salg, budsjetter og impulskjøp.
+1472|Psykologi & personlighet
+1473|Vaner, grenser og små særheter.
+1474|Livet som par, ritualene og kranglene.
+1475|Frisør, stil og badet.
+1476|Små løgner og store unnskyldninger.
+1477|Fester, kompiser og fortroligheter.
+1478|Matlaging, småspising, restauranter og servitører.
+1479|Filmer, serier, popkultur og spillelister.
+1480|Konsoller, apper, batteritid og varsler.
+1481|Kofferter, tog, T-bane og storbyer.
+1482|Frisk luft, hager og kjæledyr.
+1483|Familiemåltider, barndomsminner og nostalgi.
+1484|Papirarbeid, byråkrati og hverdagsmas.
+1485|Salg, budsjetter, luksushoteller og drømmeliv.
+1486|Livet som par, dater og bryllup.
+1487|Særheter, frykt og personlighetstrekk.
+1488|Bursdager, feiringer og overraskelser.
+1489|Friminutt, timer, eksamener og studentliv.
+1490|Superkrefter, drømmeliv og umulige valg.
+1491|Familiepakken
+1492|Alle pakkene for å spille med familien, tenåringer inkludert, pluss kommende temaer.
+1493|Vennepakken
+1494|Alle pakkene for kvelder med venner, pluss kommende temaer.
+1495|Voksenpakken (18+)
+1496|De 4 pakkene kun for voksne: jobb, voksenliv, par og Krydret.
+1497|Pakker etter publikum
+1498|Alle pakkene for ett publikum, billigere enn å kjøpe dem én og én.
+1499|Spiller noen under 18?
+1500|Voksenpakker og -spørsmål er skjult.
+@fi
+1401|Jäätelöä, rantoja ja myöhäisiä iltoja.
+1402|Uusia kalentereita ja hyviä lupauksia.
+1403|Laskettelua, suklaata ja pitkiä aamuja.
+1404|{from}–{to}
+1405|{a} ja {b}
+1406|Omat parisi.
+1407|Oraakkeli tarvitsee kysymyksiä, joissa on esimerkkivastaukset: lisää Klassinen-paketti (ilmainen).
+1408|Näillä paketeilla ja tällä tasolla ei ole kysymyksiä. Lisää paketti tai vaihda vaikeustasoa.
+1409|Selviytyminen-istuntoa ei ole käynnissä.
+1410|Jokaisessa kysymyksessä on oltava vähintään 8 merkkiä.
+1411|Enintään 140 merkkiä kysymystä kohden.
+1412|Päätä jokainen kysymys kysymysmerkkiin.
+1413|Kysymykset ovat samat: muuta vähintään yksi yksityiskohta.
+1414|Tämä pari on jo olemassa.
+1415|Kysymykset tällä kielellä tulossa pian
+1416|Tässä selaimessa ei ole puhesynteesiä, joten ääni pysyy hiljaa.
+1417|Tähän puhelimeen ei ole asennettu ääntä tälle kielelle, joten ääni pysyy hiljaa. Voit lisätä sellaisen puhelimen asetuksista (tekstistä puheeksi).
+1418|Käyttää puhelimen sisäänrakennettua ääntä, ei tarvitse nettiä.
+1419|Juontajan ääni
+1420|Lue ohjeet ääneen
+1421|”Anna puhelin pelaajalle Léa”, ”Kaikki sulkevat silmänsä”, ”Keskustelu päättyi”… Ei koskaan kortin tai äänestyksen sisältöä.
+1422|Nopeus
+1423|Hidas
+1424|Nopea
+1425|Äänen nopeus
+1426|Kokeile ääntä
+1427|Léa
+1428|Anna puhelin pelaajalle {name}.
+1429|Puhesynteesi ei ole käytettävissä tällä laitteella.
+1430|Juontajan ääni: puhelin voi lukea ohjeet ääneen (”Anna puhelin pelaajalle Léa”, ”Kaikki sulkevat silmänsä”…). Ei koskaan kortin tai äänestyksen sisältöä. Säädä Asetuksissa.
+1431|Rikoskumppanitunkeilijat
+1432|Vähintään 7 pelaajaa ja vähintään kaksi roolillista tunkeilijaa.
+1433|Roolilliset tunkeilijat (Huijari, Petturi, Illusionisti, Oraakkeli) tuntevat toisensa alusta asti: kortti näyttää rikoskumppanien nimet. He voivat suojella toisiaan keskustelussa jäämättä kiinni.
+1434|Jos yhtäkään rikoskumppania ei paljasteta, jokainen saa +1 tavallisten pisteidensä lisäksi.
+1435|Rikoskumppanisi
+1436|Rikoskumppanisi
+1437|Samalla puolella kuin sinä. Suojelkaa toisianne jäämättä kiinni: jos kukaan teistä ei paljastu, +1 kullekin.
+1438|Vastausten aika. {name}, sinun vuorosi.
+1439|{name}, sinun vuorosi.
+1440|Kierros päättyi. Kuka on potilas nolla?
+1441|Kaikki sulkevat silmänsä. Potilas nolla, avaa silmäsi ja ota puhelin.
+1442|Potilas nolla, laske puhelin ja sulje silmäsi.
+1443|Kaikki avaavat silmänsä. Jokainen katsoo korttinsa uudelleen.
+1444|Aika loppui. Siirrytään äänestykseen.
+1445|Kymmenen sekuntia jäljellä.
+1446|Keskustelu! Selvittäkää, kuka oli aiheen vieressä.
+1447|Sinun vuorosi äänestää: kuka oli aiheen vieressä?
+1448|Anna puhelin pelaajalle {name} äänestämistä varten.
+1449|Ryhmä syytti: {names}.
+1450|Ketään ei syytetä.
+1451|Rikoskumppaneita {names} ei paljastettu koskaan (+1 kullekin).
+1452|Rikoskumppanit {names} jäivät kiinni.
+1453|rikoskumppanit
+1454|Vähintään {n} pelaajaa.
+1455|Ei käytössä: lisää vähintään kaksi roolillista tunkeilijaa, jotta he voivat tuntea toisensa.
+1456|Roolilliset tunkeilijat tuntevat toisensa alusta asti ja voivat suojella toisiaan, kuten ihmissudet.
+1457|Tulossa pian tällä kielellä
+1458|{n} lisää
+1459|Tätä pakettia ei ole vielä käännetty tälle kielelle. Se tulee pian.
+1460|Rikoskumppanitunkeilijat: tuntevat ja suojelevat toisiaan
+1461|+1: yhtään rikoskumppania ei paljastettu
+1462|Vaihda kysymys
+1463|Vaihdetaanko kysymys?
+1464|Kaikki saavat uuden kysymyksen. Samat pelaajat, samat säännöt: kierrättäkää vain puhelin uudelleen.
+1465|Uusi kysymys
+1466|Uusi kysymys! Kierrättäkää puhelin uudelleen.
+1467|Vastaus
+1468|Vaihda kieli
+1469|Ihastuksia, treffejä ja tunnustuksia. Vain aikuisille.
+1470|Raha & shoppailu
+1471|Alennusmyyntejä, budjetteja ja heräteostoksia.
+1472|Psykologia & persoonallisuus
+1473|Tapoja, rajoja ja pieniä omituisuuksia.
+1474|Parisuhde-elämä, sen rituaalit ja riidat.
+1475|Kampaamo, tyyli ja kylpyhuone.
+1476|Pieniä valheita ja suuria tekosyitä.
+1477|Juhlia, kavereita ja tunnustuksia.
+1478|Ruoanlaittoa, napostelua, ravintoloita ja tarjoilijoita.
+1479|Elokuvia, sarjoja, popkulttuuria ja soittolistoja.
+1480|Konsoleita, sovelluksia, akunkestoa ja ilmoituksia.
+1481|Matkalaukkuja, junia, metroa ja suurkaupunkeja.
+1482|Raitista ilmaa, puutarhoja ja lemmikkejä.
+1483|Perheaterioita, lapsuusmuistoja ja nostalgiaa.
+1484|Paperitöitä, virastoasiointia ja arjen harmeja.
+1485|Alennusmyyntejä, budjetteja, luksushotelleja ja unelmaelämää.
+1486|Parisuhde-elämää, treffejä ja häitä.
+1487|Omituisuuksia, pelkoja ja luonteenpiirteitä.
+1488|Syntymäpäiviä, juhlia ja yllätyksiä.
+1489|Välitunteja, oppitunteja, kokeita ja opiskelijaelämää.
+1490|Supervoimia, unelmaelämiä ja mahdottomia valintoja.
+1491|Perhepaketti
+1492|Kaikki paketit perheen kanssa pelaamiseen, teinit mukaan lukien, sekä tulevat teemat.
+1493|Kaveripaketti
+1494|Kaikki paketit kaveri-iltoihin sekä tulevat teemat.
+1495|Aikuisten paketti (18+)
+1496|Neljä vain aikuisille tarkoitettua pakettia: työ, aikuiselämä, parisuhde ja Tulinen.
+1497|Paketit kohderyhmittäin
+1498|Kaikki yhden kohderyhmän paketit, edullisemmin kuin yksitellen ostettuna.
+1499|Pelaako joku alle 18-vuotias?
+1500|Aikuisten paketit ja kysymykset piilotetaan.
+@hu
+1401|Fagyi, strandok és késő esték.
+1402|Új határidőnaplók és jó fogadalmak.
+1403|Síelés, csoki és lustálkodós reggelek.
+1404|{from} – {to}
+1405|{a} és {b}
+1406|A saját párjaid.
+1407|Az Orákulumhoz mintaválaszos kérdések kellenek: add hozzá a Klasszikus csomagot (ingyenes).
+1408|Ezekkel a csomagokkal és ezen a szinten nincs elérhető kérdés. Adj hozzá egy csomagot, vagy változtass a nehézségen.
+1409|Nincs folyamatban Túlélés menet.
+1410|Minden kérdésnek legalább 8 karakter hosszúnak kell lennie.
+1411|Kérdésenként legfeljebb 140 karakter.
+1412|Minden kérdést kérdőjellel zárj.
+1413|A két kérdés azonos: változtass legalább egy részleten.
+1414|Ez a pár már létezik.
+1415|Kérdések hamarosan ezen a nyelven
+1416|Ez a böngésző nem tud felolvasni, így a hang néma marad.
+1417|Ezen a telefonon nincs telepítve hang ehhez a nyelvhez, így a hang néma marad. A telefon beállításaiban adhatsz hozzá egyet (szövegfelolvasás).
+1418|A telefon beépített hangját használja, internet nélkül.
+1419|Műsorvezetői hang
+1420|Utasítások felolvasása
+1421|„Add át a telefont Léának”, „Mindenki csukja be a szemét”, „Vége a vitának”… Soha nem egy kártya vagy szavazás tartalmát.
+1422|Sebesség
+1423|Lassú
+1424|Gyors
+1425|A hang sebessége
+1426|Hang kipróbálása
+1427|Léa
+1428|Add át a telefont neki: {name}.
+1429|A szövegfelolvasás nem érhető el ezen az eszközön.
+1430|Műsorvezetői hang: a telefon felolvashatja az utasításokat („Add át a telefont Léának”, „Mindenki csukja be a szemét”…). Soha nem egy kártya vagy szavazás tartalmát. A Beállításokban állítható.
+1431|Cinkos betolakodók
+1432|7 játékostól, legalább két szerepes betolakodóval.
+1433|A szerepes betolakodók (Szélhámos, Áruló, Illuzionista, Orákulum) kezdettől ismerik egymást: a kártyájukon látják a cinkosaik nevét. A vitában fedezhetik egymást, anélkül hogy lebuknának.
+1434|Ha egyik cinkost sem leplezik le, mindegyik +1-et kap a szokásos pontjain felül.
+1435|A cinkosod
+1436|A cinkosaid
+1437|Veled egy oldalon. Fedezzétek egymást, de ne bukjatok le: ha egyikőtöket sem leplezik le, fejenként +1.
+1438|Jöhetnek a válaszok. {name}, te jössz.
+1439|{name}, te jössz.
+1440|Vége a körnek. Ki a nulladik páciens?
+1441|Mindenki csukja be a szemét. Nulladik páciens, nyisd ki a szemed, és vedd el a telefont.
+1442|Nulladik páciens, tedd le a telefont, és csukd be a szemed.
+1443|Mindenki nyissa ki a szemét. Mindenki újra megnézi a kártyáját.
+1444|Lejárt az idő. Jöhet a szavazás.
+1445|Még tíz másodperc.
+1446|Vita! Derítsétek ki, ki volt témán kívül.
+1447|Te szavazol: ki volt témán kívül?
+1448|Add át a telefont neki: {name}, hogy szavazzon.
+1449|A csoport megvádolta: {names}.
+1450|Senkit sem vádolnak meg.
+1451|A cinkosokat ({names}) soha nem leplezték le (+1 fejenként).
+1452|A cinkosok ({names}) lebuktak.
+1453|cinkosok
+1454|{n} játékostól.
+1455|Inaktív: adj hozzá legalább két szerepes betolakodót, hogy ismerhessék egymást.
+1456|A szerepes betolakodók kezdettől ismerik egymást, és fedezhetik egymást, mint a vérfarkasok.
+1457|Hamarosan ezen a nyelven
+1458|még {n}
+1459|Ez a csomag még nincs lefordítva erre a nyelvre. Hamarosan érkezik.
+1460|Cinkos betolakodók: ismerik és fedezik egymást
+1461|+1: egyetlen cinkost sem lepleztek le
+1462|Kérdés cseréje
+1463|Lecseréled a kérdést?
+1464|Mindenki új kérdést kap. Ugyanazok a játékosok, ugyanazok a szabályok: csak adjátok körbe újra a telefont.
+1465|Új kérdés
+1466|Új kérdés! Adjátok körbe újra a telefont.
+1467|Válasz
+1468|Nyelv módosítása
+1469|Belezúgások, randik és vallomások. Csak felnőtteknek.
+1470|Pénz & vásárlás
+1471|Leárazások, költségvetések és hirtelen vásárlások.
+1472|Pszichológia & személyiség
+1473|Szokások, határok és apró hóbortok.
+1474|A párkapcsolat, a rituáléi és a veszekedései.
+1475|Fodrász, stílus és fürdőszoba.
+1476|Kis hazugságok és nagy kifogások.
+1477|Bulik, haverok és vallomások.
+1478|Főzés, nassolás, éttermek és pincérek.
+1479|Filmek, sorozatok, popkultúra és lejátszási listák.
+1480|Konzolok, appok, akkumulátor és értesítések.
+1481|Bőröndök, vonatok, metró és nagyvárosok.
+1482|Friss levegő, kertek és háziállatok.
+1483|Családi ebédek, gyerekkori emlékek és nosztalgia.
+1484|Papírmunka, ügyintézés és mindennapi bosszúságok.
+1485|Leárazások, költségvetések, luxushotelek és álomélet.
+1486|A párkapcsolat, randik és esküvők.
+1487|Hóbortok, félelmek és jellemvonások.
+1488|Születésnapok, ünneplések és meglepetések.
+1489|Szünetek, órák, vizsgák és diákélet.
+1490|Szuperképességek, álomélet és lehetetlen döntések.
+1491|Családi csomag
+1492|Minden csomag családi játékhoz, a tiniket is beleértve, plusz a jövőbeli témák.
+1493|Baráti csomag
+1494|Minden csomag a baráti estékhez, plusz a jövőbeli témák.
+1495|Felnőtt csomag (18+)
+1496|A 4 csak felnőtteknek szóló csomag: munka, felnőttlét, párkapcsolat és Fűszeres.
+1497|Csomagok közönség szerint
+1498|Egy közönség összes csomagja, olcsóbban, mint egyenként megvenni.
+1499|Játszik 18 év alatti?
+1500|A felnőtt csomagok és kérdések el vannak rejtve.
+@el
+1401|Παγωτά, παραλίες και ξενύχτια.
+1402|Καινούργιες ατζέντες και καλές αποφάσεις.
+1403|Σκι, σοκολάτα και χουζούρι.
+1404|από {from} έως {to}
+1405|{a} και {b}
+1406|Τα δικά σου ζευγάρια.
+1407|Το Μαντείο χρειάζεται ερωτήσεις με παραδείγματα απαντήσεων: πρόσθεσε το πακέτο Κλασικό (δωρεάν).
+1408|Δεν υπάρχουν διαθέσιμες ερωτήσεις με αυτά τα πακέτα και αυτό το επίπεδο. Πρόσθεσε ένα πακέτο ή άλλαξε τη δυσκολία.
+1409|Δεν υπάρχει συνεδρία Επιβίωσης σε εξέλιξη.
+1410|Κάθε ερώτηση πρέπει να έχει τουλάχιστον 8 χαρακτήρες.
+1411|Έως 140 χαρακτήρες ανά ερώτηση.
+1412|Τελείωνε κάθε ερώτηση με ερωτηματικό.
+1413|Οι δύο ερωτήσεις είναι ίδιες: άλλαξε τουλάχιστον μία λεπτομέρεια.
+1414|Αυτό το ζευγάρι υπάρχει ήδη.
+1415|Ερωτήσεις σε αυτή τη γλώσσα έρχονται σύντομα
+1416|Αυτό το πρόγραμμα περιήγησης δεν έχει σύνθεση ομιλίας, οπότε η φωνή μένει σιωπηλή.
+1417|Σε αυτό το κινητό δεν είναι εγκατεστημένη φωνή για αυτή τη γλώσσα, οπότε η φωνή μένει σιωπηλή. Μπορείς να προσθέσεις μία από τις ρυθμίσεις του κινητού (μετατροπή κειμένου σε ομιλία).
+1418|Χρησιμοποιεί την ενσωματωμένη φωνή του κινητού, χωρίς ίντερνετ.
+1419|Φωνή παρουσιαστή
+1420|Ανάγνωση οδηγιών φωναχτά
+1421|«Δώσε το κινητό στη Léa», «Όλοι κλείστε τα μάτια», «Τέλος η συζήτηση»… Ποτέ το περιεχόμενο μιας κάρτας ή μιας ψηφοφορίας.
+1422|Ταχύτητα
+1423|Αργή
+1424|Γρήγορη
+1425|Ταχύτητα φωνής
+1426|Δοκιμή φωνής
+1427|Léa
+1428|Δώσε το κινητό στον/στην {name}.
+1429|Η σύνθεση ομιλίας δεν είναι διαθέσιμη σε αυτή τη συσκευή.
+1430|Φωνή παρουσιαστή: το κινητό μπορεί να διαβάζει φωναχτά τις οδηγίες («Δώσε το κινητό στη Léa», «Όλοι κλείστε τα μάτια»…). Ποτέ το περιεχόμενο μιας κάρτας ή μιας ψηφοφορίας. Ρυθμίζεται από τις Ρυθμίσεις.
+1431|Συνένοχοι παρείσακτοι
+1432|Από 7 παίκτες, με τουλάχιστον δύο παρείσακτους με ρόλο.
+1433|Οι παρείσακτοι με ρόλο (Απατεώνας, Προδότης, Ταχυδακτυλουργός, Μαντείο) γνωρίζονται από την αρχή: η κάρτα τους δείχνει τα ονόματα των συνενόχων. Μπορούν να καλύπτουν ο ένας τον άλλον στη συζήτηση χωρίς να πιαστούν.
+1434|Αν κανένας από τους συνενόχους δεν αποκαλυφθεί, ο καθένας παίρνει +1 πάνω από τους συνηθισμένους πόντους του.
+1435|Ο συνένοχός σου
+1436|Οι συνένοχοί σου
+1437|Στην ίδια πλευρά με σένα. Καλύψτε ο ένας τον άλλον χωρίς να πιαστείτε: αν κανείς σας δεν αποκαλυφθεί, +1 ο καθένας.
+1438|Ώρα για απαντήσεις. {name}, σειρά σου.
+1439|{name}, σειρά σου.
+1440|Τέλος του γύρου. Ποιος είναι ο ασθενής μηδέν;
+1441|Όλοι κλείστε τα μάτια. Ασθενή μηδέν, άνοιξε τα μάτια και πάρε το κινητό.
+1442|Ασθενή μηδέν, άφησε το κινητό και κλείσε τα μάτια.
+1443|Όλοι ανοίξτε τα μάτια. Ο καθένας θα ξαναδεί την κάρτα του.
+1444|Τέλος χρόνου. Πάμε στην ψηφοφορία.
+1445|Δέκα δευτερόλεπτα ακόμα.
+1446|Συζήτηση! Βρείτε ποιος ήταν εκτός θέματος.
+1447|Σειρά σου να ψηφίσεις: ποιος ήταν εκτός θέματος;
+1448|Δώσε το κινητό στον/στην {name} για να ψηφίσει.
+1449|Η ομάδα κατηγόρησε: {names}.
+1450|Κανείς δεν κατηγορείται.
+1451|Οι συνένοχοι {names} δεν αποκαλύφθηκαν ποτέ (+1 ο καθένας).
+1452|Οι συνένοχοι {names} πιάστηκαν.
+1453|συνένοχοι
+1454|Από {n} παίκτες.
+1455|Ανενεργό: πρόσθεσε τουλάχιστον δύο παρείσακτους με ρόλο για να γνωρίζονται.
+1456|Οι παρείσακτοι με ρόλο γνωρίζονται από την αρχή και μπορούν να καλύπτουν ο ένας τον άλλον, σαν λυκάνθρωποι.
+1457|Σύντομα σε αυτή τη γλώσσα
+1458|{n} ακόμα
+1459|Αυτό το πακέτο δεν έχει μεταφραστεί ακόμα σε αυτή τη γλώσσα. Έρχεται σύντομα.
+1460|Συνένοχοι παρείσακτοι: γνωρίζονται και καλύπτουν ο ένας τον άλλον
+1461|+1: κανένας συνένοχος δεν αποκαλύφθηκε
+1462|Αλλαγή ερώτησης
+1463|Να αλλάξει η ερώτηση;
+1464|Όλοι παίρνουν νέα ερώτηση. Ίδιοι παίκτες, ίδιοι κανόνες: απλώς δώστε ξανά το κινητό γύρω-γύρω.
+1465|Νέα ερώτηση
+1466|Νέα ερώτηση! Δώστε ξανά το κινητό γύρω-γύρω.
+1467|Απάντηση
+1468|Αλλαγή γλώσσας
+1469|Καψούρες, ραντεβού και εξομολογήσεις. Μόνο για ενήλικες.
+1470|Χρήμα & ψώνια
+1471|Εκπτώσεις, προϋπολογισμοί και παρορμητικές αγορές.
+1472|Ψυχολογία & προσωπικότητα
+1473|Συνήθειες, όρια και μικρές ιδιοτροπίες.
+1474|Η ζωή στο ζευγάρι, οι τελετουργίες και οι καβγάδες της.
+1475|Κομμωτήριο, στιλ και μπάνιο.
+1476|Μικρά ψέματα και μεγάλες δικαιολογίες.
+1477|Πάρτι, κολλητοί και εξομολογήσεις.
+1478|Μαγείρεμα, τσιμπολόγημα, εστιατόρια και σερβιτόροι.
+1479|Ταινίες, σειρές, ποπ κουλτούρα και playlist.
+1480|Κονσόλες, εφαρμογές, μπαταρία και ειδοποιήσεις.
+1481|Βαλίτσες, τρένα, μετρό και μεγάλες πόλεις.
+1482|Καθαρός αέρας, κήποι και κατοικίδια.
+1483|Οικογενειακά τραπέζια, παιδικές αναμνήσεις και νοσταλγία.
+1484|Χαρτιά, γραφειοκρατία και καθημερινοί μπελάδες.
+1485|Εκπτώσεις, προϋπολογισμοί, πολυτελή ξενοδοχεία και ζωή των ονείρων.
+1486|Η ζωή στο ζευγάρι, ραντεβού και γάμοι.
+1487|Ιδιοτροπίες, φόβοι και στοιχεία χαρακτήρα.
+1488|Γενέθλια, γιορτές και εκπλήξεις.
+1489|Διαλείμματα, μαθήματα, εξετάσεις και φοιτητική ζωή.
+1490|Υπερδυνάμεις, ζωές των ονείρων και αδύνατες επιλογές.
+1491|Πακέτο Οικογένεια
+1492|Όλα τα πακέτα για να παίξετε οικογενειακά, μαζί με τους εφήβους, και τα θέματα που έρχονται.
+1493|Πακέτο Φίλοι
+1494|Όλα τα πακέτα για βραδιές με φίλους, και τα θέματα που έρχονται.
+1495|Πακέτο Ενήλικες (18+)
+1496|Τα 4 πακέτα μόνο για ενήλικες: δουλειά, ζωή ενηλίκων, ζευγάρι και Πικάντικο.
+1497|Πακέτα ανά κοινό
+1498|Όλα τα πακέτα για ένα κοινό, φθηνότερα από το να τα αγοράσεις ένα-ένα.
+1499|Παίζει κάποιος κάτω των 18;
+1500|Τα πακέτα και οι ερωτήσεις για ενήλικες κρύβονται.

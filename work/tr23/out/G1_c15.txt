@@ -1,0 +1,404 @@
+@ca
+1401|Gelats, platges i nits llargues.
+1402|Agendes noves i bons propòsits.
+1403|Esquí, xocolata i matinades al llit.
+1404|de {from} a {to}
+1405|{a} i {b}
+1406|Les teves pròpies parelles.
+1407|L’Oracle necessita preguntes amb respostes d’exemple: afegeix el pack Clàssic (gratuït).
+1408|No hi ha preguntes disponibles amb aquests packs i aquest nivell. Afegeix un pack o canvia la dificultat.
+1409|No hi ha cap sessió Supervivència en curs.
+1410|Cada pregunta ha de tenir almenys 8 caràcters.
+1411|140 caràcters com a màxim per pregunta.
+1412|Acaba cada pregunta amb un signe d’interrogació.
+1413|Les dues preguntes són idèntiques: canvia almenys un detall.
+1414|Aquesta parella ja existeix.
+1415|Preguntes aviat en aquest idioma
+1416|Aquest navegador no té síntesi de veu, així que la veu queda en silenci.
+1417|Aquest telèfon no té cap veu instal·lada per a aquest idioma, així que la veu queda en silenci. Pots afegir-ne una a la configuració del telèfon (síntesi de veu).
+1418|Fa servir la veu integrada del telèfon, sense connexió a internet.
+1419|Veu del presentador
+1420|Llegir les instruccions en veu alta
+1421|«Passa el mòbil a la Léa», «Tothom tanca els ulls», «Fi del debat»… Mai el contingut d’una carta ni d’un vot.
+1422|Velocitat
+1423|Lenta
+1424|Ràpida
+1425|Velocitat de la veu
+1426|Provar la veu
+1427|Léa
+1428|Passa el mòbil a {name}.
+1429|La síntesi de veu no està disponible en aquest dispositiu.
+1430|Veu del presentador: el telèfon pot llegir les instruccions en veu alta («Passa el mòbil a la Léa», «Tothom tanca els ulls»…). Mai el contingut d’una carta ni d’un vot. Es configura a Ajustos.
+1431|Intrusos còmplices
+1432|A partir de 7 jugadors, amb almenys dos intrusos amb rol.
+1433|Els intrusos amb rol (Impostor, Traïdor, Il·lusionista, Oracle) es coneixen des del principi: la seva carta mostra el nom dels còmplices. Es poden cobrir durant el debat sense que els enxampin.
+1434|Si cap dels còmplices no és desemmascarat, cadascun guanya +1 a més dels seus punts habituals.
+1435|El teu còmplice
+1436|Els teus còmplices
+1437|Del mateix bàndol que tu. Cobriu-vos sense que us enxampin: si cap de vosaltres no és desemmascarat, +1 cadascú.
+1438|Hora de les respostes. {name}, et toca.
+1439|{name}, et toca.
+1440|Fi de la ronda. Qui és el pacient zero?
+1441|Tothom tanca els ulls. Pacient zero, obre els ulls i agafa el mòbil.
+1442|Pacient zero, deixa el mòbil i tanca els ulls.
+1443|Tothom obre els ulls. Cadascú tornarà a mirar la seva carta.
+1444|S’ha acabat el temps. Passem al vot.
+1445|Queden deu segons.
+1446|Debat! Descobriu qui anava fora de tema.
+1447|Et toca votar: qui anava fora de tema?
+1448|Passa el mòbil a {name} perquè voti.
+1449|El grup ha acusat {names}.
+1450|No s’acusa ningú.
+1451|Els còmplices {names} no han estat mai desemmascarats (+1 cadascú).
+1452|Els còmplices {names} han estat enxampats.
+1453|còmplices
+1454|A partir de {n} jugadors.
+1455|Inactiu: afegeix almenys dos intrusos amb rol perquè es puguin conèixer.
+1456|Els intrusos amb rol es coneixen des del principi i es poden cobrir, com els homes llop.
+1457|Aviat en aquest idioma
+1458|{n} més
+1459|Aquest pack encara no està traduït a aquest idioma. Arribarà aviat.
+1460|Intrusos còmplices: es coneixen i es cobreixen
+1461|+1: cap còmplice desemmascarat
+1462|Canviar la pregunta
+1463|Vols canviar la pregunta?
+1464|Tothom rep una pregunta nova. Mateixos jugadors, mateixes regles: només cal tornar a passar el mòbil.
+1465|Nova pregunta
+1466|Nova pregunta! Torneu a passar el mòbil.
+1467|Resposta
+1468|Canviar d’idioma
+1469|Crush, cites i confidències. Només per a adults.
+1470|Diners i compres
+1471|Rebaixes, pressupostos i compres impulsives.
+1472|Psicologia i personalitat
+1473|Hàbits, límits i petites manies.
+1474|La vida en parella, els seus rituals i les seves baralles.
+1475|Perruqueria, estil i el bany.
+1476|Petites mentides i grans excuses.
+1477|Festes, amics i confidències.
+1478|Cuina, piscolabis, restaurants i cambrers.
+1479|Pel·lis, sèries, cultura pop i llistes de reproducció.
+1480|Consoles, apps, bateria i notificacions.
+1481|Maletes, trens, metro i grans ciutats.
+1482|Aire lliure, jardins i animals de companyia.
+1483|Àpats familiars, records d’infantesa i nostàlgia.
+1484|Paperassa, tràmits i maldecaps quotidians.
+1485|Rebaixes, pressupostos, hotels de luxe i vida de somni.
+1486|La vida en parella, cites i casaments.
+1487|Manies, pors i trets de personalitat.
+1488|Aniversaris, celebracions i sorpreses.
+1489|Esbarjo, classes, exàmens i vida d’estudiant.
+1490|Superpoders, vides de somni i eleccions impossibles.
+1491|Pack Família
+1492|Tots els packs per jugar en família, adolescents inclosos, i els temes que vindran.
+1493|Pack Amics
+1494|Tots els packs per a les nits amb amics, i els temes que vindran.
+1495|Pack Adults (18+)
+1496|Els 4 packs només per a adults: feina, vida adulta, parella i Picant.
+1497|Packs per públic
+1498|Tots els packs d’un públic, més barat que comprar-los un a un.
+1499|Hi juga algun menor de 18 anys?
+1500|Els packs i les preguntes per a adults queden amagats.
+@ro
+1401|Înghețată, plaje și nopți târzii.
+1402|Agende noi și rezoluții bune.
+1403|Schi, ciocolată și dormit până târziu.
+1404|de la {from} la {to}
+1405|{a} și {b}
+1406|Perechile tale.
+1407|Oracolul are nevoie de întrebări cu exemple de răspuns: adaugă pachetul Clasic (gratuit).
+1408|Nicio întrebare disponibilă cu aceste pachete și acest nivel. Adaugă un pachet sau schimbă dificultatea.
+1409|Nicio sesiune Supraviețuire în desfășurare.
+1410|Fiecare întrebare trebuie să aibă cel puțin 8 caractere.
+1411|Maximum 140 de caractere pe întrebare.
+1412|Încheie fiecare întrebare cu semnul întrebării.
+1413|Cele două întrebări sunt identice: schimbă cel puțin un detaliu.
+1414|Perechea asta există deja.
+1415|Întrebări în curând în această limbă
+1416|Acest browser nu are sinteză vocală, așa că vocea rămâne mută.
+1417|Pe acest telefon nu e instalată nicio voce pentru această limbă, așa că vocea rămâne mută. Poți adăuga una din setările telefonului (sinteză vocală).
+1418|Folosește vocea integrată a telefonului, fără internet.
+1419|Vocea prezentatorului
+1420|Citește instrucțiunile cu voce tare
+1421|„Dă telefonul lui Léa”, „Toată lumea închide ochii”, „Gata dezbaterea”… Niciodată conținutul unei cărți sau al unui vot.
+1422|Viteză
+1423|Lentă
+1424|Rapidă
+1425|Viteza vocii
+1426|Testează vocea
+1427|Léa
+1428|Dă telefonul lui {name}.
+1429|Sinteza vocală nu e disponibilă pe acest dispozitiv.
+1430|Vocea prezentatorului: telefonul poate citi instrucțiunile cu voce tare („Dă telefonul lui Léa”, „Toată lumea închide ochii”…). Niciodată conținutul unei cărți sau al unui vot. Se setează din Setări.
+1431|Intruși complici
+1432|De la 7 jucători, cu cel puțin doi intruși cu rol.
+1433|Intrușii cu rol (Impostor, Trădător, Iluzionist, Oracol) se cunosc de la început: cartea lor arată numele complicilor. Se pot acoperi unii pe alții în dezbatere fără să fie prinși.
+1434|Dacă niciunul dintre complici nu e demascat, fiecare primește +1 pe lângă punctele obișnuite.
+1435|Complicele tău
+1436|Complicii tăi
+1437|Din aceeași tabără ca tine. Acoperiți-vă fără să fiți prinși: dacă niciunul nu e demascat, +1 fiecare.
+1438|E timpul răspunsurilor. {name}, e rândul tău.
+1439|{name}, e rândul tău.
+1440|Sfârșitul rundei. Cine e pacientul zero?
+1441|Toată lumea închide ochii. Pacientul zero, deschide ochii și ia telefonul.
+1442|Pacientul zero, lasă telefonul și închide ochii.
+1443|Toată lumea deschide ochii. Fiecare își va verifica din nou cartea.
+1444|Timpul a expirat. Trecem la vot.
+1445|Mai sunt zece secunde.
+1446|Dezbatere! Aflați cine a fost pe lângă subiect.
+1447|E rândul tău să votezi: cine a fost pe lângă subiect?
+1448|Dă telefonul lui {name} ca să voteze.
+1449|Grupul i-a acuzat pe {names}.
+1450|Nimeni nu e acuzat.
+1451|Complicii {names} n-au fost niciodată demascați (+1 fiecare).
+1452|Complicii {names} au fost prinși.
+1453|complici
+1454|De la {n} jucători.
+1455|Inactiv: adaugă cel puțin doi intruși cu rol ca să se poată cunoaște.
+1456|Intrușii cu rol se cunosc de la început și se pot acoperi unii pe alții, ca vârcolacii.
+1457|În curând în această limbă
+1458|încă {n}
+1459|Acest pachet nu e încă tradus în această limbă. Vine în curând.
+1460|Intruși complici: se cunosc și se acoperă unii pe alții
+1461|+1: niciun complice demascat
+1462|Schimbă întrebarea
+1463|Schimbi întrebarea?
+1464|Fiecare primește o întrebare nouă. Aceiași jucători, aceleași reguli: doar treceți din nou telefonul.
+1465|Întrebare nouă
+1466|Întrebare nouă! Treceți din nou telefonul.
+1467|Răspuns
+1468|Schimbă limba
+1469|Crush-uri, întâlniri și confidențe. Doar pentru adulți.
+1470|Bani & cumpărături
+1471|Reduceri, bugete și cumpărături impulsive.
+1472|Psihologie & personalitate
+1473|Obiceiuri, limite și mici ciudățenii.
+1474|Viața în doi, ritualurile și certurile ei.
+1475|Coafor, stil și baie.
+1476|Minciunele și scuze mari.
+1477|Petreceri, prieteni și confidențe.
+1478|Gătit, ronțăieli, restaurante și ospătari.
+1479|Filme, seriale, cultură pop și playlisturi.
+1480|Console, aplicații, baterie și notificări.
+1481|Valize, trenuri, metrou și orașe mari.
+1482|Aer liber, grădini și animale de companie.
+1483|Mese în familie, amintiri din copilărie și nostalgie.
+1484|Hârtii, birocrație și bătăi de cap zilnice.
+1485|Reduceri, bugete, hoteluri de lux și viața de vis.
+1486|Viața în doi, întâlniri și nunți.
+1487|Ciudățenii, frici și trăsături de personalitate.
+1488|Zile de naștere, sărbători și surprize.
+1489|Pauze, ore, examene și viață de student.
+1490|Superputeri, vieți de vis și alegeri imposibile.
+1491|Pachetul Familie
+1492|Toate pachetele de jucat în familie, inclusiv cu adolescenții, plus temele viitoare.
+1493|Pachetul Prieteni
+1494|Toate pachetele pentru serile cu prietenii, plus temele viitoare.
+1495|Pachetul Adulți (18+)
+1496|Cele 4 pachete doar pentru adulți: muncă, viață de adult, cuplu și Picant.
+1497|Pachete pe public
+1498|Toate pachetele pentru un public, mai ieftin decât cumpărate unul câte unul.
+1499|Joacă cineva sub 18 ani?
+1500|Pachetele și întrebările pentru adulți sunt ascunse.
+@cs
+1401|Zmrzlina, pláže a dlouhé večery.
+1402|Nové diáře a dobrá předsevzetí.
+1403|Lyže, čokoláda a vyspávání.
+1404|od {from} do {to}
+1405|{a} a {b}
+1406|Tvoje vlastní dvojice.
+1407|Orákulum potřebuje otázky s ukázkovými odpověďmi: přidej balíček Klasika (zdarma).
+1408|S těmito balíčky a touto úrovní nejsou k dispozici žádné otázky. Přidej balíček nebo změň obtížnost.
+1409|Neprobíhá žádná relace Přežití.
+1410|Každá otázka musí mít aspoň 8 znaků.
+1411|Nejvýš 140 znaků na otázku.
+1412|Každou otázku zakonči otazníkem.
+1413|Obě otázky jsou stejné: změň aspoň jeden detail.
+1414|Tahle dvojice už existuje.
+1415|Otázky v tomto jazyce brzy
+1416|Tento prohlížeč nemá převod textu na řeč, takže hlas zůstane zticha.
+1417|V tomto telefonu není pro tento jazyk nainstalovaný žádný hlas, takže hlas zůstane zticha. Můžeš ho přidat v nastavení telefonu (převod textu na řeč).
+1418|Používá vestavěný hlas telefonu, bez internetu.
+1419|Hlas moderátora
+1420|Číst pokyny nahlas
+1421|„Podej telefon Léa“, „Všichni zavřete oči“, „Konec debaty“… Nikdy obsah karty ani hlasování.
+1422|Rychlost
+1423|Pomalá
+1424|Rychlá
+1425|Rychlost hlasu
+1426|Vyzkoušet hlas
+1427|Léa
+1428|Podej telefon hráči {name}.
+1429|Převod textu na řeč není na tomto zařízení dostupný.
+1430|Hlas moderátora: telefon může číst pokyny nahlas („Podej telefon Léa“, „Všichni zavřete oči“…). Nikdy obsah karty ani hlasování. Nastavíš to v Nastavení.
+1431|Spřažení vetřelci
+1432|Od 7 hráčů, s aspoň dvěma vetřelci s rolí.
+1433|Vetřelci s rolí (Podvodník, Zrádce, Iluzionista, Orákulum) se znají od začátku: na kartě vidí jména svých spojenců. Mohou se v debatě krýt, aniž by je někdo prokoukl.
+1434|Pokud nikoho ze spojenců neodhalí, každý dostane +1 navíc ke svým obvyklým bodům.
+1435|Tvůj spojenec
+1436|Tví spojenci
+1437|Na stejné straně jako ty. Kryjte se, ať vás nikdo neprokoukne: pokud nikoho z vás neodhalí, každý +1.
+1438|Čas na odpovědi. {name}, jsi na řadě.
+1439|{name}, jsi na řadě.
+1440|Konec kola. Kdo je pacient nula?
+1441|Všichni zavřete oči. Pacient nula, otevři oči a vezmi si telefon.
+1442|Pacient nula, polož telefon a zavři oči.
+1443|Všichni otevřete oči. Každý se znovu podívá na svou kartu.
+1444|Čas vypršel. Jdeme hlasovat.
+1445|Zbývá deset sekund.
+1446|Debata! Zjistěte, kdo byl mimo téma.
+1447|Hlasuješ ty: kdo byl mimo téma?
+1448|Podej telefon hráči {name}, ať hlasuje.
+1449|Skupina obvinila: {names}.
+1450|Nikdo není obviněn.
+1451|Spojenci {names} nebyli nikdy odhaleni (+1 každý).
+1452|Spojenci {names} byli prokouknuti.
+1453|spojenci
+1454|Od {n} hráčů.
+1455|Neaktivní: přidej aspoň dva vetřelce s rolí, aby se mohli znát.
+1456|Vetřelci s rolí se znají od začátku a mohou se krýt, jako vlkodlaci.
+1457|V tomto jazyce brzy
+1458|a {n} další
+1459|Tento balíček ještě není přeložen do tohoto jazyka. Brzy bude.
+1460|Spřažení vetřelci: znají se a kryjí se
+1461|+1: žádný spojenec neodhalen
+1462|Změnit otázku
+1463|Změnit otázku?
+1464|Každý dostane novou otázku. Stejní hráči, stejná pravidla: stačí znovu poslat telefon dokola.
+1465|Nová otázka
+1466|Nová otázka! Pošlete telefon znovu dokola.
+1467|Odpověď
+1468|Změnit jazyk
+1469|Crushe, rande a důvěrnosti. Jen pro dospělé.
+1470|Peníze & nakupování
+1471|Slevy, rozpočty a impulzivní nákupy.
+1472|Psychologie & osobnost
+1473|Zvyky, hranice a drobné zlozvyky.
+1474|Život ve dvou, jeho rituály a hádky.
+1475|Kadeřník, styl a koupelna.
+1476|Malé lži a velké výmluvy.
+1477|Večírky, kámoši a důvěrnosti.
+1478|Vaření, mlsání, restaurace a číšníci.
+1479|Filmy, seriály, popkultura a playlisty.
+1480|Konzole, aplikace, výdrž baterie a notifikace.
+1481|Kufry, vlaky, metro a velká města.
+1482|Čerstvý vzduch, zahrady a domácí mazlíčci.
+1483|Rodinná jídla, vzpomínky na dětství a nostalgie.
+1484|Papírování, úřady a každodenní otravy.
+1485|Slevy, rozpočty, luxusní hotely a život snů.
+1486|Život ve dvou, rande a svatby.
+1487|Zlozvyky, strachy a povahové rysy.
+1488|Narozeniny, oslavy a překvapení.
+1489|Přestávky, hodiny, zkoušky a studentský život.
+1490|Superschopnosti, vysněné životy a nemožné volby.
+1491|Balíček Rodina
+1492|Všechny balíčky na hraní s rodinou, i s teenagery, plus budoucí témata.
+1493|Balíček Přátelé
+1494|Všechny balíčky na večery s přáteli, plus budoucí témata.
+1495|Balíček Dospělí (18+)
+1496|4 balíčky jen pro dospělé: práce, dospělý život, páry a Pikantní.
+1497|Balíčky podle publika
+1498|Všechny balíčky pro jedno publikum, levněji než kupovat je jednotlivě.
+1499|Hraje někdo mladší 18 let?
+1500|Balíčky a otázky pro dospělé jsou skryté.
+@da
+1401|Is, strande og lange aftener.
+1402|Nye kalendere og gode forsætter.
+1403|Ski, chokolade og lange morgener.
+1404|fra {from} til {to}
+1405|{a} og {b}
+1406|Dine egne par.
+1407|Oraklet kræver spørgsmål med eksempelsvar: tilføj pakken Klassisk (gratis).
+1408|Ingen spørgsmål tilgængelige med disse pakker og dette niveau. Tilføj en pakke, eller skift sværhedsgrad.
+1409|Ingen Overlevelse-session i gang.
+1410|Hvert spørgsmål skal være mindst 8 tegn langt.
+1411|Højst 140 tegn pr. spørgsmål.
+1412|Afslut hvert spørgsmål med et spørgsmålstegn.
+1413|De to spørgsmål er ens: ændr mindst én detalje.
+1414|Dette par findes allerede.
+1415|Spørgsmål på dette sprog kommer snart
+1416|Denne browser har ingen oplæsning, så stemmen forbliver tavs.
+1417|Der er ingen stemme til dette sprog installeret på telefonen, så stemmen forbliver tavs. Du kan tilføje en i telefonens indstillinger (tekst til tale).
+1418|Bruger telefonens indbyggede stemme, uden internet.
+1419|Værtens stemme
+1420|Læs instruktioner højt
+1421|„Giv telefonen til Léa“, „Alle lukker øjnene“, „Debatten er slut“… Aldrig indholdet af et kort eller en afstemning.
+1422|Hastighed
+1423|Langsom
+1424|Hurtig
+1425|Stemmens hastighed
+1426|Test stemmen
+1427|Léa
+1428|Giv telefonen til {name}.
+1429|Oplæsning er ikke tilgængelig på denne enhed.
+1430|Værtens stemme: telefonen kan læse instruktionerne højt („Giv telefonen til Léa“, „Alle lukker øjnene“…). Aldrig indholdet af et kort eller en afstemning. Indstilles under Indstillinger.
+1431|Medskyldige ubudne
+1432|Fra 7 spillere, med mindst to ubudne med rolle.
+1433|De ubudne med rolle (Bedrager, Forræder, Illusionist, Orakel) kender hinanden fra start: deres kort viser de medskyldiges navne. De kan dække over hinanden i debatten uden at blive opdaget.
+1434|Hvis ingen af de medskyldige bliver afsløret, får hver +1 oven i deres sædvanlige point.
+1435|Din medskyldige
+1436|Dine medskyldige
+1437|Samme side som dig. Dæk over hinanden uden at blive opdaget: hvis ingen af jer bliver afsløret, +1 hver.
+1438|Tid til svar. {name}, det er din tur.
+1439|{name}, din tur.
+1440|Rundens slut. Hvem er patient nul?
+1441|Alle lukker øjnene. Patient nul, åbn øjnene, og tag telefonen.
+1442|Patient nul, læg telefonen, og luk øjnene.
+1443|Alle åbner øjnene. I tjekker hver især jeres kort igen.
+1444|Tiden er gået. Videre til afstemningen.
+1445|Ti sekunder tilbage.
+1446|Debat! Find ud af, hvem der var ved siden af.
+1447|Din tur til at stemme: hvem var ved siden af?
+1448|Giv telefonen til {name}, så vedkommende kan stemme.
+1449|Gruppen anklagede {names}.
+1450|Ingen bliver anklaget.
+1451|De medskyldige {names} blev aldrig afsløret (+1 hver).
+1452|De medskyldige {names} blev opdaget.
+1453|medskyldige
+1454|Fra {n} spillere.
+1455|Inaktiv: tilføj mindst to ubudne med rolle, så de kan kende hinanden.
+1456|Ubudne med rolle kender hinanden fra start og kan dække over hinanden, ligesom varulve.
+1457|Kommer snart på dette sprog
+1458|{n} mere
+1459|Denne pakke er endnu ikke oversat til dette sprog. Den kommer snart.
+1460|Medskyldige ubudne: de kender hinanden og dækker over hinanden
+1461|+1: ingen medskyldig afsløret
+1462|Skift spørgsmål
+1463|Skifte spørgsmålet?
+1464|Alle får et nyt spørgsmål. Samme spillere, samme regler: send bare telefonen rundt igen.
+1465|Nyt spørgsmål
+1466|Nyt spørgsmål! Send telefonen rundt igen.
+1467|Svar
+1468|Skift sprog
+1469|Crushes, dates og fortrolige tilståelser. Kun for voksne.
+1470|Penge & shopping
+1471|Udsalg, budgetter og impulskøb.
+1472|Psykologi & personlighed
+1473|Vaner, grænser og små særheder.
+1474|Livet i parforhold, dets ritualer og skænderier.
+1475|Frisør, stil og badeværelset.
+1476|Små løgne og store undskyldninger.
+1477|Fester, venner og fortroligheder.
+1478|Madlavning, snacks, restauranter og tjenere.
+1479|Film, serier, popkultur og playlister.
+1480|Konsoller, apps, batteritid og notifikationer.
+1481|Kufferter, tog, metro og storbyer.
+1482|Frisk luft, haver og kæledyr.
+1483|Familiemåltider, barndomsminder og nostalgi.
+1484|Papirarbejde, bureaukrati og hverdagens bøvl.
+1485|Udsalg, budgetter, luksushoteller og drømmeliv.
+1486|Livet i parforhold, dates og bryllupper.
+1487|Særheder, frygt og personlighedstræk.
+1488|Fødselsdage, fester og overraskelser.
+1489|Frikvarterer, timer, eksamener og studieliv.
+1490|Superkræfter, drømmeliv og umulige valg.
+1491|Familiepakken
+1492|Alle pakkerne til at spille med familien, teenagere inklusive, plus de kommende temaer.
+1493|Vennepakken
+1494|Alle pakkerne til aftener med venner, plus de kommende temaer.
+1495|Voksenpakken (18+)
+1496|De 4 pakker kun for voksne: arbejde, voksenliv, par og Krydret.
+1497|Pakker efter publikum
+1498|Alle pakkerne til ét publikum, billigere end at købe dem enkeltvis.
+1499|Spiller der nogen under 18?
+1500|Voksenpakker og -spørgsmål er skjult.

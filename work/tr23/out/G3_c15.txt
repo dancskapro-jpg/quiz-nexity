@@ -1,0 +1,404 @@
+@bg
+1401|Сладолед, плажове и късни вечери.
+1402|Нови тефтери и добри намерения.
+1403|Ски, шоколад и излежаване.
+1404|от {from} до {to}
+1405|{a} и {b}
+1406|Твоите собствени двойки.
+1407|Оракулът изисква въпроси с примерни отговори: добави пакета „Класика“ (безплатен).
+1408|Няма налични въпроси с тези пакети и това ниво. Добави пакет или смени трудността.
+1409|Няма текуща сесия „Оцеляване“.
+1410|Всеки въпрос трябва да е поне 8 знака.
+1411|Най-много 140 знака на въпрос.
+1412|Завършвай всеки въпрос с въпросителен знак.
+1413|Двата въпроса са еднакви: промени поне един детайл.
+1414|Тази двойка вече съществува.
+1415|Въпроси на този език – скоро
+1416|Този браузър няма синтез на реч, затова гласът мълчи.
+1417|На този телефон няма инсталиран глас за този език, затова гласът мълчи. Можеш да добавиш такъв от настройките на телефона (текст към реч).
+1418|Използва вградения глас на телефона, без интернет.
+1419|Глас на водещия
+1420|Чети инструкциите на глас
+1421|„Подай телефона на Леа“, „Всички затварят очи“, „Край на спора“… Никога съдържанието на карта или на гласуване.
+1422|Скорост
+1423|Бавно
+1424|Бързо
+1425|Скорост на гласа
+1426|Пробвай гласа
+1427|Леа
+1428|Подай телефона на {name}.
+1429|Синтезът на реч не е достъпен на това устройство.
+1430|Глас на водещия: телефонът може да чете инструкциите на глас („Подай телефона на Леа“, „Всички затварят очи“…). Никога съдържанието на карта или на гласуване. Настройва се в Настройки.
+1431|Съучастници натрапници
+1432|От 7 играчи, с поне двама натрапници с роля.
+1433|Натрапниците с роля (Самозванец, Предател, Илюзионист, Оракул) се познават от самото начало: картата им показва имената на съучастниците. Могат да се прикриват по време на спора, без да ги хванат.
+1434|Ако никой от съучастниците не бъде разкрит, всеки получава +1 над обичайните си точки.
+1435|Твоят съучастник
+1436|Твоите съучастници
+1437|На твоята страна. Прикривайте се, без да ви хванат: ако никой от вас не бъде разкрит, по +1 на всеки.
+1438|Време за отговори. {name}, твой ред е.
+1439|{name}, твой ред е.
+1440|Край на рунда. Кой е нулевият пациент?
+1441|Всички затварят очи. Нулев пациент, отвори очи и вземи телефона.
+1442|Нулев пациент, остави телефона и затвори очи.
+1443|Всички отварят очи. Всеки ще погледне картата си отново.
+1444|Времето изтече. Минаваме към гласуването.
+1445|Остават десет секунди.
+1446|Спор! Разберете кой е бил извън темата.
+1447|Твой ред да гласуваш: кой беше извън темата?
+1448|Подай телефона на {name}, за да гласува.
+1449|Групата обвини {names}.
+1450|Никой не е обвинен.
+1451|Съучастниците {names} така и не бяха разкрити (+1 за всеки).
+1452|Съучастниците {names} бяха хванати.
+1453|съучастници
+1454|От {n} играчи.
+1455|Неактивно: добави поне двама натрапници с роля, за да могат да се познават.
+1456|Натрапниците с роля се познават от самото начало и могат да се прикриват, като върколаците.
+1457|Скоро на този език
+1458|още {n}
+1459|Този пакет още не е преведен на този език. Идва скоро.
+1460|Съучастници натрапници: познават се и се прикриват
+1461|+1: нито един съучастник не е разкрит
+1462|Смени въпроса
+1463|Да сменим ли въпроса?
+1464|Всеки получава нов въпрос. Същите играчи, същите правила: просто подайте телефона отново.
+1465|Нов въпрос
+1466|Нов въпрос! Подайте телефона отново.
+1467|Отговор
+1468|Смени езика
+1469|Тръпки, срещи и признания. Само за възрастни.
+1470|Пари и пазаруване
+1471|Намаления, бюджети и импулсивни покупки.
+1472|Психология и личност
+1473|Навици, граници и малки странности.
+1474|Животът във двойка, ритуалите и караниците ѝ.
+1475|Фризьор, стил и баня.
+1476|Малки лъжи и големи оправдания.
+1477|Купони, приятели и признания.
+1478|Готвене, хапване, ресторанти и сервитьори.
+1479|Филми, сериали, поп култура и плейлисти.
+1480|Конзоли, приложения, батерия и известия.
+1481|Куфари, влакове, метро и големи градове.
+1482|Чист въздух, градини и домашни любимци.
+1483|Семейни трапези, детски спомени и носталгия.
+1484|Документи, администрация и ежедневни главоболия.
+1485|Намаления, бюджети, луксозни хотели и мечтан живот.
+1486|Животът във двойка, срещи и сватби.
+1487|Странности, страхове и черти на характера.
+1488|Рождени дни, празненства и изненади.
+1489|Междучасия, часове, изпити и студентски живот.
+1490|Суперсили, мечтани животи и невъзможни избори.
+1491|Пакет „Семейство“
+1492|Всички пакети за игра със семейството, включително с тийнейджърите, плюс бъдещите теми.
+1493|Пакет „Приятели“
+1494|Всички пакети за вечери с приятели, плюс бъдещите теми.
+1495|Пакет „Възрастни“ (18+)
+1496|4-те пакета само за възрастни: работа, живот на възрастен, двойка и Пикантно.
+1497|Пакети по публика
+1498|Всички пакети за една публика, по-евтино, отколкото поотделно.
+1499|Играе ли някой под 18 години?
+1500|Пакетите и въпросите за възрастни са скрити.
+@he
+1401|גלידות, חופים ולילות ארוכים.
+1402|יומנים חדשים והחלטות טובות.
+1403|סקי, שוקולד והתבטלות במיטה.
+1404|מ־{from} עד {to}
+1405|{a} ו{b}
+1406|הזוגות שלך.
+1407|האורקל דורש שאלות עם תשובות לדוגמה: הוסיפו את חבילת קלאסי (בחינם).
+1408|אין שאלות זמינות עם החבילות והרמה האלה. הוסיפו חבילה או שנו את רמת הקושי.
+1409|אין סשן הישרדות פעיל.
+1410|כל שאלה צריכה להיות באורך 8 תווים לפחות.
+1411|עד 140 תווים לשאלה.
+1412|סיימו כל שאלה בסימן שאלה.
+1413|שתי השאלות זהות: שנו לפחות פרט אחד.
+1414|הזוג הזה כבר קיים.
+1415|שאלות בשפה הזאת בקרוב
+1416|בדפדפן הזה אין הקראה, ולכן הקול נשאר שקט.
+1417|בטלפון הזה לא מותקן קול לשפה הזאת, ולכן הקול נשאר שקט. אפשר להוסיף קול בהגדרות הטלפון (המרת טקסט לדיבור).
+1418|משתמש בקול המובנה של הטלפון, בלי אינטרנט.
+1419|קול המנחה
+1420|הקראת ההוראות בקול
+1421|„העבירו את הטלפון ללאה”, „כולם עוצמים עיניים”, „הדיון נגמר”… אף פעם לא תוכן של קלף או של הצבעה.
+1422|מהירות
+1423|איטית
+1424|מהירה
+1425|מהירות הקול
+1426|לבדוק את הקול
+1427|לאה
+1428|העבירו את הטלפון ל־{name}.
+1429|הקראה לא זמינה במכשיר הזה.
+1430|קול המנחה: הטלפון יכול להקריא את ההוראות („העבירו את הטלפון ללאה”, „כולם עוצמים עיניים”…). אף פעם לא תוכן של קלף או של הצבעה. מגדירים בהגדרות.
+1431|פולשים שותפים
+1432|מ־7 שחקנים, עם לפחות שני פולשים עם תפקיד.
+1433|פולשים עם תפקיד (מתחזה, בוגד, קוסם, אורקל) מכירים זה את זה מההתחלה: בקלף שלהם מופיעים שמות השותפים. הם יכולים לחפות זה על זה בדיון בלי להיתפס.
+1434|אם אף אחד מהשותפים לא נחשף, כל אחד מקבל +1 מעבר לנקודות הרגילות.
+1435|השותף שלך
+1436|השותפים שלך
+1437|באותו צד כמוך. חפו זה על זה בלי להיתפס: אם אף אחד מכם לא נחשף, +1 לכל אחד.
+1438|זמן התשובות. {name}, תורך.
+1439|{name}, תורך.
+1440|סוף הסיבוב. מי חולה אפס?
+1441|כולם עוצמים עיניים. חולה אפס, פקח את העיניים וקח את הטלפון.
+1442|חולה אפס, הנח את הטלפון ועצום עיניים.
+1443|כולם פוקחים עיניים. כל אחד יבדוק שוב את הקלף שלו.
+1444|הזמן נגמר. עוברים להצבעה.
+1445|נשארו עשר שניות.
+1446|דיון! גלו מי היה מחוץ לנושא.
+1447|תורך להצביע: מי היה מחוץ לנושא?
+1448|העבירו את הטלפון ל־{name} כדי להצביע.
+1449|הקבוצה האשימה את {names}.
+1450|אף אחד לא מואשם.
+1451|השותפים {names} לא נחשפו אף פעם (+1 לכל אחד).
+1452|השותפים {names} נתפסו.
+1453|שותפים
+1454|מ־{n} שחקנים.
+1455|לא פעיל: הוסיפו לפחות שני פולשים עם תפקיד כדי שיכירו זה את זה.
+1456|פולשים עם תפקיד מכירים זה את זה מההתחלה ויכולים לחפות זה על זה, כמו אנשי זאב.
+1457|בקרוב בשפה הזאת
+1458|עוד {n}
+1459|החבילה הזאת עדיין לא תורגמה לשפה הזאת. היא תגיע בקרוב.
+1460|פולשים שותפים: מכירים זה את זה ומחפים זה על זה
+1461|+1: אף שותף לא נחשף
+1462|החלפת שאלה
+1463|להחליף את השאלה?
+1464|כל אחד מקבל שאלה חדשה. אותם שחקנים, אותם חוקים: פשוט מעבירים שוב את הטלפון.
+1465|שאלה חדשה
+1466|שאלה חדשה! העבירו שוב את הטלפון.
+1467|תשובה
+1468|החלפת שפה
+1469|קראשים, דייטים ווידויים. למבוגרים בלבד.
+1470|כסף וקניות
+1471|מבצעים, תקציבים וקניות אימפולסיביות.
+1472|פסיכולוגיה ואישיות
+1473|הרגלים, גבולות ושיגעונות קטנים.
+1474|החיים בזוג, הטקסים והריבים.
+1475|מספרה, סטייל וחדר האמבטיה.
+1476|שקרים קטנים ותירוצים גדולים.
+1477|מסיבות, חברים ווידויים.
+1478|בישול, נשנושים, מסעדות ומלצרים.
+1479|סרטים, סדרות, תרבות פופ ופלייליסטים.
+1480|קונסולות, אפליקציות, סוללה והתראות.
+1481|מזוודות, רכבות, רכבת תחתית וערים גדולות.
+1482|אוויר צח, גינות וחיות מחמד.
+1483|ארוחות משפחתיות, זיכרונות ילדות ונוסטלגיה.
+1484|ניירת, בירוקרטיה וכאבי ראש יומיומיים.
+1485|מבצעים, תקציבים, מלונות יוקרה וחיי חלומות.
+1486|החיים בזוג, דייטים וחתונות.
+1487|שיגעונות, פחדים ותכונות אופי.
+1488|ימי הולדת, חגיגות והפתעות.
+1489|הפסקות, שיעורים, מבחנים וחיי סטודנטים.
+1490|כוחות על, חיי חלומות ובחירות בלתי אפשריות.
+1491|חבילת משפחה
+1492|כל החבילות לשחק עם המשפחה, כולל בני נוער, ועוד הנושאים שיגיעו.
+1493|חבילת חברים
+1494|כל החבילות לערבים עם חברים, ועוד הנושאים שיגיעו.
+1495|חבילת מבוגרים (18+)
+1496|4 החבילות למבוגרים בלבד: עבודה, חיי מבוגרים, זוגיות ופיקנטי.
+1497|חבילות לפי קהל
+1498|כל החבילות לקהל אחד, בזול יותר מאשר לקנות אחת אחת.
+1499|משחק מישהו מתחת לגיל 18?
+1500|החבילות והשאלות למבוגרים מוסתרות.
+@sq
+1401|Akullore, plazhe dhe net të vona.
+1402|Axhenda të reja dhe vendime të mira.
+1403|Ski, çokollatë dhe gjumë deri vonë.
+1404|nga {from} deri në {to}
+1405|{a} dhe {b}
+1406|Çiftet e tua.
+1407|Orakulli kërkon pyetje me shembuj përgjigjesh: shto paketën Klasike (falas).
+1408|S’ka pyetje të disponueshme me këto paketa dhe këtë nivel. Shto një paketë ose ndrysho vështirësinë.
+1409|S’ka asnjë seancë Mbijetesë në vazhdim.
+1410|Çdo pyetje duhet të ketë të paktën 8 karaktere.
+1411|Maksimumi 140 karaktere për pyetje.
+1412|Mbyll çdo pyetje me pikëpyetje.
+1413|Dy pyetjet janë identike: ndrysho të paktën një detaj.
+1414|Ky çift ekziston tashmë.
+1415|Pyetje në këtë gjuhë së shpejti
+1416|Ky shfletues nuk ka sintezë zëri, ndaj zëri mbetet i heshtur.
+1417|Në këtë telefon s’ka asnjë zë të instaluar për këtë gjuhë, ndaj zëri mbetet i heshtur. Mund të shtosh një te cilësimet e telefonit (tekst në të folur).
+1418|Përdor zërin e integruar të telefonit, pa internet.
+1419|Zëri i prezantuesit
+1420|Lexo udhëzimet me zë
+1421|„Jepja telefonin Léas”, „Të gjithë mbyllni sytë”, „Mbaroi debati”… Kurrë përmbajtjen e një letre ose të një votimi.
+1422|Shpejtësia
+1423|E ngadaltë
+1424|E shpejtë
+1425|Shpejtësia e zërit
+1426|Provo zërin
+1427|Léa
+1428|Jepja telefonin {name}.
+1429|Sinteza e zërit nuk është e disponueshme në këtë pajisje.
+1430|Zëri i prezantuesit: telefoni mund t’i lexojë udhëzimet me zë („Jepja telefonin Léas”, „Të gjithë mbyllni sytë”…). Kurrë përmbajtjen e një letre ose të një votimi. Rregullohet te Cilësimet.
+1431|Ndërhyrës bashkëpunëtorë
+1432|Nga 7 lojtarë, me të paktën dy ndërhyrës me rol.
+1433|Ndërhyrësit me rol (Mashtrues, Tradhtar, Iluzionist, Orakull) njihen që në fillim: letra e tyre tregon emrat e bashkëpunëtorëve. Mund ta mbulojnë njëri-tjetrin gjatë debatit pa u kapur.
+1434|Nëse asnjë nga bashkëpunëtorët nuk demaskohet, secili merr +1 mbi pikët e zakonshme.
+1435|Bashkëpunëtori yt
+1436|Bashkëpunëtorët e tu
+1437|Në të njëjtin kamp me ty. Mbuloni njëri-tjetrin pa u kapur: nëse asnjëri nga ju nuk demaskohet, +1 secili.
+1438|Koha për përgjigjet. {name}, e ke radhën.
+1439|{name}, e ke radhën.
+1440|Fundi i raundit. Kush është pacienti zero?
+1441|Të gjithë mbyllni sytë. Pacienti zero, hap sytë dhe merr telefonin.
+1442|Pacienti zero, lëre telefonin dhe mbyll sytë.
+1443|Të gjithë hapni sytë. Secili do ta shohë sërish letrën e vet.
+1444|Koha mbaroi. Kalojmë te votimi.
+1445|Kanë mbetur dhjetë sekonda.
+1446|Debat! Zbuloni kush ishte jashtë teme.
+1447|Radha jote të votosh: kush ishte jashtë teme?
+1448|Jepja telefonin {name} që të votojë.
+1449|Grupi akuzoi {names}.
+1450|Askush nuk akuzohet.
+1451|Bashkëpunëtorët {names} nuk u demaskuan kurrë (+1 secili).
+1452|Bashkëpunëtorët {names} u kapën.
+1453|bashkëpunëtorë
+1454|Nga {n} lojtarë.
+1455|Joaktiv: shto të paktën dy ndërhyrës me rol që të njihen me njëri-tjetrin.
+1456|Ndërhyrësit me rol njihen që në fillim dhe mund ta mbulojnë njëri-tjetrin, si ujqit-njerëz.
+1457|Së shpejti në këtë gjuhë
+1458|edhe {n}
+1459|Kjo paketë nuk është përkthyer ende në këtë gjuhë. Vjen së shpejti.
+1460|Ndërhyrës bashkëpunëtorë: njihen dhe mbulojnë njëri-tjetrin
+1461|+1: asnjë bashkëpunëtor i demaskuar
+1462|Ndrysho pyetjen
+1463|Ta ndryshojmë pyetjen?
+1464|Secili merr një pyetje të re. Të njëjtët lojtarë, të njëjtat rregulla: thjesht kaloni sërish telefonin.
+1465|Pyetje e re
+1466|Pyetje e re! Kaloni sërish telefonin.
+1467|Përgjigje
+1468|Ndrysho gjuhën
+1469|Simpati, takime dhe rrëfime. Vetëm për të rritur.
+1470|Para & blerje
+1471|Ulje çmimesh, buxhete dhe blerje impulsive.
+1472|Psikologji & personalitet
+1473|Zakone, kufij dhe teka të vogla.
+1474|Jeta në çift, ritualet dhe grindjet e saj.
+1475|Parukeri, stil dhe banjë.
+1476|Gënjeshtra të vogla dhe justifikime të mëdha.
+1477|Festa, shokë dhe rrëfime.
+1478|Gatim, meze, restorante dhe kamerierë.
+1479|Filma, seriale, kulturë pop dhe lista këngësh.
+1480|Konsola, aplikacione, bateri dhe njoftime.
+1481|Valixhe, trena, metro dhe qytete të mëdha.
+1482|Ajër i pastër, kopshte dhe kafshë shtëpiake.
+1483|Darka familjare, kujtime fëmijërie dhe nostalgji.
+1484|Letra, burokraci dhe bezdi të përditshme.
+1485|Ulje çmimesh, buxhete, hotele luksoze dhe jetë ëndrrash.
+1486|Jeta në çift, takime dhe dasma.
+1487|Teka, frikëra dhe tipare karakteri.
+1488|Ditëlindje, festime dhe surpriza.
+1489|Pushime, mësime, provime dhe jetë studentore.
+1490|Superfuqi, jetë ëndrrash dhe zgjedhje të pamundura.
+1491|Paketa Familja
+1492|Të gjitha paketat për të luajtur në familje, përfshirë adoleshentët, plus temat që vijnë.
+1493|Paketa Shokët
+1494|Të gjitha paketat për mbrëmjet me shokët, plus temat që vijnë.
+1495|Paketa Të rriturit (18+)
+1496|4 paketat vetëm për të rritur: puna, jeta e të rriturve, çifti dhe Pikante.
+1497|Paketa sipas publikut
+1498|Të gjitha paketat për një publik, më lirë se të blera një nga një.
+1499|Luan ndonjë nën 18 vjeç?
+1500|Paketat dhe pyetjet për të rritur janë të fshehura.
+@bs
+1401|Sladoled, plaže i duge noći.
+1402|Novi rokovnici i dobre odluke.
+1403|Skijanje, čokolada i izležavanje.
+1404|od {from} do {to}
+1405|{a} i {b}
+1406|Tvoji vlastiti parovi.
+1407|Proročištu trebaju pitanja s primjerima odgovora: dodaj paket Klasično (besplatno).
+1408|Nema dostupnih pitanja s ovim paketima i ovim nivoom. Dodaj paket ili promijeni težinu.
+1409|Nema aktivne sesije Preživljavanje.
+1410|Svako pitanje mora imati bar 8 znakova.
+1411|Najviše 140 znakova po pitanju.
+1412|Završi svako pitanje upitnikom.
+1413|Oba pitanja su ista: promijeni bar jedan detalj.
+1414|Ovaj par već postoji.
+1415|Pitanja na ovom jeziku uskoro
+1416|Ovaj preglednik nema sintezu govora, pa glas ostaje nijem.
+1417|Na ovom telefonu nije instaliran glas za ovaj jezik, pa glas ostaje nijem. Možeš ga dodati u postavkama telefona (pretvaranje teksta u govor).
+1418|Koristi ugrađeni glas telefona, bez interneta.
+1419|Glas voditelja
+1420|Čitaj upute naglas
+1421|„Dodaj telefon igraču Léa“, „Svi zatvorite oči“, „Kraj rasprave“… Nikad sadržaj karte ni glasanja.
+1422|Brzina
+1423|Sporo
+1424|Brzo
+1425|Brzina glasa
+1426|Isprobaj glas
+1427|Léa
+1428|Dodaj telefon igraču {name}.
+1429|Sinteza govora nije dostupna na ovom uređaju.
+1430|Glas voditelja: telefon može čitati upute naglas („Dodaj telefon igraču Léa“, „Svi zatvorite oči“…). Nikad sadržaj karte ni glasanja. Podešava se u Postavkama.
+1431|Uljezi saučesnici
+1432|Od 7 igrača, s bar dva uljeza s ulogom.
+1433|Uljezi s ulogom (Varalica, Izdajnik, Iluzionista, Proročište) poznaju se od početka: na karti vide imena saučesnika. Mogu se pokrivati tokom rasprave, a da ih niko ne uhvati.
+1434|Ako nijedan saučesnik ne bude razotkriven, svaki dobija +1 uz uobičajene bodove.
+1435|Tvoj saučesnik
+1436|Tvoji saučesnici
+1437|Na istoj strani kao ti. Pokrivajte se, a da vas ne uhvate: ako niko od vas ne bude razotkriven, +1 svakom.
+1438|Vrijeme za odgovore. {name}, ti si na redu.
+1439|{name}, na redu si.
+1440|Kraj runde. Ko je nulti pacijent?
+1441|Svi zatvorite oči. Nulti pacijente, otvori oči i uzmi telefon.
+1442|Nulti pacijente, spusti telefon i zatvori oči.
+1443|Svi otvorite oči. Svako će ponovo pogledati svoju kartu.
+1444|Vrijeme je isteklo. Prelazimo na glasanje.
+1445|Još deset sekundi.
+1446|Rasprava! Otkrijte ko je bio mimo teme.
+1447|Ti glasaš: ko je bio mimo teme?
+1448|Dodaj telefon igraču {name} da glasa.
+1449|Grupa je optužila: {names}.
+1450|Niko nije optužen.
+1451|Saučesnici {names} nikad nisu razotkriveni (+1 svakom).
+1452|Saučesnici {names} su uhvaćeni.
+1453|saučesnici
+1454|Od {n} igrača.
+1455|Neaktivno: dodaj bar dva uljeza s ulogom da bi se mogli poznavati.
+1456|Uljezi s ulogom poznaju se od početka i mogu se pokrivati, kao vukodlaci.
+1457|Uskoro na ovom jeziku
+1458|još {n}
+1459|Ovaj paket još nije preveden na ovaj jezik. Stiže uskoro.
+1460|Uljezi saučesnici: poznaju se i pokrivaju
+1461|+1: nijedan saučesnik nije razotkriven
+1462|Promijeni pitanje
+1463|Promijeniti pitanje?
+1464|Svako dobija novo pitanje. Isti igrači, ista pravila: samo ponovo dodajte telefon u krug.
+1465|Novo pitanje
+1466|Novo pitanje! Ponovo dodajte telefon u krug.
+1467|Odgovor
+1468|Promijeni jezik
+1469|Simpatije, sastanci i ispovijesti. Samo za odrasle.
+1470|Novac i kupovina
+1471|Sniženja, budžeti i impulsivne kupovine.
+1472|Psihologija i ličnost
+1473|Navike, granice i male mušice.
+1474|Život u dvoje, njegovi rituali i svađe.
+1475|Frizer, stil i kupatilo.
+1476|Male laži i veliki izgovori.
+1477|Žurke, ekipa i ispovijesti.
+1478|Kuhanje, grickanje, restorani i konobari.
+1479|Filmovi, serije, pop kultura i plejliste.
+1480|Konzole, aplikacije, baterija i obavještenja.
+1481|Koferi, vozovi, metro i veliki gradovi.
+1482|Svjež zrak, bašte i kućni ljubimci.
+1483|Porodični ručkovi, uspomene iz djetinjstva i nostalgija.
+1484|Papirologija, birokratija i svakodnevne gnjavaže.
+1485|Sniženja, budžeti, luksuzni hoteli i život iz snova.
+1486|Život u dvoje, sastanci i vjenčanja.
+1487|Mušice, strahovi i crte ličnosti.
+1488|Rođendani, proslave i iznenađenja.
+1489|Odmori, časovi, ispiti i studentski život.
+1490|Supermoći, životi iz snova i nemogući izbori.
+1491|Paket Porodica
+1492|Svi paketi za igru s porodicom, uključujući tinejdžere, plus buduće teme.
+1493|Paket Prijatelji
+1494|Svi paketi za večeri s prijateljima, plus buduće teme.
+1495|Paket Odrasli (18+)
+1496|4 paketa samo za odrasle: posao, život odraslih, parovi i Začinjeno.
+1497|Paketi po publici
+1498|Svi paketi za jednu publiku, jeftinije nego kupovati ih pojedinačno.
+1499|Igra li neko mlađi od 18 godina?
+1500|Paketi i pitanja za odrasle su skriveni.

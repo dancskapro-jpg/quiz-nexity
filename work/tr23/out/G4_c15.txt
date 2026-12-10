@@ -1,0 +1,404 @@
+@eu
+1401|Izozkiak, hondartzak eta gau luzeak.
+1402|Agenda berriak eta asmo onak.
+1403|Eskia, txokolatea eta ohean berandu arte.
+1404|{from} – {to}
+1405|{a} eta {b}
+1406|Zure bikoteak.
+1407|Orakuluak erantzun-adibideak dituzten galderak behar ditu: gehitu Klasikoa paketea (doan).
+1408|Ez dago galderarik pakete hauekin eta maila honekin. Gehitu pakete bat edo aldatu zailtasuna.
+1409|Ez dago Biziraupena saiorik martxan.
+1410|Galdera bakoitzak gutxienez 8 karaktere izan behar ditu.
+1411|Gehienez 140 karaktere galderako.
+1412|Amaitu galdera bakoitza galdera-ikurrarekin.
+1413|Bi galderak berdinak dira: aldatu gutxienez xehetasun bat.
+1414|Bikote hau badago jada.
+1415|Hizkuntza honetako galderak laster
+1416|Nabigatzaile honek ez du ahots-sintesirik, beraz ahotsa isilik geratzen da.
+1417|Telefono honetan ez dago hizkuntza honetarako ahotsik instalatuta, beraz ahotsa isilik geratzen da. Telefonoaren ezarpenetan gehi dezakezu (testutik ahotsera).
+1418|Telefonoaren ahots integratua erabiltzen du, internetik gabe.
+1419|Aurkezlearen ahotsa
+1420|Irakurri jarraibideak ozen
+1421|«Pasa telefonoa honi: Léa», «Denok itxi begiak», «Eztabaida amaitu da»… Inoiz ez karta edo bozketa baten edukia.
+1422|Abiadura
+1423|Motela
+1424|Azkarra
+1425|Ahotsaren abiadura
+1426|Probatu ahotsa
+1427|Léa
+1428|Pasa telefonoa honi: {name}.
+1429|Ahots-sintesia ez dago erabilgarri gailu honetan.
+1430|Aurkezlearen ahotsa: telefonoak ozen irakur ditzake jarraibideak («Pasa telefonoa honi: Léa», «Denok itxi begiak»…). Inoiz ez karta edo bozketa baten edukia. Ezarpenetan konfiguratzen da.
+1431|Sartzaile konplizeak
+1432|7 jokalaritik aurrera, gutxienez rol-sartzaile birekin.
+1433|Rol-sartzaileek (Iruzurgilea, Traidorea, Ilusionista, Orakulua) hasieratik ezagutzen dute elkar: haien kartak konplizeen izenak erakusten ditu. Eztabaidan elkar estal dezakete harrapatuak izan gabe.
+1434|Konplizeetako bat ere agerian geratzen ez bada, bakoitzak +1 jasotzen du ohiko puntuez gain.
+1435|Zure konplizea
+1436|Zure konplizeak
+1437|Zure alde berean. Estali elkar harrapatuak izan gabe: zuetako inor agerian geratzen ez bada, +1 bakoitzari.
+1438|Erantzunen ordua. {name}, zure txanda.
+1439|{name}, zure txanda.
+1440|Txandaren amaiera. Nor da zero gaixoa?
+1441|Denok itxi begiak. Zero gaixoa, ireki begiak eta hartu telefonoa.
+1442|Zero gaixoa, utzi telefonoa eta itxi begiak.
+1443|Denok ireki begiak. Bakoitzak berriz begiratuko dio bere kartari.
+1444|Denbora amaitu da. Bozketara.
+1445|Hamar segundo falta dira.
+1446|Eztabaida! Asmatu nor zegoen gaiz kanpo.
+1447|Zure txanda bozkatzeko: nor zegoen gaiz kanpo?
+1448|Pasa telefonoa honi: {name}, bozka dezan.
+1449|Taldeak salatu ditu: {names}.
+1450|Inor ez da salatua.
+1451|{names} konplizeak ez dira inoiz agerian geratu (+1 bakoitzari).
+1452|{names} konplizeak harrapatu dituzte.
+1453|konplizeak
+1454|{n} jokalaritik aurrera.
+1455|Ez aktibo: gehitu gutxienez bi rol-sartzaile elkar ezagutu dezaten.
+1456|Rol-sartzaileek hasieratik ezagutzen dute elkar eta elkar estal dezakete, gizotsoek bezala.
+1457|Laster hizkuntza honetan
+1458|{n} gehiago
+1459|Pakete hau ez dago oraindik hizkuntza honetara itzulita. Laster helduko da.
+1460|Sartzaile konplizeak: elkar ezagutzen eta estaltzen dute
+1461|+1: konplizerik ez agerian
+1462|Aldatu galdera
+1463|Galdera aldatu?
+1464|Bakoitzak galdera berri bat jasotzen du. Jokalari berak, arau berak: pasa berriz telefonoa.
+1465|Galdera berria
+1466|Galdera berria! Pasa berriz telefonoa.
+1467|Erantzuna
+1468|Aldatu hizkuntza
+1469|Maitemintzeak, hitzorduak eta isilpekoak. Helduentzat soilik.
+1470|Dirua eta erosketak
+1471|Beherapenak, aurrekontuak eta bat-bateko erosketak.
+1472|Psikologia eta nortasuna
+1473|Ohiturak, mugak eta mania txikiak.
+1474|Bikote-bizitza, bere errituak eta liskarrak.
+1475|Ileapaindegia, estiloa eta bainugela.
+1476|Gezur txikiak eta aitzakia handiak.
+1477|Festak, lagunak eta isilpekoak.
+1478|Sukaldaritza, mokadutxoak, jatetxeak eta zerbitzariak.
+1479|Filmak, telesailak, pop kultura eta erreprodukzio-zerrendak.
+1480|Kontsolak, aplikazioak, bateria eta jakinarazpenak.
+1481|Maletak, trenak, metroa eta hiri handiak.
+1482|Aire librea, lorategiak eta maskotak.
+1483|Familia-bazkariak, haurtzaroko oroitzapenak eta nostalgia.
+1484|Paperak, administrazioa eta eguneroko buruhausteak.
+1485|Beherapenak, aurrekontuak, luxuzko hotelak eta ametsetako bizitza.
+1486|Bikote-bizitza, hitzorduak eta ezkontzak.
+1487|Maniak, beldurrak eta nortasun-ezaugarriak.
+1488|Urtebetetzeak, ospakizunak eta ezustekoak.
+1489|Jolastordua, eskolak, azterketak eta ikasle-bizitza.
+1490|Superbotereak, ametsetako bizitzak eta aukera ezinezkoak.
+1491|Familia sorta
+1492|Familian jolasteko pakete guztiak, nerabeak barne, eta etorriko diren gaiak.
+1493|Lagunak sorta
+1494|Lagunekin gaueko pakete guztiak, eta etorriko diren gaiak.
+1495|Helduak sorta (18+)
+1496|Helduentzako soilik diren 4 paketeak: lana, heldu-bizitza, bikotea eta Pikantea.
+1497|Sortak publikoaren arabera
+1498|Publiko baterako pakete guztiak, banan-banan erosita baino merkeago.
+1499|18 urtetik beherako norbait ari da jokatzen?
+1500|Helduentzako paketeak eta galderak ezkutatuta daude.
+@eo
+1401|Glaciaĵoj, strandoj kaj malfruaj noktoj.
+1402|Novaj agendoj kaj bonaj decidoj.
+1403|Skiado, ĉokolado kaj longa dormado.
+1404|de {from} ĝis {to}
+1405|{a} kaj {b}
+1406|Viaj propraj paroj.
+1407|La Orakolo bezonas demandojn kun ekzemplaj respondoj: aldonu la pakon Klasika (senpage).
+1408|Neniu demando disponebla kun ĉi tiuj pakoj kaj ĉi tiu nivelo. Aldonu pakon aŭ ŝanĝu la malfacilecon.
+1409|Neniu Postvivado-seanco okazas.
+1410|Ĉiu demando devas havi almenaŭ 8 signojn.
+1411|Maksimume 140 signoj por demando.
+1412|Finu ĉiun demandon per demandosigno.
+1413|La du demandoj estas identaj: ŝanĝu almenaŭ unu detalon.
+1414|Ĉi tiu paro jam ekzistas.
+1415|Demandoj en ĉi tiu lingvo baldaŭ
+1416|Ĉi tiu retumilo ne havas parolsintezon, do la voĉo restas silenta.
+1417|Neniu voĉo por ĉi tiu lingvo estas instalita en ĉi tiu telefono, do la voĉo restas silenta. Vi povas aldoni unu en la agordoj de la telefono (teksto al parolo).
+1418|Uzas la enkonstruitan voĉon de la telefono, sen interreto.
+1419|Voĉo de la gastiganto
+1420|Laŭtlegi la instrukciojn
+1421|«Donu la telefonon al Léa», «Ĉiuj fermu la okulojn», «Fino de la debato»… Neniam la enhavon de karto aŭ de voĉdono.
+1422|Rapido
+1423|Malrapida
+1424|Rapida
+1425|Rapido de la voĉo
+1426|Provi la voĉon
+1427|Léa
+1428|Donu la telefonon al {name}.
+1429|Parolsintezo ne disponeblas en ĉi tiu aparato.
+1430|Voĉo de la gastiganto: la telefono povas laŭtlegi la instrukciojn («Donu la telefonon al Léa», «Ĉiuj fermu la okulojn»…). Neniam la enhavon de karto aŭ de voĉdono. Agordu tion en Agordoj.
+1431|Komplicaj entruduloj
+1432|Ekde 7 ludantoj, kun almenaŭ du entruduloj kun rolo.
+1433|Entruduloj kun rolo (Trompanto, Perfidulo, Iluziisto, Orakolo) konas unu la alian ekde la komenco: ilia karto montras la nomojn de la komplicoj. Ili povas kovri unu la alian dum la debato sen esti kaptitaj.
+1434|Se neniu el la komplicoj estas malkaŝita, ĉiu ricevas +1 krom siaj kutimaj poentoj.
+1435|Via komplico
+1436|Viaj komplicoj
+1437|Samflanke kiel vi. Kovru unu la alian sen esti kaptitaj: se neniu el vi estas malkaŝita, +1 por ĉiu.
+1438|Tempo por respondoj. {name}, estas via vico.
+1439|{name}, via vico.
+1440|Fino de la raŭndo. Kiu estas la paciento nulo?
+1441|Ĉiuj fermu la okulojn. Paciento nulo, malfermu la okulojn kaj prenu la telefonon.
+1442|Paciento nulo, demetu la telefonon kaj fermu la okulojn.
+1443|Ĉiuj malfermu la okulojn. Ĉiu denove kontrolos sian karton.
+1444|La tempo finiĝis. Ni iru al la voĉdono.
+1445|Restas dek sekundoj.
+1446|Debato! Eltrovu, kiu estis ekster la temo.
+1447|Via vico voĉdoni: kiu estis ekster la temo?
+1448|Donu la telefonon al {name} por voĉdoni.
+1449|La grupo akuzis {names}.
+1450|Neniu estas akuzita.
+1451|La komplicoj {names} neniam estis malkaŝitaj (+1 por ĉiu).
+1452|La komplicoj {names} estis kaptitaj.
+1453|komplicoj
+1454|Ekde {n} ludantoj.
+1455|Neaktiva: aldonu almenaŭ du entrudulojn kun rolo, por ke ili povu koni unu la alian.
+1456|Entruduloj kun rolo konas unu la alian ekde la komenco kaj povas kovri unu la alian, kiel homlupoj.
+1457|Baldaŭ en ĉi tiu lingvo
+1458|ankoraŭ {n}
+1459|Ĉi tiu pako ankoraŭ ne estas tradukita al ĉi tiu lingvo. Ĝi baldaŭ venos.
+1460|Komplicaj entruduloj: ili konas kaj kovras unu la alian
+1461|+1: neniu komplico malkaŝita
+1462|Ŝanĝi demandon
+1463|Ĉu ŝanĝi la demandon?
+1464|Ĉiu ricevas novan demandon. Samaj ludantoj, samaj reguloj: simple pasigu la telefonon denove.
+1465|Nova demando
+1466|Nova demando! Pasigu la telefonon denove.
+1467|Respondo
+1468|Ŝanĝi lingvon
+1469|Enamiĝoj, rendevuoj kaj konfidoj. Nur por plenkreskuloj.
+1470|Mono kaj aĉetumado
+1471|Rabatoj, buĝetoj kaj impulsaj aĉetoj.
+1472|Psikologio kaj personeco
+1473|Kutimoj, limoj kaj etaj manioj.
+1474|La vivo kiel paro, ĝiaj ritoj kaj kvereloj.
+1475|Frizejo, stilo kaj banĉambro.
+1476|Etaj mensogoj kaj grandaj pretekstoj.
+1477|Festoj, kamaradoj kaj konfidoj.
+1478|Kuirado, manĝetoj, restoracioj kaj kelneroj.
+1479|Filmoj, serioj, popkulturo kaj ludlistoj.
+1480|Konzoloj, apoj, baterio kaj sciigoj.
+1481|Valizoj, trajnoj, metroo kaj grandurboj.
+1482|Freŝa aero, ĝardenoj kaj dorlotbestoj.
+1483|Familiaj manĝoj, infanaĝaj memoroj kaj nostalgio.
+1484|Paperaĵoj, burokratio kaj ĉiutagaj ĝenoj.
+1485|Rabatoj, buĝetoj, luksaj hoteloj kaj revvivo.
+1486|La vivo kiel paro, rendevuoj kaj geedziĝoj.
+1487|Manioj, timoj kaj karakteraj trajtoj.
+1488|Naskiĝtagoj, festoj kaj surprizoj.
+1489|Paŭzoj, lecionoj, ekzamenoj kaj studenta vivo.
+1490|Superpovoj, revvivoj kaj neeblaj elektoj.
+1491|Familia kolekto
+1492|Ĉiuj pakoj por ludi familie, inkluzive de adoleskantoj, kaj la venontaj temoj.
+1493|Amika kolekto
+1494|Ĉiuj pakoj por vesperoj kun amikoj, kaj la venontaj temoj.
+1495|Plenkreskula kolekto (18+)
+1496|La 4 pakoj nur por plenkreskuloj: laboro, plenkreska vivo, paroj kaj Pikanta.
+1497|Kolektoj laŭ publiko
+1498|Ĉiuj pakoj por unu publiko, pli malmultekoste ol aĉeti ilin unuope.
+1499|Ĉu iu sub 18 jaroj ludas?
+1500|Pakoj kaj demandoj por plenkreskuloj estas kaŝitaj.
+@fo
+1401|Ísur, strendur og seinar náttir.
+1402|Nýggjar dagbøkur og góðar fyrietlanir.
+1403|Skíðgongd, sjokulátu og liggja leingi.
+1404|frá {from} til {to}
+1405|{a} og {b}
+1406|Tíni egnu pør.
+1407|Orakkulið krevur spurningar við dømum um svar: legg pakkan Klassiskt afturat (ókeypis).
+1408|Eingir spurningar tøkir við hesum pakkum og hesum stigi. Legg ein pakka afturat ella broyt torleikan.
+1409|Eingin Yvirliving-seta er í gongd.
+1410|Hvør spurningur má hava í minsta lagi 8 tekn.
+1411|Í mesta lagi 140 tekn fyri hvønn spurning.
+1412|Enda hvønn spurning við spurnartekni.
+1413|Báðir spurningarnir eru eins: broyt í minsta lagi ein smálut.
+1414|Hetta parið finst longu.
+1415|Spurningar á hesum máli koma skjótt
+1416|Hesin kagin hevur ikki talusamanseting, so røddin tagnar.
+1417|Eingin rødd til hetta málið er innlagd á telefonina, so røddin tagnar. Tú kanst leggja eina afturat í stillingunum á telefonini (tekstur til tala).
+1418|Brúkar innbygdu røddina á telefonini, uttan internet.
+1419|Rødd vertsins
+1420|Les leiðbeiningar hart
+1421|„Gev telefonina til Léa“, „Øll lata eyguni aftur“, „Kjakið er liðugt“… Ongantíð innihaldið av einum korti ella einari atkvøðugreiðslu.
+1422|Ferð
+1423|Seint
+1424|Skjótt
+1425|Ferðin á røddini
+1426|Royn røddina
+1427|Léa
+1428|Gev telefonina til {name}.
+1429|Talusamanseting er ikki tøk á hesi eind.
+1430|Rødd vertsins: telefonin kann lesa leiðbeiningarnar hart („Gev telefonina til Léa“, „Øll lata eyguni aftur“…). Ongantíð innihaldið av einum korti ella einari atkvøðugreiðslu. Verður sett upp í Stillingum.
+1431|Samsekir átrokarar
+1432|Frá 7 spælarum, við í minsta lagi tveimum átrokarum við leikluti.
+1433|Átrokarar við leikluti (Falskari, Svikari, Sjónhvarvari, Orakkul) kenna hvør annan frá byrjan: kortið vísir nøvnini á teimum samseku. Teir kunnu verja hvør annan í kjakinum uttan at verða fangaðir.
+1434|Verður eingin av teimum samseku avdúkaður, fær hvør +1 afturat vanligu stigunum.
+1435|Tín samseki
+1436|Tínir samseku
+1437|Á sama liði sum tú. Verjið hvør annan uttan at verða fangaðir: verður eingin av tykkum avdúkaður, +1 til hvønn.
+1438|Tíð til svar. {name}, tað er tín tørnur.
+1439|{name}, tín tørnur.
+1440|Umfarið er liðugt. Hvør er sjúklingur null?
+1441|Øll lata eyguni aftur. Sjúklingur null, lat eyguni upp og tak telefonina.
+1442|Sjúklingur null, legg telefonina frá tær og lat eyguni aftur.
+1443|Øll lata eyguni upp. Hvør og ein hyggur aftur at sínum korti.
+1444|Tíðin er úti. Vit fara til atkvøðugreiðsluna.
+1445|Tíggju sekund eftir.
+1446|Kjak! Finnið út av, hvør var burturvið.
+1447|Tín tørnur at atkvøða: hvør var burturvið?
+1448|Gev telefonina til {name} at atkvøða.
+1449|Bólkurin skuldsetti {names}.
+1450|Eingin verður skuldsettur.
+1451|Hinir samseku {names} vórðu aldri avdúkaðir (+1 til hvønn).
+1452|Hinir samseku {names} vórðu fangaðir.
+1453|samsekir
+1454|Frá {n} spælarum.
+1455|Óvirkið: legg í minsta lagi tveir átrokarar við leikluti afturat, so teir kunnu kenna hvør annan.
+1456|Átrokarar við leikluti kenna hvør annan frá byrjan og kunnu verja hvør annan, sum varúlvar.
+1457|Kemur skjótt á hesum máli
+1458|{n} afturat
+1459|Hesin pakkin er enn ikki týddur til hetta málið. Hann kemur skjótt.
+1460|Samsekir átrokarar: teir kenna og verja hvør annan
+1461|+1: eingin samseki avdúkaður
+1462|Skift spurning
+1463|Skifta spurningin?
+1464|Øll fáa ein nýggjan spurning. Somu spælarar, somu reglur: bert send telefonina runt aftur.
+1465|Nýggjur spurningur
+1466|Nýggjur spurningur! Sendið telefonina runt aftur.
+1467|Svar
+1468|Skift mál
+1469|Forelskingar, stevnumøtir og trúnaðarmál. Bert fyri vaksin.
+1470|Pengar & keyp
+1471|Útsølur, fíggjarætlanir og hugskotskeyp.
+1472|Sálarfrøði & persónleiki
+1473|Vanar, mørk og smáar sérstøður.
+1474|Parlívið, siðir tess og kjak.
+1475|Hárfríðkari, stílur og baðirúmið.
+1476|Smáar lygnir og stórar umberingar.
+1477|Veitslur, vinir og trúnaðarmál.
+1478|Matgerð, smáát, matstovur og tænarar.
+1479|Filmar, røðir, popmentan og spælilistar.
+1480|Konsollir, appir, battarí og fráboðanir.
+1481|Kufferdir, tok, metro og stórbýir.
+1482|Frískt loft, urtagarðar og húsdjór.
+1483|Familjumáltíðir, barndómsminni og nostalgi.
+1484|Pappírsarbeiði, umsiting og gerandisdagsbrek.
+1485|Útsølur, fíggjarætlanir, luksushotell og dreymalív.
+1486|Parlívið, stevnumøtir og brúdleyp.
+1487|Sérstøður, ótti og persónleikaeyðkenni.
+1488|Føðingardagar, hátíðarhald og óvæntir lutir.
+1489|Frítímar, tímar, próvtøkur og lesandalív.
+1490|Superkreftir, dreymalív og ómøgulig vøl.
+1491|Familjupakkin
+1492|Allir pakkarnir at spæla við familjuni, tannáringar íroknaðir, umframt komandi evnini.
+1493|Vinapakkin
+1494|Allir pakkarnir til kvøld við vinum, umframt komandi evnini.
+1495|Vaksnapakkin (18+)
+1496|Teir 4 pakkarnir bert fyri vaksin: arbeiði, vaksnalív, par og Kryddað.
+1497|Pakkar eftir áhoyrarabólki
+1498|Allir pakkarnir til ein bólk, bíligari enn at keypa teir ein og ein.
+1499|Spælir nakar undir 18 ár?
+1500|Pakkar og spurningar fyri vaksin eru fjaldir.
+@fa
+1401|بستنی، ساحل و شب‌های طولانی.
+1402|دفترهای برنامه‌ریزی تازه و تصمیم‌های خوب.
+1403|اسکی، شکلات و تا دیروقت خوابیدن.
+1404|از {from} تا {to}
+1405|{a} و {b}
+1406|جفت‌های خودت.
+1407|هاتف به سؤال‌هایی با جواب‌های نمونه نیاز دارد: بستهٔ کلاسیک را اضافه کن (رایگان).
+1408|با این بسته‌ها و این سطح هیچ سؤالی موجود نیست. یک بسته اضافه کن یا سختی را تغییر بده.
+1409|هیچ جلسهٔ بقایی در جریان نیست.
+1410|هر سؤال باید دست‌کم ۸ نویسه داشته باشد.
+1411|حداکثر ۱۴۰ نویسه برای هر سؤال.
+1412|هر سؤال را با علامت سؤال تمام کن.
+1413|دو سؤال یکسان‌اند: دست‌کم یک جزئیات را عوض کن.
+1414|این جفت از قبل وجود دارد.
+1415|سؤال‌ها به این زبان به‌زودی
+1416|این مرورگر تبدیل متن به گفتار ندارد، پس صدا ساکت می‌ماند.
+1417|روی این گوشی صدایی برای این زبان نصب نشده، پس صدا ساکت می‌ماند. می‌توانی از تنظیمات گوشی یکی اضافه کنی (تبدیل متن به گفتار).
+1418|از صدای داخلی گوشی استفاده می‌کند، بدون اینترنت.
+1419|صدای مجری
+1420|خواندن دستورها با صدای بلند
+1421|«گوشی را بده به لئا»، «همه چشم‌ها را ببندید»، «پایان بحث»… هرگز محتوای یک کارت یا رأی را نمی‌خواند.
+1422|سرعت
+1423|آهسته
+1424|سریع
+1425|سرعت صدا
+1426|امتحان صدا
+1427|لئا
+1428|گوشی را بده به {name}.
+1429|تبدیل متن به گفتار روی این دستگاه در دسترس نیست.
+1430|صدای مجری: گوشی می‌تواند دستورها را بلند بخواند («گوشی را بده به لئا»، «همه چشم‌ها را ببندید»…). هرگز محتوای یک کارت یا رأی را نمی‌خواند. از تنظیمات تنظیمش کن.
+1431|نفوذی‌های همدست
+1432|از ۷ بازیکن، با دست‌کم دو نفوذی نقش‌دار.
+1433|نفوذی‌های نقش‌دار (شیاد، خائن، شعبده‌باز، هاتف) از اول همدیگر را می‌شناسند: کارتشان نام همدست‌ها را نشان می‌دهد. می‌توانند در بحث هوای هم را داشته باشند بی‌آنکه لو بروند.
+1434|اگر هیچ‌کدام از همدست‌ها افشا نشوند، هر کدام +۱ علاوه بر امتیازهای معمول می‌گیرند.
+1435|همدستت
+1436|همدست‌هایت
+1437|هم‌گروه تو. هوای هم را داشته باشید و لو نروید: اگر هیچ‌کدامتان افشا نشوید، هر نفر +۱.
+1438|وقت جواب‌هاست. {name}، نوبت توست.
+1439|{name}، نوبت توست.
+1440|پایان دور. بیمار صفر کیست؟
+1441|همه چشم‌ها را ببندید. بیمار صفر، چشم‌هایت را باز کن و گوشی را بردار.
+1442|بیمار صفر، گوشی را بگذار و چشم‌هایت را ببند.
+1443|همه چشم‌ها را باز کنید. هر کس دوباره کارتش را نگاه می‌کند.
+1444|وقت تمام شد. برویم سراغ رأی‌گیری.
+1445|ده ثانیه مانده.
+1446|بحث! پیدا کنید چه کسی خارج از موضوع بود.
+1447|نوبت توست رأی بدهی: چه کسی خارج از موضوع بود؟
+1448|گوشی را بده به {name} تا رأی بدهد.
+1449|گروه {names} را متهم کرد.
+1450|هیچ‌کس متهم نمی‌شود.
+1451|همدست‌ها {names} هرگز افشا نشدند (+۱ هر نفر).
+1452|همدست‌ها {names} گیر افتادند.
+1453|همدست‌ها
+1454|از {n} بازیکن.
+1455|غیرفعال: دست‌کم دو نفوذی نقش‌دار اضافه کن تا همدیگر را بشناسند.
+1456|نفوذی‌های نقش‌دار از اول همدیگر را می‌شناسند و می‌توانند هوای هم را داشته باشند، مثل گرگینه‌ها.
+1457|به‌زودی به این زبان
+1458|{n} مورد دیگر
+1459|این بسته هنوز به این زبان ترجمه نشده است. به‌زودی می‌آید.
+1460|نفوذی‌های همدست: همدیگر را می‌شناسند و هوای هم را دارند
+1461|+۱: هیچ همدستی افشا نشد
+1462|تغییر سؤال
+1463|سؤال عوض شود؟
+1464|همه یک سؤال تازه می‌گیرند. همان بازیکن‌ها، همان قوانین: فقط دوباره گوشی را دست‌به‌دست کنید.
+1465|سؤال تازه
+1466|سؤال تازه! دوباره گوشی را دست‌به‌دست کنید.
+1467|جواب
+1468|تغییر زبان
+1469|دلدادگی، قرارها و رازگویی. فقط برای بزرگسالان.
+1470|پول و خرید
+1471|حراج‌ها، بودجه‌ها و خریدهای هیجانی.
+1472|روان‌شناسی و شخصیت
+1473|عادت‌ها، مرزها و وسواس‌های کوچک.
+1474|زندگی دونفره، آیین‌ها و دعواهایش.
+1475|آرایشگاه، استایل و حمام.
+1476|دروغ‌های کوچک و بهانه‌های بزرگ.
+1477|مهمانی‌ها، رفقا و رازگویی.
+1478|آشپزی، تنقلات، رستوران‌ها و پیشخدمت‌ها.
+1479|فیلم، سریال، فرهنگ عامه و پلی‌لیست‌ها.
+1480|کنسول‌ها، اپ‌ها، باتری و اعلان‌ها.
+1481|چمدان، قطار، مترو و شهرهای بزرگ.
+1482|هوای آزاد، باغچه‌ها و حیوانات خانگی.
+1483|غذاهای خانوادگی، خاطرات کودکی و نوستالژی.
+1484|کاغذبازی، اداره و دردسرهای روزمره.
+1485|حراج‌ها، بودجه‌ها، هتل‌های لوکس و زندگی رؤیایی.
+1486|زندگی دونفره، قرارها و عروسی‌ها.
+1487|وسواس‌ها، ترس‌ها و ویژگی‌های شخصیتی.
+1488|تولدها، جشن‌ها و غافلگیری‌ها.
+1489|زنگ تفریح، کلاس‌ها، امتحان‌ها و زندگی دانشجویی.
+1490|ابرقدرت‌ها، زندگی‌های رؤیایی و انتخاب‌های ناممکن.
+1491|مجموعهٔ خانواده
+1492|همهٔ بسته‌ها برای بازی خانوادگی، با نوجوان‌ها، به‌علاوهٔ موضوع‌های آینده.
+1493|مجموعهٔ رفقا
+1494|همهٔ بسته‌ها برای شب‌های دوستانه، به‌علاوهٔ موضوع‌های آینده.
+1495|مجموعهٔ بزرگسالان (۱۸+)
+1496|۴ بستهٔ مخصوص بزرگسالان: کار، زندگی بزرگسالی، زوج‌ها و تند و تیز.
+1497|مجموعه‌ها بر اساس مخاطب
+1498|همهٔ بسته‌ها برای یک مخاطب، ارزان‌تر از خرید تک‌تک.
+1499|کسی زیر ۱۸ سال بازی می‌کند؟
+1500|بسته‌ها و سؤال‌های بزرگسالان پنهان می‌شوند.
