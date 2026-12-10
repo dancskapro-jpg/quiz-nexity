@@ -1,0 +1,404 @@
+@nb
+1501|Alle spørsmål er tilgjengelige.
+1502|Kun for voksne
+1503|Kamper, klubber, drakter og fotballkvelder.
+1504|Kurver, NBA, joggesko og løkker.
+1505|Racketer, turneringer og endeløse dueller.
+1506|Grand Prix, team og depotstopp.
+1507|Treningssenter, økter, protein og personlige rekorder.
+1508|Innovasjoner, dingser og apparater.
+1509|Roboter, KI og ny teknologi.
+1510|Prestisjemerker og -gjenstander.
+1511|Rikdom, absurde utgifter og drømmeliv.
+1512|Klær og trender.
+1513|Historie, vitenskap og verdensrommet.
+1514|Epoker og hendelser.
+1515|Oppdagelser og fenomener.
+1516|Planeter, raketter og astronauter.
+1517|Fra 80-tallet til generasjon Z.
+1518|80-tallsnostalgi.
+1519|90-tallskultur.
+1520|Barndom og referanser fra 2000-tallet.
+1521|Musikk og trender fra 2010-tallet.
+1522|Generasjonsreferanser.
+1523|Leker, ettermiddagsmat og barndomsminner.
+1524|Hilsener, tips, forsinkelser og folkeskikk.
+1525|Animeserier, manga og conventions.
+1526|Gründerskap og bedrifter.
+1527|Rødt lys, bøter og små glipper.
+1528|Rar, pinlig eller uglesett oppførsel.
+1529|Spørsmål man svarer på med et beløp.
+1530|Svar som starter endeløse diskusjoner.
+1531|Interiør, husarbeid, ting, vaner og naboer.
+1532|Produkter, butikker, reklame og innkjøp.
+1533|Fornøyelsesparker, show, festivaler og aktiviteter.
+1534|Svarene er spillerne rundt bordet.
+1535|Riktige svar forbudt: svar feil med vilje.
+1536|Vanlige setninger som blir helt latterlige et annet sted.
+1537|Anmeldelser, kommentarer og opplevelser som gikk galt.
+1538|Debatter, kontroverser, oppførsel og verdier.
+1539|Butikker, salg, impulskjøp, selgere og kunder.
+1540|Fremmede, samtaler og førsteinntrykk.
+1541|Spørsmål kommer snart
+1542|Spørsmålene til dette temaet kommer snart.
+1543|Inkludert i pakken {p}
+1544|Kommer snart
+1545|Snart
+1546|{n} pakke
+1547|{n} pakker
+1548|Velg et bilde
+1549|Ta en selfie
+1550|Kunne ikke bruke dette bildet.
+1551|Bildet blir på denne telefonen.
+1552|Hverdag
+1553|Familiekvelder
+1554|Utflukter & turer
+1555|Shopping
+1556|Kunnskap & epoker
+1557|Mellom oss
+1558|Spesialformater
+1559|Debatter
+1560|Hobbyer & popkultur
+1561|Penger & stil
+1562|Jobb & voksenliv
+1563|Kjærlighet & flørt
+1564|Stopp nettmodus
+1565|Spillkode
+1566|Kobler til serveren …
+1567|Kan ikke koble til. Sjekk koden og internettilkoblingen.
+1568|Tilkoblingen ble brutt.
+1569|Kobler til …
+1570|Kopier lenke
+1571|Det er {name} sin tur.
+1572|Venter på at verten starter …
+1573|På nett
+1574|Kan ikke opprette nettspillet. Sjekk internettilkoblingen, eller åpne spillet fra nettlenken.
+1575|Kan ikke bli med
+1576|Alle spiller på sin egen telefon
+1577|Tilkoblede spillere
+1578|Spillet har allerede startet.
+1579|Spillet er fullt.
+1580|Nettmodus er ikke tilgjengelig her.
+1581|Pasient null velger på sin telefon.
+1582|Lenke kopiert.
+1583|Nettspill
+1584|Fant ikke spillet. Sjekk koden.
+1585|Ingen telefon? Spill her
+1586|Et øyeblikk
+1587|Ingen er tilkoblet ennå.
+1588|Se på vertens telefon.
+1589|Bli med
+1590|Bli med i spillet
+1591|Prøv igjen
+1592|Skann QR-koden med kameraet, eller åpne lenken og skriv inn koden.
+1593|På sin telefon
+1594|Svaret ditt
+1595|Avataren din
+1596|Fornavnet ditt
+1597|Du er med i spillet!
+1598|Du skriver svaret på telefonen din, uten å kopiere spørsmålet.
+1599|{name} ble med i spillet.
+1600|{name} koblet fra.
+@fi
+1501|Kaikki kysymykset ovat käytettävissä.
+1502|Vain aikuisille
+1503|Otteluita, seuroja, pelipaitoja ja jalkapalloiltoja.
+1504|Koreja, NBA:ta, lenkkareita ja ulkokenttiä.
+1505|Mailoja, turnauksia ja loputtomia palloralleja.
+1506|Grand Prix -kisoja, talleja ja varikkokäyntejä.
+1507|Kuntosali, treenit, proteiini ja ennätykset.
+1508|Innovaatioita, vempaimia ja laitteita.
+1509|Robotteja, tekoälyä ja uutta teknologiaa.
+1510|Arvostettuja merkkejä ja esineitä.
+1511|Rikkautta, absurdeja menoja ja unelmaelämää.
+1512|Vaatteita ja trendejä.
+1513|Historiaa, tiedettä ja avaruutta.
+1514|Aikakausia ja tapahtumia.
+1515|Löytöjä ja ilmiöitä.
+1516|Planeettoja, raketteja ja astronautteja.
+1517|80-luvulta Z-sukupolveen.
+1518|80-luvun nostalgiaa.
+1519|90-luvun kulttuuria.
+1520|Lapsuus ja 2000-luvun viittaukset.
+1521|2010-luvun musiikkia ja trendejä.
+1522|Sukupolviviittauksia.
+1523|Leikkejä, välipaloja ja lapsuusmuistoja.
+1524|Tervehdyksiä, juomarahoja, myöhästelyä ja käytöstapoja.
+1525|Animesarjoja, mangaa ja tapahtumia.
+1526|Yrittäjyyttä ja yrityksiä.
+1527|Punaisia valoja, sakkoja ja pieniä lipsahduksia.
+1528|Outoa, kiusallista tai paheksuttua käytöstä.
+1529|Kysymyksiä, joihin vastataan rahasummalla.
+1530|Vastauksia, jotka käynnistävät loputtomia väittelyjä.
+1531|Sisustusta, kotitöitä, esineitä, tapoja ja naapureita.
+1532|Tuotteita, kauppoja, mainoksia ja ostoksia.
+1533|Huvipuistoja, esityksiä, festareita ja aktiviteetteja.
+1534|Vastaukset ovat pöydän ympärillä istuvat pelaajat.
+1535|Oikeat vastaukset kielletty: vastaa tahallaan väärin.
+1536|Tavallisia lauseita, jotka muualla ovat hulvattomia.
+1537|Arvosteluja, kommentteja ja pieleen menneitä kokemuksia.
+1538|Väittelyjä, kiistoja, käytöstä ja arvoja.
+1539|Kauppoja, alennusmyyntejä, heräteostoksia, myyjiä ja asiakkaita.
+1540|Tuntemattomia, keskusteluja ja ensivaikutelmia.
+1541|Kysymykset tulossa pian
+1542|Tämän teeman kysymykset tulevat pian.
+1543|Sisältyy pakettiin {p}
+1544|Tulossa pian
+1545|Pian
+1546|{n} paketti
+1547|{n} pakettia
+1548|Valitse kuva
+1549|Ota selfie
+1550|Tätä kuvaa ei voitu käyttää.
+1551|Kuva pysyy tässä puhelimessa.
+1552|Arki
+1553|Perheillat
+1554|Retket & lomat
+1555|Shoppailu
+1556|Tieto & aikakaudet
+1557|Meidän kesken
+1558|Erikoismuodot
+1559|Väittelyt
+1560|Harrastukset & popkulttuuri
+1561|Raha & tyyli
+1562|Työ & aikuiselämä
+1563|Rakkaus & flirtti
+1564|Lopeta verkkotila
+1565|Pelikoodi
+1566|Yhdistetään palvelimeen…
+1567|Yhteyttä ei voi muodostaa. Tarkista koodi ja internetyhteys.
+1568|Yhteys katkesi.
+1569|Yhdistetään…
+1570|Kopioi linkki
+1571|{name} on vuorossa.
+1572|Odotetaan, että isäntä aloittaa…
+1573|Verkossa
+1574|Verkkopeliä ei voi luoda. Tarkista internetyhteys tai avaa peli sen verkkolinkistä.
+1575|Ei voi liittyä
+1576|Jokainen pelaa omalla puhelimellaan
+1577|Yhdistetyt pelaajat
+1578|Peli on jo alkanut.
+1579|Peli on täynnä.
+1580|Verkkotila ei ole käytettävissä täällä.
+1581|Potilas nolla valitsee omalla puhelimellaan.
+1582|Linkki kopioitu.
+1583|Verkkopeli
+1584|Peliä ei löytynyt. Tarkista koodi.
+1585|Ei puhelinta? Pelaa täällä
+1586|Hetki vain
+1587|Kukaan ei ole vielä yhdistänyt.
+1588|Katso isännän puhelinta.
+1589|Liity
+1590|Liity peliin
+1591|Yritä uudelleen
+1592|Skannaa QR-koodi kameralla tai avaa linkki ja syötä koodi.
+1593|Omalla puhelimellaan
+1594|Vastauksesi
+1595|Avatarisi
+1596|Etunimesi
+1597|Olet mukana pelissä!
+1598|Kirjoitat vastauksesi puhelimeesi kopioimatta kysymystäsi.
+1599|{name} liittyi peliin.
+1600|{name} katkaisi yhteyden.
+@hu
+1501|Minden kérdés elérhető.
+1502|Csak felnőtteknek
+1503|Meccsek, klubok, mezek és focis esték.
+1504|Kosarak, NBA, sportcipők és grundok.
+1505|Ütők, tornák és végtelen labdamenetek.
+1506|Nagydíjak, csapatok és boxkiállások.
+1507|Edzőterem, edzések, fehérje és egyéni csúcsok.
+1508|Újítások, kütyük és készülékek.
+1509|Robotok, MI és új technológiák.
+1510|Presztízsmárkák és -tárgyak.
+1511|Gazdagság, abszurd költekezés és álomélet.
+1512|Ruhák és trendek.
+1513|Történelem, tudomány és világűr.
+1514|Korszakok és események.
+1515|Felfedezések és jelenségek.
+1516|Bolygók, rakéták és űrhajósok.
+1517|A 80-as évektől a Z generációig.
+1518|80-as évekbeli nosztalgia.
+1519|A 90-es évek kultúrája.
+1520|Gyerekkor és 2000-es évekbeli utalások.
+1521|A 2010-es évek zenéje és trendjei.
+1522|Generációs utalások.
+1523|Játékok, uzsonnák és gyerekkori emlékek.
+1524|Köszönés, borravaló, késés és illemtan.
+1525|Animesorozatok, mangák és rajongói találkozók.
+1526|Vállalkozás és cégek.
+1527|Piros lámpák, bírságok és apró bakik.
+1528|Fura, kínos vagy rossz szemmel nézett viselkedés.
+1529|Kérdések, amelyekre pénzösszeggel válaszolsz.
+1530|Válaszok, amelyek végtelen vitát indítanak.
+1531|Lakberendezés, házimunka, tárgyak, szokások és szomszédok.
+1532|Termékek, boltok, reklámok és vásárlások.
+1533|Vidámparkok, előadások, fesztiválok és programok.
+1534|A válaszok az asztal körül ülő játékosok.
+1535|Jó válasz tilos: válaszolj szándékosan rosszul.
+1536|Hétköznapi mondatok, amelyek máshol nagyon viccesek.
+1537|Értékelések, kommentek és balul sült élmények.
+1538|Viták, botrányok, viselkedés és értékek.
+1539|Boltok, leárazások, hirtelen vásárlások, eladók és vevők.
+1540|Idegenek, beszélgetések és első benyomások.
+1541|Kérdések hamarosan
+1542|A téma kérdései hamarosan érkeznek.
+1543|A(z) {p} csomag része
+1544|Hamarosan
+1545|Hamarosan
+1546|{n} csomag
+1547|{n} csomag
+1548|Válassz fotót
+1549|Készíts szelfit
+1550|Ezt a fotót nem lehetett használni.
+1551|A fotó ezen a telefonon marad.
+1552|Hétköznapok
+1553|Családi esték
+1554|Kirándulások & utazások
+1555|Vásárlás
+1556|Tudás & korszakok
+1557|Köztünk szólva
+1558|Különleges formátumok
+1559|Viták
+1560|Hobbik & popkultúra
+1561|Pénz & stílus
+1562|Munka & felnőttlét
+1563|Szerelem & flört
+1564|Online mód leállítása
+1565|Játékkód
+1566|Csatlakozás a szerverhez…
+1567|Nem sikerült csatlakozni. Ellenőrizd a kódot és az internetkapcsolatot.
+1568|Megszakadt a kapcsolat.
+1569|Csatlakozás…
+1570|Link másolása
+1571|{name} következik.
+1572|Várakozás a házigazda indítására…
+1573|Online
+1574|Az online játékot nem lehet létrehozni. Ellenőrizd az internetkapcsolatot, vagy nyisd meg a játékot a webes linkjéről.
+1575|Nem lehet csatlakozni
+1576|Mindenki a saját telefonján játszik
+1577|Csatlakozott játékosok
+1578|A játék már elkezdődött.
+1579|A játék megtelt.
+1580|Az online mód itt nem érhető el.
+1581|A nulladik páciens a saját telefonján választ.
+1582|Link másolva.
+1583|Online játék
+1584|A játék nem található. Ellenőrizd a kódot.
+1585|Nincs telefonod? Játssz itt
+1586|Egy pillanat
+1587|Még senki sem csatlakozott.
+1588|Nézd a házigazda telefonját.
+1589|Csatlakozás
+1590|Csatlakozás a játékhoz
+1591|Újra
+1592|Olvasd be a QR-kódot a kamerával, vagy nyisd meg a linket, és írd be a kódot.
+1593|A saját telefonján
+1594|A válaszod
+1595|Az avatarod
+1596|A keresztneved
+1597|Benne vagy a játékban!
+1598|A válaszodat a telefonodon írod meg, a kérdésed lemásolása nélkül.
+1599|{name} csatlakozott a játékhoz.
+1600|{name} kilépett.
+@el
+1501|Όλες οι ερωτήσεις είναι διαθέσιμες.
+1502|Μόνο για ενήλικες
+1503|Αγώνες, ομάδες, φανέλες και ποδοσφαιρικές βραδιές.
+1504|Καλάθια, NBA, αθλητικά παπούτσια και γηπεδάκια της γειτονιάς.
+1505|Ρακέτες, τουρνουά και ατελείωτα ράλι.
+1506|Γκραν Πρι, ομάδες και πιτ στοπ.
+1507|Γυμναστήριο, προπονήσεις, πρωτεΐνες και ατομικά ρεκόρ.
+1508|Καινοτομίες, γκάτζετ και συσκευές.
+1509|Ρομπότ, ΤΝ και νέες τεχνολογίες.
+1510|Μάρκες και αντικείμενα κύρους.
+1511|Πλούτος, παράλογα έξοδα και ζωή των ονείρων.
+1512|Ρούχα και τάσεις.
+1513|Ιστορία, επιστήμη και διάστημα.
+1514|Εποχές και γεγονότα.
+1515|Ανακαλύψεις και φαινόμενα.
+1516|Πλανήτες, πύραυλοι και αστροναύτες.
+1517|Από τα ’80s ως τη γενιά Z.
+1518|Νοσταλγία των ’80s.
+1519|Κουλτούρα των ’90s.
+1520|Παιδική ηλικία και αναφορές των 2000s.
+1521|Μουσική και τάσεις των 2010s.
+1522|Αναφορές γενιών.
+1523|Παιχνίδια, κολατσιά και παιδικές αναμνήσεις.
+1524|Χαιρετισμοί, φιλοδωρήματα, καθυστερήσεις και καλοί τρόποι.
+1525|Σειρές anime, manga και συναντήσεις φαν.
+1526|Επιχειρηματικότητα και εταιρείες.
+1527|Κόκκινα φανάρια, πρόστιμα και μικρές γκάφες.
+1528|Περίεργες, αμήχανες ή κακόφημες συμπεριφορές.
+1529|Ερωτήσεις που απαντιούνται με ένα χρηματικό ποσό.
+1530|Απαντήσεις που ανοίγουν ατελείωτες συζητήσεις.
+1531|Διακόσμηση, δουλειές του σπιτιού, αντικείμενα, συνήθειες και γείτονες.
+1532|Προϊόντα, μαγαζιά, διαφημίσεις και αγορές.
+1533|Λούνα παρκ, θεάματα, φεστιβάλ και δραστηριότητες.
+1534|Οι απαντήσεις είναι οι παίκτες γύρω από το τραπέζι.
+1535|Απαγορεύονται οι σωστές απαντήσεις: απάντα λάθος επίτηδες.
+1536|Κανονικές φράσεις που γίνονται ξεκαρδιστικές αλλού.
+1537|Κριτικές, σχόλια και εμπειρίες που στράβωσαν.
+1538|Συζητήσεις, αντιπαραθέσεις, συμπεριφορές και αξίες.
+1539|Μαγαζιά, εκπτώσεις, παρορμητικές αγορές, πωλητές και πελάτες.
+1540|Άγνωστοι, κουβέντες και πρώτες εντυπώσεις.
+1541|Ερωτήσεις σύντομα
+1542|Οι ερωτήσεις αυτού του θέματος έρχονται σύντομα.
+1543|Περιλαμβάνεται στο πακέτο {p}
+1544|Σύντομα
+1545|Σύντομα
+1546|{n} πακέτο
+1547|{n} πακέτα
+1548|Διάλεξε φωτογραφία
+1549|Βγάλε σέλφι
+1550|Δεν ήταν δυνατή η χρήση αυτής της φωτογραφίας.
+1551|Η φωτογραφία μένει σε αυτό το κινητό.
+1552|Καθημερινότητα
+1553|Οικογενειακές βραδιές
+1554|Έξοδοι & αποδράσεις
+1555|Ψώνια
+1556|Γνώσεις & εποχές
+1557|Μεταξύ μας
+1558|Ειδικές μορφές
+1559|Συζητήσεις
+1560|Χόμπι & ποπ κουλτούρα
+1561|Χρήμα & στιλ
+1562|Δουλειά & ζωή ενηλίκων
+1563|Έρωτας & φλερτ
+1564|Διακοπή online λειτουργίας
+1565|Κωδικός παιχνιδιού
+1566|Σύνδεση με τον διακομιστή…
+1567|Αδύνατη η σύνδεση. Έλεγξε τον κωδικό και τη σύνδεσή σου στο ίντερνετ.
+1568|Η σύνδεση χάθηκε.
+1569|Σύνδεση…
+1570|Αντιγραφή συνδέσμου
+1571|Σειρά έχει ο/η {name}.
+1572|Περιμένουμε τον οικοδεσπότη να ξεκινήσει…
+1573|Online
+1574|Δεν είναι δυνατή η δημιουργία online παιχνιδιού. Έλεγξε τη σύνδεσή σου στο ίντερνετ ή άνοιξε το παιχνίδι από τον σύνδεσμό του.
+1575|Αδύνατη η συμμετοχή
+1576|Ο καθένας παίζει στο δικό του κινητό
+1577|Συνδεδεμένοι παίκτες
+1578|Το παιχνίδι έχει ήδη ξεκινήσει.
+1579|Το παιχνίδι είναι γεμάτο.
+1580|Η online λειτουργία δεν είναι διαθέσιμη εδώ.
+1581|Ο ασθενής μηδέν διαλέγει στο κινητό του.
+1582|Ο σύνδεσμος αντιγράφηκε.
+1583|Online παιχνίδι
+1584|Το παιχνίδι δεν βρέθηκε. Έλεγξε τον κωδικό.
+1585|Δεν έχεις κινητό; Παίξε εδώ
+1586|Μισό λεπτό
+1587|Δεν έχει συνδεθεί κανείς ακόμα.
+1588|Κοίτα το κινητό του οικοδεσπότη.
+1589|Συμμετοχή
+1590|Μπες στο παιχνίδι
+1591|Ξαναδοκίμασε
+1592|Σκάναρε τον κωδικό QR με την κάμερα ή άνοιξε τον σύνδεσμο και πληκτρολόγησε τον κωδικό.
+1593|Στο κινητό του
+1594|Η απάντησή σου
+1595|Το άβατάρ σου
+1596|Το μικρό σου όνομα
+1597|Είσαι στο παιχνίδι!
+1598|Θα γράψεις την απάντησή σου στο κινητό σου, χωρίς να αντιγράψεις την ερώτησή σου.
+1599|Ο/Η {name} μπήκε στο παιχνίδι.
+1600|Ο/Η {name} αποσυνδέθηκε.

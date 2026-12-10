@@ -1,0 +1,404 @@
+@bg
+1501|Всички въпроси са налични.
+1502|Само за възрастни
+1503|Мачове, клубове, фланелки и футболни вечери.
+1504|Кошове, НБА, маратонки и игрища.
+1505|Ракети, турнири и безкрайни разигравания.
+1506|Гран при, отбори и спирания в бокса.
+1507|Фитнес, тренировки, протеин и лични рекорди.
+1508|Иновации, джаджи и устройства.
+1509|Роботи, ИИ и нови технологии.
+1510|Престижни марки и предмети.
+1511|Богатство, абсурдни разходи и мечтан живот.
+1512|Дрехи и тенденции.
+1513|История, наука и космос.
+1514|Епохи и събития.
+1515|Открития и явления.
+1516|Планети, ракети и астронавти.
+1517|От 80-те до поколение Z.
+1518|Носталгия по 80-те.
+1519|Културата на 90-те.
+1520|Детство и препратки от 2000-те.
+1521|Музика и тенденции от 2010-те.
+1522|Препратки между поколенията.
+1523|Игри, закуски и спомени от детството.
+1524|Поздрави, бакшиши, закъснения и добри обноски.
+1525|Аниме сериали, манга и фенски срещи.
+1526|Предприемачество и компании.
+1527|Червени светофари, глоби и дребни грешки.
+1528|Странно, неловко или осъдително поведение.
+1529|Въпроси, на които се отговаря със сума пари.
+1530|Отговори, които разпалват безкрайни спорове.
+1531|Обзавеждане, домакинска работа, предмети, навици и съседи.
+1532|Продукти, магазини, реклами и покупки.
+1533|Увеселителни паркове, спектакли, фестивали и занимания.
+1534|Отговорите са играчите около масата.
+1535|Забранени са верните отговори: отговаряй грешно нарочно.
+1536|Обикновени изречения, които другаде стават ужасно смешни.
+1537|Отзиви, коментари и провалени преживявания.
+1538|Спорове, скандали, поведение и ценности.
+1539|Магазини, намаления, импулсивни покупки, продавачи и клиенти.
+1540|Непознати, разговори и първи впечатления.
+1541|Въпроси – скоро
+1542|Въпросите за тази тема идват скоро.
+1543|Включено в пакета {p}
+1544|Скоро
+1545|Скоро
+1546|{n} пакет
+1547|{n} пакета
+1548|Избери снимка
+1549|Направи селфи
+1550|Тази снимка не може да се използва.
+1551|Снимката остава на този телефон.
+1552|Ежедневие
+1553|Семейни вечери
+1554|Излизания и бягства
+1555|Пазаруване
+1556|Знания и епохи
+1557|Между нас
+1558|Специални формати
+1559|Спорове
+1560|Хобита и поп култура
+1561|Пари и стил
+1562|Работа и живот на възрастен
+1563|Любов и флирт
+1564|Спри онлайн режима
+1565|Код на играта
+1566|Свързване със сървъра…
+1567|Неуспешно свързване. Провери кода и интернет връзката.
+1568|Връзката прекъсна.
+1569|Свързване…
+1570|Копирай линка
+1571|Ред е на {name}.
+1572|Изчакване домакинът да започне…
+1573|Онлайн
+1574|Онлайн играта не може да се създаде. Провери интернет връзката или отвори играта от уеб линка ѝ.
+1575|Не може да се влезе
+1576|Всеки играе на своя телефон
+1577|Свързани играчи
+1578|Играта вече е започнала.
+1579|Играта е пълна.
+1580|Онлайн режимът не е достъпен тук.
+1581|Нулевият пациент избира на своя телефон.
+1582|Линкът е копиран.
+1583|Онлайн игра
+1584|Играта не е намерена. Провери кода.
+1585|Нямаш телефон? Играй тук
+1586|Момент
+1587|Още никой не е свързан.
+1588|Погледни телефона на домакина.
+1589|Влез
+1590|Влез в играта
+1591|Опитай пак
+1592|Сканирай QR кода с камерата или отвори линка и въведи кода.
+1593|На своя телефон
+1594|Твоят отговор
+1595|Твоят аватар
+1596|Твоето име
+1597|Вътре си в играта!
+1598|Ще напишеш отговора си на телефона, без да преписваш въпроса.
+1599|{name} влезе в играта.
+1600|{name} прекъсна връзката.
+@he
+1501|כל השאלות זמינות.
+1502|למבוגרים בלבד
+1503|משחקים, קבוצות, חולצות וערבי כדורגל.
+1504|סלים, NBA, סניקרס ומגרשי שכונה.
+1505|מחבטים, טורנירים וחילופי כדור אינסופיים.
+1506|גרנד פרי, צוותים ועצירות בפיטס.
+1507|חדר כושר, אימונים, חלבון ושיאים אישיים.
+1508|חידושים, גאדג׳טים ומכשירים.
+1509|רובוטים, בינה מלאכותית וטכנולוגיות חדשות.
+1510|מותגים וחפצים יוקרתיים.
+1511|עושר, הוצאות מופרכות וחיי חלומות.
+1512|בגדים וטרנדים.
+1513|היסטוריה, מדע וחלל.
+1514|תקופות ואירועים.
+1515|תגליות ותופעות.
+1516|כוכבי לכת, טילים ואסטרונאוטים.
+1517|משנות ה־80 ועד דור Z.
+1518|נוסטלגיה של שנות ה־80.
+1519|תרבות שנות ה־90.
+1520|ילדות ורפרנסים משנות ה־2000.
+1521|מוזיקה וטרנדים משנות ה־2010.
+1522|רפרנסים בין־דוריים.
+1523|משחקים, ארוחות עשר וזיכרונות ילדות.
+1524|ברכות, טיפים, איחורים ונימוסים.
+1525|סדרות אנימה, מנגה וכנסים.
+1526|יזמות וחברות.
+1527|רמזורים אדומים, קנסות ופספוסים קטנים.
+1528|התנהגויות מוזרות, מביכות או לא מקובלות.
+1529|שאלות שעונים עליהן בסכום כסף.
+1530|תשובות שפותחות ויכוחים אינסופיים.
+1531|עיצוב, מטלות, חפצים, הרגלים ושכנים.
+1532|מוצרים, חנויות, פרסומות וקניות.
+1533|פארקי שעשועים, הופעות, פסטיבלים ופעילויות.
+1534|התשובות הן השחקנים סביב השולחן.
+1535|תשובות נכונות אסורות: עונים לא נכון בכוונה.
+1536|משפטים רגילים שבמקום אחר נשמעים מצחיקים.
+1537|ביקורות, תגובות וחוויות שהשתבשו.
+1538|ויכוחים, מחלוקות, התנהגויות וערכים.
+1539|חנויות, מבצעים, קניות אימפולסיביות, מוכרים ולקוחות.
+1540|זרים, שיחות ורושם ראשוני.
+1541|שאלות בקרוב
+1542|השאלות לנושא הזה יגיעו בקרוב.
+1543|כלול בחבילת {p}
+1544|בקרוב
+1545|בקרוב
+1546|{n} חבילה
+1547|{n} חבילות
+1548|בחרו תמונה
+1549|צלמו סלפי
+1550|לא ניתן להשתמש בתמונה הזאת.
+1551|התמונה נשארת בטלפון הזה.
+1552|יומיום
+1553|ערבים משפחתיים
+1554|יציאות ובריחות
+1555|קניות
+1556|ידע ותקופות
+1557|בינינו
+1558|פורמטים מיוחדים
+1559|ויכוחים
+1560|תחביבים ותרבות פופ
+1561|כסף וסטייל
+1562|עבודה וחיי מבוגרים
+1563|אהבה ופלירט
+1564|עצירת מצב אונליין
+1565|קוד המשחק
+1566|מתחברים לשרת…
+1567|אי אפשר להתחבר. בדקו את הקוד ואת החיבור לאינטרנט.
+1568|החיבור נותק.
+1569|מתחברים…
+1570|העתקת קישור
+1571|התור של {name}.
+1572|מחכים שהמארח יתחיל…
+1573|אונליין
+1574|אי אפשר ליצור את המשחק האונליין. בדקו את החיבור לאינטרנט או פתחו את המשחק מהקישור שלו.
+1575|אי אפשר להצטרף
+1576|כל אחד משחק בטלפון שלו
+1577|שחקנים מחוברים
+1578|המשחק כבר התחיל.
+1579|המשחק מלא.
+1580|מצב אונליין לא זמין כאן.
+1581|חולה אפס בוחר בטלפון שלו.
+1582|הקישור הועתק.
+1583|משחק אונליין
+1584|המשחק לא נמצא. בדקו את הקוד.
+1585|אין טלפון? שחקו כאן
+1586|רק רגע
+1587|עוד אף אחד לא התחבר.
+1588|הסתכלו בטלפון של המארח.
+1589|הצטרפות
+1590|הצטרפות למשחק
+1591|לנסות שוב
+1592|סרקו את קוד ה־QR במצלמה, או פתחו את הקישור והקלידו את הקוד.
+1593|בטלפון שלו
+1594|התשובה שלך
+1595|האווטאר שלך
+1596|השם הפרטי שלך
+1597|אתה במשחק!
+1598|תכתוב את התשובה בטלפון שלך, בלי להעתיק את השאלה.
+1599|{name} הצטרף למשחק.
+1600|{name} התנתק.
+@sq
+1501|Të gjitha pyetjet janë të disponueshme.
+1502|Vetëm për të rritur
+1503|Ndeshje, klube, fanella dhe mbrëmje futbolli.
+1504|Kosha, NBA, atlete dhe fusha lagjeje.
+1505|Raketa, turne dhe shkëmbime të pafundme.
+1506|Grand Prix, ekipe dhe ndalesa në box.
+1507|Palestër, stërvitje, proteina dhe rekorde personale.
+1508|Risi, vegla dhe pajisje.
+1509|Robotë, IA dhe teknologji të reja.
+1510|Marka dhe objekte prestigjioze.
+1511|Pasuri, shpenzime absurde dhe jetë ëndrrash.
+1512|Rroba dhe trende.
+1513|Histori, shkencë dhe hapësirë.
+1514|Epoka dhe ngjarje.
+1515|Zbulime dhe fenomene.
+1516|Planetë, raketa dhe astronautë.
+1517|Nga vitet ’80 te brezi Z.
+1518|Nostalgji e viteve ’80.
+1519|Kultura e viteve ’90.
+1520|Fëmijëri dhe referenca të viteve 2000.
+1521|Muzika dhe trendet e viteve 2010.
+1522|Referenca brezash.
+1523|Lojëra, ushqime të vogla dhe kujtime fëmijërie.
+1524|Përshëndetje, bakshishe, vonesa dhe edukatë.
+1525|Seriale anime, manga dhe konventa.
+1526|Sipërmarrje dhe kompani.
+1527|Semaforë të kuq, gjoba dhe gabime të vogla.
+1528|Sjellje të çuditshme, të sikletshme ose të papëlqyera.
+1529|Pyetje që u përgjigjesh me një shumë parash.
+1530|Përgjigje që nisin debate pa fund.
+1531|Dekor, punë shtëpie, objekte, zakone dhe fqinjë.
+1532|Produkte, dyqane, reklama dhe blerje.
+1533|Parqe argëtimi, shfaqje, festivale dhe aktivitete.
+1534|Përgjigjet janë lojtarët rreth tryezës.
+1535|Të ndaluara përgjigjet e sakta: përgjigju gabim qëllimisht.
+1536|Fjali normale që diku tjetër bëhen qesharake.
+1537|Vlerësime, komente dhe përvoja të dështuara.
+1538|Debate, polemika, sjellje dhe vlera.
+1539|Dyqane, ulje çmimesh, blerje impulsive, shitës dhe klientë.
+1540|Të panjohur, biseda dhe përshtypje të para.
+1541|Pyetje së shpejti
+1542|Pyetjet për këtë temë vijnë së shpejti.
+1543|Përfshirë në paketën {p}
+1544|Së shpejti
+1545|Së shpejti
+1546|{n} paketë
+1547|{n} paketa
+1548|Zgjidh një foto
+1549|Bëj një selfie
+1550|Kjo foto nuk mund të përdorej.
+1551|Fotoja mbetet në këtë telefon.
+1552|Përditshmëri
+1553|Mbrëmje familjare
+1554|Dalje & arratisje
+1555|Blerje
+1556|Dije & epoka
+1557|Mes nesh
+1558|Formate të veçanta
+1559|Debate
+1560|Hobi & kulturë pop
+1561|Para & stil
+1562|Punë & jetë e të rriturve
+1563|Dashuri & flirt
+1564|Ndalo modalitetin online
+1565|Kodi i lojës
+1566|Po lidhet me serverin…
+1567|Lidhja dështoi. Kontrollo kodin dhe lidhjen me internetin.
+1568|Lidhja humbi.
+1569|Po lidhet…
+1570|Kopjo lidhjen
+1571|Është radha e {name}.
+1572|Në pritje që nikoqiri të nisë…
+1573|Online
+1574|Loja online nuk mund të krijohet. Kontrollo lidhjen me internetin ose hape lojën nga lidhja e saj web.
+1575|S’mund të bashkohesh
+1576|Secili luan në telefonin e vet
+1577|Lojtarë të lidhur
+1578|Loja ka nisur tashmë.
+1579|Loja është plot.
+1580|Modaliteti online nuk është i disponueshëm këtu.
+1581|Pacienti zero zgjedh në telefonin e vet.
+1582|Lidhja u kopjua.
+1583|Lojë online
+1584|Loja nuk u gjet. Kontrollo kodin.
+1585|S’ke telefon? Luaj këtu
+1586|Një sekondë
+1587|Ende s’është lidhur askush.
+1588|Shiko telefonin e nikoqirit.
+1589|Bashkohu
+1590|Bashkohu në lojë
+1591|Provo sërish
+1592|Skano kodin QR me kamerën, ose hap lidhjen dhe fut kodin.
+1593|Në telefonin e vet
+1594|Përgjigjja jote
+1595|Avatari yt
+1596|Emri yt
+1597|Je në lojë!
+1598|Do ta shkruash përgjigjen në telefonin tënd, pa e kopjuar pyetjen.
+1599|{name} u bashkua në lojë.
+1600|{name} u shkëput.
+@bs
+1501|Sva pitanja su dostupna.
+1502|Samo za odrasle
+1503|Utakmice, klubovi, dresovi i fudbalske večeri.
+1504|Koševi, NBA, patike i igrališta u komšiluku.
+1505|Reketi, turniri i beskrajne izmjene udaraca.
+1506|Velike nagrade, timovi i boks-stanice.
+1507|Teretana, treninzi, proteini i lični rekordi.
+1508|Inovacije, spravice i uređaji.
+1509|Roboti, AI i nove tehnologije.
+1510|Prestižne marke i predmeti.
+1511|Bogatstvo, apsurdni troškovi i život iz snova.
+1512|Odjeća i trendovi.
+1513|Historija, nauka i svemir.
+1514|Epohe i događaji.
+1515|Otkrića i pojave.
+1516|Planete, rakete i astronauti.
+1517|Od 80-ih do generacije Z.
+1518|Nostalgija 80-ih.
+1519|Kultura 90-ih.
+1520|Djetinjstvo i reference iz 2000-ih.
+1521|Muzika i trendovi 2010-ih.
+1522|Generacijske reference.
+1523|Igre, užine i uspomene iz djetinjstva.
+1524|Pozdravi, bakšiš, kašnjenja i bonton.
+1525|Anime serije, manga i konvencije.
+1526|Preduzetništvo i kompanije.
+1527|Crveno svjetlo, kazne i male greške.
+1528|Čudno, neugodno ili nepoželjno ponašanje.
+1529|Pitanja na koja se odgovara iznosom novca.
+1530|Odgovori koji pokreću beskrajne rasprave.
+1531|Uređenje, kućni poslovi, predmeti, navike i komšije.
+1532|Proizvodi, prodavnice, reklame i kupovina.
+1533|Zabavni parkovi, predstave, festivali i aktivnosti.
+1534|Odgovori su igrači za stolom.
+1535|Tačni odgovori zabranjeni: odgovaraj namjerno pogrešno.
+1536|Obične rečenice koje negdje drugdje postaju urnebesne.
+1537|Recenzije, komentari i iskustva koja su pošla po zlu.
+1538|Rasprave, kontroverze, ponašanje i vrijednosti.
+1539|Prodavnice, sniženja, impulsivne kupovine, prodavači i kupci.
+1540|Stranci, razgovori i prvi utisci.
+1541|Pitanja uskoro
+1542|Pitanja za ovu temu stižu uskoro.
+1543|Uključeno u paket {p}
+1544|Uskoro
+1545|Uskoro
+1546|{n} paket
+1547|{n} paketa
+1548|Izaberi fotografiju
+1549|Napravi selfi
+1550|Ova fotografija se ne može koristiti.
+1551|Fotografija ostaje na ovom telefonu.
+1552|Svakodnevica
+1553|Porodične večeri
+1554|Izlasci i bjegovi
+1555|Kupovina
+1556|Znanje i epohe
+1557|Među nama
+1558|Posebni formati
+1559|Rasprave
+1560|Hobiji i pop kultura
+1561|Novac i stil
+1562|Posao i život odraslih
+1563|Ljubav i flert
+1564|Zaustavi online način
+1565|Kod igre
+1566|Povezivanje sa serverom…
+1567|Povezivanje nije uspjelo. Provjeri kod i internetsku vezu.
+1568|Veza je izgubljena.
+1569|Povezivanje…
+1570|Kopiraj link
+1571|Na redu je {name}.
+1572|Čeka se da domaćin počne…
+1573|Online
+1574|Online igra se ne može napraviti. Provjeri internetsku vezu ili otvori igru preko njenog web linka.
+1575|Ne možeš se pridružiti
+1576|Svako igra na svom telefonu
+1577|Povezani igrači
+1578|Igra je već počela.
+1579|Igra je puna.
+1580|Online način ovdje nije dostupan.
+1581|Nulti pacijent bira na svom telefonu.
+1582|Link je kopiran.
+1583|Online igra
+1584|Igra nije pronađena. Provjeri kod.
+1585|Nemaš telefon? Igraj ovdje
+1586|Samo trenutak
+1587|Još se niko nije povezao.
+1588|Pogledaj domaćinov telefon.
+1589|Pridruži se
+1590|Pridruži se igri
+1591|Pokušaj ponovo
+1592|Skeniraj QR kod kamerom ili otvori link i unesi kod.
+1593|Na svom telefonu
+1594|Tvoj odgovor
+1595|Tvoj avatar
+1596|Tvoje ime
+1597|U igri si!
+1598|Odgovor ćeš napisati na svom telefonu, bez prepisivanja pitanja.
+1599|{name} se pridružio igri.
+1600|{name} je prekinuo vezu.
