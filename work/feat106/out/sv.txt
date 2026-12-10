@@ -1,0 +1,159 @@
+1|Alla paket, egna frågor, exklusiva ramar och animationer, avancerad statistik.
+2|Alla paket i butiken
+3|Egna frågor
+4|Exklusiva ramar och animationer
+5|Avancerad statistik: detaljerade profiler och rivaliteter
+6|Huvudlägen
+7|Klassiska roller
+8|Paketet Klassiskt
+9|Obegränsat antal spel
+10|Privat rum med vänner
+11|engångsköp
+12|Lås upp HORS SUJET+
+13|Testpris, inte slutgiltigt. Testversion: ingen betalning, innehållet låses bara upp på den här enheten.
+14|I ett privat rum är det värdens mobil som kör spelet: gästerna spelar med värdens paket utan att köpa något.
+15|Ingår i HORS SUJET+
+16|Se erbjudandet
+17|Dålig
+18|Rolig
+19|Grym
+20|Hur var det här frågeparet?
+21|Tack! Ditt betyg är sparat på den här mobilen.
+22|Frivilligt: ett tryck räcker.
+23|Betyg på paren
+24|Inga par har betygsatts än.
+25|Betygen stannar på enheten: inget skickas. Du kan exportera dem för att hitta par att se över och favoriter.
+26|Exportera (CSV)
+27|Kopiera
+28|Gemensam dom: alla inkräktare måste avslöjas, så majoriteten förlorar. Alla behåller sina intjänade poäng.
+29|Anklaga minst en inkräktare vid omröstningen.
+30|Anklaga ingen oskyldig.
+31|Bli inte anklagad av någon.
+32|Få ditt lag att vinna.
+33|Klara din rolls mål.
+34|Avsluta spelet utan att bli avslöjad.
+35|Hemligt kontrakt (frivilligt)
+36|Bonus: +15 XP på din profil.
+37|Hemliga kontrakt
+38|Frivilligt: varje spelare får ett hemligt minimål med sitt kort. XP-bonus till profilen, spelets poäng ändras inte.
+39|Nybörjare
+40|1 inkräktare, inga roller. Perfekt för första spelet.
+41|Klassisk kväll
+42|Inkräktare efter antal spelare, revansch på.
+43|Roller & bluff
+44|Specialrollerna är med, hemlig omröstning.
+45|Okänt antal inkräktare, ibland noll.
+46|Express
+47|Snålt med tid: 5 s att svara, 20 s debatt.
+48|Snabbinställningar
+49|Ett tryck och klart. Alla inställningar finns kvar om du fortsätter.
+50|Mina grupper
+51|Grupp: {name}
+52|Uppdatera ”{name}” med de här spelarna
+53|Spara som grupp
+54|Ny grupp
+55|Inga grupper än
+56|Spara dina vänner, familj eller kollegor: spelare, favoritinställningar, topplista, historik, rekord och rivaliteter.
+57|Skapa en grupp
+58|Grupper och deras statistik stannar på den här mobilen.
+59|Lägg först till minst 3 spelare under ”Vem spelar?”.
+60|Gruppens namn
+61|Gänget
+62|Spelare: {names}
+63|Inställningarna för det pågående spelet blir gruppens favoritinställningar.
+64|Skapa
+65|Min grupp
+66|Gruppen ”{name}” skapad.
+67|Bästa poäng i ett spel
+68|Längsta vinstsvit
+69|Aldrig avslöjad inkräktare
+70|Flest rätta röster
+71|Rivalitet
+72|Vinster i inbördes möten
+73|Rätta anklagelser mot den andra
+74|Lyckade bluffar mot den andra
+75|Ni har inte spelat tillsammans i den här gruppen än.
+76|Byt namn
+77|Spela med den här gruppen
+78|Ändra spelare eller inställningar
+79|Favoritinställningar: från gruppens senaste spel.
+80|Favoritinställningar: sparas efter första spelet.
+81|Topplistan fylls på när ni spelar med den här gruppen.
+82|Rekord
+83|Rivaliteter
+84|Inga spel än.
+85|Ta bort den här gruppen
+86|Rekryt
+87|Nyfiken
+88|Pratkvarn
+89|Spårhund
+90|Smidig talare
+91|Listig räv
+92|Bluffmästare
+93|Legend i att svara fel
+94|Levande myt
+95|Ingen ram
+96|Silver
+97|Guld
+98|Regnbåge
+99|Lågor
+100|Holografisk
+101|Galax
+102|Konfetti
+103|Stjärnregn
+104|Fyrverkeri
+105|Guldregn
+106|Norrsken
+107|Bluff
+108|Slutledning
+109|Diskretion
+110|Precision
+111|niv. {n}
+112|Nivå {n}
+113|{a} / {b} XP
+114|Rekordsvit
+115|Avancerad statistik
+116|Anpassning
+117|Titel
+118|Ram
+119|Vinstanimation
+120|Nivåer låser upp titlar, ramar och vinstanimationer. Ingen fördel i spelet.
+121|Bluffkungen
+122|Sherlock
+123|{p} % rätta anklagelser
+124|Clownen
+125|Offret
+126|Den oantastlige
+127|Den godtrogne
+128|Manipulatören
+129|{p} % som inkräktare ({w}/{n})
+130|Allmän fara
+131|Skapa kvällens affisch
+132|Skapar affischen…
+133|Det går inte att skapa affischen på den här enheten.
+134|Kvällens affisch
+135|Dela den i en story, eller håll in bilden för att spara den.
+136|Ladda ner
+137|Håll in bilden för att spara den.
+138|Topplista, rekord och rivaliteter mellan vänner
+139|Nedladdning är blockerad här: använd ”Kopiera”.
+140|Kopierat.
+141|Det går inte att kopiera på den här enheten.
+142|Gruppen uppdaterad.
+143|Byt namn på gruppen
+144|Ta bort ”{name}”?
+145|Gruppen, dess topplista och rivaliteter försvinner från den här mobilen. Spelarnas pass sparas.
+146|{n} par betygsatt på den här mobilen.
+147|{n} par betygsatta på den här mobilen.
+148|{n}×
+149|{n} spel tillsammans
+150|{n} spel tillsammans
+151|{n} p
+152|{n} kontrakt klart
+153|{n} kontrakt klara
+154|oavslöjad {n}×
+155|lurad {n}×
+156|{n} felaktig anklagelse
+157|{n} felaktiga anklagelser
+158|{n} sparad grupp
+159|{n} sparade grupper

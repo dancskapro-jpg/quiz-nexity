@@ -1,0 +1,159 @@
+1|Tüm paketler, kendi soruların, özel çerçeveler ve animasyonlar, gelişmiş istatistikler.
+2|Mağazadaki tüm paketler
+3|Kişisel sorular
+4|Özel çerçeveler ve animasyonlar
+5|Gelişmiş istatistikler: ayrıntılı profiller ve rekabetler
+6|Ana modlar
+7|Klasik roller
+8|Klasik paket
+9|Sınırsız oyun
+10|Arkadaşlarla özel oda
+11|tek seferlik satın alma
+12|HORS SUJET+ kilidini aç
+13|Test fiyatı, kesin değil. Test sürümü: ödeme yok, içerik yalnızca bu cihazda açılır.
+14|Özel odada oyunu ev sahibinin telefonu yönetir: misafirler hiçbir şey almadan onun paketleriyle oynar.
+15|HORS SUJET+ içinde
+16|Teklifi gör
+17|Kötü
+18|Komik
+19|Harika
+20|Bu soru çifti nasıldı?
+21|Teşekkürler! Puanın bu telefona kaydedildi.
+22|İsteğe bağlı: tek dokunuş yeter.
+23|Çift puanları
+24|Henüz puanlanan çift yok.
+25|Puanlar cihazda kalır, hiçbir şey gönderilmez. Gözden geçirilecek ve sevilen çiftleri bulmak için dışa aktarabilirsin.
+26|Dışa aktar (CSV)
+27|Kopyala
+28|Ortak karar: tüm davetsizleri bulmak gerekiyordu, çoğunluk kaybeder. Herkes kazandığı puanları korur.
+29|Oylamada en az bir davetsizi suçla.
+30|Hiçbir masumu suçlama.
+31|Hiç suçlanma.
+32|Tarafını kazandır.
+33|Rolünün hedefini tamamla.
+34|Oyunu yakalanmadan bitir.
+35|Gizli sözleşme (isteğe bağlı)
+36|Bonus: profiline +15 XP.
+37|Gizli sözleşmeler
+38|İsteğe bağlı: her oyuncu kartıyla birlikte gizli bir mini hedef alır. Profil için XP bonusu, oyun puanları değişmez.
+39|Keşif
+40|1 davetsiz, rol yok. İlk oyun için ideal.
+41|Klasik gece
+42|Oyuncu sayısına göre davetsiz, rövanş açık.
+43|Roller ve blöf
+44|Özel roller oyuna girer, gizli oylama.
+45|Davetsiz sayısı bilinmiyor, bazen sıfır.
+46|Ekspres
+47|Sıkı süre: cevap için 5 sn, tartışma için 20 sn.
+48|Hızlı ayarlar
+49|Tek dokunuşla hazır. Devam edersen tüm ayarlar yine elinde.
+50|Gruplarım
+51|Grup: {name}
+52|“{name}” grubunu bu oyuncularla güncelle
+53|Grup olarak kaydet
+54|Yeni grup
+55|Henüz grup yok
+56|Arkadaşlarını, aileni ya da iş arkadaşlarını kaydet: oyuncular, favori ayarlar, sıralama, geçmiş, rekorlar ve rekabetler.
+57|Grup oluştur
+58|Gruplar ve istatistikleri bu telefonda kalır.
+59|Önce “Kim oynuyor?” bölümüne en az 3 oyuncu ekle.
+60|Grup adı
+61|Kanka grubu
+62|Oyuncular: {names}
+63|Şu anki oyun ayarları grubun favori ayarları olur.
+64|Oluştur
+65|Grubum
+66|“{name}” grubu oluşturuldu.
+67|Tek oyunda en yüksek puan
+68|En uzun galibiyet serisi
+69|Hiç yakalanmayan davetsiz
+70|En çok doğru oy
+71|Rekabet
+72|Karşılaşma galibiyetleri
+73|Diğerini doğru suçlama
+74|Diğerine karşı başarılı blöf
+75|Bu grupta henüz birlikte oynanmış oyun yok.
+76|Yeniden adlandır
+77|Bu grupla oyna
+78|Oyuncuları veya ayarları değiştir
+79|Favori ayarlar: grubun son oyunundakiler.
+80|Favori ayarlar: ilk oyundan sonra kaydedilir.
+81|Sıralama bu grupla oynanan oyunlarla dolar.
+82|Rekorlar
+83|Rekabetler
+84|Henüz oyun yok.
+85|Bu grubu sil
+86|Çaylak
+87|Meraklı
+88|Geveze
+89|Usta dedektif
+90|Tatlı dilli
+91|Kurnaz tilki
+92|Blöf ustası
+93|Konu dışı efsanesi
+94|Yaşayan efsane
+95|Çerçevesiz
+96|Gümüş
+97|Altın
+98|Gökkuşağı
+99|Alevler
+100|Holografik
+101|Galaksi
+102|Konfeti
+103|Yıldız yağmuru
+104|Havai fişek
+105|Altın yağmuru
+106|Kutup ışıkları
+107|Blöf
+108|Çıkarım
+109|Sessizlik
+110|İsabet
+111|sv. {n}
+112|Seviye {n}
+113|{a} / {b} XP
+114|Rekor seri
+115|Gelişmiş istatistikler
+116|Kişiselleştirme
+117|Unvan
+118|Çerçeve
+119|Zafer animasyonu
+120|Seviyeler unvan, çerçeve ve zafer animasyonlarının kilidini açar. Oyunda hiçbir avantaj sağlamaz.
+121|Blöf kralı
+122|Sherlock
+123|%{p} doğru suçlama
+124|Palyaço
+125|Kurban
+126|Dokunulmaz
+127|Saf
+128|Manipülatör
+129|Davetsiz olarak %{p} ({w}/{n})
+130|Halk düşmanı
+131|Gecenin posterini oluştur
+132|Poster oluşturuluyor…
+133|Bu cihazda poster oluşturulamıyor.
+134|Gecenin posteri
+135|Hikâyende paylaş ya da kaydetmek için görsele uzun bas.
+136|İndir
+137|Kaydetmek için görsele uzun bas.
+138|Arkadaşlar arası sıralama, rekorlar ve rekabetler
+139|İndirme burada engelli: “Kopyala”yı kullan.
+140|Kopyalandı.
+141|Bu cihazda kopyalanamıyor.
+142|Grup güncellendi.
+143|Grubu yeniden adlandır
+144|“{name}” silinsin mi?
+145|Grup, sıralaması ve rekabetleri bu telefondan silinir. Oyuncuların pasaportları korunur.
+146|Bu telefonda puanlanan {n} çift.
+147|Bu telefonda puanlanan {n} çift.
+148|{n} kez
+149|birlikte {n} oyun
+150|birlikte {n} oyun
+151|{n} p
+152|{n} sözleşme tamamlandı
+153|{n} sözleşme tamamlandı
+154|yakalanmadan {n} kez
+155|{n} kez kandırıldı
+156|{n} yanlış suçlama
+157|{n} yanlış suçlama
+158|{n} kayıtlı grup
+159|{n} kayıtlı grup

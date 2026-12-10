@@ -1,0 +1,159 @@
+1|Tất cả các gói, câu hỏi của riêng bạn, khung và hiệu ứng độc quyền, thống kê nâng cao.
+2|Tất cả các gói trong cửa hàng
+3|Câu hỏi tự tạo
+4|Khung và hiệu ứng độc quyền
+5|Thống kê nâng cao: hồ sơ chi tiết và kình địch
+6|Chế độ chính
+7|Vai trò cổ điển
+8|Gói Cổ điển
+9|Chơi không giới hạn
+10|Phòng riêng với bạn bè
+11|mua một lần
+12|Mở khóa HORS SUJET+
+13|Giá thử nghiệm, chưa chính thức. Bản thử nghiệm: không thanh toán, nội dung chỉ mở trên thiết bị này.
+14|Trong phòng riêng, điện thoại của chủ phòng chạy trò chơi: khách chơi bằng các gói của chủ phòng mà không cần mua gì.
+15|Có trong HORS SUJET+
+16|Xem ưu đãi
+17|Dở
+18|Hài
+19|Tuyệt đỉnh
+20|Cặp câu hỏi này thế nào?
+21|Cảm ơn! Điểm của bạn đã lưu trên điện thoại này.
+22|Không bắt buộc: chạm một lần là đủ.
+23|Điểm các cặp câu hỏi
+24|Chưa có cặp nào được chấm.
+25|Điểm chỉ nằm trên thiết bị: không gửi đi đâu cả. Bạn có thể xuất ra để tìm cặp cần sửa và cặp được yêu thích.
+26|Xuất (CSV)
+27|Sao chép
+28|Phán quyết chung: phải lật mặt tất cả kẻ lạc đề nên phe đa số thua. Mỗi người vẫn giữ điểm đã kiếm được.
+29|Tố ít nhất một kẻ lạc đề khi bỏ phiếu.
+30|Không tố oan ai cả.
+31|Không bị ai tố.
+32|Đưa phe mình đến chiến thắng.
+33|Hoàn thành mục tiêu vai trò của bạn.
+34|Kết thúc ván mà không bị lật mặt.
+35|Hợp đồng bí mật (không bắt buộc)
+36|Thưởng: +15 XP cho hồ sơ.
+37|Hợp đồng bí mật
+38|Không bắt buộc: mỗi người chơi nhận một mục tiêu nhỏ bí mật cùng lá bài. Thưởng XP cho hồ sơ, điểm ván chơi không đổi.
+39|Làm quen
+40|1 kẻ lạc đề, không vai trò. Lý tưởng cho ván đầu tiên.
+41|Đêm cổ điển
+42|Số kẻ lạc đề theo số người chơi, bật phục thù.
+43|Vai trò và lừa bịp
+44|Các vai trò đặc biệt tham gia, bỏ phiếu kín.
+45|Không biết có bao nhiêu kẻ lạc đề, đôi khi là không.
+46|Tốc hành
+47|Thời gian gấp: 5 giây trả lời, 20 giây tranh luận.
+48|Thiết lập nhanh
+49|Chạm một lần là sẵn sàng. Nếu tiếp tục, mọi cài đặt vẫn chỉnh được.
+50|Nhóm của tôi
+51|Nhóm: {name}
+52|Cập nhật “{name}” với những người chơi này
+53|Lưu thành nhóm
+54|Nhóm mới
+55|Chưa có nhóm nào
+56|Lưu bạn bè, gia đình hay đồng nghiệp: người chơi, cài đặt yêu thích, bảng xếp hạng, lịch sử, kỷ lục và kình địch.
+57|Tạo nhóm
+58|Các nhóm và thống kê được lưu trên điện thoại này.
+59|Hãy thêm ít nhất 3 người chơi ở “Ai chơi?” trước.
+60|Tên nhóm
+61|Hội bạn thân
+62|Người chơi: {names}
+63|Cài đặt của ván hiện tại sẽ thành cài đặt yêu thích của nhóm.
+64|Tạo
+65|Nhóm của tôi
+66|Đã tạo nhóm “{name}”.
+67|Điểm cao nhất trong một ván
+68|Chuỗi thắng dài nhất
+69|Kẻ lạc đề chưa từng bị lộ
+70|Nhiều phiếu đúng nhất
+71|Kình địch
+72|Thắng khi đối đầu
+73|Tố đúng đối phương
+74|Lừa thành công đối phương
+75|Hai người chưa chơi cùng nhau trong nhóm này.
+76|Đổi tên
+77|Chơi với nhóm này
+78|Sửa người chơi hoặc cài đặt
+79|Cài đặt yêu thích: của ván gần nhất của nhóm.
+80|Cài đặt yêu thích: lưu sau ván đầu tiên.
+81|Bảng xếp hạng đầy dần theo các ván chơi với nhóm này.
+82|Kỷ lục
+83|Kình địch
+84|Chưa có ván nào.
+85|Xóa nhóm này
+86|Tân binh
+87|Tò mò
+88|Lắm lời
+89|Thám tử tinh
+90|Dẻo miệng
+91|Cáo già
+92|Bậc thầy lừa bịp
+93|Huyền thoại lạc đề
+94|Huyền thoại sống
+95|Không khung
+96|Bạc
+97|Vàng
+98|Cầu vồng
+99|Lửa
+100|Ba chiều
+101|Thiên hà
+102|Pháo giấy
+103|Mưa sao
+104|Pháo hoa
+105|Mưa vàng
+106|Cực quang
+107|Lừa bịp
+108|Suy luận
+109|Kín đáo
+110|Chính xác
+111|cấp {n}
+112|Cấp {n}
+113|{a} / {b} XP
+114|Chuỗi kỷ lục
+115|Thống kê nâng cao
+116|Cá nhân hóa
+117|Danh hiệu
+118|Khung
+119|Hiệu ứng chiến thắng
+120|Lên cấp sẽ mở khóa danh hiệu, khung và hiệu ứng chiến thắng. Không có lợi thế trong trò chơi.
+121|Vua lừa bịp
+122|Sherlock
+123|{p}% tố đúng
+124|Chú hề
+125|Nạn nhân
+126|Kẻ bất khả xâm phạm
+127|Kẻ cả tin
+128|Kẻ thao túng
+129|{p}% khi là kẻ lạc đề ({w}/{n})
+130|Mối nguy công cộng
+131|Tạo áp phích của buổi tối
+132|Đang tạo áp phích…
+133|Không thể tạo áp phích trên thiết bị này.
+134|Áp phích của buổi tối
+135|Chia sẻ lên story, hoặc nhấn giữ ảnh để lưu.
+136|Tải xuống
+137|Nhấn giữ ảnh để lưu.
+138|Xếp hạng, kỷ lục và kình địch giữa bạn bè
+139|Không tải xuống được ở đây: hãy dùng “Sao chép”.
+140|Đã sao chép.
+141|Không thể sao chép trên thiết bị này.
+142|Đã cập nhật nhóm.
+143|Đổi tên nhóm
+144|Xóa “{name}”?
+145|Nhóm, bảng xếp hạng và kình địch sẽ biến mất khỏi điện thoại này. Hộ chiếu của người chơi vẫn được giữ.
+146|Đã chấm {n} cặp trên điện thoại này.
+147|Đã chấm {n} cặp trên điện thoại này.
+148|{n} lần
+149|{n} ván chơi cùng
+150|{n} ván chơi cùng
+151|{n} điểm
+152|{n} hợp đồng hoàn thành
+153|{n} hợp đồng hoàn thành
+154|không bị lộ {n} lần
+155|bị lừa {n} lần
+156|{n} lần tố sai
+157|{n} lần tố sai
+158|{n} nhóm đã lưu
+159|{n} nhóm đã lưu

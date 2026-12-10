@@ -1,0 +1,159 @@
+1|Wszystkie pakiety, własne pytania, ekskluzywne ramki i animacje, rozszerzone statystyki.
+2|Wszystkie pakiety ze sklepu
+3|Własne pytania
+4|Ekskluzywne ramki i animacje
+5|Rozszerzone statystyki: szczegółowe profile i rywalizacje
+6|Główne tryby
+7|Klasyczne role
+8|Pakiet Klasyczny
+9|Nieograniczone gry
+10|Prywatny pokój ze znajomymi
+11|jednorazowy zakup
+12|Odblokuj HORS SUJET+
+13|Cena testowa, nieostateczna. Wersja testowa: bez płatności, zawartość odblokowuje się tylko na tym urządzeniu.
+14|W prywatnym pokoju grę prowadzi telefon gospodarza: goście grają jego pakietami bez kupowania czegokolwiek.
+15|W ramach HORS SUJET+
+16|Zobacz ofertę
+17|Słaba
+18|Zabawna
+19|Rewelacyjna
+20|Jak ci się podobała ta para pytań?
+21|Dzięki! Ocena zapisana na tym telefonie.
+22|Opcjonalnie: wystarczy jedno dotknięcie.
+23|Oceny par
+24|Brak ocenionych par.
+25|Oceny zostają na urządzeniu: nic nie jest wysyłane. Możesz je wyeksportować, by znaleźć pary do poprawy i ulubione.
+26|Eksportuj (CSV)
+27|Kopiuj
+28|Werdykt zbiorowy: trzeba było zdemaskować wszystkich intruzów, więc większość przegrywa. Każdy zachowuje zdobyte punkty.
+29|Oskarż w głosowaniu co najmniej jednego intruza.
+30|Nie oskarżaj żadnej niewinnej osoby.
+31|Nie daj się nikomu oskarżyć.
+32|Poprowadź swoją drużynę do wygranej.
+33|Wypełnij cel swojej roli.
+34|Dokończ grę, nie dając się zdemaskować.
+35|Tajny kontrakt (opcjonalnie)
+36|Bonus: +15 XP do profilu.
+37|Tajne kontrakty
+38|Opcjonalnie: każdy gracz dostaje z kartą tajny minicel. Bonus XP do profilu, punkty w grze bez zmian.
+39|Na start
+40|1 intruz, bez ról. Idealne na pierwszą grę.
+41|Klasyczny wieczór
+42|Intruzi zależnie od liczby graczy, rewanż włączony.
+43|Role i blef
+44|Do gry wchodzą role specjalne, tajne głosowanie.
+45|Liczba intruzów nieznana, czasem zero.
+46|Ekspres
+47|Mało czasu: 5 s na odpowiedź, 20 s na dyskusję.
+48|Szybkie ustawienia
+49|Jedno dotknięcie i gotowe. Wszystkie ustawienia nadal są dostępne, jeśli przejdziesz dalej.
+50|Moje grupy
+51|Grupa: {name}
+52|Zaktualizuj „{name}” tymi graczami
+53|Zapisz jako grupę
+54|Nowa grupa
+55|Na razie brak grup
+56|Zapisz znajomych, rodzinę lub współpracowników: graczy, ulubione ustawienia, ranking, historię, rekordy i rywalizacje.
+57|Utwórz grupę
+58|Grupy i ich statystyki zostają na tym telefonie.
+59|Najpierw dodaj co najmniej 3 graczy w „Kto gra?”.
+60|Nazwa grupy
+61|Ekipa
+62|Gracze: {names}
+63|Ustawienia obecnej gry staną się ulubionymi ustawieniami grupy.
+64|Utwórz
+65|Moja grupa
+66|Utworzono grupę „{name}”.
+67|Najlepszy wynik w jednej grze
+68|Najdłuższa seria zwycięstw
+69|Nigdy niezdemaskowany intruz
+70|Najwięcej trafnych głosów
+71|Rywalizacja
+72|Wygrane w starciu
+73|Trafne oskarżenia drugiego
+74|Udane blefy przeciw drugiemu
+75|W tej grupie jeszcze nie graliście razem.
+76|Zmień nazwę
+77|Graj z tą grupą
+78|Zmień graczy lub ustawienia
+79|Ulubione ustawienia: z ostatniej gry grupy.
+80|Ulubione ustawienia: zapisane po pierwszej grze.
+81|Ranking zapełnia się wraz z grami tej grupy.
+82|Rekordy
+83|Rywalizacje
+84|Na razie brak gier.
+85|Usuń tę grupę
+86|Rekrut
+87|Ciekawski
+88|Gaduła
+89|Tropiciel
+90|Gładki mówca
+91|Sprytny lis
+92|Mistrz blefu
+93|Legenda nie na temat
+94|Żywa legenda
+95|Bez ramki
+96|Srebro
+97|Złoto
+98|Tęcza
+99|Płomienie
+100|Holograficzna
+101|Galaktyka
+102|Konfetti
+103|Deszcz gwiazd
+104|Fajerwerki
+105|Złoty deszcz
+106|Zorza
+107|Blef
+108|Dedukcja
+109|Dyskrecja
+110|Celność
+111|poz. {n}
+112|Poziom {n}
+113|{a} / {b} XP
+114|Rekordowa seria
+115|Rozszerzone statystyki
+116|Personalizacja
+117|Tytuł
+118|Ramka
+119|Animacja zwycięstwa
+120|Poziomy odblokowują tytuły, ramki i animacje zwycięstwa. Żadnej przewagi w grze.
+121|Król blefu
+122|Sherlock
+123|{p}% trafnych oskarżeń
+124|Klaun
+125|Ofiara
+126|Nietykalny
+127|Naiwniak
+128|Manipulator
+129|{p}% jako intruz ({w}/{n})
+130|Zagrożenie publiczne
+131|Utwórz plakat wieczoru
+132|Tworzenie plakatu…
+133|Nie można utworzyć plakatu na tym urządzeniu.
+134|Plakat wieczoru
+135|Udostępnij w relacji albo przytrzymaj obraz, aby go zapisać.
+136|Pobierz
+137|Przytrzymaj obraz, aby go zapisać.
+138|Ranking, rekordy i rywalizacje wśród znajomych
+139|Pobieranie jest tu zablokowane: użyj „Kopiuj”.
+140|Skopiowano.
+141|Nie można kopiować na tym urządzeniu.
+142|Grupa zaktualizowana.
+143|Zmień nazwę grupy
+144|Usunąć „{name}”?
+145|Grupa, jej ranking i rywalizacje znikną z tego telefonu. Paszporty graczy zostaną zachowane.
+146|Ocenione pary na tym telefonie: {n}.
+147|Ocenione pary na tym telefonie: {n}.
+148|×{n}
+149|Wspólne gry: {n}
+150|Wspólne gry: {n}
+151|{n} pkt
+152|Wykonane kontrakty: {n}
+153|Wykonane kontrakty: {n}
+154|niezdemaskowany ×{n}
+155|nabrany ×{n}
+156|Fałszywe oskarżenia: {n}
+157|Fałszywe oskarżenia: {n}
+158|Zapisane grupy: {n}
+159|Zapisane grupy: {n}
