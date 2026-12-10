@@ -25,3 +25,28 @@ ka: შემოჭრილი | ჩახედულები | ხროვ�
 kk: Бөгде | Білетіндер | Үйір | Нөлдік науқас | Саулар | Раунд | Айна раунд | Соқыр режим | Хаос режимі | пакет | жұптар | Дүкен | Тегін ашу | Жарнамасыз | Менің сұрақтарым | Жұқтырған | Телефонды бер: | Хамелеон | Көріпкел | Әкім | Сайқымазақ | Қуыршақ | Опасыз | Балгер | Оракул | Алхимик | Иллюзионист | Алаяқ | дауыс
 uz: Begona | Bilimdonlar | Gala | Nolinchi bemor | Sogʻlomlar | Raund | Oyna raund | Koʻr rejim | Xaos rejimi | toʻplam | juftliklar | Doʻkon | Bepul ochish | Reklamasiz | Mening savollarim | Yuqtirgan | Telefonni ber: | Xameleon | Koʻruvchi | Hokim | Masxaraboz | Qoʻgʻirchoq | Xoin | Folbin | Orakul | Alkimyogar | Illyuzionist | Firibgar | ovoz
 mn: Халдагч | Мэдэгчид | Сүрэг | Тэг дэх өвчтөн | Эрүүлүүд | Үе | Толин үе | Сохор горим | Эмх замбараагүй горим | багц | хос | Дэлгүүр | Үнэгүй нээх | Зар сурталчилгаагүй | Миний асуултууд | Халдвартсан | Утсаа өг: | Хамелеон | Үзмэрч | Хотын дарга | Алиалагч | Хүүхэлдэй | Урвагч | Мэргэч | Оракул | Алхимич | Илбэчин | Луйварчин | санал
+
+## Rôles La Meute (v10.5) — ordre : Doyen | Délateur | Fusible | Gardien | Marieur | Recruteur | Sage | Témoin | Vengeur | Innocent | Ombre
+ca: El Degà | El Delator | El Fusible | El Guardià | El Casamenter | El Reclutador | El Savi | El Testimoni | El Venjador | L’Innocent | L’Ombra
+ro: Decanul | Delatorul | Siguranța | Gardianul | Pețitorul | Recrutorul | Înțeleptul | Martorul | Răzbunătorul | Nevinovatul | Umbra
+cs: Stařešina | Udavač | Pojistka | Strážce | Dohazovač | Náborář | Mudrc | Svědek | Mstitel | Nevinný | Stín
+da: Den Ældste | Stikkeren | Sikringen | Vogteren | Kobleren | Hververen | Den Vise | Vidnet | Hævneren | Den Uskyldige | Skyggen
+nb: Den Eldste | Tysteren | Sikringen | Vokteren | Kobleren | Ververen | Den Vise | Vitnet | Hevneren | Den Uskyldige | Skyggen
+fi: Vanhin | Ilmiantaja | Sulake | Vartija | Naittaja | Värvääjä | Viisas | Todistaja | Kostaja | Viaton | Varjo
+hu: A Rangidős | A Besúgó | A Biztosíték | Az Őrző | A Házasságközvetítő | A Toborzó | A Bölcs | A Tanú | A Bosszúálló | Az Ártatlan | Az Árnyék
+el: Ο Πρεσβύτερος | Ο Καταδότης | Η Ασφάλεια | Ο Φύλακας | Ο Προξενητής | Ο Στρατολόγος | Ο Σοφός | Ο Μάρτυρας | Ο Εκδικητής | Ο Αθώος | Η Σκιά
+bg: Старейшината | Доносникът | Бушонът | Пазителят | Сватовникът | Вербовчикът | Мъдрецът | Свидетелят | Отмъстителят | Невинният | Сянката
+he: הזקן | המלשין | הנתיך | השומר | השדכן | המגייס | החכם | העד | הנוקם | החף מפשע | הצל
+sq: Plaku | Spiuni | Siguresa | Rojtari | Shkuesi | Rekrutuesi | I Urti | Dëshmitari | Hakmarrësi | I Pafajshmi | Hija
+bs: Starješina | Doušnik | Osigurač | Čuvar | Provodadžija | Regruter | Mudrac | Svjedok | Osvetnik | Nevini | Sjena
+eu: Zaharrena | Salataria | Fusiblea | Zaindaria | Ezkontzailea | Errekrutatzailea | Jakintsua | Lekukoa | Mendekatzailea | Errugabea | Itzala
+eo: la Plejaĝulo | la Denuncanto | la Sekurigilo | la Gardisto | la Svatisto | la Varbisto | la Saĝulo | la Atestanto | la Venĝanto | la Senkulpulo | la Ombro
+fo: Tann elsti | Melditarin | Sikringin | Verjin | Hjúnasmiðurin | Hvørvarin | Vísmaðurin | Vitnið | Hevndarin | Hin sakleysi | Skuggin
+fa: ریش‌سفید | خبرچین | فیوز | نگهبان | پیونددهنده | عضوگیر | فرزانه | شاهد | انتقام‌جو | بی‌گناه | سایه
+bn: প্রবীণ | চুকলিখোর | ফিউজ | রক্ষক | ঘটক | নিয়োগকারী | জ্ঞানী | সাক্ষী | প্রতিশোধক | নির্দোষ | ছায়া
+ta: மூத்தவர் | காட்டிக்கொடுப்பவர் | ஃபியூஸ் | காவலர் | தரகர் | ஆள்சேர்ப்பவர் | ஞானி | சாட்சி | பழிதீர்ப்பவர் | அப்பாவி | நிழல்
+ml: മൂപ്പൻ | ഒറ്റുകാരൻ | ഫ്യൂസ് | കാവൽക്കാരൻ | കല്യാണ ദല്ലാൾ | റിക്രൂട്ടർ | ജ്ഞാനി | സാക്ഷി | പ്രതികാരി | നിരപരാധി | നിഴൽ
+ka: უხუცესი | დამბეზღებელი | მცველი | მფარველი | მაჭანკალი | გადამბირებელი | ბრძენი | მოწმე | შურისმაძიებელი | უდანაშაულო | ჩრდილი
+kk: Ақсақал | Шағымшы | Сақтандырғыш | Қорғаушы | Жаушы | Жалдаушы | Дана | Куәгер | Кекші | Кінәсіз | Көлеңке
+uz: Oqsoqol | Chaqimchi | Saqlagich | Qoʻriqchi | Sovchi | Yollovchi | Donishmand | Guvoh | Qasoskor | Begunoh | Soya
+mn: Ахмад | Матаач | Гал хамгаалуур | Сахиул | Зуучлагч | Элсүүлэгч | Мэргэн | Гэрч | Өшөө авагч | Гэмгүй | Сүүдэр

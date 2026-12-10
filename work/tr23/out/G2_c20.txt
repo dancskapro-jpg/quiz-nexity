@@ -1,0 +1,404 @@
+@nb
+1901|Trykk på en tegning for å forstørre den.
+1902|Alle tegningene, avslørt
+1903|Alle hadde samme spørsmål. Sam ville bare være original.
+1904|Alle lukker øynene …
+1905|For sent!
+1906|Du er en del av flertallet
+1907|Du skal tegne svaret ditt uten å skrive spørsmålet.
+1908|En rask skisse
+1909|En spiller kan ha byttet spørsmål … lytt godt til svarene.
+1910|En pasient null gjemmer seg blant dere. Mellom rundene smitter vedkommende noen i hemmelighet.
+1911|Se et eksempel på en annen modus
+1912|til pasient null for hver smittet som aldri blir avslørt
+1913|hvis du stemmer «Ingen inntrenger» når det ikke er noen
+1914|{m} min
+1915|{m} min {s}
+1916|{name} forlater spillet.
+1917|Stemt ut
+1918|Eliminert om natten
+1919|Ved avstemningen er «Ingen inntrenger» et gyldig svar.
+1920|Alle svarer
+1921|Natten senker seg
+1922|Alle
+1923|Se et eksempel
+1924|Gikk ved stemmelikhet
+1925|Får flokken til å vokse
+1926|Hjelper med å avsløre flokken
+1927|Alkymist: eliksirene dine
+1928|Ved spillets start knytter du sammen to spillere. Hvis den ene blir eliminert, følger den andre straks etter.
+1929|I stedet for å bli eliminert blir vedkommende med i flokken. Bare én gang.
+1930|Bløff, netter og elimineringer.
+1931|Flokkens side
+1932|Flertallets side
+1933|I natt falt én spiller.
+1934|I natt falt {n} spillere.
+1935|Velg en spiller hver natt: du finner ut om vedkommende er i flokken.
+1936|Pek ut en spiller hver natt: vedkommende starter neste avstemning med én stemme imot seg.
+1937|Beskytt en spiller hver natt: flokken kan ikke eliminere vedkommende. Aldri den samme to netter på rad.
+1938|Kjenner en uskyldig
+1939|Det var Den Uskyldige: blir i spillet, men kan ikke stemme lenger.
+1940|To eliksirer
+1941|Inkludert 1 stemme fra Tysteren mot {name}.
+1942|Tyster: hvem peker du på?
+1943|Undersøkelser
+1944|Peker ut en mistenkt
+1945|Forgiftet
+1946|Ta med denne spilleren i fallet
+1947|Tatt av Hevneren
+1948|Hvis avstemningen blir uavgjort, er det du som blir eliminert, uten omvalg.
+1949|Forklaring
+1950|Valgfritt. Hver rolle gis i hemmelighet til én spiller.
+1951|Vokter: hvem beskytter du i natt?
+1952|Benådet én gang
+1953|Vedkommende starter neste avstemning med én stemme imot seg.
+1954|Usynlig for Orakelet
+1955|Spiller alene
+1956|Spiller med flokken
+1957|Spiller for seg selv
+1958|Flokken angrep … men offeret holdt stand!
+1959|Flokken angrep … men offeret ble reddet!
+1960|Flokken har vervet et nytt medlem!
+1961|Flokkens første angrep eliminerer deg ikke.
+1962|Den første natten får du vite navnet på en spiller som ikke er i flokken.
+1963|Narren vant veddemålet: +5 poeng!
+1964|Den Eldste
+1965|Tysteren
+1966|Tysteren peker på {name}: én stemme imot ved neste avstemning.
+1967|Sikringen
+1968|Vokteren
+1969|Kobleren
+1970|Ververen
+1971|Den Vise
+1972|Vitnet
+1973|Hevneren
+1974|Hevneren tar {name} med seg!
+1975|Epidemiens status
+1976|Knytter to skjebner
+1977|Knytt sammen to spillere
+1978|Knytt sammen disse to spillerne
+1979|Les reglene
+1980|Den Uskyldige
+1981|Skyggen
+1982|Epidemien har spredt seg …
+1983|Går aldri alene
+1984|Negativ
+1985|Orakel: hvem vil du undersøke?
+1986|Dro med sin forbundne sjel
+1987|Ikke {name}: du beskyttet vedkommende i går natt.
+1988|Ikke plass til denne rollen: legg til spillere eller fjern en rolle.
+1989|Positiv
+1990|Gifteliksir
+1991|Gifteliksir: trykk på en spiller for å eliminere vedkommende, eller ingen.
+1992|Livseliksir
+1993|Beskytter om natten
+1994|Når du blir eliminert, dag eller natt, tar du straks med deg en spiller du velger selv.
+1995|Verv offeret
+1996|Tåler én gang
+1997|Spesialroller
+1998|Går ved stemmelikhet
+1999|Redder flokkens offer i natt, hvem det enn er.
+2000|Hvis avstemningen peker på deg, avsløres rollen din og du blir i spillet … men du kan ikke stemme lenger.
+@fi
+1901|Napauta piirrosta suurentaaksesi sitä.
+1902|Kaikki piirrokset paljastettuina
+1903|Kaikilla oli sama kysymys. Sam halusi vain olla omaperäinen.
+1904|Kaikki sulkevat silmänsä…
+1905|Liian myöhään!
+1906|Kuulut enemmistöön
+1907|Piirrät vastauksesi kirjoittamatta kysymystäsi.
+1908|Nopea luonnos
+1909|Joku pelaaja on ehkä vaihtanut kysymystä… kuuntele vastauksia tarkasti.
+1910|Joukossanne piileskelee potilas nolla. Kierrosten välissä hän tartuttaa salaa jonkun.
+1911|Katso toisen tilan esimerkki
+1912|potilas nollalle jokaisesta tartunnan saaneesta, jota ei koskaan paljasteta
+1913|jos äänestät ”Ei tunkeilijaa”, kun tunkeilijoita ei ole
+1914|{m} min
+1915|{m} min {s}
+1916|{name} poistuu pelistä.
+1917|Äänestetty ulos
+1918|Pudotettu yöllä
+1919|Äänestyksessä ”Ei tunkeilijaa” on kelvollinen vastaus.
+1920|Kaikki vastaavat
+1921|Yö laskeutuu
+1922|Kaikki
+1923|Katso esimerkki
+1924|Paloi tasatilanteessa
+1925|Kasvattaa laumaa
+1926|Auttavat paljastamaan lauman
+1927|Alkemisti: juomasi
+1928|Pelin alussa yhdistä kaksi pelaajaa. Jos toinen pudotetaan, toinen seuraa heti perässä.
+1929|Pudotuksen sijaan hän liittyy laumaan. Vain kerran.
+1930|Bluffeja, öitä ja pudotuksia.
+1931|Lauman puoli
+1932|Enemmistön puoli
+1933|Tänä yönä kaatui yksi pelaaja.
+1934|Tänä yönä kaatui {n} pelaajaa.
+1935|Valitse joka yö pelaaja: saat tietää, kuuluuko hän laumaan.
+1936|Nimeä joka yö pelaaja: hän aloittaa seuraavan äänestyksen yksi ääni itseään vastaan.
+1937|Suojele joka yö pelaajaa: lauma ei voi pudottaa häntä. Ei koskaan samaa kahtena yönä peräkkäin.
+1938|Tuntee yhden viattoman
+1939|Se oli Viaton: hän jää peliin, mutta ei voi enää äänestää.
+1940|Kaksi juomaa
+1941|Mukaan lukien Ilmiantajan 1 ääni pelaajaa {name} vastaan.
+1942|Ilmiantaja: kehen osoitat?
+1943|Tutkimukset
+1944|Osoittaa epäiltyä
+1945|Myrkytetty
+1946|Vie tämä pelaaja mukanasi
+1947|Kostajan viemä
+1948|Jos äänestys päättyy tasan, sinä putoat, ilman uusintaäänestystä.
+1949|Selitys
+1950|Valinnainen. Jokainen rooli annetaan salaa yhdelle pelaajalle.
+1951|Vartija: kenet suojelet tänä yönä?
+1952|Armahdettu kerran
+1953|Hän aloittaa seuraavan äänestyksen yksi ääni itseään vastaan.
+1954|Näkymätön Oraakkelille
+1955|Pelaa yksin
+1956|Pelaavat lauman kanssa
+1957|Pelaavat itselleen
+1958|Lauma hyökkäsi… mutta uhri kesti!
+1959|Lauma hyökkäsi… mutta uhri pelastettiin!
+1960|Lauma värväsi uuden jäsenen!
+1961|Lauman ensimmäinen hyökkäys ei pudota sinua.
+1962|Ensimmäisenä yönä saat tietää sellaisen pelaajan nimen, joka ei kuulu laumaan.
+1963|Narri voitti vedon: +5 pistettä!
+1964|Vanhin
+1965|Ilmiantaja
+1966|Ilmiantaja osoittaa pelaajaa {name}: yksi ääni häntä vastaan seuraavassa äänestyksessä.
+1967|Sulake
+1968|Vartija
+1969|Naittaja
+1970|Värvääjä
+1971|Viisas
+1972|Todistaja
+1973|Kostaja
+1974|Kostaja vie mukanaan pelaajan {name}!
+1975|Epidemian tilannekatsaus
+1976|Yhdistää kaksi kohtaloa
+1977|Yhdistä kaksi pelaajaa
+1978|Yhdistä nämä kaksi pelaajaa
+1979|Lue säännöt
+1980|Viaton
+1981|Varjo
+1982|Epidemia levisi…
+1983|Ei koskaan lähde yksin
+1984|Negatiivinen
+1985|Oraakkeli: kenet haluat tutkia?
+1986|Lähti sielunkumppaninsa kanssa
+1987|Ei {name}: suojelit häntä viime yönä.
+1988|Tälle roolille ei ole tilaa: lisää pelaajia tai poista rooli.
+1989|Positiivinen
+1990|Myrkkyjuoma
+1991|Myrkkyjuoma: napauta pelaajaa pudottaaksesi hänet, tai älä ketään.
+1992|Elämänjuoma
+1993|Suojelee yöllä
+1994|Kun sinut pudotetaan, päivällä tai yöllä, viet heti mukanasi valitsemasi pelaajan.
+1995|Värvää uhri
+1996|Kestää kerran
+1997|Erikoisroolit
+1998|Palaa tasatilanteessa
+1999|Pelastaa lauman uhrin tänä yönä, oli se kuka tahansa.
+2000|Jos äänestys osuu sinuun, roolisi paljastetaan ja jäät peliin… mutta et voi enää äänestää.
+@hu
+1901|Koppints egy rajzra a nagyításhoz.
+1902|Minden rajz, leleplezve
+1903|Mindenkinek ugyanaz volt a kérdése. Sam csak eredeti akart lenni.
+1904|Mindenki becsukja a szemét…
+1905|Túl késő!
+1906|A többséghez tartozol
+1907|A válaszodat le fogod rajzolni, a kérdésed leírása nélkül.
+1908|Egy gyors vázlat
+1909|Lehet, hogy valaki kérdést cserélt… figyelj jól a válaszokra.
+1910|Egy nulladik páciens rejtőzik köztetek. A körök között titokban megfertőz valakit.
+1911|Másik mód példájának megtekintése
+1912|a nulladik páciensnek minden soha le nem leplezett fertőzöttért
+1913|ha a „Nincs betolakodó” lehetőségre szavazol, amikor nincs is
+1914|{m} perc
+1915|{m} perc {s}
+1916|{name} elhagyja a játékot.
+1917|Kiszavazva
+1918|Éjszaka kiesett
+1919|Szavazáskor a „Nincs betolakodó” érvényes válasz.
+1920|Mindenki válaszol
+1921|Leszáll az éj
+1922|Mindenki
+1923|Példa megtekintése
+1924|Kiégett döntetlennél
+1925|Növeli a falkát
+1926|Segítenek leleplezni a falkát
+1927|Alkimista: a bájitalaid
+1928|A játék elején kösd össze két játékost. Ha az egyik kiesik, a másik azonnal követi.
+1929|Ahelyett, hogy kiesne, csatlakozik a falkához. Csak egyszer.
+1930|Blöffök, éjszakák és kiesések.
+1931|A falka oldala
+1932|A többség oldala
+1933|Ma éjjel egy játékos esett el.
+1934|Ma éjjel {n} játékos esett el.
+1935|Minden éjjel válassz egy játékost: megtudod, hogy a falkához tartozik-e.
+1936|Minden éjjel nevezz meg egy játékost: a következő szavazást egy ellene szóló szavazattal kezdi.
+1937|Minden éjjel védj meg egy játékost: a falka nem ejtheti ki. Soha nem ugyanazt két egymást követő éjjel.
+1938|Ismer egy ártatlant
+1939|Az Ártatlan volt: játékban marad, de többé nem szavazhat.
+1940|Két bájital
+1941|Beleértve a Besúgó 1 szavazatát {name} ellen.
+1942|Besúgó: kire mutatsz?
+1943|Vizsgálatok
+1944|Rámutat egy gyanúsítottra
+1945|Megmérgezve
+1946|Vidd magaddal ezt a játékost
+1947|A Bosszúálló vitte magával
+1948|Ha a szavazás döntetlen, te esel ki, újraszavazás nélkül.
+1949|Magyarázat
+1950|Választható. Minden szerepet titokban egy-egy játékos kap meg.
+1951|Őrző: kit védesz meg ma éjjel?
+1952|Egyszer megkegyelmeztek neki
+1953|A következő szavazást egy ellene szóló szavazattal kezdi.
+1954|Láthatatlan az Orákulum számára
+1955|Egyedül játszik
+1956|A falkával játszanak
+1957|Magukért játszanak
+1958|A falka támadott… de az áldozata kitartott!
+1959|A falka támadott… de az áldozatát megmentették!
+1960|A falka új tagot toborzott!
+1961|A falka első támadása nem ejt ki.
+1962|Az első éjszakán megtudod egy olyan játékos nevét, aki nem tartozik a falkához.
+1963|A Bolond megnyerte a fogadást: +5 pont!
+1964|A Rangidős
+1965|A Besúgó
+1966|A Besúgó {name} felé mutat: egy szavazat ellene a következő szavazáson.
+1967|A Biztosíték
+1968|Az Őrző
+1969|A Házasságközvetítő
+1970|A Toborzó
+1971|A Bölcs
+1972|A Tanú
+1973|A Bosszúálló
+1974|A Bosszúálló magával viszi: {name}!
+1975|A járvány mérlege
+1976|Két sorsot köt össze
+1977|Köss össze két játékost
+1978|Kösd össze ezt a két játékost
+1979|Szabályok elolvasása
+1980|Az Ártatlan
+1981|Az Árnyék
+1982|A járvány terjedt…
+1983|Sosem megy egyedül
+1984|Negatív
+1985|Orákulum: kit akarsz kifürkészni?
+1986|Távozott a lelki társával
+1987|{name} nem: őt védted tegnap éjjel.
+1988|Nincs hely ennek a szerepnek: adj hozzá játékosokat, vagy vegyél ki egy szerepet.
+1989|Pozitív
+1990|Méregital
+1991|Méregital: koppints egy játékosra a kiejtéséhez, vagy senkire.
+1992|Életital
+1993|Éjjel véd
+1994|Amikor kiesel, nappal vagy éjjel, azonnal magaddal viszel egy általad választott játékost.
+1995|Az áldozat beszervezése
+1996|Egyszer kibírja
+1997|Különleges szerepek
+1998|Döntetlennél kiég
+1999|Ma éjjel megmenti a falka áldozatát, bárki legyen is az.
+2000|Ha a szavazás téged választ, kiderül a szereped, és játékban maradsz… de többé nem szavazhatsz.
+@el
+1901|Πάτησε μια ζωγραφιά για να τη μεγεθύνεις.
+1902|Όλες οι ζωγραφιές, αποκαλυμμένες
+1903|Όλοι είχαν την ίδια ερώτηση. Ο Sam απλώς ήθελε να είναι πρωτότυπος.
+1904|Όλοι κλείνουν τα μάτια…
+1905|Πολύ αργά!
+1906|Είσαι μέρος της πλειοψηφίας
+1907|Θα ζωγραφίσεις την απάντησή σου, χωρίς να γράψεις την ερώτησή σου.
+1908|Ένα γρήγορο σκίτσο
+1909|Κάποιος παίκτης ίσως άλλαξε ερώτηση… άκου προσεκτικά τις απαντήσεις.
+1910|Ένας ασθενής μηδέν κρύβεται ανάμεσά σας. Ανάμεσα στους γύρους, θα μολύνει κάποιον κρυφά.
+1911|Δες το παράδειγμα άλλης λειτουργίας
+1912|για τον ασθενή μηδέν, για κάθε μολυσμένο που δεν αποκαλύφθηκε ποτέ
+1913|αν ψηφίσεις «Κανένας παρείσακτος» όταν δεν υπάρχει κανένας
+1914|{m} λεπ.
+1915|{m} λεπ. {s}
+1916|Ο/Η {name} φεύγει από το παιχνίδι.
+1917|Αποκλείστηκε με ψηφοφορία
+1918|Αποκλείστηκε τη νύχτα
+1919|Στην ψηφοφορία, το «Κανένας παρείσακτος» είναι έγκυρη απάντηση.
+1920|Όλοι απαντούν
+1921|Πέφτει η νύχτα
+1922|Όλοι
+1923|Δες ένα παράδειγμα
+1924|Κάηκε στην ισοψηφία
+1925|Μεγαλώνει την αγέλη
+1926|Βοηθούν να αποκαλυφθεί η αγέλη
+1927|Αλχημιστής: τα φίλτρα σου
+1928|Στην αρχή του παιχνιδιού, ένωσε δύο παίκτες. Αν αποκλειστεί ο ένας, ο άλλος τον ακολουθεί αμέσως.
+1929|Αντί να αποκλειστεί, μπαίνει στην αγέλη. Μόνο μία φορά.
+1930|Μπλόφες, νύχτες και αποκλεισμοί.
+1931|Πλευρά της αγέλης
+1932|Πλευρά της πλειοψηφίας
+1933|Απόψε έπεσε ένας παίκτης.
+1934|Απόψε έπεσαν {n} παίκτες.
+1935|Κάθε νύχτα, διάλεξε έναν παίκτη: μαθαίνεις αν είναι στην αγέλη.
+1936|Κάθε νύχτα, όρισε έναν παίκτη: θα ξεκινήσει την επόμενη ψηφοφορία με μία ψήφο εναντίον του.
+1937|Κάθε νύχτα, προστάτεψε έναν παίκτη: η αγέλη δεν μπορεί να τον αποκλείσει. Ποτέ τον ίδιο δύο νύχτες στη σειρά.
+1938|Γνωρίζει έναν αθώο
+1939|Ήταν ο Αθώος: μένει στο παιχνίδι αλλά δεν μπορεί πια να ψηφίσει.
+1940|Δύο φίλτρα
+1941|Μαζί με 1 ψήφο του Καταδότη εναντίον του/της {name}.
+1942|Καταδότη: ποιον δείχνεις;
+1943|Έλεγχοι
+1944|Δείχνει έναν ύποπτο
+1945|Δηλητηριάστηκε
+1946|Πάρε μαζί σου αυτόν τον παίκτη
+1947|Τον πήρε ο Εκδικητής
+1948|Αν η ψηφοφορία βγει ισοπαλία, αποκλείεσαι εσύ, χωρίς επανάληψη.
+1949|Εξήγηση
+1950|Προαιρετικό. Κάθε ρόλος δίνεται κρυφά σε έναν παίκτη.
+1951|Φύλακα: ποιον προστατεύεις απόψε;
+1952|Γλίτωσε μία φορά
+1953|Θα ξεκινήσει την επόμενη ψηφοφορία με μία ψήφο εναντίον του.
+1954|Αόρατος για το Μαντείο
+1955|Παίζει μόνος
+1956|Παίζουν με την αγέλη
+1957|Παίζουν για τον εαυτό τους
+1958|Η αγέλη επιτέθηκε… αλλά το θύμα άντεξε!
+1959|Η αγέλη επιτέθηκε… αλλά το θύμα σώθηκε!
+1960|Η αγέλη στρατολόγησε νέο μέλος!
+1961|Η πρώτη επίθεση της αγέλης δεν σε αποκλείει.
+1962|Την πρώτη νύχτα, μαθαίνεις το όνομα ενός παίκτη που δεν είναι στην αγέλη.
+1963|Ο Γελωτοποιός κέρδισε το στοίχημα: +5 πόντοι!
+1964|Ο Πρεσβύτερος
+1965|Ο Καταδότης
+1966|Ο Καταδότης δείχνει τον/την {name}: μία ψήφος εναντίον του/της στην επόμενη ψηφοφορία.
+1967|Η Ασφάλεια
+1968|Ο Φύλακας
+1969|Ο Προξενητής
+1970|Ο Στρατολόγος
+1971|Ο Σοφός
+1972|Ο Μάρτυρας
+1973|Ο Εκδικητής
+1974|Ο Εκδικητής παίρνει μαζί του τον/την {name}!
+1975|Ο απολογισμός της επιδημίας
+1976|Ενώνει δύο μοίρες
+1977|Ένωσε δύο παίκτες
+1978|Ένωσε αυτούς τους δύο παίκτες
+1979|Διάβασε τους κανόνες
+1980|Ο Αθώος
+1981|Η Σκιά
+1982|Η επιδημία εξαπλώθηκε…
+1983|Δεν φεύγει ποτέ μόνος
+1984|Αρνητικό
+1985|Μαντείο: ποιον θέλεις να ελέγξεις;
+1986|Έφυγε με την αδελφή ψυχή του
+1987|Όχι τον/την {name}: τον/την προστάτεψες χθες βράδυ.
+1988|Δεν υπάρχει θέση για αυτόν τον ρόλο: πρόσθεσε παίκτες ή αφαίρεσε έναν ρόλο.
+1989|Θετικό
+1990|Φίλτρο δηλητηρίου
+1991|Φίλτρο δηλητηρίου: πάτησε έναν παίκτη για να τον αποκλείσεις, ή κανέναν.
+1992|Φίλτρο ζωής
+1993|Προστατεύει τη νύχτα
+1994|Όταν αποκλείεσαι, μέρα ή νύχτα, παίρνεις αμέσως μαζί σου έναν παίκτη της επιλογής σου.
+1995|Στρατολόγησε το θύμα
+1996|Αντέχει μία φορά
+1997|Ειδικοί ρόλοι
+1998|Καίγεται στην ισοψηφία
+1999|Σώζει το θύμα της αγέλης απόψε, όποιος κι αν είναι.
+2000|Αν η ψηφοφορία πέσει σε σένα, ο ρόλος σου αποκαλύπτεται και μένεις στο παιχνίδι… αλλά δεν μπορείς πια να ψηφίσεις.

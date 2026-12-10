@@ -1,0 +1,404 @@
+@ca
+1901|Toca un dibuix per ampliar-lo.
+1902|Tots els dibuixos, revelats
+1903|Tothom tenia la mateixa pregunta. En Sam només volia ser original.
+1904|Tothom tanca els ulls…
+1905|Massa tard!
+1906|Formes part de la majoria
+1907|Dibuixaràs la resposta, sense escriure la pregunta.
+1908|Un esbós ràpid
+1909|Potser un jugador ha canviat de pregunta… escolta bé les respostes.
+1910|Un pacient zero s’amaga entre vosaltres. Entre rondes, contagiarà algú en secret.
+1911|Veure l’exemple d’un altre mode
+1912|per al pacient zero, per cada contagiat mai desemmascarat
+1913|si votes «Cap intrús» quan no n’hi ha cap
+1914|{m} min
+1915|{m} min {s}
+1916|{name} abandona la partida.
+1917|Expulsat per vot
+1918|Eliminat de nit
+1919|En votar, «Cap intrús» és una resposta vàlida.
+1920|Tothom respon
+1921|Es fa de nit
+1922|Tothom
+1923|Veure un exemple
+1924|Ha saltat en l’empat
+1925|Fa créixer la manada
+1926|Ajuden a desemmascarar la manada
+1927|Alquimista: les teves pocions
+1928|A l’inici de la partida, uneix dos jugadors. Si un és eliminat, l’altre el segueix immediatament.
+1929|En lloc de ser eliminat, s’uneix a la manada. Només una vegada.
+1930|Farols, nits i eliminacions.
+1931|Bàndol de la manada
+1932|Bàndol de la majoria
+1933|Aquesta nit ha caigut un jugador.
+1934|Aquesta nit han caigut {n} jugadors.
+1935|Cada nit, tria un jugador: descobreixes si és de la manada.
+1936|Cada nit, assenyala un jugador: començarà el vot següent amb un vot en contra.
+1937|Cada nit, protegeix un jugador: la manada no el pot eliminar. Mai el mateix dues nits seguides.
+1938|Coneix un innocent
+1939|Era l’Innocent: es queda a la partida però ja no pot votar.
+1940|Dues pocions
+1941|Inclòs 1 vot del Delator contra {name}.
+1942|Delator: qui assenyales?
+1943|Exploracions
+1944|Assenyala un sospitós
+1945|Enverinat
+1946|Emportar-se aquest jugador
+1947|Arrossegat pel Venjador
+1948|Si el vot queda empatat, l’eliminat ets tu, sense tornar a votar.
+1949|Explicació
+1950|Opcional. Cada rol s’assigna en secret a un jugador.
+1951|Guardià: a qui protegeixes aquesta nit?
+1952|Indultat una vegada
+1953|Començarà el vot següent amb un vot en contra.
+1954|Invisible per a l’Oracle
+1955|Juga sol
+1956|Juguen amb la manada
+1957|Juguen per si mateixos
+1958|La manada ha atacat… però la víctima ha resistit!
+1959|La manada ha atacat… però la víctima s’ha salvat!
+1960|La manada ha reclutat un nou membre!
+1961|El primer atac de la manada no t’elimina.
+1962|La primera nit, descobreixes el nom d’un jugador que no és de la manada.
+1963|El Bufó ha guanyat l’aposta: +5 punts!
+1964|El Degà
+1965|El Delator
+1966|El Delator assenyala {name}: un vot en contra seu al proper vot.
+1967|El Fusible
+1968|El Guardià
+1969|El Casamenter
+1970|El Reclutador
+1971|El Savi
+1972|El Testimoni
+1973|El Venjador
+1974|El Venjador s’emporta {name}!
+1975|El balanç de l’epidèmia
+1976|Uneix dos destins
+1977|Uneix dos jugadors
+1978|Unir aquests dos jugadors
+1979|Llegir les regles
+1980|L’Innocent
+1981|L’Ombra
+1982|L’epidèmia s’ha estès…
+1983|Mai no se’n va sol
+1984|Negatiu
+1985|Oracle: qui vols sondejar?
+1986|Se n’ha anat amb la seva ànima bessona
+1987|{name} no: el vas protegir ahir a la nit.
+1988|No hi ha lloc per a aquest rol: afegeix jugadors o treu un rol.
+1989|Positiu
+1990|Poció de verí
+1991|Poció de verí: toca un jugador per eliminar-lo, o res.
+1992|Poció de vida
+1993|Protegeix de nit
+1994|Quan quedes eliminat, de dia o de nit, t’emportes immediatament un jugador a la teva elecció.
+1995|Reclutar la víctima
+1996|Resisteix una vegada
+1997|Rols especials
+1998|Salta en cas d’empat
+1999|Salva la víctima de la manada aquesta nit, sigui qui sigui.
+2000|Si el vot et designa, es revela el teu rol i et quedes a la partida… però ja no pots votar.
+@ro
+1901|Atinge un desen ca să-l mărești.
+1902|Toate desenele, dezvăluite
+1903|Toți aveau aceeași întrebare. Sam voia doar să fie original.
+1904|Toată lumea închide ochii…
+1905|Prea târziu!
+1906|Faci parte din majoritate
+1907|Îți vei desena răspunsul, fără să-ți scrii întrebarea.
+1908|O schiță rapidă
+1909|Poate un jucător și-a schimbat întrebarea… ascultă atent răspunsurile.
+1910|Un pacient zero se ascunde printre voi. Între runde, va infecta pe cineva în secret.
+1911|Vezi exemplul altui mod
+1912|pentru pacientul zero, pentru fiecare infectat nedemascat niciodată
+1913|dacă votezi „Niciun intrus” când nu există niciunul
+1914|{m} min
+1915|{m} min {s}
+1916|{name} iese din joc.
+1917|Eliminat prin vot
+1918|Eliminat noaptea
+1919|La vot, „Niciun intrus” e un răspuns valid.
+1920|Toată lumea răspunde
+1921|Se lasă noaptea
+1922|Toată lumea
+1923|Vezi un exemplu
+1924|A sărit la egalitate
+1925|Mărește haita
+1926|Ajută la demascarea haitei
+1927|Alchimist: poțiunile tale
+1928|La începutul jocului, leagă doi jucători. Dacă unul e eliminat, celălalt îl urmează imediat.
+1929|În loc să fie eliminat, se alătură haitei. O singură dată.
+1930|Blufuri, nopți și eliminări.
+1931|Tabăra haitei
+1932|Tabăra majorității
+1933|În noaptea asta a căzut un jucător.
+1934|În noaptea asta au căzut {n} jucători.
+1935|În fiecare noapte, alege un jucător: afli dacă face parte din haită.
+1936|În fiecare noapte, numește un jucător: începe următorul vot cu un vot împotriva lui.
+1937|În fiecare noapte, protejează un jucător: haita nu-l poate elimina. Niciodată același două nopți la rând.
+1938|Cunoaște un nevinovat
+1939|Era Nevinovatul: rămâne în joc, dar nu mai poate vota.
+1940|Două poțiuni
+1941|Inclusiv 1 vot al Delatorului împotriva lui {name}.
+1942|Delator: pe cine arăți?
+1943|Sondaje
+1944|Arată un suspect
+1945|Otrăvit
+1946|Ia-l cu tine pe acest jucător
+1947|Luat de Răzbunător
+1948|Dacă votul e la egalitate, tu ești eliminat, fără revot.
+1949|Explicație
+1950|Opțional. Fiecare rol e dat în secret unui jucător.
+1951|Gardian: pe cine protejezi în noaptea asta?
+1952|Grațiat o dată
+1953|Va începe următorul vot cu un vot împotriva lui.
+1954|Invizibil pentru Oracol
+1955|Joacă singur
+1956|Joacă cu haita
+1957|Joacă pentru ei înșiși
+1958|Haita a atacat… dar victima a rezistat!
+1959|Haita a atacat… dar victima a fost salvată!
+1960|Haita a recrutat un nou membru!
+1961|Primul atac al haitei nu te elimină.
+1962|În prima noapte, afli numele unui jucător care nu face parte din haită.
+1963|Bufonul a câștigat pariul: +5 puncte!
+1964|Decanul
+1965|Delatorul
+1966|Delatorul îl arată pe {name}: un vot împotriva lui la următorul vot.
+1967|Siguranța
+1968|Gardianul
+1969|Pețitorul
+1970|Recrutorul
+1971|Înțeleptul
+1972|Martorul
+1973|Răzbunătorul
+1974|Răzbunătorul îl ia cu el pe {name}!
+1975|Bilanțul epidemiei
+1976|Leagă două destine
+1977|Leagă doi jucători
+1978|Leagă acești doi jucători
+1979|Citește regulile
+1980|Nevinovatul
+1981|Umbra
+1982|Epidemia s-a răspândit…
+1983|Nu pleacă niciodată singur
+1984|Negativ
+1985|Oracol: pe cine vrei să sondezi?
+1986|A plecat cu sufletul pereche
+1987|Nu pe {name}: l-ai protejat noaptea trecută.
+1988|Nu e loc pentru acest rol: adaugă jucători sau scoate un rol.
+1989|Pozitiv
+1990|Poțiune de otravă
+1991|Poțiune de otravă: atinge un jucător ca să-l elimini, sau nimic.
+1992|Poțiune de viață
+1993|Protejează noaptea
+1994|Când ești eliminat, ziua sau noaptea, iei imediat cu tine un jucător ales de tine.
+1995|Recrutează victima
+1996|Rezistă o dată
+1997|Roluri speciale
+1998|Sare la egalitate
+1999|Salvează victima haitei în noaptea asta, oricine ar fi.
+2000|Dacă votul te alege, rolul tău e dezvăluit și rămâi în joc… dar nu mai poți vota.
+@cs
+1901|Ťukni na kresbu pro zvětšení.
+1902|Všechny kresby odhaleny
+1903|Všichni měli stejnou otázku. Sam chtěl být jen originální.
+1904|Všichni zavřou oči…
+1905|Pozdě!
+1906|Patříš k většině
+1907|Odpověď nakreslíš, aniž bys napsal svou otázku.
+1908|Rychlá skica
+1909|Možná si někdo vyměnil otázku… pozorně poslouchej odpovědi.
+1910|Mezi vámi se skrývá pacient nula. Mezi koly tajně někoho nakazí.
+1911|Zobrazit příklad jiného režimu
+1912|pro pacienta nula za každého nakaženého, který nebyl odhalen
+1913|když hlasuješ „Žádný vetřelec“ a žádný není
+1914|{m} min
+1915|{m} min {s}
+1916|{name} opouští hru.
+1917|Vyhlasován
+1918|Vyřazen v noci
+1919|Při hlasování je „Žádný vetřelec“ platná odpověď.
+1920|Všichni odpovídají
+1921|Padá noc
+1922|Všichni
+1923|Zobrazit příklad
+1924|Vyhořel při remíze
+1925|Rozšiřuje smečku
+1926|Pomáhají odhalit smečku
+1927|Alchymista: tvé lektvary
+1928|Na začátku hry spoj dva hráče. Když je jeden vyřazen, druhý ho okamžitě následuje.
+1929|Místo vyřazení se přidá ke smečce. Jen jednou.
+1930|Blafy, noci a vyřazování.
+1931|Strana smečky
+1932|Strana většiny
+1933|Dnes v noci padl jeden hráč.
+1934|Dnes v noci padlo hráčů: {n}.
+1935|Každou noc vyber hráče: zjistíš, jestli patří ke smečce.
+1936|Každou noc označ hráče: do dalšího hlasování začne s jedním hlasem proti sobě.
+1937|Každou noc ochraň hráče: smečka ho nemůže vyřadit. Nikdy stejného dvě noci po sobě.
+1938|Zná jednoho nevinného
+1939|Byl to Nevinný: zůstává ve hře, ale už nemůže hlasovat.
+1940|Dva lektvary
+1941|Včetně 1 hlasu Udavače proti hráči {name}.
+1942|Udavači, na koho ukážeš?
+1943|Prověrky
+1944|Ukazuje na podezřelého
+1945|Otráven
+1946|Vzít tohoto hráče s sebou
+1947|Stažen Mstitelem
+1948|Když hlasování skončí remízou, vyřazen jsi ty, bez opakování.
+1949|Vysvětlení
+1950|Volitelné. Každá role je tajně přidělena jednomu hráči.
+1951|Strážce, koho dnes v noci chráníš?
+1952|Jednou omilostněn
+1953|Do dalšího hlasování začne s jedním hlasem proti sobě.
+1954|Neviditelný pro Orákulum
+1955|Hraje sám
+1956|Hrají se smečkou
+1957|Hrají sami za sebe
+1958|Smečka zaútočila… ale oběť vydržela!
+1959|Smečka zaútočila… ale oběť byla zachráněna!
+1960|Smečka naverbovala nového člena!
+1961|První útok smečky tě nevyřadí.
+1962|První noc se dozvíš jméno hráče, který nepatří ke smečce.
+1963|Šašek vyhrál sázku: +5 bodů!
+1964|Stařešina
+1965|Udavač
+1966|Udavač ukazuje na hráče {name}: jeden hlas proti němu při příštím hlasování.
+1967|Pojistka
+1968|Strážce
+1969|Dohazovač
+1970|Náborář
+1971|Mudrc
+1972|Svědek
+1973|Mstitel
+1974|Mstitel bere s sebou hráče {name}!
+1975|Bilance epidemie
+1976|Spojuje dva osudy
+1977|Spoj dva hráče
+1978|Spojit tyto dva hráče
+1979|Přečíst pravidla
+1980|Nevinný
+1981|Stín
+1982|Epidemie se rozšířila…
+1983|Nikdy neodchází sám
+1984|Negativní
+1985|Orákulum: koho chceš prověřit?
+1986|Odešel se spřízněnou duší
+1987|{name} ne: chránil jsi ho minulou noc.
+1988|Pro tuto roli není místo: přidej hráče nebo odeber roli.
+1989|Pozitivní
+1990|Lektvar jedu
+1991|Lektvar jedu: ťukni na hráče, kterého chceš vyřadit, nebo na nic.
+1992|Lektvar života
+1993|Chrání v noci
+1994|Když jsi vyřazen, ve dne nebo v noci, okamžitě s sebou vezmeš hráče podle svého výběru.
+1995|Naverbovat oběť
+1996|Jednou vydrží
+1997|Zvláštní role
+1998|Při remíze vyhoří
+1999|Dnes v noci zachrání oběť smečky, ať je to kdokoli.
+2000|Pokud tě hlasování vybere, tvá role se odhalí a zůstaneš ve hře… ale už nemůžeš hlasovat.
+@da
+1901|Tryk på en tegning for at forstørre den.
+1902|Alle tegningerne, afsløret
+1903|Alle havde det samme spørgsmål. Sam ville bare være original.
+1904|Alle lukker øjnene…
+1905|For sent!
+1906|Du er en del af flertallet
+1907|Du skal tegne dit svar uden at skrive dit spørgsmål.
+1908|En hurtig skitse
+1909|En spiller har måske skiftet spørgsmål… lyt godt efter svarene.
+1910|En patient nul gemmer sig blandt jer. Mellem runderne smitter vedkommende i al hemmelighed en anden.
+1911|Se et eksempel på en anden tilstand
+1912|til patient nul for hver smittet, der aldrig bliver afsløret
+1913|hvis du stemmer „Ingen ubuden“, når der ikke er nogen
+1914|{m} min
+1915|{m} min {s}
+1916|{name} forlader spillet.
+1917|Stemt ud
+1918|Elimineret om natten
+1919|Ved afstemningen er „Ingen ubuden“ et gyldigt svar.
+1920|Alle svarer
+1921|Natten falder på
+1922|Alle
+1923|Se et eksempel
+1924|Sprang ved stemmelighed
+1925|Får flokken til at vokse
+1926|Hjælper med at afsløre flokken
+1927|Alkymist: dine eliksirer
+1928|Ved spillets start forbinder du to spillere. Hvis den ene elimineres, følger den anden straks efter.
+1929|I stedet for at blive elimineret slutter vedkommende sig til flokken. Kun én gang.
+1930|Bluff, nætter og elimineringer.
+1931|Flokkens side
+1932|Flertallets side
+1933|I nat faldt én spiller.
+1934|I nat faldt {n} spillere.
+1935|Vælg hver nat en spiller: du finder ud af, om vedkommende er i flokken.
+1936|Udpeg hver nat en spiller: vedkommende starter næste afstemning med én stemme imod sig.
+1937|Beskyt hver nat en spiller: flokken kan ikke eliminere vedkommende. Aldrig den samme to nætter i træk.
+1938|Kender en uskyldig
+1939|Det var Den Uskyldige: bliver i spillet, men kan ikke længere stemme.
+1940|To eliksirer
+1941|Inklusive 1 stemme fra Stikkeren mod {name}.
+1942|Stikker: hvem peger du på?
+1943|Undersøgelser
+1944|Peger på en mistænkt
+1945|Forgiftet
+1946|Tag denne spiller med i faldet
+1947|Taget af Hævneren
+1948|Hvis afstemningen ender lige, er det dig, der bliver elimineret, uden omvalg.
+1949|Forklaring
+1950|Valgfrit. Hver rolle gives i hemmelighed til én spiller.
+1951|Vogter: hvem beskytter du i nat?
+1952|Benådet én gang
+1953|Vedkommende starter næste afstemning med én stemme imod sig.
+1954|Usynlig for Oraklet
+1955|Spiller alene
+1956|Spiller med flokken
+1957|Spiller for sig selv
+1958|Flokken angreb… men offeret holdt stand!
+1959|Flokken angreb… men offeret blev reddet!
+1960|Flokken har hvervet et nyt medlem!
+1961|Flokkens første angreb eliminerer dig ikke.
+1962|Den første nat får du navnet på en spiller, der ikke er i flokken.
+1963|Narren vandt væddemålet: +5 point!
+1964|Den Ældste
+1965|Stikkeren
+1966|Stikkeren peger på {name}: én stemme imod ved næste afstemning.
+1967|Sikringen
+1968|Vogteren
+1969|Kobleren
+1970|Hververen
+1971|Den Vise
+1972|Vidnet
+1973|Hævneren
+1974|Hævneren tager {name} med sig!
+1975|Epidemiens status
+1976|Binder to skæbner
+1977|Forbind to spillere
+1978|Forbind disse to spillere
+1979|Læs reglerne
+1980|Den Uskyldige
+1981|Skyggen
+1982|Epidemien har spredt sig…
+1983|Går aldrig alene
+1984|Negativ
+1985|Orakel: hvem vil du undersøge?
+1986|Gik med sin forbundne sjæl
+1987|Ikke {name}: du beskyttede vedkommende sidste nat.
+1988|Ingen plads til denne rolle: tilføj spillere eller fjern en rolle.
+1989|Positiv
+1990|Gifteliksir
+1991|Gifteliksir: tryk på en spiller for at eliminere vedkommende, eller ingen.
+1992|Livseliksir
+1993|Beskytter om natten
+1994|Når du bliver elimineret, dag eller nat, tager du straks en spiller efter eget valg med dig.
+1995|Hverv offeret
+1996|Holder én gang
+1997|Særlige roller
+1998|Springer ved stemmelighed
+1999|Redder flokkens offer i nat, hvem det end er.
+2000|Hvis afstemningen udpeger dig, afsløres din rolle, og du bliver i spillet… men du kan ikke længere stemme.

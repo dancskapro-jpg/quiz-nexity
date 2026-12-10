@@ -1,0 +1,404 @@
+@bg
+1901|Докосни рисунка, за да я увеличиш.
+1902|Всички рисунки, разкрити
+1903|Всички имаха един и същ въпрос. Сам просто искаше да е оригинален.
+1904|Всички затварят очи…
+1905|Твърде късно!
+1906|Ти си от мнозинството
+1907|Ще нарисуваш отговора си, без да пишеш въпроса си.
+1908|Бърза скица
+1909|Може би някой играч е сменил въпроса си… слушай внимателно отговорите.
+1910|Нулев пациент се крие сред вас. Между рундовете той тайно ще зарази някого.
+1911|Виж пример за друг режим
+1912|за нулевия пациент, за всеки заразен, който така и не е разкрит
+1913|ако гласуваш „Няма натрапник“, когато няма такъв
+1914|{m} мин
+1915|{m} мин {s}
+1916|{name} напуска играта.
+1917|Изгонен с гласуване
+1918|Елиминиран през нощта
+1919|При гласуването „Няма натрапник“ е валиден отговор.
+1920|Всички отговарят
+1921|Пада нощ
+1922|Всички
+1923|Виж пример
+1924|Изгоря при равенство
+1925|Разраства глутницата
+1926|Помагат да се разкрие глутницата
+1927|Алхимик: твоите отвари
+1928|В началото на играта свържи двама играчи. Ако единият бъде елиминиран, другият го последва веднага.
+1929|Вместо да бъде елиминиран, се присъединява към глутницата. Само веднъж.
+1930|Блъфове, нощи и елиминации.
+1931|Страната на глутницата
+1932|Страната на мнозинството
+1933|Тази нощ падна един играч.
+1934|Тази нощ паднаха {n} играчи.
+1935|Всяка нощ избери играч: научаваш дали е от глутницата.
+1936|Всяка нощ посочи играч: той започва следващото гласуване с един глас срещу себе си.
+1937|Всяка нощ защити играч: глутницата не може да го елиминира. Никога един и същ две нощи поред.
+1938|Познава един невинен
+1939|Беше Невинният: остава в играта, но вече не може да гласува.
+1940|Две отвари
+1941|Включително 1 глас на Доносника срещу {name}.
+1942|Доносник: кого посочваш?
+1943|Проверки
+1944|Посочва заподозрян
+1945|Отровен
+1946|Отнеси този играч със себе си
+1947|Отнесен от Отмъстителя
+1948|Ако гласуването е равно, елиминиран си ти, без повторно гласуване.
+1949|Обяснение
+1950|По избор. Всяка роля се дава тайно на един играч.
+1951|Пазител: кого пазиш тази нощ?
+1952|Помилван веднъж
+1953|Ще започне следващото гласуване с един глас срещу себе си.
+1954|Невидим за Оракула
+1955|Играе сам
+1956|Играят с глутницата
+1957|Играят за себе си
+1958|Глутницата нападна… но жертвата издържа!
+1959|Глутницата нападна… но жертвата беше спасена!
+1960|Глутницата вербува нов член!
+1961|Първото нападение на глутницата не те елиминира.
+1962|През първата нощ научаваш името на играч, който не е от глутницата.
+1963|Шутът спечели облога: +5 точки!
+1964|Старейшината
+1965|Доносникът
+1966|Доносникът посочва {name}: един глас срещу него на следващото гласуване.
+1967|Бушонът
+1968|Пазителят
+1969|Сватовникът
+1970|Вербовчикът
+1971|Мъдрецът
+1972|Свидетелят
+1973|Отмъстителят
+1974|Отмъстителят отнася {name}!
+1975|Равносметката на епидемията
+1976|Свързва две съдби
+1977|Свържи двама играчи
+1978|Свържи тези двама играчи
+1979|Прочети правилата
+1980|Невинният
+1981|Сянката
+1982|Епидемията се разпространи…
+1983|Никога не си тръгва сам
+1984|Отрицателно
+1985|Оракул: кого искаш да провериш?
+1986|Тръгна си със сродната си душа
+1987|Не {name}: пази го миналата нощ.
+1988|Няма място за тази роля: добави играчи или махни роля.
+1989|Положително
+1990|Отрова
+1991|Отрова: докосни играч, за да го елиминираш, или никого.
+1992|Еликсир на живота
+1993|Пази през нощта
+1994|Когато си елиминиран, денем или нощем, веднага отнасяш със себе си играч по твой избор.
+1995|Вербувай жертвата
+1996|Издържа веднъж
+1997|Специални роли
+1998|Изгаря при равенство
+1999|Спасява жертвата на глутницата тази нощ, която и да е тя.
+2000|Ако гласуването посочи теб, ролята ти се разкрива и оставаш в играта… но вече не можеш да гласуваш.
+@he
+1901|הקישו על ציור כדי להגדיל אותו.
+1902|כל הציורים, נחשפים
+1903|לכולם הייתה אותה שאלה. סאם פשוט ניסה להיות מקורי.
+1904|כולם עוצמים עיניים…
+1905|מאוחר מדי!
+1906|אתה חלק מהרוב
+1907|תצייר את התשובה שלך, בלי לכתוב את השאלה.
+1908|סקיצה מהירה
+1909|ייתכן ששחקן החליף שאלה… הקשב היטב לתשובות.
+1910|חולה אפס מסתתר ביניכם. בין הסיבובים, הוא ידביק מישהו בסתר.
+1911|צפו בדוגמה של מצב אחר
+1912|לחולה אפס, על כל נדבק שלא נחשף אף פעם
+1913|אם אתה מצביע „אין פולש” כשאין אף אחד
+1914|{m} דק׳
+1915|{m} דק׳ {s}
+1916|{name} עוזב/ת את המשחק.
+1917|הודח בהצבעה
+1918|הודח בלילה
+1919|בהצבעה, „אין פולש” היא תשובה תקפה.
+1920|כולם עונים
+1921|יורד הלילה
+1922|כולם
+1923|צפו בדוגמה
+1924|נשרף בתיקו
+1925|מגדיל את הלהקה
+1926|עוזרים לחשוף את הלהקה
+1927|אלכימאי: השיקויים שלך
+1928|בתחילת המשחק, קשרו שני שחקנים. אם אחד מודח, השני מצטרף אליו מיד.
+1929|במקום להיות מודח, הוא מצטרף ללהקה. פעם אחת בלבד.
+1930|בלופים, לילות והדחות.
+1931|צד הלהקה
+1932|צד הרוב
+1933|הלילה נפל שחקן אחד.
+1934|הלילה נפלו {n} שחקנים.
+1935|בכל לילה, בחר שחקן: תגלה אם הוא בלהקה.
+1936|בכל לילה, הצבע על שחקן: הוא יתחיל את ההצבעה הבאה עם קול אחד נגדו.
+1937|בכל לילה, הגן על שחקן: הלהקה לא יכולה להדיח אותו. אף פעם לא אותו אחד שני לילות ברצף.
+1938|מכיר חף מפשע אחד
+1939|זה היה החף מפשע: הוא נשאר במשחק אבל כבר לא יכול להצביע.
+1940|שני שיקויים
+1941|כולל קול אחד של המלשין נגד {name}.
+1942|מלשין: על מי אתה מצביע?
+1943|בדיקות
+1944|מצביע על חשוד
+1945|הורעל
+1946|לקחת את השחקן הזה איתך
+1947|נלקח על ידי הנוקם
+1948|אם ההצבעה מסתיימת בתיקו, אתה זה שמודח, בלי הצבעה חוזרת.
+1949|הסבר
+1950|אופציונלי. כל תפקיד ניתן בסתר לשחקן אחד.
+1951|שומר: על מי אתה מגן הלילה?
+1952|ניצל פעם אחת
+1953|הוא יתחיל את ההצבעה הבאה עם קול אחד נגדו.
+1954|בלתי נראה לאורקל
+1955|משחק לבד
+1956|משחקים עם הלהקה
+1957|משחקים בשביל עצמם
+1958|הלהקה תקפה… אבל הקורבן החזיק מעמד!
+1959|הלהקה תקפה… אבל הקורבן ניצל!
+1960|הלהקה גייסה חבר חדש!
+1961|ההתקפה הראשונה של הלהקה לא מדיחה אותך.
+1962|בלילה הראשון, אתה מגלה שם של שחקן שאינו בלהקה.
+1963|הליצן ניצח בהימור: ‎+5 נקודות!
+1964|הזקן
+1965|המלשין
+1966|המלשין מצביע על {name}: קול אחד נגדו בהצבעה הבאה.
+1967|הנתיך
+1968|השומר
+1969|השדכן
+1970|המגייס
+1971|החכם
+1972|העד
+1973|הנוקם
+1974|הנוקם לוקח איתו את {name}!
+1975|סיכום המגפה
+1976|קושר שני גורלות
+1977|קשרו שני שחקנים
+1978|לקשור את שני השחקנים האלה
+1979|לקריאת החוקים
+1980|החף מפשע
+1981|הצל
+1982|המגפה התפשטה…
+1983|אף פעם לא הולך לבד
+1984|שלילי
+1985|אורקל: את מי אתה רוצה לבדוק?
+1986|הלך עם הנפש הקשורה אליו
+1987|לא {name}: הגנת עליו בלילה הקודם.
+1988|אין מקום לתפקיד הזה: הוסיפו שחקנים או הסירו תפקיד.
+1989|חיובי
+1990|שיקוי רעל
+1991|שיקוי רעל: הקישו על שחקן כדי להדיח אותו, או על אף אחד.
+1992|שיקוי חיים
+1993|מגן בלילה
+1994|כשאתה מודח, ביום או בלילה, אתה לוקח איתך מיד שחקן לבחירתך.
+1995|לגייס את הקורבן
+1996|שורד פעם אחת
+1997|תפקידים מיוחדים
+1998|נשרף בתיקו
+1999|מציל הלילה את קורבן הלהקה, יהיה מי שיהיה.
+2000|אם ההצבעה בוחרת בך, התפקיד שלך נחשף ואתה נשאר במשחק… אבל כבר לא יכול להצביע.
+@sq
+1901|Prek një vizatim për ta zmadhuar.
+1902|Të gjitha vizatimet, të zbuluara
+1903|Të gjithë kishin të njëjtën pyetje. Sami thjesht donte të ishte origjinal.
+1904|Të gjithë mbyllin sytë…
+1905|Shumë vonë!
+1906|Je pjesë e shumicës
+1907|Do ta vizatosh përgjigjen, pa e shkruar pyetjen.
+1908|Një skicë e shpejtë
+1909|Ndoshta një lojtar ka ndërruar pyetje… dëgjo me vëmendje përgjigjet.
+1910|Një pacient zero fshihet mes jush. Midis raundeve, do të infektojë dikë fshehurazi.
+1911|Shiko shembullin e një modaliteti tjetër
+1912|për pacientin zero, për çdo të infektuar që nuk zbulohet kurrë
+1913|nëse voton «Asnjë ndërhyrës» kur nuk ka asnjë
+1914|{m} min
+1915|{m} min {s}
+1916|{name} largohet nga loja.
+1917|Nxjerrë me votë
+1918|Eliminuar natën
+1919|Në votim, «Asnjë ndërhyrës» është përgjigje e vlefshme.
+1920|Të gjithë përgjigjen
+1921|Bie nata
+1922|Të gjithë
+1923|Shiko një shembull
+1924|U dogj në barazim
+1925|Rrit tufën
+1926|Ndihmojnë të zbulohet tufa
+1927|Alkimisti: ilaçet e tua
+1928|Në fillim të lojës, lidh dy lojtarë. Nëse njëri eliminohet, tjetri e ndjek menjëherë.
+1929|Në vend që të eliminohet, i bashkohet tufës. Vetëm një herë.
+1930|Blofe, net dhe eliminime.
+1931|Ana e tufës
+1932|Ana e shumicës
+1933|Sonte ra një lojtar.
+1934|Sonte ranë {n} lojtarë.
+1935|Çdo natë, zgjidh një lojtar: mëson nëse është në tufë.
+1936|Çdo natë, cakto një lojtar: e nis votimin e radhës me një votë kundër.
+1937|Çdo natë, mbro një lojtar: tufa nuk mund ta eliminojë. Kurrë të njëjtin dy net rresht.
+1938|Njeh një të pafajshëm
+1939|Ishte I Pafajshmi: mbetet në lojë, por nuk mund të votojë më.
+1940|Dy ilaçe
+1941|Përfshirë 1 votë të Spiunit kundër {name}.
+1942|Spiun: kë tregon me gisht?
+1943|Hetime
+1944|Tregon një të dyshuar
+1945|I helmuar
+1946|Merre me vete këtë lojtar
+1947|I marrë nga Hakmarrësi
+1948|Nëse votimi del barazim, eliminohesh ti, pa rivotim.
+1949|Shpjegim
+1950|Opsionale. Çdo rol i jepet fshehurazi një lojtari.
+1951|Rojtar: kë mbron sonte?
+1952|I falur një herë
+1953|Do ta nisë votimin e radhës me një votë kundër.
+1954|I padukshëm për Orakullin
+1955|Luan vetëm
+1956|Luajnë me tufën
+1957|Luajnë për vete
+1958|Tufa sulmoi… por viktima rezistoi!
+1959|Tufa sulmoi… por viktima u shpëtua!
+1960|Tufa rekrutoi një anëtar të ri!
+1961|Sulmi i parë i tufës nuk të eliminon.
+1962|Natën e parë, mëson emrin e një lojtari që nuk është në tufë.
+1963|Gazmori fitoi bastin: +5 pikë!
+1964|Plaku
+1965|Spiuni
+1966|Spiuni tregon {name}: një votë kundër në votimin e radhës.
+1967|Siguresa
+1968|Rojtari
+1969|Shkuesi
+1970|Rekrutuesi
+1971|I Urti
+1972|Dëshmitari
+1973|Hakmarrësi
+1974|Hakmarrësi merr me vete {name}!
+1975|Bilanci i epidemisë
+1976|Lidh dy fate
+1977|Lidh dy lojtarë
+1978|Lidhi këta dy lojtarë
+1979|Lexo rregullat
+1980|I Pafajshmi
+1981|Hija
+1982|Epidemia u përhap…
+1983|Nuk largohet kurrë vetëm
+1984|Negativ
+1985|Orakull: kë do të hetosh?
+1986|Iku me shpirtin e lidhur
+1987|Jo {name}: e mbrojte natën e kaluar.
+1988|S’ka vend për këtë rol: shto lojtarë ose hiq një rol.
+1989|Pozitiv
+1990|Ilaç helmi
+1991|Ilaç helmi: prek një lojtar për ta eliminuar, ose askënd.
+1992|Ilaç jete
+1993|Mbron natën
+1994|Kur eliminohesh, ditën ose natën, merr menjëherë me vete një lojtar sipas zgjedhjes tënde.
+1995|Rekruto viktimën
+1996|Reziston një herë
+1997|Role të veçanta
+1998|Digjet në barazim
+1999|Shpëton viktimën e tufës sonte, kushdo qoftë.
+2000|Nëse votimi të zgjedh ty, roli yt zbulohet dhe mbetesh në lojë… por nuk mund të votosh më.
+@bs
+1901|Dodirni crtež da ga uvećaš.
+1902|Svi crteži, otkriveni
+1903|Svi su imali isto pitanje. Sam je samo htio biti originalan.
+1904|Svi zatvaraju oči…
+1905|Prekasno!
+1906|Dio si većine
+1907|Nacrtat ćeš svoj odgovor, bez pisanja pitanja.
+1908|Brza skica
+1909|Možda je neki igrač zamijenio pitanje… pažljivo slušaj odgovore.
+1910|Nulti pacijent krije se među vama. Između rundi tajno će nekoga zaraziti.
+1911|Pogledaj primjer drugog načina
+1912|za nultog pacijenta, za svakog zaraženog koji nikad nije razotkriven
+1913|ako glasaš „Nema uljeza“ kad ga nema
+1914|{m} min
+1915|{m} min {s}
+1916|{name} napušta igru.
+1917|Izglasan
+1918|Eliminisan noću
+1919|Pri glasanju je „Nema uljeza“ važeći odgovor.
+1920|Svi odgovaraju
+1921|Pada noć
+1922|Svi
+1923|Pogledaj primjer
+1924|Pregorio pri neriješenom
+1925|Povećava čopor
+1926|Pomažu razotkriti čopor
+1927|Alhemičar: tvoji napici
+1928|Na početku igre poveži dva igrača. Ako jedan bude eliminisan, drugi ga odmah slijedi.
+1929|Umjesto da bude eliminisan, pridružuje se čoporu. Samo jednom.
+1930|Blefovi, noći i eliminacije.
+1931|Strana čopora
+1932|Strana većine
+1933|Noćas je pao jedan igrač.
+1934|Noćas je palo igrača: {n}.
+1935|Svake noći izaberi igrača: saznaješ je li u čoporu.
+1936|Svake noći označi igrača: on počinje sljedeće glasanje s jednim glasom protiv sebe.
+1937|Svake noći zaštiti igrača: čopor ga ne može eliminisati. Nikad istog dvije noći zaredom.
+1938|Zna jednog nevinog
+1939|Bio je to Nevini: ostaje u igri, ali više ne može glasati.
+1940|Dva napitka
+1941|Uključujući 1 glas Doušnika protiv igrača {name}.
+1942|Doušniče, na koga pokazuješ?
+1943|Provjere
+1944|Pokazuje na osumnjičenog
+1945|Otrovan
+1946|Povuci ovog igrača sa sobom
+1947|Povukao ga Osvetnik
+1948|Ako je glasanje neriješeno, eliminisan si ti, bez ponovnog glasanja.
+1949|Objašnjenje
+1950|Neobavezno. Svaka uloga tajno se dodjeljuje jednom igraču.
+1951|Čuvaru, koga štitiš noćas?
+1952|Jednom pomilovan
+1953|Sljedeće glasanje počet će s jednim glasom protiv sebe.
+1954|Nevidljiv za Proročište
+1955|Igra sam
+1956|Igraju s čoporom
+1957|Igraju za sebe
+1958|Čopor je napao… ali žrtva je izdržala!
+1959|Čopor je napao… ali žrtva je spašena!
+1960|Čopor je regrutovao novog člana!
+1961|Prvi napad čopora te ne eliminiše.
+1962|Prve noći saznaješ ime igrača koji nije u čoporu.
+1963|Dvorska luda je dobila opkladu: +5 bodova!
+1964|Starješina
+1965|Doušnik
+1966|Doušnik pokazuje na igrača {name}: jedan glas protiv njega na sljedećem glasanju.
+1967|Osigurač
+1968|Čuvar
+1969|Provodadžija
+1970|Regruter
+1971|Mudrac
+1972|Svjedok
+1973|Osvetnik
+1974|Osvetnik povlači sa sobom igrača {name}!
+1975|Bilans epidemije
+1976|Povezuje dvije sudbine
+1977|Poveži dva igrača
+1978|Poveži ova dva igrača
+1979|Pročitaj pravila
+1980|Nevini
+1981|Sjena
+1982|Epidemija se proširila…
+1983|Nikad ne odlazi sam
+1984|Negativno
+1985|Proročište: koga želiš provjeriti?
+1986|Otišao sa svojom srodnom dušom
+1987|Ne {name}: štitio si ga prošle noći.
+1988|Nema mjesta za ovu ulogu: dodaj igrače ili ukloni ulogu.
+1989|Pozitivno
+1990|Napitak otrova
+1991|Napitak otrova: dodirni igrača da ga eliminišeš, ili nikoga.
+1992|Napitak života
+1993|Štiti noću
+1994|Kad budeš eliminisan, danju ili noću, odmah sa sobom povlačiš igrača po svom izboru.
+1995|Regrutuj žrtvu
+1996|Izdrži jednom
+1997|Posebne uloge
+1998|Pregori pri neriješenom
+1999|Spašava žrtvu čopora noćas, ma ko to bio.
+2000|Ako glasanje izabere tebe, tvoja uloga se otkriva i ostaješ u igri… ali više ne možeš glasati.
