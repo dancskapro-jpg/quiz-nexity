@@ -5,7 +5,7 @@
 - icône « changer de question » en jeu.
 Usage : python3 patch.py <dossier de sortie>
 """
-import json, os, re, subprocess, sys
+import glob, json, os, re, subprocess, sys
 
 W = '/home/claude/hs-work'
 OUT = sys.argv[1]
@@ -109,6 +109,34 @@ for _pk, _rows in BANK.items():
             _seen.add(_r[0])
 assert len(_seen) == len(AUDIT) == 160, ('audit', len(_seen))
 print('audit : 160 paires remplacées en FR')
+# … et leurs traductions (audit160/out/{langue}.txt : n|A|B, n = rang dans audit160/src.txt)
+_AUD_IDS = [ln.split('|')[1] for ln in open(f'{W}/audit160/src.txt', encoding='utf8').read().splitlines()]
+AUDIT_TR = {}
+for _f in glob.glob(f'{W}/audit160/out/*.txt'):
+    _l = os.path.basename(_f)[:-4]
+    AUDIT_TR[_l] = {}
+    for _ln in open(_f, encoding='utf8').read().splitlines():
+        _n, _a, _b = _ln.split('|')
+        AUDIT_TR[_l][_AUD_IDS[int(_n) - 1]] = (_a.strip(), _b.strip())
+    assert len(AUDIT_TR[_l]) == 160, _l
+AUDIT_DONE = {}
+def apply_audit(l, packs):
+    """Remplace dans packs (pack -> ['id|A|B']) les 160 paires auditées par leur nouvelle traduction.
+    Une paire absente n'est ajoutée que si son pack existe déjà dans la langue (pas de pack créé)."""
+    T = AUDIT_TR[l]
+    done = set()
+    for pk, rows in packs.items():
+        for k, row in enumerate(rows):
+            i = row.split('|', 1)[0]
+            if i in T:
+                rows[k] = f'{i}|{T[i][0]}|{T[i][1]}'
+                done.add(i)
+    for i, (a, b) in T.items():
+        if i not in done and AUDIT[i]['pack'] in packs:
+            packs[AUDIT[i]['pack']].append(f'{i}|{a}|{b}')
+            done.add(i)
+    AUDIT_DONE[l] = done
+    return packs
 
 src = open(f'{W}/v64/index.html', encoding='utf8').read()
 
@@ -1319,7 +1347,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.5"')
+sub('sl="6.3"', 'sl="10.6"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1427,6 +1455,7 @@ for l in LANGS:
                 if len(q) == 4 and q[0] in OLD_CLASSIQUE_IDS:
                     packs.setdefault('classique', []).append(f'{q[0]}|{q[1].strip()}|{q[2].strip()}')
     print(l, 'nouvelles traduites :', nnew)
+    apply_audit(l, packs)
     j['pairs']['pairs'] = {pk: '\n'.join(v) for pk, v in packs.items()}
     ans = [a for a in j['pairs'].get('answers', '').split('\n') if a.split('|')[0] in set(order)]
     j['pairs']['answers'] = '\n'.join(ans)
@@ -1495,6 +1524,7 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
         qa, qb = (str(r[3] or '').replace('|', '/').strip(), str(r[4] or '').replace('|', '/').strip())
         if qa and qb and r[0] in V14_PACK:
             packs.setdefault(V14_PACK[r[0]], []).append(f'{r[0]}|{qa}|{qb}')
+    apply_audit(l, packs)
     j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': themes, 'answers': '\n'.join(answers)}}
     open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
     NEW_LANGS.append(l)
@@ -1519,9 +1549,11 @@ for l, _n, _lc, tab in L23:
         qa, qb = str(qa or '').replace('|', '/').replace('\n', ' ').strip(), str(qb or '').replace('|', '/').replace('\n', ' ').strip()
         if qa and qb and rid in V14_PACK:
             packs.setdefault(V14_PACK[rid], []).append(f'{rid}|{qa}|{qb}')
+    apply_audit(l, packs)
     j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': {}, 'answers': ''}}
     open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
     NEW_LANGS.append(l)
 print('v19 : 23 langues', sum(1 for _ in L23))
+print('audit traduit :', {l: len(v) for l, v in sorted(AUDIT_DONE.items())})
 print('nouvelles langues prêtes :', NEW_LANGS)
 print('index', len(src), 'paires FR', len(keep) + len(new) + len(bank_new), 'classique', NCLASS)
