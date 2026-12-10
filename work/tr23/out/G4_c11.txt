@@ -1,0 +1,404 @@
+@eu
+1001|Alkateak bozketa sekretua behar du: bere botoak bikoitza balio du inork jakin gabe. Aktibatu bozketa sekretua aukeretan, edo kendu Alkatea.
+1002|Ikusleak badaki zenbat susmagile dauden: kopuru hori ezezaguna denean bakarrik da erabilgarria. Aldatu Kaos modura edo gehitu Kameleoi bat.
+1003|Sartzaile kopuru baliogabea.
+1004|Gutxienez sartzaile bat edo Iruzurgile bat behar da: Kameleoia gehiengoarekin bat egin liteke eta partida susmagilerik gabe utzi. Zero sartzaile izateko aukerarekin jokatzeko, aukeratu Kaos modua.
+1005|Traidoreak gehiengoaren galdera du: gutxienez sartzaile, Iruzurgile edo Ilusionista bat ere behar da.
+1006|Gutxienez sartzaile bat (edo Iruzurgile bat) behar da. Zero sartzaile izateko aukerarekin jokatzeko, aukeratu Kaos modua.
+1007|{players} jokalarirekin, gehienez susmagile {n} egon daiteke (sartzaileak, rol aurkariak eta Kameleoiak barne), gehiengoa identifikagarria izan dadin. Uneko konfigurazioa: gehienez {current}.
+1008|{players} jokalarirekin, gehienez {n} susmagile egon daitezke (sartzaileak, rol aurkariak eta Kameleoiak barne), gehiengoa identifikagarria izan dadin. Uneko konfigurazioa: gehienez {current}.
+1009|Rol hauekin, pertsona bakar bat geratu liteke gehiengoaren aldean. Kendu rol neutral bat (Bufoia, Jokalaria) edo susmagile bat, edo gehitu jokalariak.
+1010|Kaos moduaren banaketak ez du inolako zozketarik ahalbidetzen.
+1011|Blitz moduak erantzun-tenporizadore bat eta eztabaida-tenporizadore bat behar ditu.
+1012|Aukeratu gutxienez galdera-pakete bat.
+1013|{role} kendu da: susmagile kopurua ezaguna da orain.
+1014|{role} kendu da: bozketa sekretua behar du.
+1015|Sartzaile bat gutxiago gehiengo bat mantentzeko.
+1016|{role} kendu da partida orekatua mantentzeko.
+1017|informazioa gehiengoarentzat
+1018|boto bikoitza
+1019|beste galderari buruzko arrastoa
+1020|beste galderako gako-hitza
+1021|galderarik gabe, inprobisatzen du
+1022|galdera ona, alde okerra
+1023|hobeto ezkutatutako sartzailea
+1024|galderarik gabe, baina hiru arrasto
+1025|arrasto faltsua
+1026|arrasto faltsu inposatua
+1027|alde zalantzazkoa
+1028|Susmagile asko taldearentzat
+1029|Susmagile gutxi taldearentzat
+1030|Susmagile kopuru egokia
+1031|Talde handia: zarata gehiago erantzunetan
+1032|Talde txikia: erantzun bakoitzak balio du
+1033|Galdera errazak
+1034|Aditu-galderak
+1035|Ispilu-txanda maiz
+1036|Ispilu-txandarik ez
+1037|Itsu modua: galdera ezkutuan bozketara arte
+1038|Mendekua: galdera ezkutuan bozketara arte
+1039|Bozketa sekretua: koordinazio gutxiago
+1040|Eztabaida oso laburra
+1041|Sartzaile kopuru ezezaguna
+1042|Birusa: kutsatuek erantzuna aldatzen dute partida erdian
+1043|{role}: {reason}
+1044|Zuen taldeak maiz uzten ditu agerian sartzaileak
+1045|Zuen taldea maiz engainatzen dute
+1046|{n} partidatan, talde honen gehiengoak aldien % {pct} inguru irabazten du.
+1047|{n} partidatan, talde honen gehiengoak aldien % {pct} inguru irabazten du.
+1048|Partida orekatua
+1049|Abantaila gehiengoarentzat
+1050|Abantaila sartzaileentzat
+1051|Aukeratu aditu-galderak.
+1052|Aktibatu Itsu aldaera.
+1053|Aukeratu galdera errazak.
+1054|Desaktibatu Itsu aldaera.
+1055|Gehitu sartzaile bat.
+1056|Probatu Itsu modua: galdera ezkutuan geratzen da bozketara arte.
+1057|Jarri ispilu-txandak «Maiz» aukeran.
+1058|Kendu arrasto-rol bat (Ikuslea, Orakulua, Alkimista).
+1059|Gehitu Traidore bat: sartzaileak babesten ditu.
+1060|Gehitu Bufoi bat nahasmena sortzeko.
+1061|Aktibatu rolak: Bufoi batek nahasmena sortzen du.
+1062|Kendu sartzaile bat.
+1063|Kendu Traidorea.
+1064|Itzuli modu Normalera: galdera eztabaidan zehar erakutsiko da.
+1065|Kendu Bufoia.
+1066|Gehitu Orakulu bat edo Alkimista bat: arrasto bat jasotzen dute.
+1067|Gehitu Ikusle bat: badaki zenbat susmagile dauden.
+1068|Luzatu eztabaida.
+1069|Sartzaileak: {n}, {players} jokalarirentzat.
+1070|Zuen taldeak maiz irabazten du: sartzaile bat gehiago eta galdera finagoak.
+1071|Zuen taldea maiz engainatzen dute: sartzaile bat gutxiago eta galdera errazagoak.
+1072|{n} s-ko eztabaida: denek dute hitz egiteko astia.
+1073|Bozketa bateratua gomendatzen da: bozketa sekretuak denbora asko beharko luke denengana iristeko.
+1074|Iruzurgilea
+1075|Kameleoia eta Ikuslea
+1076|Sartzaile bat gehiago
+1077|Sartzaile bat gutxiago
+1078|Kaosa «{preset}»
+1079|Maila guztietako galderak
+1080|Galdera ertainak
+1081|Ispilu-txandak: inoiz ez
+1082|Ispilu-txandak: normal
+1083|Ispilu-txandak: maiz
+1084|Itsu aldaerarik gabe
+1085|Itsu aldaera
+1086|Mendekurik gabe
+1087|Mendekuarekin
+1088|Eztabaida luzeagoa
+1089|Kendu {role}
+1090|Gehitu {role}
+1091|Saioa amaitu da.
+1092|Ez dago galdera-bikoterik erabilgarri iragazki hauekin.
+1093|Aukeratu susmagile {n}.
+1094|Aukeratu {n} susmagile.
+1095|Aukeratu susmagile {n}, edo adierazi «Sartzailerik ez».
+1096|Aukeratu {n} susmagile, edo adierazi «Sartzailerik ez».
+1097|Aukeratu {min} eta {max} susmagile artean, edo adierazi «Sartzailerik ez».
+1098|Aukeratu {min} eta {max} susmagile artean.
+1099|Bakoitzak gehienez susmagile {n} aukeratzen du. Boto gehien jaso duen jokalaria salatua da. Berdinketa mugan: zalantzak salatuei egiten die mesede.
+1100|Bakoitzak gehienez {n} susmagile aukeratzen ditu. Boto gehien jaso dituzten {n} jokalariak salatuak dira. Berdinketa mugan: zalantzak salatuei egiten die mesede.
+@eo
+1001|La Urbestro bezonas la sekretan voĉdonon: lia voĉdono valoras duoble sen ke iu scias. Ŝaltu la sekretan voĉdonon en la agordoj, aŭ forigu la Urbestron.
+1002|La Viziulo scias, kiom da suspektatoj estas: utila nur kiam tiu nombro estas nekonata. Ŝanĝu al Kaosa reĝimo aŭ aldonu Kameleonon.
+1003|Nevalida nombro de entruduloj.
+1004|Necesas almenaŭ unu entrudulo aŭ Trompanto: la Kameleono povus aliĝi al la plimulto kaj lasi la ludon sen suspektato. Por ludi kun ebleco de nul entruduloj, elektu la Kaosan reĝimon.
+1005|La Perfidulo havas la demandon de la plimulto: necesas ankaŭ almenaŭ unu entrudulo, Trompanto aŭ Iluziisto.
+1006|Necesas almenaŭ unu entrudulo (aŭ Trompanto). Por ludi kun ebleco de nul entruduloj, elektu la Kaosan reĝimon.
+1007|Kun {players} ludantoj, povas esti maksimume {n} suspektato (inkluzive de entruduloj, kontraŭaj roloj kaj Kameleonoj), por ke la plimulto restu rekonebla. Nuna agordo: ĝis {current}.
+1008|Kun {players} ludantoj, povas esti maksimume {n} suspektatoj (inkluzive de entruduloj, kontraŭaj roloj kaj Kameleonoj), por ke la plimulto restu rekonebla. Nuna agordo: ĝis {current}.
+1009|Kun ĉi tiuj roloj, nur unu persono povus resti ĉe la flanko de la plimulto. Forigu neŭtralan rolon (Bufono, Vetanto) aŭ suspektaton, aŭ aldonu ludantojn.
+1010|La distribuo de la Kaosa reĝimo ebligas neniun lotumon.
+1011|La Blitz-reĝimo bezonas respondan tempumilon kaj debatan tempumilon.
+1012|Elektu almenaŭ unu demandopakon.
+1013|{role} estas forigita: la nombro de suspektatoj nun estas konata.
+1014|{role} estas forigita: ĝi bezonas la sekretan voĉdonon.
+1015|Unu entrudulo malpli por konservi plimulton.
+1016|{role} estas forigita por ke la ludo restu ekvilibra.
+1017|informo por la plimulto
+1018|duobla voĉdono
+1019|indico pri la alia demando
+1020|ŝlosilvorto el la alia demando
+1021|sen demando, improvizas
+1022|ĝusta demando, malĝusta flanko
+1023|pli bone kaŝita entrudulo
+1024|sen demando, sed tri indicoj
+1025|falsa spuro
+1026|trudita falsa spuro
+1027|necerta flanko
+1028|Multaj suspektatoj por la grupo
+1029|Malmultaj suspektatoj por la grupo
+1030|Ĝusta nombro de suspektatoj
+1031|Granda grupo: pli da bruo en la respondoj
+1032|Malgranda grupo: ĉiu respondo gravas
+1033|Facilaj demandoj
+1034|Fakulaj demandoj
+1035|Oftaj spegulaj raŭndoj
+1036|Sen spegulaj raŭndoj
+1037|Blinda reĝimo: demando kaŝita ĝis la voĉdono
+1038|Venĝo: demando kaŝita ĝis la voĉdono
+1039|Sekreta voĉdono: malpli da kunordigo
+1040|Tre mallonga debato
+1041|Nekonata nombro de entruduloj
+1042|Viruso: la infektitoj ŝanĝas respondon meze de la ludo
+1043|{role}: {reason}
+1044|Via grupo ofte malkaŝas la entrudulojn
+1045|Via grupo ofte estas trompita
+1046|Laŭ {n} ludo, la plimulto de ĉi tiu grupo gajnas ĉirkaŭ {pct}% de la fojoj.
+1047|Laŭ {n} ludoj, la plimulto de ĉi tiu grupo gajnas ĉirkaŭ {pct}% de la fojoj.
+1048|Ekvilibra ludo
+1049|Avantaĝo por la plimulto
+1050|Avantaĝo por la entruduloj
+1051|Elektu fakulajn demandojn.
+1052|Ŝaltu la Blindan varianton.
+1053|Elektu facilajn demandojn.
+1054|Malŝaltu la Blindan varianton.
+1055|Aldonu entrudulon.
+1056|Provu la Blindan reĝimon: la demando restas kaŝita ĝis la voĉdono.
+1057|Agordu la spegulajn raŭndojn al «Ofte».
+1058|Forigu indican rolon (Viziulo, Orakolo, Alkemiisto).
+1059|Aldonu Perfidulon: li protektas la entrudulojn.
+1060|Aldonu Bufonon por malklarigi la akvon.
+1061|Ŝaltu la rolojn: Bufono malklarigas la akvon.
+1062|Forigu entrudulon.
+1063|Forigu la Perfidulon.
+1064|Revenu al la Normala reĝimo: la demando montriĝos dum la debato.
+1065|Forigu la Bufonon.
+1066|Aldonu Orakolon aŭ Alkemiiston: ili ricevas indicon.
+1067|Aldonu Viziulon: li scias, kiom da suspektatoj estas.
+1068|Plilongigu la debaton.
+1069|Entruduloj: {n} por {players} ludantoj.
+1070|Via grupo ofte gajnas: unu entrudulo pli kaj pli subtilaj demandoj.
+1071|Via grupo ofte estas trompita: unu entrudulo malpli kaj pli simplaj demandoj.
+1072|Debato de {n} s: ĉiuj havas tempon por paroli.
+1073|Komuna voĉdono rekomendata: sekreta voĉdono bezonus longan tempon por rondiri.
+1074|Trompanto
+1075|Kameleono kaj Viziulo
+1076|Unu entrudulo pli
+1077|Unu entrudulo malpli
+1078|Kaoso «{preset}»
+1079|Demandoj de ĉiuj niveloj
+1080|Mezaj demandoj
+1081|Spegulaj raŭndoj: neniam
+1082|Spegulaj raŭndoj: normale
+1083|Spegulaj raŭndoj: ofte
+1084|Sen la Blinda varianto
+1085|Blinda varianto
+1086|Sen Venĝo
+1087|Kun Venĝo
+1088|Pli longa debato
+1089|Forigi {role}
+1090|Aldoni {role}
+1091|Seanco finiĝis.
+1092|Neniu demandoparo disponebla kun ĉi tiuj filtriloj.
+1093|Elektu {n} suspektaton.
+1094|Elektu {n} suspektatojn.
+1095|Elektu {n} suspektaton, aŭ deklaru «Neniu entrudulo».
+1096|Elektu {n} suspektatojn, aŭ deklaru «Neniu entrudulo».
+1097|Elektu inter {min} kaj {max} suspektatoj, aŭ deklaru «Neniu entrudulo».
+1098|Elektu inter {min} kaj {max} suspektatoj.
+1099|Ĉiu elektas ĝis {n} suspektaton. La ludanto kun plej multaj voĉoj estas akuzita. Egaleco ĉe la limo: la dubo favoras la akuzitojn.
+1100|Ĉiu elektas ĝis {n} suspektatojn. La {n} ludantoj kun plej multaj voĉoj estas akuzitaj. Egaleco ĉe la limo: la dubo favoras la akuzitojn.
+@fo
+1001|Borgarstjórin krevur loyniliga atkvøðugreiðslu: atkvøða hansara telur tvífalt, uttan at nakar veit tað. Tendra loyniliga atkvøðugreiðslu í stillingunum, ella tak Borgarstjóran burtur.
+1002|Sjáarin veit, hvussu nógvir grunaðir eru: bert nýttugt, tá ið talið er ókent. Skift til Kaos-hátt, ella legg eina Kamelón afturat.
+1003|Ógyldugt tal av átrokarum.
+1004|Tað krevst í minsta lagi ein átrokari ella Falskari: Kamelónin kundi farið saman við meirilutanum og latið spælið vera uttan grunaðan. Vel Kaos-hátt fyri at spæla við møguleika fyri ongum átrokara.
+1005|Svikarin hevur spurning meirilutans: tað krevst eisini í minsta lagi ein átrokari, Falskari ella Sjónhvarvari.
+1006|Tað krevst í minsta lagi ein átrokari (ella ein Falskari). Vel Kaos-hátt fyri at spæla við møguleika fyri ongum átrokara.
+1007|Við {players} spælarum kann í mesta lagi vera {n} grunaður (átrokarar, mótstøðuleiklutir og Kamelónir íroknað), so meirilutin framvegis kann kennast aftur. Núverandi uppseting: upp til {current}.
+1008|Við {players} spælarum kunnu í mesta lagi vera {n} grunaðir (átrokarar, mótstøðuleiklutir og Kamelónir íroknað), so meirilutin framvegis kann kennast aftur. Núverandi uppseting: upp til {current}.
+1009|Við hesum leiklutunum kundi bert ein persónur endað á liði meirilutans. Tak ein hjáleypin leiklut burtur (Narrurin, Veddarin) ella ein grunaðan, ella legg spælarar afturat.
+1010|Býtið í Kaos-hátti loyvir ongum drátti.
+1011|Blitz-háttur krevur ein svartíðarmátara og ein kjaktíðarmátara.
+1012|Vel í minsta lagi ein spurningapakka.
+1013|{role} er tikin burtur: talið av grunaðum er nú kent.
+1014|{role} er tikin burtur: krevur loyniliga atkvøðugreiðslu.
+1015|Ein átrokari færri fyri at varðveita ein meiriluta.
+1016|{role} er tikin burtur fyri at halda spælinum javnvigaðum.
+1017|kunning til meirilutan
+1018|tvífald atkvøða
+1019|ábending um hin spurningin
+1020|lyklaorð úr hinum spurninginum
+1021|eingin spurningur, improviserar
+1022|rætti spurningur, skeivt lið
+1023|betur fjaldur átrokari
+1024|eingin spurningur, men trý ábendingar
+1025|skeiv slóð
+1026|álagd skeiv slóð
+1027|óvist lið
+1028|Nógvir grunaðir í mun til bólkin
+1029|Fáir grunaðir í mun til bólkin
+1030|Hóskandi tal av grunaðum
+1031|Stórur bólkur: meira óljóð í svarunum
+1032|Lítil bólkur: hvørt svar telur
+1033|Lættir spurningar
+1034|Serfrøðingaspurningar
+1035|Ofta spegilsumfør
+1036|Eingi spegilsumfør
+1037|Blindur háttur: spurningurin fjaldur til atkvøðugreiðsluna
+1038|Hevnd: spurningurin fjaldur til atkvøðugreiðsluna
+1039|Loynilig atkvøðugreiðsla: minni samskipan
+1040|Sera stutt kjak
+1041|Ókent tal av átrokarum
+1042|Virus: tey smittaðu skifta svar mitt í spælinum
+1043|{role}: {reason}
+1044|Tykkara bólkur avdúkar ofta átrokararnar
+1045|Tykkara bólkur verður ofta narraður
+1046|Yvir {n} spæl vinnur meirilutin í hesum bólki umleið {pct} % av ferðunum.
+1047|Yvir {n} spøl vinnur meirilutin í hesum bólki umleið {pct} % av ferðunum.
+1048|Javnvigað spæl
+1049|Fyrimunur hjá meirilutanum
+1050|Fyrimunur hjá átrokarunum
+1051|Vel serfrøðingaspurningar.
+1052|Tendra Blind-variantin.
+1053|Vel lættar spurningar.
+1054|Sløkk Blind-variantin.
+1055|Legg ein átrokara afturat.
+1056|Royn Blindan hátt: spurningurin verður fjaldur til atkvøðugreiðsluna.
+1057|Set spegilsumførini til „Ofta“.
+1058|Tak ein ábendingarleiklut burtur (Sjáari, Orakkul, Alkymistur).
+1059|Legg ein Svikara afturat: hann verjir átrokararnar.
+1060|Legg ein Narr afturat fyri at grugga vatnið.
+1061|Tendra leiklutir: ein Narrur gruggar vatnið.
+1062|Tak ein átrokara burtur.
+1063|Tak Svikaran burtur.
+1064|Far aftur til Vanligan hátt: spurningurin verður vístur undir kjakinum.
+1065|Tak Narrin burtur.
+1066|Legg eitt Orakkul ella ein Alkymist afturat: tey fáa eina ábending.
+1067|Legg ein Sjáara afturat: hann veit, hvussu nógvir grunaðir eru.
+1068|Ger kjakið longri.
+1069|Átrokarar: {n} til {players} spælarar.
+1070|Tykkara bólkur vinnur ofta: ein átrokari meira og fínari spurningar.
+1071|Tykkara bólkur verður ofta narraður: ein átrokari færri og lættari spurningar.
+1072|Kjak upp á {n} s: øll hava tíð at tosa.
+1073|Felags atkvøðugreiðsla verður mælt til: ein loynilig atkvøðugreiðsla tók langa tíð at senda runt.
+1074|Falskari
+1075|Kamelón og Sjáari
+1076|Ein átrokari meira
+1077|Ein átrokari færri
+1078|Kaos „{preset}“
+1079|Spurningar á øllum stigum
+1080|Miðal spurningar
+1081|Spegilsumfør: ongantíð
+1082|Spegilsumfør: vanligt
+1083|Spegilsumfør: ofta
+1084|Uttan Blind-variantin
+1085|Blind-variantur
+1086|Uttan Hevnd
+1087|Við Hevnd
+1088|Longri kjak
+1089|Tak {role} burtur
+1090|Legg {role} afturat
+1091|Setan er liðug.
+1092|Einki spurningapar er tøkt við hesum filtrum.
+1093|Vel {n} grunaðan.
+1094|Vel {n} grunaðar.
+1095|Vel {n} grunaðan, ella lýs „Eingin átrokari“.
+1096|Vel {n} grunaðar, ella lýs „Eingin átrokari“.
+1097|Vel millum {min} og {max} grunaðar, ella lýs „Eingin átrokari“.
+1098|Vel millum {min} og {max} grunaðar.
+1099|Hvør velur upp til {n} grunaðan. Spælarin við flestum atkvøðum verður skuldsettur. Javnt við markið: ivin kemur teimum skuldsettu til góðar.
+1100|Hvør velur upp til {n} grunaðar. Teir {n} spælararnir við flestum atkvøðum verða skuldsettir. Javnt við markið: ivin kemur teimum skuldsettu til góðar.
+@fa
+1001|شهردار به رأی‌گیری مخفی نیاز دارد: رأی‌اش بدون اینکه کسی بداند دو برابر حساب می‌شود. رأی‌گیری مخفی را در گزینه‌ها روشن کن یا شهردار را حذف کن.
+1002|بینا می‌داند چند مظنون هست: فقط وقتی به کار می‌آید که این تعداد نامعلوم باشد. به حالت آشوب برو یا یک آفتاب‌پرست اضافه کن.
+1003|تعداد نفوذی‌ها نامعتبر است.
+1004|دست‌کم یک نفوذی یا شیاد لازم است: آفتاب‌پرست ممکن است به اکثریت بپیوندد و بازی را بدون مظنون بگذارد. برای بازی با امکان صفر نفوذی، حالت آشوب را انتخاب کن.
+1005|خائن سؤال اکثریت را دارد: دست‌کم یک نفوذی، شیاد یا شعبده‌باز هم لازم است.
+1006|دست‌کم یک نفوذی (یا یک شیاد) لازم است. برای بازی با امکان صفر نفوذی، حالت آشوب را انتخاب کن.
+1007|با {players} بازیکن، حداکثر {n} مظنون می‌تواند باشد (با احتساب نفوذی‌ها، نقش‌های رقیب و آفتاب‌پرست‌ها) تا اکثریت قابل تشخیص بماند. تنظیم فعلی: تا {current}.
+1008|با {players} بازیکن، حداکثر {n} مظنون می‌تواند باشد (با احتساب نفوذی‌ها، نقش‌های رقیب و آفتاب‌پرست‌ها) تا اکثریت قابل تشخیص بماند. تنظیم فعلی: تا {current}.
+1009|با این نقش‌ها، فقط یک نفر ممکن است در طرف اکثریت بماند. یک نقش بی‌طرف (دلقک، قمارباز) یا یک مظنون را حذف کن، یا بازیکن اضافه کن.
+1010|توزیع حالت آشوب هیچ قرعه‌کشی‌ای را ممکن نمی‌کند.
+1011|حالت برق‌آسا به یک زمان‌سنج برای جواب و یکی برای بحث نیاز دارد.
+1012|دست‌کم یک بستهٔ سؤال انتخاب کن.
+1013|{role} حذف شد: حالا تعداد مظنون‌ها معلوم است.
+1014|{role} حذف شد: به رأی‌گیری مخفی نیاز دارد.
+1015|یک نفوذی کمتر تا اکثریت حفظ شود.
+1016|{role} حذف شد تا بازی متعادل بماند.
+1017|اطلاعات برای اکثریت
+1018|رأی دوبرابر
+1019|سرنخ دربارهٔ سؤال دیگر
+1020|کلمهٔ کلیدی از سؤال دیگر
+1021|بی‌سؤال، بداهه می‌گوید
+1022|سؤال درست، گروه اشتباه
+1023|نفوذیِ بهتر پنهان‌شده
+1024|بی‌سؤال، اما با سه سرنخ
+1025|ردّ گمراه‌کننده
+1026|ردّ گمراه‌کنندهٔ تحمیلی
+1027|گروه نامعلوم
+1028|مظنون زیاد برای گروه
+1029|مظنون کم برای گروه
+1030|تعداد مظنون مناسب
+1031|گروه بزرگ: سروصدای بیشتر در جواب‌ها
+1032|گروه کوچک: هر جوابی مهم است
+1033|سؤال‌های آسان
+1034|سؤال‌های تخصصی
+1035|دورهای آینه‌ای مکرر
+1036|بدون دور آینه‌ای
+1037|حالت کور: سؤال تا رأی‌گیری پنهان است
+1038|انتقام: سؤال تا رأی‌گیری پنهان است
+1039|رأی‌گیری مخفی: هماهنگی کمتر
+1040|بحث خیلی کوتاه
+1041|تعداد نفوذی‌ها نامعلوم
+1042|ویروس: آلوده‌ها وسط بازی جوابشان را عوض می‌کنند
+1043|{role}: {reason}
+1044|گروه شما اغلب نفوذی‌ها را افشا می‌کند
+1045|گروه شما اغلب فریب می‌خورد
+1046|در {n} بازی، اکثریت این گروه حدود {pct}٪ مواقع می‌برد.
+1047|در {n} بازی، اکثریت این گروه حدود {pct}٪ مواقع می‌برد.
+1048|بازی متعادل
+1049|برتری برای اکثریت
+1050|برتری برای نفوذی‌ها
+1051|سؤال‌های تخصصی را انتخاب کن.
+1052|گونهٔ کور را روشن کن.
+1053|سؤال‌های آسان را انتخاب کن.
+1054|گونهٔ کور را خاموش کن.
+1055|یک نفوذی اضافه کن.
+1056|حالت کور را امتحان کن: سؤال تا رأی‌گیری پنهان می‌ماند.
+1057|دورهای آینه‌ای را روی «اغلب» بگذار.
+1058|یک نقش سرنخ‌دار را حذف کن (بینا، هاتف، کیمیاگر).
+1059|یک خائن اضافه کن: از نفوذی‌ها محافظت می‌کند.
+1060|یک دلقک اضافه کن تا آب را گل‌آلود کند.
+1061|نقش‌ها را روشن کن: دلقک آب را گل‌آلود می‌کند.
+1062|یک نفوذی را حذف کن.
+1063|خائن را حذف کن.
+1064|به حالت عادی برگرد: سؤال در طول بحث نمایش داده می‌شود.
+1065|دلقک را حذف کن.
+1066|یک هاتف یا کیمیاگر اضافه کن: سرنخ می‌گیرند.
+1067|یک بینا اضافه کن: می‌داند چند مظنون هست.
+1068|بحث را طولانی‌تر کن.
+1069|نفوذی‌ها: {n} برای {players} بازیکن.
+1070|گروه شما اغلب می‌برد: یک نفوذی بیشتر و سؤال‌های ظریف‌تر.
+1071|گروه شما اغلب فریب می‌خورد: یک نفوذی کمتر و سؤال‌های ساده‌تر.
+1072|بحث {n} ثانیه‌ای: همه وقت حرف زدن دارند.
+1073|رأی‌گیری جمعی پیشنهاد می‌شود: گرداندن رأی‌گیری مخفی طول می‌کشد.
+1074|شیاد
+1075|آفتاب‌پرست و بینا
+1076|یک نفوذی بیشتر
+1077|یک نفوذی کمتر
+1078|آشوب «{preset}»
+1079|سؤال‌های همهٔ سطح‌ها
+1080|سؤال‌های متوسط
+1081|دورهای آینه‌ای: هرگز
+1082|دورهای آینه‌ای: عادی
+1083|دورهای آینه‌ای: اغلب
+1084|بدون گونهٔ کور
+1085|گونهٔ کور
+1086|بدون انتقام
+1087|با انتقام
+1088|بحث طولانی‌تر
+1089|حذف {role}
+1090|افزودن {role}
+1091|جلسه تمام شد.
+1092|با این فیلترها هیچ جفت سؤالی موجود نیست.
+1093|{n} مظنون انتخاب کن.
+1094|{n} مظنون انتخاب کن.
+1095|{n} مظنون انتخاب کن یا اعلام کن «هیچ نفوذی‌ای نیست».
+1096|{n} مظنون انتخاب کن یا اعلام کن «هیچ نفوذی‌ای نیست».
+1097|بین {min} تا {max} مظنون انتخاب کن یا اعلام کن «هیچ نفوذی‌ای نیست».
+1098|بین {min} تا {max} مظنون انتخاب کن.
+1099|هر کس تا {n} مظنون انتخاب می‌کند. بازیکنی که بیشترین رأی را بیاورد متهم می‌شود. تساوی در مرز: شک به نفع متهم‌هاست.
+1100|هر کس تا {n} مظنون انتخاب می‌کند. {n} بازیکنی که بیشترین رأی را بیاورند متهم می‌شوند. تساوی در مرز: شک به نفع متهم‌هاست.

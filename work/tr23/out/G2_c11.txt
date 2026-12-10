@@ -1,0 +1,404 @@
+@nb
+1001|Ordføreren krever hemmelig avstemning: stemmen teller dobbelt uten at noen vet det. Slå på hemmelig avstemning i innstillingene, eller fjern Ordføreren.
+1002|Seeren vet hvor mange mistenkte det er: bare nyttig når det antallet er ukjent. Bytt til Kaosmodus, eller legg til en Kameleon.
+1003|Ugyldig antall inntrengere.
+1004|Det må være minst én inntrenger eller Bedrager: Kameleonen kan bli med flertallet og la spillet stå uten mistenkt. Velg Kaosmodus for å spille med mulighet for null inntrengere.
+1005|Forræderen har flertallets spørsmål: det trengs også minst én inntrenger, Bedrager eller Illusjonist.
+1006|Det må være minst én inntrenger (eller en Bedrager). Velg Kaosmodus for å spille med mulighet for null inntrengere.
+1007|Med {players} spillere kan det være maks {n} mistenkt (inntrengere, motstanderroller og Kameleoner medregnet) slik at flertallet fortsatt kan gjenkjennes. Nåværende oppsett: opptil {current}.
+1008|Med {players} spillere kan det være maks {n} mistenkte (inntrengere, motstanderroller og Kameleoner medregnet) slik at flertallet fortsatt kan gjenkjennes. Nåværende oppsett: opptil {current}.
+1009|Med disse rollene kan bare én person havne på flertallets side. Fjern en nøytral rolle (Narren, Spilleren) eller en mistenkt, eller legg til spillere.
+1010|Fordelingen i Kaosmodus tillater ingen trekning.
+1011|Blitzmodus krever en svartimer og en debattimer.
+1012|Velg minst én spørsmålspakke.
+1013|{role} er fjernet: antallet mistenkte er nå kjent.
+1014|{role} er fjernet: rollen krever hemmelig avstemning.
+1015|Én inntrenger færre for å beholde et flertall.
+1016|{role} er fjernet for å holde spillet balansert.
+1017|info til flertallet
+1018|dobbel stemme
+1019|spor om det andre spørsmålet
+1020|nøkkelord fra det andre spørsmålet
+1021|ikke noe spørsmål, improviserer
+1022|riktig spørsmål, feil side
+1023|bedre skjult inntrenger
+1024|ikke noe spørsmål, men tre spor
+1025|falskt spor
+1026|påtvunget falskt spor
+1027|usikker side
+1028|Mange mistenkte for gruppen
+1029|Få mistenkte for gruppen
+1030|Passende antall mistenkte
+1031|Stor gruppe: mer støy i svarene
+1032|Liten gruppe: hvert svar teller
+1033|Lette spørsmål
+1034|Ekspertspørsmål
+1035|Hyppige speilrunder
+1036|Ingen speilrunder
+1037|Blindmodus: spørsmålet skjult til avstemningen
+1038|Hevn: spørsmålet skjult til avstemningen
+1039|Hemmelig avstemning: mindre koordinering
+1040|Veldig kort debatt
+1041|Ukjent antall inntrengere
+1042|Virus: de smittede bytter svar midt i spillet
+1043|{role}: {reason}
+1044|Gruppen deres avslører ofte inntrengerne
+1045|Gruppen deres blir ofte lurt
+1046|Over {n} spill vinner denne gruppens flertall rundt {pct} % av gangene.
+1047|Over {n} spill vinner denne gruppens flertall rundt {pct} % av gangene.
+1048|Balansert spill
+1049|Fordel flertallet
+1050|Fordel inntrengerne
+1051|Velg ekspertspørsmål.
+1052|Slå på Blind-varianten.
+1053|Velg lette spørsmål.
+1054|Slå av Blind-varianten.
+1055|Legg til en inntrenger.
+1056|Prøv Blindmodus: spørsmålet forblir skjult til avstemningen.
+1057|Sett speilrunder til «Ofte».
+1058|Fjern en sporrolle (Seer, Orakel, Alkymist).
+1059|Legg til en Forræder: den beskytter inntrengerne.
+1060|Legg til en Narr for å skape forvirring.
+1061|Slå på roller: en Narr skaper forvirring.
+1062|Fjern en inntrenger.
+1063|Fjern Forræderen.
+1064|Gå tilbake til Normal modus: spørsmålet vises under debatten.
+1065|Fjern Narren.
+1066|Legg til et Orakel eller en Alkymist: de får et spor.
+1067|Legg til en Seer: den vet hvor mange mistenkte det er.
+1068|Gjør debatten lengre.
+1069|Inntrengere: {n} for {players} spillere.
+1070|Gruppen deres vinner ofte: én inntrenger til og mer subtile spørsmål.
+1071|Gruppen deres blir ofte lurt: én inntrenger færre og enklere spørsmål.
+1072|Debatt på {n} s: alle rekker å snakke.
+1073|Felles avstemning anbefales: en hemmelig avstemning ville tatt lang tid å sende rundt.
+1074|Bedrager
+1075|Kameleon og Seer
+1076|Én inntrenger til
+1077|Én inntrenger færre
+1078|Kaos «{preset}»
+1079|Spørsmål på alle nivåer
+1080|Middels spørsmål
+1081|Speilrunder: aldri
+1082|Speilrunder: normalt
+1083|Speilrunder: ofte
+1084|Uten Blind-varianten
+1085|Blind-variant
+1086|Uten Hevn
+1087|Med Hevn
+1088|Lengre debatt
+1089|Fjern {role}
+1090|Legg til {role}
+1091|Økten er over.
+1092|Ingen spørsmålspar tilgjengelig med disse filtrene.
+1093|Velg {n} mistenkt.
+1094|Velg {n} mistenkte.
+1095|Velg {n} mistenkt, eller erklær «Ingen inntrenger».
+1096|Velg {n} mistenkte, eller erklær «Ingen inntrenger».
+1097|Velg mellom {min} og {max} mistenkte, eller erklær «Ingen inntrenger».
+1098|Velg mellom {min} og {max} mistenkte.
+1099|Alle velger opptil {n} mistenkt. Spilleren med flest stemmer blir anklaget. Uavgjort ved grensen: tvilen kommer de anklagede til gode.
+1100|Alle velger opptil {n} mistenkte. De {n} spillerne med flest stemmer blir anklaget. Uavgjort ved grensen: tvilen kommer de anklagede til gode.
+@fi
+1001|Pormestari tarvitsee salaisen äänestyksen: hänen äänensä lasketaan kahdesti kenenkään tietämättä. Ota salainen äänestys käyttöön asetuksista tai poista Pormestari.
+1002|Näkijä tietää epäiltyjen määrän: hyödyllinen vain, kun määrä on tuntematon. Vaihda Kaaostilaan tai lisää Kameleontti.
+1003|Virheellinen tunkeilijoiden määrä.
+1004|Tarvitaan vähintään yksi tunkeilija tai Huijari: Kameleontti voisi liittyä enemmistöön ja jättää pelin ilman epäiltyä. Jos haluat pelata niin, että tunkeilijoita voi olla nolla, valitse Kaaostila.
+1005|Petturilla on enemmistön kysymys: tarvitaan myös vähintään yksi tunkeilija, Huijari tai Illusionisti.
+1006|Tarvitaan vähintään yksi tunkeilija (tai Huijari). Jos haluat pelata niin, että tunkeilijoita voi olla nolla, valitse Kaaostila.
+1007|{players} pelaajalla voi olla enintään {n} epäilty (tunkeilijat, vastapuolen roolit ja Kameleontit mukaan lukien), jotta enemmistö on yhä tunnistettavissa. Nykyiset asetukset: enintään {current}.
+1008|{players} pelaajalla voi olla enintään {n} epäiltyä (tunkeilijat, vastapuolen roolit ja Kameleontit mukaan lukien), jotta enemmistö on yhä tunnistettavissa. Nykyiset asetukset: enintään {current}.
+1009|Näillä rooleilla enemmistön puolelle voisi jäädä vain yksi henkilö. Poista neutraali rooli (Narri, Pelaaja) tai epäilty, tai lisää pelaajia.
+1010|Kaaostilan jakauma ei salli yhtään arvontaa.
+1011|Blitz-tila tarvitsee vastausajastimen ja keskusteluajastimen.
+1012|Valitse vähintään yksi kysymyspaketti.
+1013|{role} poistettu: epäiltyjen määrä on nyt tiedossa.
+1014|{role} poistettu: se tarvitsee salaisen äänestyksen.
+1015|Yksi tunkeilija vähemmän, jotta enemmistö säilyy.
+1016|{role} poistettu, jotta peli pysyy tasapainoisena.
+1017|tietoa enemmistölle
+1018|tupla-ääni
+1019|vihje toisesta kysymyksestä
+1020|avainsana toisesta kysymyksestä
+1021|ei kysymystä, improvisoi
+1022|oikea kysymys, väärä puoli
+1023|paremmin piiloutuva tunkeilija
+1024|ei kysymystä, mutta kolme vihjettä
+1025|harhautus
+1026|pakotettu harhautus
+1027|epävarma puoli
+1028|Paljon epäiltyjä ryhmälle
+1029|Vähän epäiltyjä ryhmälle
+1030|Sopiva määrä epäiltyjä
+1031|Iso ryhmä: enemmän hälyä vastauksissa
+1032|Pieni ryhmä: jokainen vastaus ratkaisee
+1033|Helpot kysymykset
+1034|Asiantuntijakysymykset
+1035|Usein peilikierroksia
+1036|Ei peilikierroksia
+1037|Sokkotila: kysymys piilossa äänestykseen asti
+1038|Kosto: kysymys piilossa äänestykseen asti
+1039|Salainen äänestys: vähemmän koordinointia
+1040|Hyvin lyhyt keskustelu
+1041|Tuntematon tunkeilijoiden määrä
+1042|Virus: tartunnan saaneet vaihtavat vastausta kesken pelin
+1043|{role}: {reason}
+1044|Ryhmänne paljastaa usein tunkeilijat
+1045|Ryhmänne menee usein lankaan
+1046|{n} pelin perusteella tämän ryhmän enemmistö voittaa noin {pct} % ajasta.
+1047|{n} pelin perusteella tämän ryhmän enemmistö voittaa noin {pct} % ajasta.
+1048|Tasapainoinen peli
+1049|Etu enemmistölle
+1050|Etu tunkeilijoille
+1051|Valitse asiantuntijakysymykset.
+1052|Ota Sokko-muunnelma käyttöön.
+1053|Valitse helpot kysymykset.
+1054|Poista Sokko-muunnelma käytöstä.
+1055|Lisää tunkeilija.
+1056|Kokeile Sokkotilaa: kysymys pysyy piilossa äänestykseen asti.
+1057|Aseta peilikierrokset tilaan ”Usein”.
+1058|Poista vihjerooli (Näkijä, Oraakkeli, Alkemisti).
+1059|Lisää Petturi: hän suojelee tunkeilijoita.
+1060|Lisää Narri sotkemaan pakkaa.
+1061|Ota roolit käyttöön: Narri sotkee pakkaa.
+1062|Poista tunkeilija.
+1063|Poista Petturi.
+1064|Palaa Normaali-tilaan: kysymys näytetään keskustelun aikana.
+1065|Poista Narri.
+1066|Lisää Oraakkeli tai Alkemisti: he saavat vihjeen.
+1067|Lisää Näkijä: hän tietää epäiltyjen määrän.
+1068|Pidennä keskustelua.
+1069|Tunkeilijoita: {n}, pelaajia {players}.
+1070|Ryhmänne voittaa usein: yksi tunkeilija lisää ja hienovaraisempia kysymyksiä.
+1071|Ryhmänne menee usein lankaan: yksi tunkeilija vähemmän ja helpompia kysymyksiä.
+1072|{n} s keskustelu: kaikki ehtivät puhua.
+1073|Yhteistä äänestystä suositellaan: salaisen äänestyksen kierrättäminen veisi kauan.
+1074|Huijari
+1075|Kameleontti ja Näkijä
+1076|Yksi tunkeilija lisää
+1077|Yksi tunkeilija vähemmän
+1078|Kaaos ”{preset}”
+1079|Kaikentasoiset kysymykset
+1080|Keskitason kysymykset
+1081|Peilikierrokset: ei koskaan
+1082|Peilikierrokset: normaalisti
+1083|Peilikierrokset: usein
+1084|Ilman Sokko-muunnelmaa
+1085|Sokko-muunnelma
+1086|Ilman Kostoa
+1087|Koston kanssa
+1088|Pidempi keskustelu
+1089|Poista {role}
+1090|Lisää {role}
+1091|Istunto päättyi.
+1092|Näillä suodattimilla ei ole saatavilla kysymyspareja.
+1093|Valitse {n} epäilty.
+1094|Valitse {n} epäiltyä.
+1095|Valitse {n} epäilty tai ilmoita ”Ei tunkeilijaa”.
+1096|Valitse {n} epäiltyä tai ilmoita ”Ei tunkeilijaa”.
+1097|Valitse {min}–{max} epäiltyä tai ilmoita ”Ei tunkeilijaa”.
+1098|Valitse {min}–{max} epäiltyä.
+1099|Jokainen valitsee enintään {n} epäillyn. Eniten ääniä saanut pelaaja on syytetty. Tasapeli rajalla: epäselvä tilanne hyödyttää syytettyjä.
+1100|Jokainen valitsee enintään {n} epäiltyä. {n} eniten ääniä saanutta pelaajaa ovat syytettyjä. Tasapeli rajalla: epäselvä tilanne hyödyttää syytettyjä.
+@hu
+1001|A Polgármesterhez titkos szavazás kell: a szavazata duplán számít úgy, hogy senki sem tudja. Kapcsold be a titkos szavazást a beállításokban, vagy vedd ki a Polgármestert.
+1002|A Látó tudja, hány gyanúsított van: csak akkor hasznos, ha ez a szám ismeretlen. Válts Káosz módra, vagy adj hozzá egy Kaméleont.
+1003|Érvénytelen betolakodószám.
+1004|Legalább egy betolakodó vagy Szélhámos kell: a Kaméleon csatlakozhatna a többséghez, és a játék gyanúsított nélkül maradna. Ha úgy akarsz játszani, hogy nulla betolakodó is lehessen, válaszd a Káosz módot.
+1005|Az Árulónál a többség kérdése van: kell még legalább egy betolakodó, Szélhámos vagy Illuzionista.
+1006|Legalább egy betolakodó (vagy egy Szélhámos) kell. Ha úgy akarsz játszani, hogy nulla betolakodó is lehessen, válaszd a Káosz módot.
+1007|{players} játékosnál legfeljebb {n} gyanúsított lehet (betolakodókkal, ellenfél szerepekkel és Kaméleonokkal együtt), hogy a többség felismerhető maradjon. Jelenlegi beállítás: legfeljebb {current}.
+1008|{players} játékosnál legfeljebb {n} gyanúsított lehet (betolakodókkal, ellenfél szerepekkel és Kaméleonokkal együtt), hogy a többség felismerhető maradjon. Jelenlegi beállítás: legfeljebb {current}.
+1009|Ezekkel a szerepekkel csak egy ember kerülhetne a többség oldalára. Vegyél ki egy semleges szerepet (Bolond, Fogadó) vagy egy gyanúsítottat, vagy adj hozzá játékosokat.
+1010|A Káosz mód elosztása semmilyen sorsolást nem tesz lehetővé.
+1011|A Blitz módhoz válaszidőzítő és vitaidőzítő kell.
+1012|Válassz legalább egy kérdéscsomagot.
+1013|{role} kikerült: a gyanúsítottak száma most már ismert.
+1014|{role} kikerült: titkos szavazás kell hozzá.
+1015|Eggyel kevesebb betolakodó, hogy maradjon többség.
+1016|{role} kikerült, hogy a játék kiegyensúlyozott maradjon.
+1017|információ a többségnek
+1018|dupla szavazat
+1019|nyom a másik kérdésről
+1020|kulcsszó a másik kérdésből
+1021|nincs kérdése, rögtönöz
+1022|jó kérdés, rossz oldal
+1023|jobban rejtőző betolakodó
+1024|nincs kérdése, de három nyoma van
+1025|hamis nyom
+1026|kötelező hamis nyom
+1027|bizonytalan oldal
+1028|Sok gyanúsított a csoporthoz képest
+1029|Kevés gyanúsított a csoporthoz képest
+1030|Megfelelő számú gyanúsított
+1031|Nagy csoport: több zaj a válaszokban
+1032|Kis csoport: minden válasz számít
+1033|Könnyű kérdések
+1034|Szakértői kérdések
+1035|Gyakori tükörkörök
+1036|Nincsenek tükörkörök
+1037|Vak mód: a kérdés a szavazásig rejtve
+1038|Visszavágó: a kérdés a szavazásig rejtve
+1039|Titkos szavazás: kevesebb összejátszás
+1040|Nagyon rövid vita
+1041|Ismeretlen számú betolakodó
+1042|Vírus: a fertőzöttek játék közben váltanak választ
+1043|{role}: {reason}
+1044|A csoportotok gyakran leleplezi a betolakodókat
+1045|A csoportotok gyakran bedől
+1046|{n} játék alapján ennek a csoportnak a többsége az esetek kb. {pct}%-ában nyer.
+1047|{n} játék alapján ennek a csoportnak a többsége az esetek kb. {pct}%-ában nyer.
+1048|Kiegyensúlyozott játék
+1049|A többség előnye
+1050|A betolakodók előnye
+1051|Válassz szakértői kérdéseket.
+1052|Kapcsold be a Vak változatot.
+1053|Válassz könnyű kérdéseket.
+1054|Kapcsold ki a Vak változatot.
+1055|Adj hozzá egy betolakodót.
+1056|Próbáld ki a Vak módot: a kérdés a szavazásig rejtve marad.
+1057|Állítsd a tükörköröket „Gyakran” értékre.
+1058|Vegyél ki egy nyomot kapó szerepet (Látó, Orákulum, Alkimista).
+1059|Adj hozzá egy Árulót: védi a betolakodókat.
+1060|Adj hozzá egy Bolondot, hogy összekuszálja a szálakat.
+1061|Kapcsold be a szerepeket: egy Bolond összekuszálja a szálakat.
+1062|Vegyél ki egy betolakodót.
+1063|Vedd ki az Árulót.
+1064|Térj vissza a Normál módra: a kérdés a vita alatt látszani fog.
+1065|Vedd ki a Bolondot.
+1066|Adj hozzá egy Orákulumot vagy egy Alkimistát: nyomot kapnak.
+1067|Adj hozzá egy Látót: tudja, hány gyanúsított van.
+1068|Hosszabbítsd meg a vitát.
+1069|Betolakodók: {n} a(z) {players} játékoshoz.
+1070|A csoportotok gyakran nyer: eggyel több betolakodó és rafináltabb kérdések.
+1071|A csoportotok gyakran bedől: eggyel kevesebb betolakodó és egyszerűbb kérdések.
+1072|{n} mp-es vita: mindenkinek van ideje megszólalni.
+1073|Közös szavazás ajánlott: a titkos szavazás körbeadása sokáig tartana.
+1074|Szélhámos
+1075|Kaméleon és Látó
+1076|Eggyel több betolakodó
+1077|Eggyel kevesebb betolakodó
+1078|Káosz „{preset}”
+1079|Minden szintű kérdés
+1080|Közepes kérdések
+1081|Tükörkörök: soha
+1082|Tükörkörök: normál
+1083|Tükörkörök: gyakran
+1084|A Vak változat nélkül
+1085|Vak változat
+1086|Visszavágó nélkül
+1087|Visszavágóval
+1088|Hosszabb vita
+1089|{role} eltávolítása
+1090|{role} hozzáadása
+1091|A menet véget ért.
+1092|Ezekkel a szűrőkkel nincs elérhető kérdéspár.
+1093|Válassz {n} gyanúsítottat.
+1094|Válassz {n} gyanúsítottat.
+1095|Válassz {n} gyanúsítottat, vagy jelentsd be: „Nincs betolakodó”.
+1096|Válassz {n} gyanúsítottat, vagy jelentsd be: „Nincs betolakodó”.
+1097|Válassz {min} és {max} közötti számú gyanúsítottat, vagy jelentsd be: „Nincs betolakodó”.
+1098|Válassz {min} és {max} közötti számú gyanúsítottat.
+1099|Mindenki legfeljebb {n} gyanúsítottat választ. A legtöbb szavazatot kapó játékost megvádolják. Holtverseny a határon: a kétség a vádlottaknak kedvez.
+1100|Mindenki legfeljebb {n} gyanúsítottat választ. A {n} legtöbb szavazatot kapó játékost megvádolják. Holtverseny a határon: a kétség a vádlottaknak kedvez.
+@el
+1001|Ο Δήμαρχος χρειάζεται μυστική ψηφοφορία: η ψήφος του μετράει διπλά χωρίς να το ξέρει κανείς. Ενεργοποίησε τη μυστική ψηφοφορία στις επιλογές ή αφαίρεσε τον Δήμαρχο.
+1002|Ο Οραματιστής ξέρει πόσοι είναι οι ύποπτοι: είναι χρήσιμος μόνο όταν ο αριθμός αυτός είναι άγνωστος. Πέρασε στη λειτουργία Χάος ή πρόσθεσε έναν Χαμαιλέοντα.
+1003|Μη έγκυρος αριθμός παρείσακτων.
+1004|Χρειάζεται τουλάχιστον ένας παρείσακτος ή Απατεώνας: ο Χαμαιλέων θα μπορούσε να πάει με την πλειοψηφία και να αφήσει το παιχνίδι χωρίς ύποπτο. Για να παίξεις με πιθανότητα μηδέν παρείσακτων, διάλεξε τη λειτουργία Χάος.
+1005|Ο Προδότης έχει την ερώτηση της πλειοψηφίας: χρειάζεται επίσης τουλάχιστον ένας παρείσακτος, Απατεώνας ή Ταχυδακτυλουργός.
+1006|Χρειάζεται τουλάχιστον ένας παρείσακτος (ή ένας Απατεώνας). Για να παίξεις με πιθανότητα μηδέν παρείσακτων, διάλεξε τη λειτουργία Χάος.
+1007|Με {players} παίκτες, μπορεί να υπάρχει έως {n} ύποπτος (μαζί με παρείσακτους, αντίπαλους ρόλους και Χαμαιλέοντες) ώστε η πλειοψηφία να παραμένει αναγνωρίσιμη. Τρέχουσα ρύθμιση: έως {current}.
+1008|Με {players} παίκτες, μπορούν να υπάρχουν έως {n} ύποπτοι (μαζί με παρείσακτους, αντίπαλους ρόλους και Χαμαιλέοντες) ώστε η πλειοψηφία να παραμένει αναγνωρίσιμη. Τρέχουσα ρύθμιση: έως {current}.
+1009|Με αυτούς τους ρόλους, μόνο ένα άτομο θα μπορούσε να καταλήξει στην πλευρά της πλειοψηφίας. Αφαίρεσε έναν ουδέτερο ρόλο (Γελωτοποιός, Παίκτης) ή έναν ύποπτο, ή πρόσθεσε παίκτες.
+1010|Η κατανομή της λειτουργίας Χάος δεν επιτρέπει καμία κλήρωση.
+1011|Η λειτουργία Blitz χρειάζεται χρονόμετρο απάντησης και χρονόμετρο συζήτησης.
+1012|Διάλεξε τουλάχιστον ένα πακέτο ερωτήσεων.
+1013|Ο ρόλος {role} αφαιρέθηκε: ο αριθμός των υπόπτων είναι πλέον γνωστός.
+1014|Ο ρόλος {role} αφαιρέθηκε: χρειάζεται μυστική ψηφοφορία.
+1015|Ένας παρείσακτος λιγότερος για να υπάρχει πλειοψηφία.
+1016|Ο ρόλος {role} αφαιρέθηκε για να μείνει το παιχνίδι ισορροπημένο.
+1017|πληροφορία για την πλειοψηφία
+1018|διπλή ψήφος
+1019|στοιχείο για την άλλη ερώτηση
+1020|λέξη-κλειδί από την άλλη ερώτηση
+1021|χωρίς ερώτηση, αυτοσχεδιάζει
+1022|σωστή ερώτηση, λάθος πλευρά
+1023|καλύτερα κρυμμένος παρείσακτος
+1024|χωρίς ερώτηση, αλλά με τρία στοιχεία
+1025|ψεύτικο ίχνος
+1026|επιβεβλημένο ψεύτικο ίχνος
+1027|αβέβαιη πλευρά
+1028|Πολλοί ύποπτοι για την ομάδα
+1029|Λίγοι ύποπτοι για την ομάδα
+1030|Σωστός αριθμός υπόπτων
+1031|Μεγάλη ομάδα: περισσότερος θόρυβος στις απαντήσεις
+1032|Μικρή ομάδα: κάθε απάντηση μετράει
+1033|Εύκολες ερωτήσεις
+1034|Ερωτήσεις για ειδικούς
+1035|Συχνοί γύροι καθρέφτης
+1036|Χωρίς γύρους καθρέφτης
+1037|Λειτουργία στα τυφλά: η ερώτηση κρυμμένη ως την ψηφοφορία
+1038|Εκδίκηση: η ερώτηση κρυμμένη ως την ψηφοφορία
+1039|Μυστική ψηφοφορία: λιγότερος συντονισμός
+1040|Πολύ σύντομη συζήτηση
+1041|Άγνωστος αριθμός παρείσακτων
+1042|Ιός: οι μολυσμένοι αλλάζουν απάντηση στη μέση του παιχνιδιού
+1043|{role}: {reason}
+1044|Η ομάδα σας συχνά ξεσκεπάζει τους παρείσακτους
+1045|Η ομάδα σας συχνά ξεγελιέται
+1046|Σε {n} παιχνίδι, η πλειοψηφία αυτής της ομάδας κερδίζει περίπου στο {pct}% των περιπτώσεων.
+1047|Σε {n} παιχνίδια, η πλειοψηφία αυτής της ομάδας κερδίζει περίπου στο {pct}% των περιπτώσεων.
+1048|Ισορροπημένο παιχνίδι
+1049|Πλεονέκτημα για την πλειοψηφία
+1050|Πλεονέκτημα για τους παρείσακτους
+1051|Διάλεξε ερωτήσεις για ειδικούς.
+1052|Ενεργοποίησε την παραλλαγή «Στα τυφλά».
+1053|Διάλεξε εύκολες ερωτήσεις.
+1054|Απενεργοποίησε την παραλλαγή «Στα τυφλά».
+1055|Πρόσθεσε έναν παρείσακτο.
+1056|Δοκίμασε τη λειτουργία στα τυφλά: η ερώτηση μένει κρυμμένη ως την ψηφοφορία.
+1057|Βάλε τους γύρους καθρέφτη σε «Συχνά».
+1058|Αφαίρεσε έναν ρόλο με στοιχεία (Οραματιστής, Μαντείο, Αλχημιστής).
+1059|Πρόσθεσε έναν Προδότη: προστατεύει τους παρείσακτους.
+1060|Πρόσθεσε έναν Γελωτοποιό για να μπερδέψει τα πράγματα.
+1061|Ενεργοποίησε τους ρόλους: ένας Γελωτοποιός μπερδεύει τα πράγματα.
+1062|Αφαίρεσε έναν παρείσακτο.
+1063|Αφαίρεσε τον Προδότη.
+1064|Γύρνα στην Κανονική λειτουργία: η ερώτηση θα εμφανίζεται κατά τη συζήτηση.
+1065|Αφαίρεσε τον Γελωτοποιό.
+1066|Πρόσθεσε ένα Μαντείο ή έναν Αλχημιστή: παίρνουν ένα στοιχείο.
+1067|Πρόσθεσε έναν Οραματιστή: ξέρει πόσοι είναι οι ύποπτοι.
+1068|Κάνε τη συζήτηση μεγαλύτερη.
+1069|Παρείσακτοι: {n} για {players} παίκτες.
+1070|Η ομάδα σας κερδίζει συχνά: έναν παρείσακτο παραπάνω και πιο ύπουλες ερωτήσεις.
+1071|Η ομάδα σας ξεγελιέται συχνά: έναν παρείσακτο λιγότερο και πιο απλές ερωτήσεις.
+1072|Συζήτηση {n} δευτ.: όλοι έχουν χρόνο να μιλήσουν.
+1073|Προτείνεται κοινή ψηφοφορία: η μυστική ψηφοφορία θα έπαιρνε πολλή ώρα για να κάνει τον γύρο.
+1074|Απατεώνας
+1075|Χαμαιλέων και Οραματιστής
+1076|Ένας παρείσακτος παραπάνω
+1077|Ένας παρείσακτος λιγότερος
+1078|Χάος «{preset}»
+1079|Ερωτήσεις όλων των επιπέδων
+1080|Μέτριες ερωτήσεις
+1081|Γύροι καθρέφτης: ποτέ
+1082|Γύροι καθρέφτης: κανονικά
+1083|Γύροι καθρέφτης: συχνά
+1084|Χωρίς την παραλλαγή «Στα τυφλά»
+1085|Παραλλαγή «Στα τυφλά»
+1086|Χωρίς Εκδίκηση
+1087|Με Εκδίκηση
+1088|Μεγαλύτερη συζήτηση
+1089|Αφαίρεση: {role}
+1090|Προσθήκη: {role}
+1091|Η συνεδρία τελείωσε.
+1092|Δεν υπάρχει διαθέσιμο ζευγάρι ερωτήσεων με αυτά τα φίλτρα.
+1093|Διάλεξε {n} ύποπτο.
+1094|Διάλεξε {n} υπόπτους.
+1095|Διάλεξε {n} ύποπτο ή δήλωσε «Κανένας παρείσακτος».
+1096|Διάλεξε {n} υπόπτους ή δήλωσε «Κανένας παρείσακτος».
+1097|Διάλεξε από {min} έως {max} υπόπτους ή δήλωσε «Κανένας παρείσακτος».
+1098|Διάλεξε από {min} έως {max} υπόπτους.
+1099|Ο καθένας διαλέγει έως {n} ύποπτο. Ο παίκτης με τις περισσότερες ψήφους κατηγορείται. Ισοψηφία στο όριο: η αμφιβολία ευνοεί τους κατηγορούμενους.
+1100|Ο καθένας διαλέγει έως {n} υπόπτους. Οι {n} παίκτες με τις περισσότερες ψήφους κατηγορούνται. Ισοψηφία στο όριο: η αμφιβολία ευνοεί τους κατηγορούμενους.

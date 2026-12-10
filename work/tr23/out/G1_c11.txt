@@ -1,0 +1,404 @@
+@ca
+1001|L’Alcalde necessita el vot secret: el seu vot compta doble sense que ningú ho sàpiga. Activa el vot secret a les opcions, o treu l’Alcalde.
+1002|El Vident sap quants sospitosos hi ha: només és útil si aquest nombre és desconegut. Passa al mode Caos o afegeix un Camaleó.
+1003|Nombre d’intrusos no vàlid.
+1004|Cal almenys un intrús o un Impostor: el Camaleó podria unir-se a la majoria i deixar la partida sense sospitós. Per jugar amb la possibilitat de zero intrusos, tria el mode Caos.
+1005|El Traïdor té la pregunta de la majoria: també cal almenys un intrús, un Impostor o un Il·lusionista.
+1006|Cal almenys un intrús (o un Impostor). Per jugar amb la possibilitat de zero intrusos, tria el mode Caos.
+1007|Amb {players} jugadors, hi pot haver com a màxim {n} sospitós (intrusos, rols adversaris i Camaleons inclosos) perquè la majoria segueixi sent identificable. Configuració actual: fins a {current}.
+1008|Amb {players} jugadors, hi pot haver com a màxim {n} sospitosos (intrusos, rols adversaris i Camaleons inclosos) perquè la majoria segueixi sent identificable. Configuració actual: fins a {current}.
+1009|Amb aquests rols, només una persona podria quedar al bàndol de la majoria. Treu un rol neutral (Bufó, Jugador) o un sospitós, o afegeix jugadors.
+1010|La distribució del mode Caos no permet cap sorteig.
+1011|El mode Blitz necessita un temporitzador de resposta i un de debat.
+1012|Tria almenys un pack de preguntes.
+1013|S’ha tret {role}: ara el nombre de sospitosos és conegut.
+1014|S’ha tret {role}: necessita el vot secret.
+1015|Un intrús menys per mantenir una majoria.
+1016|S’ha tret {role} per mantenir la partida equilibrada.
+1017|informació per a la majoria
+1018|vot doble
+1019|pista sobre l’altra pregunta
+1020|paraula clau de l’altra pregunta
+1021|sense pregunta, improvisa
+1022|bona pregunta, mal bàndol
+1023|intrús més ben camuflat
+1024|sense pregunta, però tres pistes
+1025|pista falsa
+1026|pista falsa imposada
+1027|bàndol incert
+1028|Molts sospitosos per al grup
+1029|Pocs sospitosos per al grup
+1030|Bon nombre de sospitosos
+1031|Grup gran: més soroll a les respostes
+1032|Grup petit: cada resposta compta
+1033|Preguntes fàcils
+1034|Preguntes expertes
+1035|Rondes mirall freqüents
+1036|Sense rondes mirall
+1037|Mode a cegues: pregunta amagada fins al vot
+1038|Revenja: pregunta amagada fins al vot
+1039|Vot secret: menys coordinació
+1040|Debat molt curt
+1041|Nombre d’intrusos desconegut
+1042|Virus: els contagiats canvien de resposta a mitja partida
+1043|{role}: {reason}
+1044|El vostre grup sovint desemmascara els intrusos
+1045|El vostre grup sovint es deixa enganyar
+1046|En {n} partida, la majoria d’aquest grup guanya aproximadament el {pct}% de les vegades.
+1047|En {n} partides, la majoria d’aquest grup guanya aproximadament el {pct}% de les vegades.
+1048|Partida equilibrada
+1049|Avantatge per a la majoria
+1050|Avantatge per als intrusos
+1051|Tria preguntes expertes.
+1052|Activa la variant A cegues.
+1053|Tria preguntes fàcils.
+1054|Desactiva la variant A cegues.
+1055|Afegeix un intrús.
+1056|Prova el mode a cegues: la pregunta queda amagada fins al vot.
+1057|Posa les rondes mirall a «Sovint».
+1058|Treu un rol de pistes (Vident, Oracle, Alquimista).
+1059|Afegeix un Traïdor: protegeix els intrusos.
+1060|Afegeix un Bufó per embolicar la troca.
+1061|Activa els rols: un Bufó embolica la troca.
+1062|Treu un intrús.
+1063|Treu el Traïdor.
+1064|Torna al mode Normal: la pregunta es mostrarà durant el debat.
+1065|Treu el Bufó.
+1066|Afegeix un Oracle o un Alquimista: reben una pista.
+1067|Afegeix un Vident: sap quants sospitosos hi ha.
+1068|Allarga el debat.
+1069|Intrusos: {n} per a {players} jugadors.
+1070|El vostre grup guanya sovint: un intrús més i preguntes més subtils.
+1071|El vostre grup es deixa enganyar sovint: un intrús menys i preguntes més senzilles.
+1072|Debat de {n} s: tothom té temps de parlar.
+1073|Es recomana el vot conjunt: el vot secret trigaria a fer la volta.
+1074|Impostor
+1075|Camaleó i Vident
+1076|Un intrús més
+1077|Un intrús menys
+1078|Caos «{preset}»
+1079|Preguntes de tots els nivells
+1080|Preguntes mitjanes
+1081|Rondes mirall: mai
+1082|Rondes mirall: normal
+1083|Rondes mirall: sovint
+1084|Sense la variant A cegues
+1085|Variant A cegues
+1086|Sense Revenja
+1087|Amb Revenja
+1088|Debat més llarg
+1089|Treure {role}
+1090|Afegir {role}
+1091|Sessió acabada.
+1092|No hi ha cap parella de preguntes disponible amb aquests filtres.
+1093|Tria {n} sospitós.
+1094|Tria {n} sospitosos.
+1095|Tria {n} sospitós, o declara «Cap intrús».
+1096|Tria {n} sospitosos, o declara «Cap intrús».
+1097|Tria entre {min} i {max} sospitosos, o declara «Cap intrús».
+1098|Tria entre {min} i {max} sospitosos.
+1099|Cadascú tria fins a {n} sospitós. El jugador més votat queda acusat. Empat al límit: el dubte afavoreix els acusats.
+1100|Cadascú tria fins a {n} sospitosos. Els {n} jugadors més votats queden acusats. Empat al límit: el dubte afavoreix els acusats.
+@ro
+1001|Primarul are nevoie de votul secret: votul lui contează dublu fără ca nimeni să știe. Activează votul secret din opțiuni sau scoate Primarul.
+1002|Văzătorul știe câți suspecți sunt: e util doar când acest număr e necunoscut. Treci la modul Haos sau adaugă un Cameleon.
+1003|Număr de intruși invalid.
+1004|E nevoie de cel puțin un intrus sau un Impostor: Cameleonul s-ar putea alătura majorității și ar lăsa jocul fără suspect. Ca să joci cu posibilitatea de zero intruși, alege modul Haos.
+1005|Trădătorul are întrebarea majorității: e nevoie și de cel puțin un intrus, Impostor sau Iluzionist.
+1006|E nevoie de cel puțin un intrus (sau un Impostor). Ca să joci cu posibilitatea de zero intruși, alege modul Haos.
+1007|Cu {players} jucători, poate exista cel mult {n} suspect (inclusiv intruși, roluri adverse și Cameleoni) ca majoritatea să rămână identificabilă. Configurația actuală: până la {current}.
+1008|Cu {players} jucători, pot exista cel mult {n} suspecți (inclusiv intruși, roluri adverse și Cameleoni) ca majoritatea să rămână identificabilă. Configurația actuală: până la {current}.
+1009|Cu aceste roluri, o singură persoană ar putea ajunge în tabăra majorității. Scoate un rol neutru (Bufon, Jucător) sau un suspect, ori adaugă jucători.
+1010|Distribuția modului Haos nu permite nicio tragere.
+1011|Modul Blitz are nevoie de un cronometru pentru răspuns și unul pentru dezbatere.
+1012|Alege cel puțin un pachet de întrebări.
+1013|{role} a fost scos: numărul de suspecți e acum cunoscut.
+1014|{role} a fost scos: are nevoie de votul secret.
+1015|Un intrus mai puțin ca să rămână o majoritate.
+1016|{role} a fost scos ca jocul să rămână echilibrat.
+1017|informație pentru majoritate
+1018|vot dublu
+1019|indiciu despre cealaltă întrebare
+1020|cuvânt cheie din cealaltă întrebare
+1021|fără întrebare, improvizează
+1022|întrebarea bună, tabăra greșită
+1023|intrus mai bine camuflat
+1024|fără întrebare, dar trei indicii
+1025|pistă falsă
+1026|pistă falsă impusă
+1027|tabără incertă
+1028|Mulți suspecți pentru grup
+1029|Puțini suspecți pentru grup
+1030|Număr potrivit de suspecți
+1031|Grup mare: mai mult zgomot în răspunsuri
+1032|Grup mic: fiecare răspuns contează
+1033|Întrebări ușoare
+1034|Întrebări de expert
+1035|Runde oglindă frecvente
+1036|Fără runde oglindă
+1037|Modul Orb: întrebarea ascunsă până la vot
+1038|Revanșă: întrebarea ascunsă până la vot
+1039|Vot secret: mai puțină coordonare
+1040|Dezbatere foarte scurtă
+1041|Număr de intruși necunoscut
+1042|Virus: infectații își schimbă răspunsul în timpul jocului
+1043|{role}: {reason}
+1044|Grupul vostru îi demască des pe intruși
+1045|Grupul vostru se lasă des păcălit
+1046|Pe {n} joc, majoritatea acestui grup câștigă în aproximativ {pct}% din cazuri.
+1047|Pe {n} jocuri, majoritatea acestui grup câștigă în aproximativ {pct}% din cazuri.
+1048|Joc echilibrat
+1049|Avantaj pentru majoritate
+1050|Avantaj pentru intruși
+1051|Alege întrebări de expert.
+1052|Activează varianta Orb.
+1053|Alege întrebări ușoare.
+1054|Dezactivează varianta Orb.
+1055|Adaugă un intrus.
+1056|Încearcă modul Orb: întrebarea rămâne ascunsă până la vot.
+1057|Setează rundele oglindă pe „Des”.
+1058|Scoate un rol cu indicii (Văzător, Oracol, Alchimist).
+1059|Adaugă un Trădător: îi protejează pe intruși.
+1060|Adaugă un Bufon ca să încurce lucrurile.
+1061|Activează rolurile: un Bufon încurcă lucrurile.
+1062|Scoate un intrus.
+1063|Scoate Trădătorul.
+1064|Revino la modul Normal: întrebarea va fi afișată în timpul dezbaterii.
+1065|Scoate Bufonul.
+1066|Adaugă un Oracol sau un Alchimist: primesc un indiciu.
+1067|Adaugă un Văzător: știe câți suspecți sunt.
+1068|Prelungește dezbaterea.
+1069|Intruși: {n} pentru {players} jucători.
+1070|Grupul vostru câștigă des: un intrus în plus și întrebări mai subtile.
+1071|Grupul vostru se lasă des păcălit: un intrus mai puțin și întrebări mai simple.
+1072|Dezbatere de {n} s: toată lumea are timp să vorbească.
+1073|Se recomandă votul împreună: votul secret ar dura mult să treacă pe la toți.
+1074|Impostor
+1075|Cameleon și Văzător
+1076|Un intrus în plus
+1077|Un intrus mai puțin
+1078|Haos „{preset}”
+1079|Întrebări de toate nivelurile
+1080|Întrebări medii
+1081|Runde oglindă: niciodată
+1082|Runde oglindă: normal
+1083|Runde oglindă: des
+1084|Fără varianta Orb
+1085|Varianta Orb
+1086|Fără Revanșă
+1087|Cu Revanșă
+1088|Dezbatere mai lungă
+1089|Scoate {role}
+1090|Adaugă {role}
+1091|Sesiune încheiată.
+1092|Nicio pereche de întrebări disponibilă cu aceste filtre.
+1093|Alege {n} suspect.
+1094|Alege {n} suspecți.
+1095|Alege {n} suspect sau declară „Niciun intrus”.
+1096|Alege {n} suspecți sau declară „Niciun intrus”.
+1097|Alege între {min} și {max} suspecți sau declară „Niciun intrus”.
+1098|Alege între {min} și {max} suspecți.
+1099|Fiecare alege până la {n} suspect. Jucătorul cu cele mai multe voturi e acuzat. Egalitate la limită: îndoiala îi avantajează pe acuzați.
+1100|Fiecare alege până la {n} suspecți. Cei {n} jucători cu cele mai multe voturi sunt acuzați. Egalitate la limită: îndoiala îi avantajează pe acuzați.
+@cs
+1001|Starosta potřebuje tajné hlasování: jeho hlas se počítá dvakrát, aniž by to kdo věděl. Zapni tajné hlasování v nastavení, nebo Starostu odeber.
+1002|Vidoucí ví, kolik je podezřelých: hodí se jen tehdy, když je ten počet neznámý. Přepni na režim Chaos, nebo přidej Chameleona.
+1003|Neplatný počet vetřelců.
+1004|Je potřeba aspoň jeden vetřelec nebo Podvodník: Chameleon by se mohl přidat k většině a hra by zůstala bez podezřelého. Chceš-li hrát s možností nula vetřelců, zvol režim Chaos.
+1005|Zrádce má otázku většiny: je potřeba ještě aspoň jeden vetřelec, Podvodník nebo Iluzionista.
+1006|Je potřeba aspoň jeden vetřelec (nebo Podvodník). Chceš-li hrát s možností nula vetřelců, zvol režim Chaos.
+1007|S {players} hráči může být nejvýš {n} podezřelý (včetně vetřelců, protivnických rolí a Chameleonů), aby šla většina rozpoznat. Aktuální nastavení: až {current}.
+1008|S {players} hráči může být nejvýš {n} podezřelých (včetně vetřelců, protivnických rolí a Chameleonů), aby šla většina rozpoznat. Aktuální nastavení: až {current}.
+1009|S těmito rolemi by na straně většiny mohl zůstat jen jeden člověk. Odeber neutrální roli (Šašek, Hráč) nebo podezřelého, nebo přidej hráče.
+1010|Rozložení režimu Chaos neumožňuje žádné losování.
+1011|Režim Blitz potřebuje časovač na odpověď a časovač na debatu.
+1012|Vyber aspoň jeden balíček otázek.
+1013|Role {role} byla odebrána: počet podezřelých je teď známý.
+1014|Role {role} byla odebrána: potřebuje tajné hlasování.
+1015|O jednoho vetřelce méně, aby zůstala většina.
+1016|Role {role} byla odebrána, aby hra zůstala vyvážená.
+1017|informace pro většinu
+1018|dvojitý hlas
+1019|stopa k druhé otázce
+1020|klíčové slovo z druhé otázky
+1021|bez otázky, improvizuje
+1022|správná otázka, špatná strana
+1023|lépe skrytý vetřelec
+1024|bez otázky, ale tři stopy
+1025|falešná stopa
+1026|vnucená falešná stopa
+1027|nejistá strana
+1028|Hodně podezřelých na skupinu
+1029|Málo podezřelých na skupinu
+1030|Správný počet podezřelých
+1031|Velká skupina: víc šumu v odpovědích
+1032|Malá skupina: každá odpověď se počítá
+1033|Snadné otázky
+1034|Expertní otázky
+1035|Častá zrcadlová kola
+1036|Žádná zrcadlová kola
+1037|Režim naslepo: otázka skrytá až do hlasování
+1038|Odveta: otázka skrytá až do hlasování
+1039|Tajné hlasování: méně domlouvání
+1040|Velmi krátká debata
+1041|Neznámý počet vetřelců
+1042|Virus: nakažení během hry mění odpověď
+1043|{role}: {reason}
+1044|Vaše skupina často odhalí vetřelce
+1045|Vaše skupina se často nechá napálit
+1046|Za {n} hru vyhrává většina této skupiny zhruba v {pct} % případů.
+1047|Za {n} her vyhrává většina této skupiny zhruba v {pct} % případů.
+1048|Vyvážená hra
+1049|Výhoda pro většinu
+1050|Výhoda pro vetřelce
+1051|Zvol expertní otázky.
+1052|Zapni variantu Naslepo.
+1053|Zvol snadné otázky.
+1054|Vypni variantu Naslepo.
+1055|Přidej vetřelce.
+1056|Zkus režim naslepo: otázka zůstane skrytá až do hlasování.
+1057|Nastav zrcadlová kola na „Často“.
+1058|Odeber roli se stopou (Vidoucí, Orákulum, Alchymista).
+1059|Přidej Zrádce: chrání vetřelce.
+1060|Přidej Šaška, ať zamotá stopy.
+1061|Zapni role: Šašek zamotá stopy.
+1062|Odeber vetřelce.
+1063|Odeber Zrádce.
+1064|Vrať se do režimu Normální: otázka se zobrazí během debaty.
+1065|Odeber Šaška.
+1066|Přidej Orákulum nebo Alchymistu: dostanou stopu.
+1067|Přidej Vidoucího: ví, kolik je podezřelých.
+1068|Prodluž debatu.
+1069|Vetřelci: {n} na {players} hráčů.
+1070|Vaše skupina často vyhrává: o vetřelce víc a záludnější otázky.
+1071|Vaše skupina se často nechá napálit: o vetřelce méně a jednodušší otázky.
+1072|Debata {n} s: všichni stihnou promluvit.
+1073|Doporučeno společné hlasování: tajné hlasování by trvalo dlouho, než obejde všechny.
+1074|Podvodník
+1075|Chameleon a Vidoucí
+1076|O vetřelce víc
+1077|O vetřelce méně
+1078|Chaos „{preset}“
+1079|Otázky všech úrovní
+1080|Střední otázky
+1081|Zrcadlová kola: nikdy
+1082|Zrcadlová kola: normálně
+1083|Zrcadlová kola: často
+1084|Bez varianty Naslepo
+1085|Varianta Naslepo
+1086|Bez Odvety
+1087|S Odvetou
+1088|Delší debata
+1089|Odebrat {role}
+1090|Přidat {role}
+1091|Relace skončila.
+1092|S těmito filtry není k dispozici žádná dvojice otázek.
+1093|Vyber {n} podezřelého.
+1094|Vyber {n} podezřelé.
+1095|Vyber {n} podezřelého, nebo vyhlas „Žádný vetřelec“.
+1096|Vyber {n} podezřelé, nebo vyhlas „Žádný vetřelec“.
+1097|Vyber {min} až {max} podezřelé, nebo vyhlas „Žádný vetřelec“.
+1098|Vyber {min} až {max} podezřelé.
+1099|Každý vybere až {n} podezřelého. Hráč s nejvíce hlasy je obviněn. Remíza na hranici: pochybnost jde ve prospěch obviněných.
+1100|Každý vybere až {n} podezřelé. {n} hráčů s nejvíce hlasy je obviněno. Remíza na hranici: pochybnost jde ve prospěch obviněných.
+@da
+1001|Borgmesteren kræver hemmelig afstemning: stemmen tæller dobbelt, uden at nogen ved det. Slå hemmelig afstemning til i indstillingerne, eller fjern Borgmesteren.
+1002|Seeren ved, hvor mange mistænkte der er: kun nyttigt, når det antal er ukendt. Skift til Kaostilstand, eller tilføj en Kamæleon.
+1003|Ugyldigt antal ubudne.
+1004|Der skal være mindst én ubuden eller Bedrager: Kamæleonen kunne slutte sig til flertallet og efterlade spillet uden mistænkt. Vælg Kaostilstand for at spille med mulighed for nul ubudne.
+1005|Forræderen har flertallets spørgsmål: der skal også være mindst én ubuden, Bedrager eller Illusionist.
+1006|Der skal være mindst én ubuden (eller en Bedrager). Vælg Kaostilstand for at spille med mulighed for nul ubudne.
+1007|Med {players} spillere kan der højst være {n} mistænkt (ubudne, modstanderroller og Kamæleoner medregnet), så flertallet stadig kan genkendes. Nuværende opsætning: op til {current}.
+1008|Med {players} spillere kan der højst være {n} mistænkte (ubudne, modstanderroller og Kamæleoner medregnet), så flertallet stadig kan genkendes. Nuværende opsætning: op til {current}.
+1009|Med disse roller kunne kun én person ende på flertallets side. Fjern en neutral rolle (Narren, Spilleren) eller en mistænkt, eller tilføj spillere.
+1010|Fordelingen i Kaostilstand tillader ingen trækning.
+1011|Blitz-tilstand kræver en svartimer og en debattimer.
+1012|Vælg mindst én spørgsmålspakke.
+1013|{role} er fjernet: antallet af mistænkte er nu kendt.
+1014|{role} er fjernet: rollen kræver hemmelig afstemning.
+1015|Én ubuden færre for at bevare et flertal.
+1016|{role} er fjernet for at holde spillet balanceret.
+1017|info til flertallet
+1018|dobbeltstemme
+1019|spor om det andet spørgsmål
+1020|nøgleord fra det andet spørgsmål
+1021|intet spørgsmål, improviserer
+1022|rigtigt spørgsmål, forkert side
+1023|bedre skjult ubuden
+1024|intet spørgsmål, men tre spor
+1025|falsk spor
+1026|påtvunget falsk spor
+1027|usikker side
+1028|Mange mistænkte for gruppen
+1029|Få mistænkte for gruppen
+1030|Passende antal mistænkte
+1031|Stor gruppe: mere støj i svarene
+1032|Lille gruppe: hvert svar tæller
+1033|Lette spørgsmål
+1034|Ekspertspørgsmål
+1035|Hyppige spejlrunder
+1036|Ingen spejlrunder
+1037|Blindtilstand: spørgsmålet skjult indtil afstemningen
+1038|Hævn: spørgsmålet skjult indtil afstemningen
+1039|Hemmelig afstemning: mindre koordinering
+1040|Meget kort debat
+1041|Ukendt antal ubudne
+1042|Virus: de smittede skifter svar midt i spillet
+1043|{role}: {reason}
+1044|Jeres gruppe afslører ofte de ubudne
+1045|Jeres gruppe bliver ofte snydt
+1046|Over {n} spil vinder denne gruppes flertal omkring {pct} % af gangene.
+1047|Over {n} spil vinder denne gruppes flertal omkring {pct} % af gangene.
+1048|Balanceret spil
+1049|Fordel til flertallet
+1050|Fordel til de ubudne
+1051|Vælg ekspertspørgsmål.
+1052|Slå Blind-varianten til.
+1053|Vælg lette spørgsmål.
+1054|Slå Blind-varianten fra.
+1055|Tilføj en ubuden.
+1056|Prøv Blindtilstand: spørgsmålet forbliver skjult indtil afstemningen.
+1057|Sæt spejlrunder til „Ofte“.
+1058|Fjern en sporrolle (Seer, Orakel, Alkymist).
+1059|Tilføj en Forræder: den beskytter de ubudne.
+1060|Tilføj en Nar for at forvirre.
+1061|Slå roller til: en Nar forvirrer.
+1062|Fjern en ubuden.
+1063|Fjern Forræderen.
+1064|Gå tilbage til Normal tilstand: spørgsmålet vises under debatten.
+1065|Fjern Narren.
+1066|Tilføj et Orakel eller en Alkymist: de får et spor.
+1067|Tilføj en Seer: den ved, hvor mange mistænkte der er.
+1068|Gør debatten længere.
+1069|Ubudne: {n} til {players} spillere.
+1070|Jeres gruppe vinder ofte: én ubuden mere og mere subtile spørgsmål.
+1071|Jeres gruppe bliver ofte snydt: én ubuden færre og enklere spørgsmål.
+1072|Debat på {n} s: alle har tid til at tale.
+1073|Fælles afstemning anbefales: en hemmelig afstemning ville tage lang tid at sende rundt.
+1074|Bedrager
+1075|Kamæleon og Seer
+1076|Én ubuden mere
+1077|Én ubuden færre
+1078|Kaos „{preset}“
+1079|Spørgsmål i alle sværhedsgrader
+1080|Mellemsvære spørgsmål
+1081|Spejlrunder: aldrig
+1082|Spejlrunder: normalt
+1083|Spejlrunder: ofte
+1084|Uden Blind-varianten
+1085|Blind-variant
+1086|Uden Hævn
+1087|Med Hævn
+1088|Længere debat
+1089|Fjern {role}
+1090|Tilføj {role}
+1091|Sessionen er slut.
+1092|Intet spørgsmålspar tilgængeligt med disse filtre.
+1093|Vælg {n} mistænkt.
+1094|Vælg {n} mistænkte.
+1095|Vælg {n} mistænkt, eller erklær „Ingen ubuden“.
+1096|Vælg {n} mistænkte, eller erklær „Ingen ubuden“.
+1097|Vælg mellem {min} og {max} mistænkte, eller erklær „Ingen ubuden“.
+1098|Vælg mellem {min} og {max} mistænkte.
+1099|Alle vælger op til {n} mistænkt. Spilleren med flest stemmer bliver anklaget. Uafgjort ved grænsen: tvivlen kommer de anklagede til gode.
+1100|Alle vælger op til {n} mistænkte. De {n} spillere med flest stemmer bliver anklaget. Uafgjort ved grænsen: tvivlen kommer de anklagede til gode.

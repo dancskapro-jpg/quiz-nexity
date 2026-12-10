@@ -1,0 +1,404 @@
+@bg
+1001|Кметът изисква тайно гласуване: гласът му се брои двойно, без никой да знае. Включи тайното гласуване в настройките или махни Кмета.
+1002|Ясновидецът знае колко са заподозрените: полезен е само когато този брой е неизвестен. Превключи на режим „Хаос“ или добави Хамелеон.
+1003|Невалиден брой натрапници.
+1004|Нужен е поне един натрапник или Самозванец: Хамелеонът може да се присъедини към мнозинството и да остави играта без заподозрян. За да играеш с възможност за нула натрапници, избери режим „Хаос“.
+1005|Предателят има въпроса на мнозинството: нужен е и поне един натрапник, Самозванец или Илюзионист.
+1006|Нужен е поне един натрапник (или Самозванец). За да играеш с възможност за нула натрапници, избери режим „Хаос“.
+1007|С {players} играчи може да има най-много {n} заподозрян (включително натрапници, противникови роли и Хамелеони), за да остане мнозинството разпознаваемо. Текуща настройка: до {current}.
+1008|С {players} играчи може да има най-много {n} заподозрени (включително натрапници, противникови роли и Хамелеони), за да остане мнозинството разпознаваемо. Текуща настройка: до {current}.
+1009|С тези роли само един човек би могъл да остане на страната на мнозинството. Махни неутрална роля (Шут, Комарджия) или заподозрян, или добави играчи.
+1010|Разпределението в режим „Хаос“ не позволява никакво теглене.
+1011|Режим „Блиц“ изисква таймер за отговор и таймер за спор.
+1012|Избери поне един пакет въпроси.
+1013|{role} е премахнат: броят на заподозрените вече е известен.
+1014|{role} е премахнат: изисква тайно гласуване.
+1015|Един натрапник по-малко, за да остане мнозинство.
+1016|{role} е премахнат, за да остане играта балансирана.
+1017|информация за мнозинството
+1018|двоен глас
+1019|улика за другия въпрос
+1020|ключова дума от другия въпрос
+1021|без въпрос, импровизира
+1022|правилен въпрос, грешен лагер
+1023|по-добре скрит натрапник
+1024|без въпрос, но с три улики
+1025|фалшива следа
+1026|наложена фалшива следа
+1027|несигурен лагер
+1028|Много заподозрени за групата
+1029|Малко заподозрени за групата
+1030|Подходящ брой заподозрени
+1031|Голяма група: повече шум в отговорите
+1032|Малка група: всеки отговор е важен
+1033|Лесни въпроси
+1034|Експертни въпроси
+1035|Чести огледални рундове
+1036|Без огледални рундове
+1037|Режим „Наслепо“: въпросът е скрит до гласуването
+1038|Реванш: въпросът е скрит до гласуването
+1039|Тайно гласуване: по-малко координация
+1040|Много кратък спор
+1041|Неизвестен брой натрапници
+1042|Вирус: заразените сменят отговора си по време на играта
+1043|{role}: {reason}
+1044|Вашата група често разкрива натрапниците
+1045|Вашата група често се хваща
+1046|За {n} игра мнозинството в тази група печели в около {pct}% от случаите.
+1047|За {n} игри мнозинството в тази група печели в около {pct}% от случаите.
+1048|Балансирана игра
+1049|Предимство за мнозинството
+1050|Предимство за натрапниците
+1051|Избери експертни въпроси.
+1052|Включи варианта „Наслепо“.
+1053|Избери лесни въпроси.
+1054|Изключи варианта „Наслепо“.
+1055|Добави натрапник.
+1056|Пробвай режим „Наслепо“: въпросът остава скрит до гласуването.
+1057|Настрой огледалните рундове на „Често“.
+1058|Махни роля с улики (Ясновидец, Оракул, Алхимик).
+1059|Добави Предател: той пази натрапниците.
+1060|Добави Шут, за да размъти водата.
+1061|Включи ролите: Шутът размътва водата.
+1062|Махни натрапник.
+1063|Махни Предателя.
+1064|Върни се към нормален режим: въпросът ще се показва по време на спора.
+1065|Махни Шута.
+1066|Добави Оракул или Алхимик: те получават улика.
+1067|Добави Ясновидец: той знае колко са заподозрените.
+1068|Удължи спора.
+1069|Натрапници: {n} за {players} играчи.
+1070|Вашата група печели често: още един натрапник и по-коварни въпроси.
+1071|Вашата група често се хваща: един натрапник по-малко и по-прости въпроси.
+1072|Спор от {n} с: всички имат време да говорят.
+1073|Препоръчва се общо гласуване: тайното гласуване би отнело много време, докато обиколи всички.
+1074|Самозванец
+1075|Хамелеон и Ясновидец
+1076|Още един натрапник
+1077|Един натрапник по-малко
+1078|Хаос „{preset}“
+1079|Въпроси от всички нива
+1080|Средни въпроси
+1081|Огледални рундове: никога
+1082|Огледални рундове: нормално
+1083|Огледални рундове: често
+1084|Без варианта „Наслепо“
+1085|Вариант „Наслепо“
+1086|Без Реванш
+1087|С Реванш
+1088|По-дълъг спор
+1089|Махни {role}
+1090|Добави {role}
+1091|Сесията приключи.
+1092|Няма налична двойка въпроси с тези филтри.
+1093|Избери {n} заподозрян.
+1094|Избери {n} заподозрени.
+1095|Избери {n} заподозрян или обяви „Няма натрапник“.
+1096|Избери {n} заподозрени или обяви „Няма натрапник“.
+1097|Избери между {min} и {max} заподозрени или обяви „Няма натрапник“.
+1098|Избери между {min} и {max} заподозрени.
+1099|Всеки избира до {n} заподозрян. Играчът с най-много гласове е обвинен. Равенство на границата: съмнението е в полза на обвинените.
+1100|Всеки избира до {n} заподозрени. {n}-мата играчи с най-много гласове са обвинени. Равенство на границата: съмнението е в полза на обвинените.
+@he
+1001|ראש העיר דורש הצבעה סודית: הקול שלו נספר פעמיים בלי שאף אחד יודע. הפעילו הצבעה סודית באפשרויות, או הסירו את ראש העיר.
+1002|החוזה יודע כמה חשודים יש: הוא שימושי רק כשהמספר הזה לא ידוע. עברו למצב כאוס או הוסיפו זיקית.
+1003|מספר פולשים לא תקין.
+1004|צריך לפחות פולש אחד או מתחזה: הזיקית עלולה להצטרף לרוב ולהשאיר את המשחק בלי חשוד. כדי לשחק עם אפשרות של אפס פולשים, בחרו במצב כאוס.
+1005|לבוגד יש את השאלה של הרוב: צריך גם לפחות פולש, מתחזה או קוסם אחד.
+1006|צריך לפחות פולש אחד (או מתחזה). כדי לשחק עם אפשרות של אפס פולשים, בחרו במצב כאוס.
+1007|עם {players} שחקנים, יכול להיות לכל היותר {n} חשוד (כולל פולשים, תפקידים יריבים וזיקיות) כדי שהרוב יישאר ניתן לזיהוי. ההגדרה הנוכחית: עד {current}.
+1008|עם {players} שחקנים, יכולים להיות לכל היותר {n} חשודים (כולל פולשים, תפקידים יריבים וזיקיות) כדי שהרוב יישאר ניתן לזיהוי. ההגדרה הנוכחית: עד {current}.
+1009|עם התפקידים האלה, רק אדם אחד יכול להישאר בצד של הרוב. הסירו תפקיד ניטרלי (ליצן, מהמר) או חשוד, או הוסיפו שחקנים.
+1010|החלוקה של מצב כאוס לא מאפשרת שום הגרלה.
+1011|מצב בליץ דורש טיימר לתשובה וטיימר לדיון.
+1012|בחרו לפחות חבילת שאלות אחת.
+1013|{role} הוסר: מספר החשודים ידוע עכשיו.
+1014|{role} הוסר: הוא דורש הצבעה סודית.
+1015|פולש אחד פחות כדי לשמור על רוב.
+1016|{role} הוסר כדי לשמור על משחק מאוזן.
+1017|מידע לרוב
+1018|קול כפול
+1019|רמז על השאלה האחרת
+1020|מילת מפתח מהשאלה האחרת
+1021|בלי שאלה, מאלתר
+1022|השאלה הנכונה, הצד הלא נכון
+1023|פולש מוסתר יותר
+1024|בלי שאלה, אבל שלושה רמזים
+1025|הטעיה
+1026|הטעיה כפויה
+1027|צד לא ודאי
+1028|הרבה חשודים לקבוצה
+1029|מעט חשודים לקבוצה
+1030|מספר חשודים מתאים
+1031|קבוצה גדולה: יותר רעש בתשובות
+1032|קבוצה קטנה: כל תשובה חשובה
+1033|שאלות קלות
+1034|שאלות למומחים
+1035|סיבובי מראה תכופים
+1036|בלי סיבובי מראה
+1037|מצב עיוור: השאלה מוסתרת עד ההצבעה
+1038|נקמה: השאלה מוסתרת עד ההצבעה
+1039|הצבעה סודית: פחות תיאום
+1040|דיון קצר מאוד
+1041|מספר פולשים לא ידוע
+1042|וירוס: הנדבקים מחליפים תשובה באמצע המשחק
+1043|{role}: {reason}
+1044|הקבוצה שלכם חושפת לעיתים קרובות את הפולשים
+1045|הקבוצה שלכם נופלת בפח לעיתים קרובות
+1046|לאורך {n} משחק, הרוב בקבוצה הזאת מנצח בכ־{pct}% מהפעמים.
+1047|לאורך {n} משחקים, הרוב בקבוצה הזאת מנצח בכ־{pct}% מהפעמים.
+1048|משחק מאוזן
+1049|יתרון לרוב
+1050|יתרון לפולשים
+1051|בחרו שאלות למומחים.
+1052|הפעילו את וריאנט עיוור.
+1053|בחרו שאלות קלות.
+1054|כבו את וריאנט עיוור.
+1055|הוסיפו פולש.
+1056|נסו את מצב עיוור: השאלה נשארת מוסתרת עד ההצבעה.
+1057|הגדירו סיבובי מראה ל„לעיתים קרובות”.
+1058|הסירו תפקיד רמזים (חוזה, אורקל, אלכימאי).
+1059|הוסיפו בוגד: הוא מגן על הפולשים.
+1060|הוסיפו ליצן כדי לבלבל את כולם.
+1061|הפעילו תפקידים: ליצן מבלבל את כולם.
+1062|הסירו פולש.
+1063|הסירו את הבוגד.
+1064|חזרו למצב רגיל: השאלה תוצג במהלך הדיון.
+1065|הסירו את הליצן.
+1066|הוסיפו אורקל או אלכימאי: הם מקבלים רמז.
+1067|הוסיפו חוזה: הוא יודע כמה חשודים יש.
+1068|הארכו את הדיון.
+1069|פולשים: {n} ל־{players} שחקנים.
+1070|הקבוצה שלכם מנצחת לעיתים קרובות: עוד פולש ושאלות מתוחכמות יותר.
+1071|הקבוצה שלכם נופלת בפח לעיתים קרובות: פולש אחד פחות ושאלות פשוטות יותר.
+1072|דיון של {n} שנ׳: לכולם יש זמן לדבר.
+1073|מומלצת הצבעה משותפת: העברת הצבעה סודית בין כולם הייתה לוקחת הרבה זמן.
+1074|מתחזה
+1075|זיקית וחוזה
+1076|עוד פולש
+1077|פולש אחד פחות
+1078|כאוס „{preset}”
+1079|שאלות מכל הרמות
+1080|שאלות בינוניות
+1081|סיבובי מראה: אף פעם
+1082|סיבובי מראה: רגיל
+1083|סיבובי מראה: לעיתים קרובות
+1084|בלי וריאנט עיוור
+1085|וריאנט עיוור
+1086|בלי נקמה
+1087|עם נקמה
+1088|דיון ארוך יותר
+1089|הסרת {role}
+1090|הוספת {role}
+1091|הסשן הסתיים.
+1092|אין זוג שאלות זמין עם המסננים האלה.
+1093|בחרו {n} חשוד.
+1094|בחרו {n} חשודים.
+1095|בחרו {n} חשוד, או הכריזו „אין פולש”.
+1096|בחרו {n} חשודים, או הכריזו „אין פולש”.
+1097|בחרו בין {min} ל־{max} חשודים, או הכריזו „אין פולש”.
+1098|בחרו בין {min} ל־{max} חשודים.
+1099|כל אחד בוחר עד {n} חשוד. השחקן שקיבל הכי הרבה קולות מואשם. תיקו בגבול: הספק לטובת הנאשמים.
+1100|כל אחד בוחר עד {n} חשודים. {n} השחקנים שקיבלו הכי הרבה קולות מואשמים. תיקו בגבול: הספק לטובת הנאשמים.
+@sq
+1001|Kryetari kërkon votim të fshehtë: vota e tij vlen dyfish pa e ditur askush. Aktivizo votimin e fshehtë te opsionet ose hiqe Kryetarin.
+1002|Shikuesi e di sa të dyshuar ka: është i dobishëm vetëm kur ky numër është i panjohur. Kalo në modalitetin Kaos ose shto një Kameleon.
+1003|Numër i pavlefshëm ndërhyrësish.
+1004|Duhet të paktën një ndërhyrës ose Mashtrues: Kameleoni mund t’i bashkohet shumicës dhe ta lërë lojën pa të dyshuar. Për të luajtur me mundësinë e zero ndërhyrësve, zgjidh modalitetin Kaos.
+1005|Tradhtari ka pyetjen e shumicës: duhet edhe të paktën një ndërhyrës, Mashtrues ose Iluzionist.
+1006|Duhet të paktën një ndërhyrës (ose një Mashtrues). Për të luajtur me mundësinë e zero ndërhyrësve, zgjidh modalitetin Kaos.
+1007|Me {players} lojtarë, mund të ketë maksimumi {n} të dyshuar (përfshirë ndërhyrësit, rolet kundërshtare dhe Kameleonët) që shumica të mbetet e dallueshme. Konfigurimi aktual: deri në {current}.
+1008|Me {players} lojtarë, mund të ketë maksimumi {n} të dyshuar (përfshirë ndërhyrësit, rolet kundërshtare dhe Kameleonët) që shumica të mbetet e dallueshme. Konfigurimi aktual: deri në {current}.
+1009|Me këto role, vetëm një person mund të mbetej në kampin e shumicës. Hiq një rol neutral (Gazmori, Bastvënësi) ose një të dyshuar, ose shto lojtarë.
+1010|Shpërndarja e modalitetit Kaos nuk lejon asnjë hedhje shorti.
+1011|Modaliteti Blitz kërkon një kohëmatës për përgjigjen dhe një për debatin.
+1012|Zgjidh të paktën një paketë pyetjesh.
+1013|{role} u hoq: numri i të dyshuarve tani dihet.
+1014|{role} u hoq: kërkon votim të fshehtë.
+1015|Një ndërhyrës më pak për të ruajtur një shumicë.
+1016|{role} u hoq që loja të mbetet e ekuilibruar.
+1017|informacion për shumicën
+1018|votë e dyfishtë
+1019|e dhënë për pyetjen tjetër
+1020|fjalë kyçe nga pyetja tjetër
+1021|pa pyetje, improvizon
+1022|pyetja e duhur, kampi i gabuar
+1023|ndërhyrës i fshehur më mirë
+1024|pa pyetje, por tri të dhëna
+1025|gjurmë e rreme
+1026|gjurmë e rreme e imponuar
+1027|kamp i pasigurt
+1028|Shumë të dyshuar për grupin
+1029|Pak të dyshuar për grupin
+1030|Numri i duhur i të dyshuarve
+1031|Grup i madh: më shumë zhurmë në përgjigje
+1032|Grup i vogël: çdo përgjigje ka rëndësi
+1033|Pyetje të lehta
+1034|Pyetje për ekspertë
+1035|Raunde pasqyrë të shpeshta
+1036|Pa raunde pasqyrë
+1037|Modaliteti Verbërisht: pyetja e fshehur deri në votim
+1038|Hakmarrje: pyetja e fshehur deri në votim
+1039|Votim i fshehtë: më pak koordinim
+1040|Debat shumë i shkurtër
+1041|Numër i panjohur ndërhyrësish
+1042|Virus: të infektuarit ndryshojnë përgjigje gjatë lojës
+1043|{role}: {reason}
+1044|Grupi juaj i demaskon shpesh ndërhyrësit
+1045|Grupi juaj mashtrohet shpesh
+1046|Në {n} lojë, shumica e këtij grupi fiton rreth {pct}% të rasteve.
+1047|Në {n} lojëra, shumica e këtij grupi fiton rreth {pct}% të rasteve.
+1048|Lojë e ekuilibruar
+1049|Avantazh për shumicën
+1050|Avantazh për ndërhyrësit
+1051|Zgjidh pyetje për ekspertë.
+1052|Aktivizo variantin Verbërisht.
+1053|Zgjidh pyetje të lehta.
+1054|Çaktivizo variantin Verbërisht.
+1055|Shto një ndërhyrës.
+1056|Provo modalitetin Verbërisht: pyetja mbetet e fshehur deri në votim.
+1057|Vendos raundet pasqyrë në „Shpesh”.
+1058|Hiq një rol me të dhëna (Shikues, Orakull, Alkimist).
+1059|Shto një Tradhtar: ai i mbron ndërhyrësit.
+1060|Shto një Gazmor për t’i ngatërruar gjërat.
+1061|Aktivizo rolet: një Gazmor i ngatërron gjërat.
+1062|Hiq një ndërhyrës.
+1063|Hiqe Tradhtarin.
+1064|Kthehu te modaliteti Normal: pyetja do të shfaqet gjatë debatit.
+1065|Hiqe Gazmorin.
+1066|Shto një Orakull ose një Alkimist: marrin një të dhënë.
+1067|Shto një Shikues: e di sa të dyshuar ka.
+1068|Zgjate debatin.
+1069|Ndërhyrës: {n} për {players} lojtarë.
+1070|Grupi juaj fiton shpesh: një ndërhyrës më shumë dhe pyetje më delikate.
+1071|Grupi juaj mashtrohet shpesh: një ndërhyrës më pak dhe pyetje më të thjeshta.
+1072|Debat {n} s: të gjithë kanë kohë të flasin.
+1073|Rekomandohet votimi i përbashkët: votimi i fshehtë do të zgjaste shumë për të kaluar te të gjithë.
+1074|Mashtrues
+1075|Kameleon dhe Shikues
+1076|Një ndërhyrës më shumë
+1077|Një ndërhyrës më pak
+1078|Kaos „{preset}”
+1079|Pyetje të të gjitha niveleve
+1080|Pyetje mesatare
+1081|Raunde pasqyrë: kurrë
+1082|Raunde pasqyrë: normal
+1083|Raunde pasqyrë: shpesh
+1084|Pa variantin Verbërisht
+1085|Varianti Verbërisht
+1086|Pa Hakmarrje
+1087|Me Hakmarrje
+1088|Debat më i gjatë
+1089|Hiq {role}
+1090|Shto {role}
+1091|Seanca mbaroi.
+1092|Asnjë çift pyetjesh i disponueshëm me këta filtra.
+1093|Zgjidh {n} të dyshuar.
+1094|Zgjidh {n} të dyshuar.
+1095|Zgjidh {n} të dyshuar ose shpall „Asnjë ndërhyrës”.
+1096|Zgjidh {n} të dyshuar ose shpall „Asnjë ndërhyrës”.
+1097|Zgjidh nga {min} deri në {max} të dyshuar ose shpall „Asnjë ndërhyrës”.
+1098|Zgjidh nga {min} deri në {max} të dyshuar.
+1099|Secili zgjedh deri në {n} të dyshuar. Lojtari me më shumë vota akuzohet. Barazim në kufi: dyshimi është në favor të të akuzuarve.
+1100|Secili zgjedh deri në {n} të dyshuar. {n} lojtarët me më shumë vota akuzohen. Barazim në kufi: dyshimi është në favor të të akuzuarve.
+@bs
+1001|Gradonačelnik zahtijeva tajno glasanje: njegov glas se računa dvostruko, a da niko ne zna. Uključi tajno glasanje u opcijama ili ukloni Gradonačelnika.
+1002|Vidovnjak zna koliko ima osumnjičenih: koristan je samo kad je taj broj nepoznat. Prebaci na način Haos ili dodaj Kameleona.
+1003|Neispravan broj uljeza.
+1004|Potreban je bar jedan uljez ili Varalica: Kameleon bi se mogao pridružiti većini i ostaviti igru bez osumnjičenog. Da igraš s mogućnošću nula uljeza, izaberi način Haos.
+1005|Izdajnik ima pitanje većine: potreban je i bar jedan uljez, Varalica ili Iluzionista.
+1006|Potreban je bar jedan uljez (ili Varalica). Da igraš s mogućnošću nula uljeza, izaberi način Haos.
+1007|Sa {players} igrača može biti najviše {n} osumnjičeni (uključujući uljeze, protivničke uloge i Kameleone) da bi većina ostala prepoznatljiva. Trenutno podešavanje: do {current}.
+1008|Sa {players} igrača može biti najviše {n} osumnjičenih (uključujući uljeze, protivničke uloge i Kameleone) da bi većina ostala prepoznatljiva. Trenutno podešavanje: do {current}.
+1009|S ovim ulogama samo bi jedna osoba mogla ostati na strani većine. Ukloni neutralnu ulogu (Dvorska luda, Kockar) ili osumnjičenog, ili dodaj igrače.
+1010|Raspodjela načina Haos ne dozvoljava nikakvo izvlačenje.
+1011|Način Blitz zahtijeva tajmer za odgovor i tajmer za raspravu.
+1012|Izaberi bar jedan paket pitanja.
+1013|{role} je uklonjen: broj osumnjičenih je sada poznat.
+1014|{role} je uklonjen: zahtijeva tajno glasanje.
+1015|Jedan uljez manje da bi ostala većina.
+1016|{role} je uklonjen da igra ostane uravnotežena.
+1017|informacija za većinu
+1018|dvostruki glas
+1019|trag o drugom pitanju
+1020|ključna riječ iz drugog pitanja
+1021|bez pitanja, improvizuje
+1022|pravo pitanje, pogrešna strana
+1023|bolje skriven uljez
+1024|bez pitanja, ali tri traga
+1025|lažni trag
+1026|nametnut lažni trag
+1027|neizvjesna strana
+1028|Mnogo osumnjičenih za grupu
+1029|Malo osumnjičenih za grupu
+1030|Pravi broj osumnjičenih
+1031|Velika grupa: više buke u odgovorima
+1032|Mala grupa: svaki odgovor je bitan
+1033|Laka pitanja
+1034|Stručna pitanja
+1035|Česte runde ogledalo
+1036|Bez rundi ogledalo
+1037|Način naslijepo: pitanje skriveno do glasanja
+1038|Osveta: pitanje skriveno do glasanja
+1039|Tajno glasanje: manje dogovaranja
+1040|Vrlo kratka rasprava
+1041|Nepoznat broj uljeza
+1042|Virus: zaraženi mijenjaju odgovor usred igre
+1043|{role}: {reason}
+1044|Vaša grupa često razotkrije uljeze
+1045|Vaša grupa često nasjedne
+1046|Na {n} partiji većina ove grupe pobjeđuje u otprilike {pct} % slučajeva.
+1047|Na {n} partija većina ove grupe pobjeđuje u otprilike {pct} % slučajeva.
+1048|Uravnotežena igra
+1049|Prednost većini
+1050|Prednost uljezima
+1051|Izaberi stručna pitanja.
+1052|Uključi varijantu Naslijepo.
+1053|Izaberi laka pitanja.
+1054|Isključi varijantu Naslijepo.
+1055|Dodaj uljeza.
+1056|Probaj način naslijepo: pitanje ostaje skriveno do glasanja.
+1057|Postavi runde ogledalo na „Često“.
+1058|Ukloni ulogu s tragom (Vidovnjak, Proročište, Alhemičar).
+1059|Dodaj Izdajnika: on štiti uljeze.
+1060|Dodaj Dvorsku ludu da zamuti vodu.
+1061|Uključi uloge: Dvorska luda muti vodu.
+1062|Ukloni uljeza.
+1063|Ukloni Izdajnika.
+1064|Vrati se na Normalni način: pitanje će se prikazivati tokom rasprave.
+1065|Ukloni Dvorsku ludu.
+1066|Dodaj Proročište ili Alhemičara: dobijaju trag.
+1067|Dodaj Vidovnjaka: zna koliko ima osumnjičenih.
+1068|Produži raspravu.
+1069|Uljezi: {n} za {players} igrača.
+1070|Vaša grupa često pobjeđuje: jedan uljez više i suptilnija pitanja.
+1071|Vaša grupa često nasjedne: jedan uljez manje i jednostavnija pitanja.
+1072|Rasprava od {n} s: svi stignu govoriti.
+1073|Preporučuje se zajedničko glasanje: tajno glasanje bi dugo trajalo dok obiđe sve.
+1074|Varalica
+1075|Kameleon i Vidovnjak
+1076|Jedan uljez više
+1077|Jedan uljez manje
+1078|Haos „{preset}“
+1079|Pitanja svih nivoa
+1080|Srednja pitanja
+1081|Runde ogledalo: nikad
+1082|Runde ogledalo: normalno
+1083|Runde ogledalo: često
+1084|Bez varijante Naslijepo
+1085|Varijanta Naslijepo
+1086|Bez Osvete
+1087|S Osvetom
+1088|Duža rasprava
+1089|Ukloni {role}
+1090|Dodaj {role}
+1091|Sesija je završena.
+1092|S ovim filterima nema dostupnog para pitanja.
+1093|Izaberi {n} osumnjičenog.
+1094|Izaberi {n} osumnjičenih.
+1095|Izaberi {n} osumnjičenog ili proglasi „Nema uljeza“.
+1096|Izaberi {n} osumnjičenih ili proglasi „Nema uljeza“.
+1097|Izaberi između {min} i {max} osumnjičenih ili proglasi „Nema uljeza“.
+1098|Izaberi između {min} i {max} osumnjičenih.
+1099|Svako bira do {n} osumnjičenog. Igrač s najviše glasova je optužen. Neriješeno na granici: sumnja ide u korist optuženih.
+1100|Svako bira do {n} osumnjičenih. {n} igrača s najviše glasova su optuženi. Neriješeno na granici: sumnja ide u korist optuženih.
