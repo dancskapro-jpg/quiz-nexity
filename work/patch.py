@@ -97,6 +97,18 @@ ADULT = {i for i in ADULT if i not in REMOVED} | set(V14['adult'])
 OLD_CLASSIQUE = [r for r in json.load(open(f'{W}/banque.json', encoding='utf8')) if r[5] == 'Création nouvelle' and r[0].startswith('classique-') and r[0] not in REMOVED]
 BANK['classique'] = [[r[0], map_type(r[4]), r[2].strip(), r[3].strip()] for r in OLD_CLASSIQUE]
 OLD_CLASSIQUE_IDS = {r[0] for r in OLD_CLASSIQUE}
+# v10.6 : audit éditorial — 160 paires remplacées (même id, même pack ; type mis à jour)
+AUDIT = {r['id']: r for r in json.load(open(f'{W}/audit160/fr.json', encoding='utf8'))}
+_seen = set()
+for _pk, _rows in BANK.items():
+    for _r in _rows:
+        if _r[0] in AUDIT:
+            _o = AUDIT[_r[0]]
+            assert _o['pack'] == _pk, (_r[0], _pk)
+            _r[1], _r[2], _r[3] = _o['type'], _o['a'], _o['b']
+            _seen.add(_r[0])
+assert len(_seen) == len(AUDIT) == 160, ('audit', len(_seen))
+print('audit : 160 paires remplacées en FR')
 
 src = open(f'{W}/v64/index.html', encoding='utf8').read()
 

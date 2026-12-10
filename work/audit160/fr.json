@@ -1,0 +1,1602 @@
+[
+{
+"id": "HS10-01-001",
+"pack": "bouffe",
+"type": "aliment",
+"a": "Quelle boisson tu commanderais pour faire durer une soirée sans boire d’alcool ?",
+"b": "Quelle boisson tu choisirais si tu ne pouvais boire que ça pendant un repas épicé ?",
+"old_a": "Quelle boisson privilégierais-tu pour un brunch ?",
+"old_b": "Quelle boisson te paraît particulièrement adaptée pour un repas épicé ?",
+"old_type": "aliment"
+},
+{
+"id": "HS10-01-059",
+"pack": "bouffe",
+"type": "aliment",
+"a": "Quel plat tu refuserais de partager même avec ton meilleur ami ?",
+"b": "Quel plat tu pourrais commander deux fois de suite au restaurant ?",
+"old_a": "Quel plat te paraît particulièrement adapté pour un repas de famille ?",
+"old_b": "Quel plat te vient spontanément à l’esprit pour un repas à emporter ?",
+"old_type": "aliment"
+},
+{
+"id": "HS10-01-171",
+"pack": "bouffe",
+"type": "lieu",
+"a": "Dans quel type de restaurant tu n’oserais pas demander l’addition séparée ?",
+"b": "Dans quel type de restaurant tu n’oserais pas venir en jogging ?",
+"old_a": "Quel type de restaurant proposerais-tu en premier pour un repas entre collègues ?",
+"old_b": "Quel type de restaurant te semble le meilleur choix pour un repas en vacances ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-02-018",
+"pack": "voyage",
+"type": "reponse",
+"a": "Avec quel moyen de transport tu aurais le plus peur de rater ton rendez-vous ?",
+"b": "Quel moyen de transport tu éviterais pour un trajet avec trois grosses valises ?",
+"old_a": "Quel moyen de transport conseillerais-tu à un ami pour faire du tourisme ?",
+"old_b": "Quel moyen de transport serait selon toi un mauvais choix pour rejoindre un aéroport ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-02-085",
+"pack": "voyage",
+"type": "activite",
+"a": "Qu’est-ce que tu ferais pour sauver une journée de vacances sous la pluie ?",
+"b": "Quelle activité proposerais-tu à quelqu’un qui s’ennuie dans une ville inconnue ?",
+"old_a": "Quelle activité te vient spontanément à l’esprit pour un séjour en amoureux ?",
+"old_b": "Quelle activité te paraît particulièrement adaptée pour un séjour sans voiture ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-03-001",
+"pack": "nature",
+"type": "lieu",
+"a": "Quel paysage naturel tu aimerais voir au réveil depuis ta fenêtre ?",
+"b": "Quel paysage naturel tu choisirais pour passer une semaine sans connexion Internet ?",
+"old_a": "Quel paysage naturel conseillerais-tu à un ami pour une séance photo ?",
+"old_b": "Quel paysage naturel serait ton dernier choix pour passer une journée sans téléphone ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-03-033",
+"pack": "nature",
+"type": "reponse",
+"a": "Quelle plante tu éviterais de mettre dans une chambre d’enfant ?",
+"b": "Quelle plante tu n’offrirais pas à quelqu’un qui n’a jamais jardiné ?",
+"old_a": "Quelle plante ou fleur conseillerais-tu à un ami pour un jardin ensoleillé ?",
+"old_b": "Quelle plante ou fleur serait selon toi un mauvais choix pour parfumer un jardin ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-03-121",
+"pack": "nature",
+"type": "animal",
+"a": "Quel animal tu ne voudrais surtout pas découvrir dans ta chambre ?",
+"b": "Quel animal te ferait rebrousser chemin dans un jardin ?",
+"old_a": "Quel animal serait selon toi un mauvais choix pour un documentaire sur la nature ?",
+"old_b": "Quel animal serait ton dernier choix pour symboliser la patience ?",
+"old_type": "animal"
+},
+{
+"id": "HS10-04-001",
+"pack": "famille",
+"type": "aliment",
+"a": "Quel plat te ferait immédiatement penser à ton enfance ?",
+"b": "Quel plat tu réclamerais si tes parents te demandaient quoi préparer pour ton anniversaire ?",
+"old_a": "Quel plat te paraît particulièrement adapté pour un dimanche avec tes parents ?",
+"old_b": "Quel plat choisirais-tu pour un anniversaire d'enfant ?",
+"old_type": "aliment"
+},
+{
+"id": "HS10-04-004",
+"pack": "famille",
+"type": "personne",
+"a": "Qui dans ta famille serait capable de raconter une anecdote gênante sur toi devant tout le monde ?",
+"b": "Qui dans ta famille serait le plus susceptible de dévoiler une surprise par accident ?",
+"old_a": "Quel membre de ta famille te semble le meilleur choix pour raconter des souvenirs ?",
+"old_b": "Quel membre de ta famille conseillerais-tu à un ami pour te faire rire ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-04-158",
+"pack": "famille",
+"type": "activite",
+"a": "Qu’est-ce que tu faisais enfant et que tu referais volontiers aujourd’hui ?",
+"b": "Quelle activité te ferait oublier ton téléphone pendant tout un après-midi ?",
+"old_a": "Quelle activité te paraît particulièrement adaptée pour retrouver tes habitudes d'enfance ?",
+"old_b": "Quelle activité éviterais-tu pour retrouver un ami d'enfance ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-05-001",
+"pack": "enfance",
+"type": "objet",
+"a": "Quel objet un professeur confisquait le plus souvent à l’école ?",
+"b": "Quel objet tu cachais dès que tu entendais tes parents entrer dans ta chambre pendant les devoirs ?",
+"old_a": "Quel objet serait ton dernier choix pour étudier chez soi ?",
+"old_b": "Quel objet te vient spontanément à l’esprit pour une journée de cours ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-05-170",
+"pack": "enfance",
+"type": "metier",
+"a": "Quel métier tu admirais enfant mais que tu ne voudrais plus exercer aujourd’hui ?",
+"b": "Quel métier te paraît génial de loin mais épuisant au quotidien ?",
+"old_a": "Quel métier conseillerais-tu à un ami pour quelqu'un qui aime expliquer ?",
+"old_b": "Quel métier serait selon toi un mauvais choix pour quelqu'un qui aime les maths ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-05-200",
+"pack": "enfance",
+"type": "reponse",
+"a": "Quelle matière scolaire devrait selon toi devenir facultative ?",
+"b": "Quelle matière scolaire tu redouterais le plus si tu devais repasser le bac demain ?",
+"old_a": "Quelle matière scolaire te paraît particulièrement adaptée pour un élève qui aime les expériences ?",
+"old_b": "Quelle matière scolaire serait ton dernier choix pour un élève créatif ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-06-059",
+"pack": "fetes",
+"type": "objet",
+"a": "Quel cadeau pourrait te faire croire que la personne a oublié ton anniversaire jusqu’au dernier moment ?",
+"b": "Quel cadeau pourrait te faire croire qu’on ne te connaît pas du tout ?",
+"old_a": "Quel cadeau serait selon toi un mauvais choix pour un mariage ?",
+"old_b": "Quel cadeau proposerais-tu en premier pour ton meilleur ami ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-06-185",
+"pack": "fetes",
+"type": "aliment",
+"a": "Qu’est-ce que tu serais déçu de trouver au buffet d’un mariage ?",
+"b": "Qu’est-ce que tu ne servirais jamais à tes invités pour ton anniversaire ?",
+"old_a": "Quel aliment serait ton dernier choix pour un barbecue d'anniversaire ?",
+"old_b": "Quel aliment te semble le meilleur choix pour un buffet d'anniversaire ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-07-001",
+"pack": "reflexe",
+"type": "lieu",
+"a": "Où irais-tu si tu avais besoin d’être tranquille pour pleurer ?",
+"b": "Où irais-tu pour passer un appel que personne ne doit entendre ?",
+"old_a": "Quel endroit choisirais-tu pour lire un livre ?",
+"old_b": "Quel endroit privilégierais-tu pour retrouver de la fraîcheur ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-07-066",
+"pack": "reflexe",
+"type": "objet",
+"a": "Quel objet oublié pourrait te gâcher une nuit à l’hôtel ?",
+"b": "Quel objet tu serais prêt à retourner chercher après avoir quitté la maison ?",
+"old_a": "Quel objet serait ton dernier choix pour une nuit chez un ami ?",
+"old_b": "Quel objet proposerais-tu en premier pour partir de chez toi en urgence ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-07-174",
+"pack": "reflexe",
+"type": "lieu",
+"a": "Où irais-tu en premier si tu perdais ton téléphone pendant une sortie ?",
+"b": "Où chercherais-tu un ami qui a disparu de la soirée sans prévenir ?",
+"old_a": "Quel endroit te vient spontanément à l’esprit pour retrouver un objet perdu ?",
+"old_b": "Quel endroit te semble le meilleur choix pour retrouver un ami ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-08-001",
+"pack": "quotidien",
+"type": "objet",
+"a": "Quel objet tu rachèterais immédiatement s’il tombait en panne chez toi ?",
+"b": "Quel objet tu achèterais en priorité en emménageant seul ?",
+"old_a": "Quel objet choisirais-tu pour gagner du temps le matin ?",
+"old_b": "Quel objet conseillerais-tu à un ami pour un appartement étudiant ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-08-008",
+"pack": "quotidien",
+"type": "lieu",
+"a": "Dans quelle pièce de chez toi tu n’aimerais pas qu’un invité entre sans demander ?",
+"b": "Dans quelle pièce tu cacherais un cadeau pour quelqu’un qui vit avec toi ?",
+"old_a": "Quelle pièce de la maison te paraît particulièrement adaptée pour installer une plante ?",
+"old_b": "Quelle pièce de la maison privilégierais-tu pour installer un coin bureau ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-08-140",
+"pack": "quotidien",
+"type": "activite",
+"a": "Quelle corvée tu repousses jusqu’au moment où tu n’as vraiment plus le choix ?",
+"b": "Quelle corvée tu serais prêt à payer quelqu’un pour ne plus jamais faire ?",
+"old_a": "Quelle tâche ménagère privilégierais-tu pour un retour de vacances ?",
+"old_b": "Quelle tâche ménagère te paraît particulièrement adaptée pour préparer un départ en vacances ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-09-037",
+"pack": "marques",
+"type": "marque",
+"a": "Quelle marque tu défendrais même si tout le monde disait qu’elle est trop chère ?",
+"b": "Quelle marque tu rachèterais les yeux fermés après une bonne expérience ?",
+"old_a": "Quelle marque te paraît particulièrement adaptée pour des écouteurs ?",
+"old_b": "Quelle marque serait selon toi un mauvais choix pour du chocolat ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-09-166",
+"pack": "marques",
+"type": "reponse",
+"a": "Dans quel magasin pourrais-tu entrer pour cinq minutes et ressortir une heure plus tard ?",
+"b": "Dans quel magasin tu pourrais dépenser 100 € sans l’avoir prévu ?",
+"old_a": "Quel magasin serait selon toi un mauvais choix pour acheter un livre ?",
+"old_b": "Quel magasin privilégierais-tu pour acheter des chaussures ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-10-080",
+"pack": "commerce",
+"type": "reponse",
+"a": "Quel produit tu trouves beaucoup trop cher pour ce que c’est ?",
+"b": "Quel produit tu n’achèterais jamais sans attendre une réduction ?",
+"old_a": "Quel article te semble le meilleur choix pour un achat sur Internet ?",
+"old_b": "Quel article privilégierais-tu pour un achat à revendre ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-10-116",
+"pack": "commerce",
+"type": "objet",
+"a": "Quel objet tu regrettes le plus de ne pas avoir quand tu fais des courses imprévues ?",
+"b": "Quel objet tu aimerais toujours avoir dans ton coffre de voiture ?",
+"old_a": "Quel accessoire conseillerais-tu à un ami pour transporter un achat fragile ?",
+"old_b": "Quel accessoire te semble le meilleur choix pour transporter des courses lourdes ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-11-029",
+"pack": "sorties",
+"type": "reponse",
+"a": "Quel type de spectacle tu aurais honte de quitter avant la fin ?",
+"b": "Quel type de spectacle tu accepterais de voir uniquement si les places étaient offertes ?",
+"old_a": "Quel type de spectacle privilégierais-tu pour un cadeau de couple ?",
+"old_b": "Quel type de spectacle serait selon toi un mauvais choix pour une activité en famille ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-11-061",
+"pack": "sorties",
+"type": "lieu",
+"a": "Où emmènerais-tu un ami qui vient de se faire larguer ?",
+"b": "Où emmènerais-tu un ami qui vient de recevoir sa première paie ?",
+"old_a": "Quel lieu de divertissement conseillerais-tu à un ami pour une soirée culturelle ?",
+"old_b": "Quel lieu de divertissement te semble le meilleur choix pour une soirée improvisée ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-12-061",
+"pack": "culture",
+"type": "reponse",
+"a": "Sur quel sujet pourrais-tu regarder des vidéos pendant des heures sans t’en lasser ?",
+"b": "Sur quel sujet aimerais-tu en savoir assez pour impressionner tes amis ?",
+"old_a": "Quel sujet culturel ou scientifique privilégierais-tu pour un documentaire passionnant ?",
+"old_b": "Quel sujet culturel ou scientifique te paraît particulièrement adapté pour un voyage éducatif ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-12-192",
+"pack": "culture",
+"type": "lieu",
+"a": "Quel monument connu t’a le plus déçu en vrai ou pourrait te décevoir ?",
+"b": "Quel monument connu tu visiterais uniquement si l’entrée était gratuite ?",
+"old_a": "Quel lieu historique ou culturel te vient spontanément à l’esprit pour découvrir une civilisation ?",
+"old_b": "Quel lieu historique ou culturel serait selon toi un mauvais choix pour un documentaire ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-13-006",
+"pack": "histoire",
+"type": "personne",
+"a": "Quelle figure historique aimerais-tu inviter à un dîner pour lui poser des questions ?",
+"b": "Quelle figure historique aurait selon toi le plus de succès dans une émission de télé aujourd’hui ?",
+"old_a": "Quelle personnalité historique te semble le meilleur choix pour raconter l'Antiquité ?",
+"old_b": "Quelle personnalité historique serait selon toi un mauvais choix pour un film sur la royauté ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-13-121",
+"pack": "histoire",
+"type": "reponse",
+"a": "Quelle époque de l’histoire te semble la plus difficile à supporter au quotidien ?",
+"b": "Quelle époque de l’histoire te ferait le plus peur si tu y étais né ?",
+"old_a": "Quelle époque historique te paraît particulièrement adaptée pour une exposition ?",
+"old_b": "Quelle époque historique serait selon toi un mauvais choix pour un documentaire ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-14-001",
+"pack": "science",
+"type": "reponse",
+"a": "Quel phénomène naturel te fascine autant qu’il t’effraie ?",
+"b": "Quel phénomène naturel aimerais-tu observer de très loin en toute sécurité ?",
+"old_a": "Quel sujet scientifique serait ton dernier choix pour un atelier familial ?",
+"old_b": "Quel sujet scientifique serait selon toi un mauvais choix pour un documentaire ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-14-002",
+"pack": "science",
+"type": "objet",
+"a": "Quel objet scientifique tu aurais aimé utiliser plus souvent à l’école ?",
+"b": "Quel objet scientifique tu trouverais amusant à avoir chez toi ?",
+"old_a": "Quel objet scientifique choisirais-tu pour comprendre les mouvements ?",
+"old_b": "Quel objet scientifique éviterais-tu pour étudier les plantes ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-14-144",
+"pack": "science",
+"type": "personne",
+"a": "Quel scientifique connu pourrait le mieux t’expliquer une notion compliquée sans t’endormir ?",
+"b": "Quel scientifique connu aurais-tu aimé avoir comme professeur ?",
+"old_a": "Quelle personnalité scientifique te paraît particulièrement adaptée pour un film biographique ?",
+"old_b": "Quelle personnalité scientifique te vient spontanément à l’esprit pour un documentaire sur l'espace ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-15-001",
+"pack": "espace",
+"type": "film",
+"a": "Quel film de science-fiction te ferait le moins envie de voyager dans l’espace ?",
+"b": "Quel film de science-fiction tu refuserais de regarder juste avant un long vol ?",
+"old_a": "Quel film ou série de science-fiction privilégierais-tu pour voir des vaisseaux spatiaux ?",
+"old_b": "Quel film ou série de science-fiction serait selon toi un mauvais choix pour voir des extraterrestres ?",
+"old_type": "film"
+},
+{
+"id": "HS10-15-081",
+"pack": "espace",
+"type": "film",
+"a": "Quel film de science-fiction tu éviterais de regarder juste avant un long vol ?",
+"b": "Quel film de science-fiction tu trouverais angoissant à regarder seul la nuit ?",
+"old_a": "Quel film ou série de science-fiction serait selon toi un mauvais choix pour un film spectaculaire ?",
+"old_b": "Quel film ou série de science-fiction te vient spontanément à l’esprit pour un film sur la survie ?",
+"old_type": "film"
+},
+{
+"id": "HS10-15-114",
+"pack": "espace",
+"type": "reponse",
+"a": "Quelle planète aimerais-tu photographier de très près ?",
+"b": "Quelle planète mettrais-tu en grand sur une affiche dans ta chambre ?",
+"old_a": "Quel astre ou planète te semble le meilleur choix pour observer au télescope ?",
+"old_b": "Quel astre ou planète te vient spontanément à l’esprit pour un documentaire spatial ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-16-026",
+"pack": "generations",
+"type": "vetement",
+"a": "Quel accessoire de ton enfance tu serais gêné de ressortir aujourd’hui ?",
+"b": "Quel accessoire de ton enfance tu rachèterais pour faire une soirée nostalgique ?",
+"old_a": "Quel vêtement ou accessoire de ton enfance te semble le meilleur choix pour une exposition sur les souvenirs ?",
+"old_b": "Quel vêtement ou accessoire de ton enfance conseillerais-tu à un ami pour une collection ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-16-199",
+"pack": "generations",
+"type": "personne",
+"a": "Quel artiste de ton enfance te ferait chanter malgré toi si son morceau passait en soirée ?",
+"b": "Quel artiste de ton enfance tu serais prêt à aller voir en concert aujourd’hui ?",
+"old_a": "Quel artiste ou groupe de ton enfance te paraît particulièrement adapté pour un réveil ?",
+"old_b": "Quel artiste ou groupe de ton enfance te vient spontanément à l’esprit pour un karaoké ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-17-003",
+"pack": "annees80",
+"type": "vetement",
+"a": "Quel vêtement des années 80 serait le plus drôle à imposer à tes amis pour une soirée ?",
+"b": "Quel vêtement des années 80 pourrait revenir à la mode sans te choquer ?",
+"old_a": "Quel vêtement ou accessoire des années 80 te vient spontanément à l’esprit pour une collection ?",
+"old_b": "Quel vêtement ou accessoire des années 80 serait ton dernier choix pour une capsule temporelle ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-17-184",
+"pack": "annees80",
+"type": "personne",
+"a": "Quel artiste des années 80 ferait danser même ceux qui ne connaissent pas ses chansons ?",
+"b": "Quel artiste des années 80 inviterais-tu à une fête intergénérationnelle ?",
+"old_a": "Quel artiste ou groupe des années 80 privilégierais-tu pour une playlist de nostalgie ?",
+"old_b": "Quel artiste ou groupe des années 80 conseillerais-tu à un ami ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-18-061",
+"pack": "annees90",
+"type": "vetement",
+"a": "Quel accessoire des années 90 aurais-tu adoré avoir à l’école ?",
+"b": "Quel accessoire des années 90 tu serais surpris de revoir dans un magasin aujourd’hui ?",
+"old_a": "Quel vêtement ou accessoire des années 90 serait ton dernier choix pour un cadeau nostalgique ?",
+"old_b": "Quel vêtement ou accessoire des années 90 te paraît particulièrement adapté pour un cadeau à un collectionneur ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-18-124",
+"pack": "annees90",
+"type": "reponse",
+"a": "Quel jeu des années 90 tu pourrais encore ressortir pour occuper des amis ?",
+"b": "Quel jeu des années 90 te ferait le plus plaisir à retrouver au fond d’un placard ?",
+"old_a": "Quel jeu vidéo des années 90 conseillerais-tu à un ami pour une soirée en famille ?",
+"old_b": "Quel jeu vidéo des années 90 serait selon toi un mauvais choix pour une soirée nostalgique ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-19-126",
+"pack": "annees2000",
+"type": "vetement",
+"a": "Quel vêtement des années 2000 tu regretterais d’avoir porté sur une vieille photo ?",
+"b": "Quel vêtement des années 2000 tu remettrais volontiers pour une soirée à thème ?",
+"old_a": "Quel vêtement ou accessoire des années 2000 te vient spontanément à l’esprit pour une collection ?",
+"old_b": "Quel vêtement ou accessoire des années 2000 te semble le meilleur choix pour une exposition sur les souvenirs ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-19-189",
+"pack": "annees2000",
+"type": "personne",
+"a": "Quel artiste des années 2000 te rappelle immédiatement les fêtes de ton enfance ?",
+"b": "Quel artiste des années 2000 pourrait remplir une piste de danse aujourd’hui ?",
+"old_a": "Quel artiste ou groupe des années 2000 proposerais-tu en premier pour un karaoké ?",
+"old_b": "Quel artiste ou groupe des années 2000 serait selon toi un mauvais choix pour un mariage ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-20-067",
+"pack": "annees2010",
+"type": "personne",
+"a": "Quel artiste des années 2010 te rappelle immédiatement une période précise de ta vie ?",
+"b": "Quel artiste des années 2010 écouterais-tu encore sur un trajet de plusieurs heures ?",
+"old_a": "Quel artiste ou groupe des années 2010 conseillerais-tu à un ami pour un karaoké ?",
+"old_b": "Quel artiste ou groupe des années 2010 serait selon toi un mauvais choix pour un mariage ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-20-146",
+"pack": "annees2010",
+"type": "vetement",
+"a": "Quel vêtement des années 2010 tu ne peux plus voir en peinture ?",
+"b": "Quel vêtement des années 2010 ressortirais-tu pour une photo volontairement kitsch ?",
+"old_a": "Quel vêtement ou accessoire des années 2010 conseillerais-tu à un ami pour faire découvrir cette époque ?",
+"old_b": "Quel vêtement ou accessoire des années 2010 proposerais-tu en premier pour une collection ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-21-051",
+"pack": "genz",
+"type": "marque",
+"a": "Quelle marque te fait immédiatement penser aux cours de récré ou au lycée ?",
+"b": "Quelle marque était selon toi trop importante pour être bien vu à l’école ?",
+"old_a": "Quelle marque de la génération Z te vient spontanément à l’esprit pour une exposition sur cette époque ?",
+"old_b": "Quelle marque de la génération Z proposerais-tu en premier pour représenter cette époque ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-21-054",
+"pack": "genz",
+"type": "vetement",
+"a": "Quel accessoire a longtemps été à la mode chez les jeunes sans que tu comprennes pourquoi ?",
+"b": "Quel accessoire les jeunes d’aujourd’hui risquent-ils de trouver ridicule dans dix ans ?",
+"old_a": "Quel vêtement ou accessoire de la génération Z privilégierais-tu pour un cadeau nostalgique ?",
+"old_b": "Quel vêtement ou accessoire de la génération Z proposerais-tu en premier pour un cadeau à un collectionneur ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-22-021",
+"pack": "gen-enfance",
+"type": "film",
+"a": "Quel dessin animé tu pourrais revoir sans t’ennuyer aujourd’hui ?",
+"b": "Quel dessin animé tu montrerais en premier à un enfant qui ne connaît rien à ton enfance ?",
+"old_a": "Quel dessin animé te vient spontanément à l’esprit pour un enfant qui aime les aventures ?",
+"old_b": "Quel dessin animé te semble le meilleur choix pour un enfant qui aime les animaux ?",
+"old_type": "film"
+},
+{
+"id": "HS10-22-124",
+"pack": "gen-enfance",
+"type": "reponse",
+"a": "Quel jouet tu as toujours voulu avoir quand tu étais petit ?",
+"b": "Quel jouet tu regretterais d’avoir donné ou jeté ?",
+"old_a": "Quel jouet ou jeu d'enfance te semble le meilleur choix pour un anniversaire ?",
+"old_b": "Quel jouet ou jeu d'enfance serait selon toi un mauvais choix pour un jeu sans écran ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-23-001",
+"pack": "politesse",
+"type": "expression",
+"a": "Que dirais-tu si quelqu’un te doublait au supermarché ?",
+"b": "Que dirais-tu si quelqu’un se garait sur une place que tu attendais depuis cinq minutes ?",
+"old_a": "Quelle phrase imagines-tu dans la bouche d’un collègue qui emprunte un stylo ?",
+"old_b": "Que pourrait dire un invité qui n'aime pas le repas ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-23-131",
+"pack": "politesse",
+"type": "lieu",
+"a": "Quel endroit serait le plus gênant pour croiser quelqu’un à qui tu dois de l’argent ?",
+"b": "Quel endroit serait le plus gênant pour croiser quelqu’un dont tu as ignoré les messages ?",
+"old_a": "Quel endroit te vient spontanément à l’esprit pour remercier quelqu'un en personne ?",
+"old_b": "Quel endroit serait selon toi un mauvais choix pour discuter sans interrompre personne ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-23-166",
+"pack": "politesse",
+"type": "objet",
+"a": "Qu’est-ce que tu apporterais chez quelqu’un qui t’invite pour la première fois ?",
+"b": "Qu’est-ce que tu offrirais à un voisin qui vient de te rendre un gros service ?",
+"old_a": "Quel cadeau privilégierais-tu pour remercier un collègue ?",
+"old_b": "Quel cadeau serait ton dernier choix pour remercier un hôte de vacances ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-24-070",
+"pack": "soiree",
+"type": "activite",
+"a": "Quelle activité pourrait faire ressortir le mauvais perdant de ton groupe ?",
+"b": "Quelle activité pourrait transformer une soirée calme en débat interminable ?",
+"old_a": "Quelle activité te paraît particulièrement adaptée pour une soirée sans téléphone ?",
+"old_b": "Quelle activité conseillerais-tu à un ami pour une soirée improvisée ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-24-173",
+"pack": "soiree",
+"type": "lieu",
+"a": "Où irais-tu si tu voulais quitter une soirée sans que personne ne te retrouve ?",
+"b": "Où irais-tu pour passer un appel privé pendant une soirée ?",
+"old_a": "Quel endroit serait selon toi un mauvais choix pour une soirée dansante ?",
+"old_b": "Quel endroit te paraît particulièrement adapté pour une soirée tranquille ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-25-001",
+"pack": "psychologie-personnalite",
+"type": "reponse",
+"a": "Quel petit geste te fait immédiatement apprécier quelqu’un ?",
+"b": "Quel petit geste te touche particulièrement quand tu passes une mauvaise journée ?",
+"old_a": "Quel comportement te vient à l’esprit pour accueillir un inconnu ?",
+"old_b": "Quel comportement serait le plus mémorable pour se faire pardonner ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-25-093",
+"pack": "psychologie-personnalite",
+"type": "reponse",
+"a": "Quel comportement te fait perdre confiance en quelqu’un ?",
+"b": "Quel comportement te donne envie de prendre tes distances avec un ami ?",
+"old_a": "Quel comportement imagines-tu spontanément pour se faire pardonner ?",
+"old_b": "Quel comportement serait le plus mémorable pour surmonter un échec ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-25-120",
+"pack": "psychologie-personnalite",
+"type": "activite",
+"a": "Qu’est-ce que tu fais quand tu veux arrêter de penser à un problème ?",
+"b": "Qu’est-ce que tu fais quand tu as besoin de te retrouver seul ?",
+"old_a": "Quelle activité proposerais-tu en premier pour te concentrer ?",
+"old_b": "Quelle activité te paraît particulièrement adaptée pour retrouver confiance en toi ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-26-001",
+"pack": "mensonges-excuses",
+"type": "expression",
+"a": "Quelle excuse donnerais-tu si tu avais oublié de rendre un objet emprunté ?",
+"b": "Quelle excuse donnerais-tu si tu avais oublié de rapporter quelque chose qu’on t’avait demandé ?",
+"old_a": "Quel commentaire pourrait faire quelqu'un qui oublie d'acheter du pain ?",
+"old_b": "Que dirait quelqu'un qui casse un verre chez un ami pour s’expliquer ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-26-077",
+"pack": "mensonges-excuses",
+"type": "objet",
+"a": "Quel objet serait le plus difficile à expliquer si on le retrouvait dans ton sac après une soirée ?",
+"b": "Quel objet tu aurais du mal à justifier si tu l’avais emprunté sans prévenir ?",
+"old_a": "Quel objet conseillerais-tu à un ami pour raconter une mésaventure en voyage ?",
+"old_b": "Quel objet choisirais-tu pour raconter un oubli ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-26-091",
+"pack": "mensonges-excuses",
+"type": "expression",
+"a": "Quelle excuse donnerais-tu si tu avais oublié de souhaiter un anniversaire ?",
+"b": "Quelle excuse donnerais-tu si tu n’avais pas répondu à un message important depuis trois jours ?",
+"old_a": "Quel commentaire pourrait faire quelqu'un qui oublie de répondre à un message ?",
+"old_b": "Que dirait quelqu'un qui oublie son portefeuille pour s’expliquer ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-27-001",
+"pack": "imaginaire",
+"type": "lieu",
+"a": "Où aimerais-tu habiter avec tes meilleurs amis si vous partagiez les frais ?",
+"b": "Où aimerais-tu louer une maison pour fêter tes trente ans ?",
+"old_a": "Quel endroit proposerais-tu en premier pour vivre avec tes meilleurs amis ?",
+"old_b": "Quel endroit serait selon toi un mauvais choix pour te téléporter chaque matin ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-27-122",
+"pack": "imaginaire",
+"type": "reponse",
+"a": "Quel super-pouvoir utiliserais-tu pour gagner du temps tous les matins ?",
+"b": "Quel super-pouvoir te serait le plus utile quand tu pars en vacances ?",
+"old_a": "Quel super-pouvoir proposerais-tu en premier pour vivre en ville ?",
+"old_b": "Quel super-pouvoir serait selon toi un mauvais choix pour vivre dans le futur ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-27-173",
+"pack": "imaginaire",
+"type": "lieu",
+"a": "Où passerais-tu un mois si le logement était entièrement payé ?",
+"b": "Où irais-tu si tu devais couper avec les réseaux sociaux pendant un mois ?",
+"old_a": "Quel endroit te semble le meilleur choix pour passer une journée sans obligations ?",
+"old_b": "Quel endroit serait selon toi un mauvais choix pour passer un an sans avion ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-28-127",
+"pack": "ecrans",
+"type": "film",
+"a": "Quelle série t’a déjà fait sacrifier une nuit de sommeil ou pourrait le faire ?",
+"b": "Quelle série tu ne voudrais surtout pas qu’on te spoile ?",
+"old_a": "Quelle série te paraît particulièrement adaptée pour une soirée de suspense ?",
+"old_b": "Quelle série te vient spontanément à l’esprit pour une soirée de rire ?",
+"old_type": "film"
+},
+{
+"id": "HS10-28-185",
+"pack": "ecrans",
+"type": "personne",
+"a": "Quel artiste tu aurais du mal à supporter pendant un trajet en voiture de six heures ?",
+"b": "Quel artiste tu refuserais d’écouter en boucle pendant une fête ?",
+"old_a": "Quel artiste ou groupe serait ton dernier choix pour un concert privé ?",
+"old_b": "Quel artiste ou groupe te paraît particulièrement adapté pour un concert en famille ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-29-001",
+"pack": "gaming",
+"type": "reponse",
+"a": "Quel jeu vidéo tu ne voudrais pas affronter contre un ami très compétitif ?",
+"b": "Quel jeu vidéo a le plus de chances de provoquer une dispute entre amis ?",
+"old_a": "Quel jeu vidéo serait selon toi un mauvais choix pour jouer seul ?",
+"old_b": "Quel jeu vidéo choisirais-tu pour jouer en famille ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-29-047",
+"pack": "gaming",
+"type": "personne",
+"a": "Quel personnage de jeu vidéo tu inviterais dans ton équipe pour gagner une compétition ?",
+"b": "Quel personnage de jeu vidéo tu choisirais pour te sortir d’un mauvais pas ?",
+"old_a": "Quel personnage de jeu vidéo te paraît particulièrement adapté pour un jeu de plateforme ?",
+"old_b": "Quel personnage de jeu vidéo conseillerais-tu à un ami pour un jeu de course ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-29-140",
+"pack": "gaming",
+"type": "objet",
+"a": "Quel objet tu prêterais le moins volontiers à un ami pour jouer chez lui ?",
+"b": "Quel objet tu détesterais retrouver cassé après une soirée jeux vidéo ?",
+"old_a": "Quel accessoire gaming ou high-tech te semble le meilleur choix pour jouer en déplacement ?",
+"old_b": "Quel accessoire gaming ou high-tech serait selon toi un mauvais choix pour jouer confortablement ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-30-022",
+"pack": "sport",
+"type": "personne",
+"a": "Quel sportif célèbre tu voudrais avoir dans ton équipe pour un jeu de plage ?",
+"b": "Quel sportif célèbre tu voudrais comme partenaire pour une épreuve physique à la télé ?",
+"old_a": "Quel sportif te vient spontanément à l’esprit pour être ton entraîneur ?",
+"old_b": "Quel sportif te paraît particulièrement adapté pour un documentaire ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-30-115",
+"pack": "sport",
+"type": "objet",
+"a": "Quel équipement de sport tu trouves inutilement cher ?",
+"b": "Quel équipement de sport tu n’achèterais pas avant d’être sûr de continuer l’activité ?",
+"old_a": "Quel équipement sportif conseillerais-tu à un ami pour une activité de groupe ?",
+"old_b": "Quel équipement sportif proposerais-tu en premier pour une randonnée ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-31-029",
+"pack": "miroir",
+"type": "reponse",
+"a": "Quel aliment tu éviterais de manger avant un premier rendez-vous ?",
+"b": "Quel aliment tu éviterais de manger avant une première rencontre avec les beaux-parents ?",
+"old_a": "Quel aliment serait selon toi un mauvais choix pour un repas chez tes parents ?",
+"old_b": "Quel aliment serait selon toi un mauvais choix pour un repas chez tes grands-parents ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-31-086",
+"pack": "miroir",
+"type": "activite",
+"a": "Quelle activité tu annulerais si tu apprenais qu’il va faire très froid ?",
+"b": "Quelle activité tu annulerais si tu apprenais qu’il va pleuvoir toute la journée ?",
+"old_a": "Quelle activité serait selon toi un mauvais choix pour une journée de vacances au printemps ?",
+"old_b": "Quelle activité serait selon toi un mauvais choix pour une journée de vacances en hiver ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-32-082",
+"pack": "argent-shopping",
+"type": "marque",
+"a": "Quelle marque tu choisirais pour une voiture que tu comptes garder dix ans ?",
+"b": "Quelle marque tu choisirais pour une voiture que tu prêterais sans trop de stress ?",
+"old_a": "Quelle marque te semble le meilleur choix pour une voiture de sport ?",
+"old_b": "Quelle marque te paraît particulièrement adaptée pour une voiture de rêve ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-32-087",
+"pack": "argent-shopping",
+"type": "objet",
+"a": "Quel achat tu aurais du mal à justifier sur ton relevé bancaire ?",
+"b": "Quel achat tes proches te reprocheraient de faire alors que tu veux économiser ?",
+"old_a": "Quel achat te vient spontanément à l’esprit pour faire plaisir à tes parents ?",
+"old_b": "Quel achat serait selon toi un mauvais choix pour te faire plaisir après une promotion ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-33-034",
+"pack": "beaute-apparence",
+"type": "vetement",
+"a": "Quel vêtement tu ne voudrais pas porter pour rencontrer les parents de ton partenaire ?",
+"b": "Quel vêtement tu ne voudrais pas porter sur une photo professionnelle ?",
+"old_a": "Quel vêtement serait selon toi un mauvais choix pour une journée au bureau ?",
+"old_b": "Quel vêtement conseillerais-tu à un ami pour une journée à la plage ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-33-067",
+"pack": "beaute-apparence",
+"type": "reponse",
+"a": "Quel changement de coiffure tu regretterais dès le lendemain ?",
+"b": "Quelle coiffure tu n’oserais pas tenter avant un événement important ?",
+"old_a": "Quelle coiffure proposerais-tu en premier pour un look rétro ?",
+"old_b": "Quelle coiffure conseillerais-tu à un ami pour un changement de look ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-34-017",
+"pack": "mangas",
+"type": "film",
+"a": "Quel anime tu aimerais pouvoir redécouvrir sans connaître la fin ?",
+"b": "Quel anime tu serais capable de défendre pendant un débat entre fans ?",
+"old_a": "Quel anime te vient spontanément à l’esprit pour regarder une histoire émouvante ?",
+"old_b": "Quel anime privilégierais-tu pour regarder une histoire de rivalité ?",
+"old_type": "film"
+},
+{
+"id": "HS10-34-157",
+"pack": "mangas",
+"type": "personne",
+"a": "Quel personnage d’anime tu voudrais à tes côtés si tu avais une dispute avec un rival ?",
+"b": "Quel personnage d’anime tu appellerais si tu devais protéger tes amis ?",
+"old_a": "Quel personnage d’anime proposerais-tu en premier pour constituer une équipe de héros ?",
+"old_b": "Quel personnage d’anime te semble le meilleur choix pour être le capitaine d’une équipe ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-35-001",
+"pack": "technologie",
+"type": "reponse",
+"a": "Quelle fonctionnalité de ton téléphone tu utiliserais encore s’il n’avait plus Internet ?",
+"b": "Quelle fonctionnalité de ton téléphone tu utilises le plus quand tu pars en voyage ?",
+"old_a": "Quelle innovation technologique choisirais-tu pour améliorer la médecine ?",
+"old_b": "Quelle innovation technologique serait ton dernier choix pour faciliter la cuisine ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-35-175",
+"pack": "technologie",
+"type": "marque",
+"a": "Quelle marque de technologie tu recommanderais à quelqu’un qui casse tout ?",
+"b": "Quelle marque de technologie tu achèterais pour garder un appareil longtemps ?",
+"old_a": "Quelle marque de technologie te vient spontanément à l’esprit pour un téléviseur ?",
+"old_b": "Quelle marque de technologie serait selon toi un mauvais choix pour un clavier ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-35-187",
+"pack": "technologie",
+"type": "reponse",
+"a": "Quelle invention récente tu serais le moins prêt à abandonner ?",
+"b": "Quelle technologie tu voudrais voir arriver partout dans les transports ?",
+"old_a": "Quelle innovation technologique serait selon toi un mauvais choix pour améliorer la médecine ?",
+"old_b": "Quelle innovation technologique te paraît particulièrement adaptée pour améliorer les jeux vidéo ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-36-001",
+"pack": "ia",
+"type": "metier",
+"a": "Quel métier tu aimerais essayer une journée avec une IA qui t’assiste ?",
+"b": "Quel métier te paraît difficile à exercer sans outils numériques aujourd’hui ?",
+"old_a": "Quel métier serait selon toi un mauvais choix pour utiliser la synthèse de documents ?",
+"old_b": "Quel métier te semble le meilleur choix pour utiliser l'IA afin de gagner du temps ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-36-063",
+"pack": "ia",
+"type": "metier",
+"a": "Quel métier garderait selon toi le plus besoin du contact humain malgré l’IA ?",
+"b": "Quel métier tu ne voudrais pas voir exercé uniquement par un robot ?",
+"old_a": "Quel métier te semble le meilleur choix pour utiliser la traduction automatique ?",
+"old_b": "Quel métier te vient spontanément à l’esprit pour utiliser la synthèse de documents ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-36-170",
+"pack": "ia",
+"type": "reponse",
+"a": "Quelle tâche du quotidien tu confierais volontiers à une IA ?",
+"b": "Quelle tâche tu accepterais de ne plus jamais faire toi-même ?",
+"old_a": "Quel outil ou type d'IA proposerais-tu en premier pour créer de la musique ?",
+"old_b": "Quel outil ou type d'IA choisirais-tu pour créer un logo ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-37-015",
+"pack": "football",
+"type": "reponse",
+"a": "Quel club de football tu irais voir à l’extérieur même si tu n’es pas supporter ?",
+"b": "Quel club de football tu choisirais pour découvrir l’ambiance d’un grand match ?",
+"old_a": "Quel club de football privilégierais-tu pour un abonnement au stade ?",
+"old_b": "Quel club de football te semble le meilleur choix pour une visite de stade ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-37-132",
+"pack": "football",
+"type": "personne",
+"a": "Quel footballeur tu voudrais dans ton équipe pour tirer un penalty décisif ?",
+"b": "Quel footballeur tu choisirais pour jouer une finale avec ton équipe ?",
+"old_a": "Quel joueur a le plus marqué l’histoire de la sélection argentine selon toi ?",
+"old_b": "Quel joueur de la sélection allemande a le plus de talent selon toi ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-38-085",
+"pack": "basket",
+"type": "reponse",
+"a": "Quelle équipe NBA choisirais-tu pour décorer ta chambre avec ses couleurs ?",
+"b": "Quelle équipe NBA aimerais-tu voir remporter une finale en direct ?",
+"old_a": "Quelle équipe de basket te paraît particulièrement adaptée pour un jeu vidéo de basket ?",
+"old_b": "Quelle équipe de basket te vient spontanément à l’esprit pour un maillot vintage ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-38-096",
+"pack": "basket",
+"type": "objet",
+"a": "Quel objet tu oublierais le moins volontiers avant un match de basket ?",
+"b": "Quel objet tu refuserais de prêter juste avant un entraînement de basket ?",
+"old_a": "Quel équipement de basket éviterais-tu pour un entraînement en été ?",
+"old_b": "Quel équipement de basket te paraît particulièrement adapté pour un entraînement de tirs ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-39-134",
+"pack": "tennis",
+"type": "objet",
+"a": "Quel équipement tu n’emprunterais jamais à un autre joueur de tennis ?",
+"b": "Quel équipement tu prendrais en double avant un tournoi de tennis ?",
+"old_a": "Quel équipement de tennis serait selon toi un mauvais choix pour une séance en salle ?",
+"old_b": "Quel équipement de tennis te vient spontanément à l’esprit pour une séance avec un ami ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-39-146",
+"pack": "tennis",
+"type": "reponse",
+"a": "Quel tournoi de tennis irais-tu voir avec un ami qui ne connaît rien au tennis ?",
+"b": "Quel tournoi de tennis tu choisirais pour fêter une occasion spéciale à l’étranger ?",
+"old_a": "Quel tournoi de tennis serait selon toi un mauvais choix pour voir du tennis sur gazon ?",
+"old_b": "Quel tournoi de tennis te paraît particulièrement adapté pour voir une ambiance incroyable ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-40-133",
+"pack": "formule1",
+"type": "reponse",
+"a": "Quelle écurie de F1 choisirais-tu pour porter sa tenue lors d’une soirée déguisée ?",
+"b": "Quelle écurie de F1 aimerais-tu voir gagner après plusieurs saisons difficiles ?",
+"old_a": "Quelle écurie de F1 proposerais-tu en premier pour un jeu vidéo de F1 ?",
+"old_b": "Quelle écurie de F1 privilégierais-tu pour un documentaire ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-40-183",
+"pack": "formule1",
+"type": "personne",
+"a": "Quel pilote de F1 tu choisirais pour te donner un cours de conduite sur circuit ?",
+"b": "Quel pilote de F1 tu voudrais voir partir en dernière position pour remonter le classement ?",
+"old_a": "Qui est le pilote le plus emblématique du championnat du monde de F1 selon toi ?",
+"old_b": "Quel pilote de F1 est le meilleur champion du monde à tes yeux ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-41-155",
+"pack": "musculation",
+"type": "reponse",
+"a": "Quel exercice de musculation tu serais content de voir disparaître de ton programme ?",
+"b": "Quel exercice de musculation te fait redouter la séance du lendemain ?",
+"old_a": "Quel exercice de musculation te semble le meilleur choix pour une séance à domicile ?",
+"old_b": "Quel exercice de musculation serait selon toi un mauvais choix pour une séance avec un ami ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-41-178",
+"pack": "musculation",
+"type": "activite",
+"a": "Quelle activité sportive te semblerait la plus difficile après une longue pause ?",
+"b": "Quelle activité sportive te ferait transpirer le plus rapidement ?",
+"old_a": "Quelle activité physique proposerais-tu en premier pour compléter la musculation ?",
+"old_b": "Quelle activité physique te semble le meilleur choix pour une activité de groupe ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-42-080",
+"pack": "luxe",
+"type": "marque",
+"a": "Quelle marque de luxe tu choisirais si tu ne pouvais garder qu’un seul article à vie ?",
+"b": "Quelle marque de luxe tu accepterais d’acheter d’occasion plutôt que neuve ?",
+"old_a": "Quelle maison ou marque de luxe proposerais-tu en premier pour une tenue de gala ?",
+"old_b": "Quelle maison ou marque de luxe te vient spontanément à l’esprit pour une tenue de soirée ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-42-146",
+"pack": "luxe",
+"type": "reponse",
+"a": "Quel service d’un hôtel de luxe tu utiliserais tous les jours si c’était inclus ?",
+"b": "Quel service tu aimerais retrouver chez toi après une journée épuisante ?",
+"old_a": "Quel service haut de gamme te paraît particulièrement adapté pour une journée dans un palace ?",
+"old_b": "Quel service haut de gamme serait selon toi un mauvais choix pour un mariage ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-43-063",
+"pack": "millionnaire",
+"type": "metier",
+"a": "Quel métier tu choisirais si le salaire était identique pour tout le monde ?",
+"b": "Quel métier tu exercerais même si tu n’avais plus besoin de travailler ?",
+"old_a": "Quel métier serait selon toi un mauvais choix pour travailler avec des animaux ?",
+"old_b": "Quel métier te paraît particulièrement adapté pour travailler une journée par semaine ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-43-142",
+"pack": "millionnaire",
+"type": "lieu",
+"a": "Dans quel pays tu achèterais une résidence secondaire si tu gagnais au loto ?",
+"b": "Dans quel pays tu passerais tous tes hivers si tu pouvais te le permettre ?",
+"old_a": "Quel pays ou quelle destination te paraît particulièrement adapté pour acheter une villa ?",
+"old_b": "Quel pays ou quelle destination conseillerais-tu à un ami pour faire un investissement immobilier ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-44-001",
+"pack": "business",
+"type": "reponse",
+"a": "Quel produit banal tu serais étonné de voir vendu dans une boutique de luxe ?",
+"b": "Quel produit banal tu ne paierais jamais plus de 50 €, même en édition limitée ?",
+"old_a": "Quel produit ou service serait selon toi un mauvais choix pour une activité saisonnière ?",
+"old_b": "Quel produit ou service serait ton dernier choix pour une marque premium ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-44-025",
+"pack": "business",
+"type": "reponse",
+"a": "Quel petit commerce tu aimerais voir rouvrir dans ton quartier ?",
+"b": "Quel petit commerce tu serais fier de gérer avec un ami ?",
+"old_a": "Quel secteur d'activité te paraît particulièrement adapté pour créer une entreprise écologique ?",
+"old_b": "Quel secteur d'activité proposerais-tu en premier pour créer une entreprise avec peu de stock ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-44-054",
+"pack": "business",
+"type": "expression",
+"a": "Que dirais-tu à un client qui te demande une énorme réduction ?",
+"b": "Que dirais-tu à un ami qui te demande de lui vendre quelque chose à perte ?",
+"old_a": "Que dirait un vendeur qui présente une nouveauté pour s’expliquer ?",
+"old_b": "Quelle remarque pourrait-on entendre de la part d’un vendeur qui relance un prospect ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-45-043",
+"pack": "mode",
+"type": "marque",
+"a": "Quelle marque de vêtements tu trouves trop chère depuis quelques années ?",
+"b": "Quelle marque de vêtements tu n’achètes presque jamais sans promotion ?",
+"old_a": "Quelle marque de mode proposerais-tu en premier pour une tenue minimaliste ?",
+"old_b": "Quelle marque de mode privilégierais-tu pour une tenue streetwear ?",
+"old_type": "marque"
+},
+{
+"id": "HS10-45-162",
+"pack": "mode",
+"type": "vetement",
+"a": "Quel accessoire pourrait ruiner une tenue pourtant bien choisie ?",
+"b": "Quel accessoire tu enlèverais en premier avant une photo de groupe ?",
+"old_a": "Quel accessoire de mode te vient spontanément à l’esprit pour une tenue minimaliste ?",
+"old_b": "Quel accessoire de mode serait selon toi un mauvais choix pour une tenue d'automne ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-46-001",
+"pack": "inacceptable",
+"type": "objet",
+"a": "Quel objet tu trouverais déplacé de sortir pendant un mariage ?",
+"b": "Quel objet tu trouverais déplacé de sortir pendant une réunion importante ?",
+"old_a": "Quel objet te viendrait en premier à l’esprit si on te demandait d’éviter de porter à une cérémonie ?",
+"old_b": "Quel objet conseillerais-tu de ne pas oublier chez un ami ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-46-014",
+"pack": "inacceptable",
+"type": "reponse",
+"a": "Quel comportement pourrait te faire quitter un restaurant avant la fin du repas ?",
+"b": "Quel comportement pourrait te faire écourter un rendez-vous amoureux ?",
+"old_a": "Quel comportement imagines-tu spontanément pour embarrasser tes amis au restaurant ?",
+"old_b": "Quel comportement serait le plus mémorable pour ruiner un premier rendez-vous ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-46-138",
+"pack": "inacceptable",
+"type": "lieu",
+"a": "Où serait-il le plus gênant de recevoir un appel sur haut-parleur ?",
+"b": "Où serait-il le plus gênant de voir quelqu’un commencer à se disputer ?",
+"old_a": "Quel endroit serait selon toi un mauvais choix pour faire un compliment ?",
+"old_b": "Quel endroit te vient spontanément à l’esprit pour raconter une anecdote gênante ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-47-001",
+"pack": "quel-prix",
+"type": "prix",
+"a": "Combien faudrait-il te payer pour prendre un train de nuit sans couchette ?",
+"b": "Combien faudrait-il te payer pour passer douze heures à attendre dans un aéroport ?",
+"old_a": "Quel montant te semblerait raisonnable pour acheter une niche ?",
+"old_b": "Quel prix maximum mettrais-tu pour faire un saut en parachute ?",
+"old_type": "prix"
+},
+{
+"id": "HS10-47-163",
+"pack": "quel-prix",
+"type": "prix",
+"a": "Combien paierais-tu au maximum pour éviter deux heures de file d’attente ?",
+"b": "Combien paierais-tu au maximum pour ne pas avoir à porter tes bagages pendant un trajet ?",
+"old_a": "Quelle somme serais-tu prêt à débourser pour acheter un jeu en édition collector ?",
+"old_b": "Quel budget serais-tu prêt à consacrer à l’idée de prendre une place de cinéma pour un film d'horreur ?",
+"old_type": "prix"
+},
+{
+"id": "HS10-48-001",
+"pack": "annulation",
+"type": "reponse",
+"a": "Quel plat pourrait te faire changer d’avis sur un restaurant que tu pensais détester ?",
+"b": "Quel plat te ferait accepter une invitation alors que tu n’avais pas envie de sortir ?",
+"old_a": "Quel aliment choisirais-tu pour un repas de fête ?",
+"old_b": "Quel aliment proposerais-tu en premier pour un menu sans viande ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-48-002",
+"pack": "annulation",
+"type": "reponse",
+"a": "Quel comportement banal devrait selon toi être beaucoup moins accepté en public ?",
+"b": "Quel comportement banal te ferait hésiter à inviter une personne une seconde fois ?",
+"old_a": "Quel comportement serait le plus mémorable pour créer un débat sur la politesse ?",
+"old_b": "Quel comportement pourrait te faire réagir pour provoquer une réaction sur Internet ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-48-146",
+"pack": "annulation",
+"type": "film",
+"a": "Quel film tout le monde adore mais que tu ne conseillerais pas à tes amis ?",
+"b": "Quel film tu as trouvé tellement long que tu aurais préféré ne pas le finir ?",
+"old_a": "Quel film ou quelle série te semble le meilleur choix pour une sélection de films populaires ?",
+"old_b": "Quel film ou quelle série serait selon toi un mauvais choix pour discuter des films à voir une fois ?",
+"old_type": "film"
+},
+{
+"id": "HS10-49-001",
+"pack": "qui-piece",
+"type": "personne",
+"a": "Qui dans le groupe serait le plus convaincant pour obtenir un remboursement ?",
+"b": "Qui dans le groupe serait le plus susceptible de négocier le prix d’un souvenir en vacances ?",
+"old_a": "Qui autour de la table serait le meilleur partenaire de quiz ?",
+"old_b": "Qui dans le groupe serait le meilleur négociateur ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-49-033",
+"pack": "qui-piece",
+"type": "personne",
+"a": "Qui dans le groupe serait le plus susceptible de rater son vol alors qu’il est déjà à l’aéroport ?",
+"b": "Qui dans le groupe serait le plus susceptible d’oublier où il a garé sa voiture ?",
+"old_a": "Qui dans le groupe serait le plus doué pour choisir une playlist ?",
+"old_b": "Avec qui dans le groupe aimerais-tu choisir une playlist ?",
+"old_type": "personne"
+},
+{
+"id": "HS10-50-001",
+"pack": "mauvaise-reponse",
+"type": "reponse",
+"a": "Quel ingrédient serait le plus scandaleux dans un gâteau d’anniversaire ?",
+"b": "Quel ingrédient serait le plus scandaleux dans une glace ?",
+"old_a": "Quel aliment serait complètement inadapté pour un buffet ?",
+"old_b": "Quel aliment serait le pire choix pour un plat de pâtes ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-50-077",
+"pack": "mauvaise-reponse",
+"type": "objet",
+"a": "Quel objet serait le pire cadeau à offrir à quelqu’un qui déménage ?",
+"b": "Quel objet serait le pire choix à emporter dans un train bondé ?",
+"old_a": "Quel objet proposerais-tu si tu voulais volontairement donner un mauvais conseil pour un pique-nique ?",
+"old_b": "Quel cadeau proposerais-tu si tu voulais volontairement donner un mauvais conseil pour un photographe ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-50-080",
+"pack": "mauvaise-reponse",
+"type": "metier",
+"a": "Quel métier serait un cauchemar pour quelqu’un qui déteste être interrompu ?",
+"b": "Quel métier serait un cauchemar pour quelqu’un qui perd vite patience ?",
+"old_a": "Quel métier serait le pire choix pour quelqu’un qui ne sait pas dessiner ?",
+"old_b": "Quel métier ne recommanderais-tu surtout pas pour quelqu’un qui ne sait pas chanter ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-51-001",
+"pack": "hors-contexte",
+"type": "expression",
+"a": "Que dirait un coiffeur qui découvre que tu as raté ta coupe toi-même ?",
+"b": "Que dirait un garagiste qui découvre que tu as essayé de réparer ta voiture toi-même ?",
+"old_a": "Quelle phrase serait typique d’un dentiste qui commence une consultation ?",
+"old_b": "Que dirait un invité qui remercie son hôte pour s’expliquer ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-51-200",
+"pack": "hors-contexte",
+"type": "expression",
+"a": "Que dirais-tu si un vendeur te faisait essayer un vêtement beaucoup trop petit ?",
+"b": "Que dirais-tu si un ami te faisait goûter un plat beaucoup trop épicé ?",
+"old_a": "Que dirait un client qui goûte un dessert pour s’expliquer ?",
+"old_b": "Quelle réplique pourrait sortir spontanément de la bouche d’un client qui essaie des chaussures ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-52-001",
+"pack": "experiences",
+"type": "lieu",
+"a": "Quel endroit te donnerait envie de fêter une réussite même si tu y allais seul ?",
+"b": "Quel endroit choisirais-tu pour inviter quelqu’un qui traverse une mauvaise période ?",
+"old_a": "Quel endroit conseillerais-tu à un ami pour un repas mémorable ?",
+"old_b": "Quel endroit te semble le meilleur choix pour une excursion entre amis ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-52-078",
+"pack": "experiences",
+"type": "lieu",
+"a": "Où n’oserais-tu pas aller seul pour la première fois ?",
+"b": "Où aurais-tu le plus besoin d’être accompagné pour te sentir rassuré ?",
+"old_a": "Quel endroit te paraît particulièrement adapté pour une activité sportive ?",
+"old_b": "Quel endroit te vient spontanément à l’esprit pour une activité qui fait peur ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-52-149",
+"pack": "experiences",
+"type": "reponse",
+"a": "Qu’est-ce qui pourrait te faire regretter d’avoir payé une place pour un concert ?",
+"b": "Qu’est-ce qui pourrait te faire regretter d’avoir réservé un restaurant à l’avance ?",
+"old_a": "Quel critère serait selon toi un mauvais choix pour recommander un concert ?",
+"old_b": "Quel critère te semble le meilleur choix pour recommander un restaurant ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-53-001",
+"pack": "societe",
+"type": "prix",
+"a": "Combien serais-tu prêt à payer par mois pour bénéficier de transports illimités dans ta ville ?",
+"b": "Combien serais-tu prêt à payer par mois pour avoir accès à toutes les plateformes de streaming ?",
+"old_a": "Quelle somme serais-tu prêt à débourser pour prendre un abonnement annuel aux transports ?",
+"old_b": "Quel montant te semblerait raisonnable pour acheter un abonnement à un média ?",
+"old_type": "prix"
+},
+{
+"id": "HS10-53-004",
+"pack": "societe",
+"type": "reponse",
+"a": "Quelle dépense publique te semblerait prioritaire si tu étais maire ?",
+"b": "Quel service manque le plus dans ta ville ou ton quartier ?",
+"old_a": "Quel sujet de société serait ton dernier choix pour un documentaire ?",
+"old_b": "Quel sujet de société proposerais-tu en premier pour une discussion dans une association ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-53-131",
+"pack": "societe",
+"type": "metier",
+"a": "Quel métier mériterait selon toi d’être beaucoup mieux payé ?",
+"b": "Quel métier devrait selon toi être davantage respecté par le public ?",
+"old_a": "Quel métier serait selon toi un mauvais choix pour améliorer la santé ?",
+"old_b": "Quel métier proposerais-tu en premier pour créer des emplois ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-54-001",
+"pack": "rencontres",
+"type": "expression",
+"a": "Que dirais-tu à quelqu’un qui vient de s’asseoir à côté de toi dans un train vide ?",
+"b": "Que dirais-tu à quelqu’un qui vient de te reconnaître alors que tu ne te souviens pas de lui ?",
+"old_a": "Quelle phrase serait typique d’un voisin que tu rencontres pour la première fois ?",
+"old_b": "Quelle phrase imagines-tu dans la bouche d’un ami qui te présente quelqu'un ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-54-132",
+"pack": "rencontres",
+"type": "activite",
+"a": "Quelle activité tu éviterais avec quelqu’un que tu connais à peine ?",
+"b": "Quelle activité te mettrait mal à l’aise lors d’une sortie avec tes beaux-parents ?",
+"old_a": "Quelle activité te paraît particulièrement adaptée pour une première sortie avec des collègues ?",
+"old_b": "Quelle activité serait selon toi un mauvais choix pour une sortie avec des amis d'amis ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-54-162",
+"pack": "rencontres",
+"type": "lieu",
+"a": "Où serait-il le plus naturel de commencer une discussion avec un inconnu ?",
+"b": "Où pourrais-tu sympathiser avec quelqu’un pendant une longue attente ?",
+"old_a": "Quel endroit serait selon toi un mauvais choix pour un échange linguistique ?",
+"old_b": "Quel endroit te paraît particulièrement adapté pour discuter avec un inconnu ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-55-001",
+"pack": "infractions",
+"type": "objet",
+"a": "Quel objet tu ne voudrais surtout pas laisser sans surveillance sur une terrasse ?",
+"b": "Quel objet tu ne laisserais jamais dans un vestiaire sans casier fermé ?",
+"old_a": "Quel objet faudrait-il absolument ne pas laisser dans un ascenseur ?",
+"old_b": "Quel objet est-il préférable de ne pas prendre à la bibliothèque sans l'enregistrer ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-55-066",
+"pack": "infractions",
+"type": "reponse",
+"a": "Quel comportement d’un voisin te donnerait envie de te plaindre ?",
+"b": "Quel comportement te donnerait envie de demander à quelqu’un de respecter les lieux publics ?",
+"old_a": "Quel comportement imagines-tu spontanément pour être mal vu dans une résidence ?",
+"old_b": "Quel comportement serait le plus mémorable pour être mal vu sur une piste cyclable ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-55-188",
+"pack": "infractions",
+"type": "objet",
+"a": "Quel objet oublié dans un espace public pourrait te coûter le plus cher ?",
+"b": "Quel objet tu serais le plus stressé de voir quelqu’un ramasser à ta place ?",
+"old_a": "Quel objet te viendrait en premier à l’esprit si on te demandait de ne pas oublier dans une salle de sport ?",
+"old_b": "Quel objet te semble le plus important de ne pas laisser sur un trottoir ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-56-001",
+"pack": "boulot",
+"type": "expression",
+"a": "Que dirais-tu à un collègue qui te laisse finir son travail à la dernière minute ?",
+"b": "Que dirais-tu à un collègue qui te demande un service alors que tu allais partir ?",
+"old_a": "Que dirait probablement un collègue qui quitte l'entreprise ?",
+"old_b": "Quelle phrase serait typique d’un collègue qui demande de l'aide ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-56-030",
+"pack": "boulot",
+"type": "objet",
+"a": "Quel objet personnel te manquerait le plus si tu devais passer une journée entière au bureau sans lui ?",
+"b": "Quel objet tu emprunterais en premier à un collègue si tu avais oublié ton sac ?",
+"old_a": "Quel objet conseillerais-tu à un ami pour un poste de travail debout ?",
+"old_b": "Quel objet te semble le meilleur choix pour un premier jour de travail ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-56-138",
+"pack": "boulot",
+"type": "metier",
+"a": "Quel métier tu ne voudrais jamais exercer en étant en télétravail toute la journée ?",
+"b": "Quel métier te semblerait horrible si tu n’avais aucun contact avec tes collègues ?",
+"old_a": "Quel métier te vient spontanément à l’esprit pour quelqu'un qui aime les chiffres ?",
+"old_b": "Quel métier proposerais-tu en premier pour une personne qui aime la technologie ?",
+"old_type": "metier"
+},
+{
+"id": "HS10-57-001",
+"pack": "maison",
+"type": "expression",
+"a": "Que dirais-tu en découvrant le montant d’une réparation inattendue ?",
+"b": "Que dirais-tu en découvrant qu’un abonnement t’a prélevé beaucoup plus que prévu ?",
+"old_a": "Quelle phrase serait typique d’un adulte qui reçoit une facture inattendue ?",
+"old_b": "Quel commentaire pourrait faire un conducteur qui tombe en panne ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-57-038",
+"pack": "maison",
+"type": "expression",
+"a": "Que dirais-tu à ton propriétaire si tu découvrais une fuite dans ton appartement ?",
+"b": "Que dirais-tu à un artisan si tu découvrais un problème juste après ses travaux ?",
+"old_a": "Quelle remarque pourrait-on entendre de la part d’un locataire qui rend son logement ?",
+"old_b": "Que dirait un locataire qui appelle son propriétaire pour s’expliquer ?",
+"old_type": "expression"
+},
+{
+"id": "HS10-57-080",
+"pack": "maison",
+"type": "lieu",
+"a": "Où irais-tu pour échapper au bruit de tes voisins pendant quelques heures ?",
+"b": "Où irais-tu pour récupérer après une semaine de travail particulièrement fatigante ?",
+"old_a": "Quel endroit te semble le meilleur choix pour prendre une année sabbatique ?",
+"old_b": "Quel endroit serait selon toi un mauvais choix pour prendre une pause après le travail ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-58-001",
+"pack": "amour-couple",
+"type": "prix",
+"a": "Combien tu dépenserais au maximum pour surprendre ton partenaire un week-end ?",
+"b": "Combien tu dépenserais au maximum pour organiser une fête surprise à un ami proche ?",
+"old_a": "À partir de quel montant trouverais-tu excessif d’acheter un cadeau d'anniversaire de couple ?",
+"old_b": "Quel montant te semblerait raisonnable pour réserver une nuit d'hôtel à deux ?",
+"old_type": "prix"
+},
+{
+"id": "HS10-58-054",
+"pack": "amour-couple",
+"type": "activite",
+"a": "Quelle activité tu aurais du mal à accepter si ton partenaire la faisait sans toi ?",
+"b": "Quelle activité tu serais déçu de voir tes amis organiser sans t’inviter ?",
+"old_a": "Quelle activité serait selon toi un mauvais choix pour une soirée sans écran ?",
+"old_b": "Quelle activité te paraît particulièrement adaptée pour une soirée en amoureux ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-58-147",
+"pack": "amour-couple",
+"type": "lieu",
+"a": "Quel endroit serait le plus gênant pour annoncer à ton partenaire que tu veux prendre une pause ?",
+"b": "Quel endroit serait le plus gênant pour apprendre que ton partenaire t’a menti ?",
+"old_a": "Quel endroit proposerais-tu en premier pour une soirée cinéma ?",
+"old_b": "Quel endroit serait ton dernier choix pour une soirée romantique ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-59-001",
+"pack": "spicy",
+"type": "lieu",
+"a": "Dans quel endroit tu trouverais le plus difficile de flirter discrètement ?",
+"b": "Dans quel endroit tu serais le plus gêné de croiser un ancien flirt ?",
+"old_a": "Quel endroit te semble le meilleur choix pour un dîner de séduction ?",
+"old_b": "Quel endroit privilégierais-tu pour une soirée à la lumière des bougies ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-59-044",
+"pack": "spicy",
+"type": "lieu",
+"a": "Où tu n’oserais pas embrasser quelqu’un pour la première fois ?",
+"b": "Où tu n’oserais pas faire une déclaration romantique ?",
+"old_a": "Quel endroit proposerais-tu en premier pour une soirée dansante ?",
+"old_b": "Quel endroit serait selon toi un mauvais choix pour une soirée à la lumière des bougies ?",
+"old_type": "lieu"
+},
+{
+"id": "HS10-59-095",
+"pack": "spicy",
+"type": "vetement",
+"a": "Quel vêtement pourrait te faire craquer dès un premier rendez-vous ?",
+"b": "Quel vêtement pourrait te faire remarquer quelqu’un dans une soirée bondée ?",
+"old_a": "Quel vêtement ou accessoire proposerais-tu en premier pour un rendez-vous de séduction ?",
+"old_b": "Quel vêtement ou accessoire choisirais-tu pour un rendez-vous improvisé ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-60-001",
+"pack": "halloween",
+"type": "film",
+"a": "Quel film d’horreur tu choisirais pour faire sursauter tout un groupe d’amis ?",
+"b": "Quel film d’horreur tu serais capable de revoir même en connaissant tous les jumpscares ?",
+"old_a": "Quel film d'horreur ou d'Halloween proposerais-tu en premier pour une soirée déguisée ?",
+"old_b": "Quel film d'horreur ou d'Halloween privilégierais-tu pour un marathon cinéma ?",
+"old_type": "film"
+},
+{
+"id": "HS10-60-058",
+"pack": "halloween",
+"type": "reponse",
+"a": "Quelle gourmandise tu garderais pour toi en triant un sac de bonbons d’Halloween ?",
+"b": "Quelle gourmandise tu achèterais pour regarder un film tard le soir ?",
+"old_a": "Quelle gourmandise conseillerais-tu à un ami pour un buffet d'Halloween ?",
+"old_b": "Quelle gourmandise te vient spontanément à l’esprit pour un film d'horreur ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-60-133",
+"pack": "halloween",
+"type": "film",
+"a": "Quel film d’horreur tu n’oserais pas regarder dans une maison vide ?",
+"b": "Quel film d’horreur tu déconseillerais à quelqu’un qui fait facilement des cauchemars ?",
+"old_a": "Quel film d'horreur ou d'Halloween te vient spontanément à l’esprit pour un film de monstres ?",
+"old_b": "Quel film d'horreur ou d'Halloween te semble le meilleur choix pour une première expérience de film d'horreur ?",
+"old_type": "film"
+},
+{
+"id": "HS10-61-106",
+"pack": "noel",
+"type": "film",
+"a": "Quel film de Noël tu regardes même si tu connais toutes les répliques ?",
+"b": "Quel film tu lancerais pour retrouver l’ambiance de Noël en plein mois de juillet ?",
+"old_a": "Quel film de Noël ou familial conseillerais-tu à un ami pour une soirée à la montagne ?",
+"old_b": "Quel film de Noël ou familial serait ton dernier choix pour un film drôle de fin d'année ?",
+"old_type": "film"
+},
+{
+"id": "HS10-61-184",
+"pack": "noel",
+"type": "reponse",
+"a": "Quel plat tu serais le plus déçu de ne pas retrouver sur la table à Noël ?",
+"b": "Quel plat tu voudrais pouvoir manger toute l’année sans attendre les fêtes ?",
+"old_a": "Quel plat ou dessert te vient spontanément à l’esprit pour un dîner de Noël végétarien ?",
+"old_b": "Quel plat ou dessert serait selon toi un mauvais choix pour le réveillon de Noël ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-62-134",
+"pack": "ete",
+"type": "activite",
+"a": "Quelle activité tu refuserais de faire en plein soleil à 14 heures ?",
+"b": "Quelle activité tu éviterais après avoir attrapé un gros coup de soleil ?",
+"old_a": "Quelle activité conseillerais-tu à un ami pour une journée de plage ?",
+"old_b": "Quelle activité te paraît particulièrement adaptée pour une journée à la montagne ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-62-197",
+"pack": "ete",
+"type": "reponse",
+"a": "Quel aliment est une mauvaise idée à emporter à la plage en pleine canicule ?",
+"b": "Quel aliment tu ne laisserais pas traîner dans une voiture en été ?",
+"old_a": "Quel aliment ou plat proposerais-tu en premier pour une soirée camping ?",
+"old_b": "Quel aliment ou plat serait selon toi un mauvais choix pour une soirée avec des amis ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-63-184",
+"pack": "rentree",
+"type": "vetement",
+"a": "Quel vêtement tu regrettes souvent de ne pas avoir pris quand tu pars le matin en septembre ?",
+"b": "Quel vêtement tu emprunterais à un ami si le temps se dégradait pendant une sortie ?",
+"old_a": "Quel vêtement te vient spontanément à l’esprit pour une journée de septembre ?",
+"old_b": "Quel vêtement te paraît particulièrement adapté pour une journée de pluie ?",
+"old_type": "vetement"
+},
+{
+"id": "HS10-63-197",
+"pack": "rentree",
+"type": "objet",
+"a": "Quel objet tu rachètes presque chaque année alors que tu en as déjà un chez toi ?",
+"b": "Quel objet tu cherches toujours à la dernière minute avant la rentrée ?",
+"old_a": "Quel objet te paraît particulièrement adapté pour une rentrée sportive ?",
+"old_b": "Quel objet te vient spontanément à l’esprit pour une rentrée scolaire ?",
+"old_type": "objet"
+},
+{
+"id": "HS10-64-001",
+"pack": "vacances",
+"type": "activite",
+"a": "Quelle activité pourrait te faire sortir de ton lit à 7 h pendant les vacances ?",
+"b": "Quelle activité accepterais-tu de faire même si personne ne voulait venir avec toi ?",
+"old_a": "Quelle activité conseillerais-tu à un ami pour une journée de soleil en mars ?",
+"old_b": "Quelle activité choisirais-tu pour un week-end à la campagne ?",
+"old_type": "activite"
+},
+{
+"id": "HS10-64-067",
+"pack": "vacances",
+"type": "reponse",
+"a": "Quel aliment tu achèterais en souvenir après un voyage ?",
+"b": "Quel aliment tu aimerais trouver en dégustation gratuite sur un marché de vacances ?",
+"old_a": "Quel plat ou aliment conseillerais-tu à un ami pour un dessert de Pâques ?",
+"old_b": "Quel plat ou aliment te vient spontanément à l’esprit pour un repas de Pâques ?",
+"old_type": "reponse"
+},
+{
+"id": "HS10-64-162",
+"pack": "vacances",
+"type": "lieu",
+"a": "Quel endroit tu choisirais pour des vacances où tu veux vraiment te reposer ?",
+"b": "Quel endroit tu choisirais pour partir quelques jours avec quelqu’un qui déteste la foule ?",
+"old_a": "Quel endroit te vient spontanément à l’esprit pour un séjour en amoureux ?",
+"old_b": "Quel endroit te paraît particulièrement adapté pour un séjour à la montagne ?",
+"old_type": "lieu"
+},
+{
+"id": "classique-617",
+"pack": "classique",
+"type": "lieu",
+"a": "Où achèterais-tu un cadeau si tu n’avais que dix minutes devant toi ?",
+"b": "Où irais-tu si tu venais de casser un objet chez quelqu’un et voulais le remplacer rapidement ?",
+"old_a": "Où irais-tu pour acheter un oreiller de qualité ?",
+"old_b": "Où irais-tu pour acheter une bonne poêle ?",
+"old_type": "lieu"
+},
+{
+"id": "classique-654",
+"pack": "classique",
+"type": "prix",
+"a": "À partir de quel prix une coupe de cheveux te paraît-elle abusée ?",
+"b": "À partir de quel prix une place de concert te paraît-elle abusée ?",
+"old_a": "Au-delà de quel prix hésiterais-tu à acheter un oreiller de qualité ?",
+"old_b": "Au-delà de quel prix hésiterais-tu à acheter une bonne poêle ?",
+"old_type": "prix"
+},
+{
+"id": "classique-721",
+"pack": "classique",
+"type": "expression",
+"a": "Que dirais-tu à un ami qui t’annonce qu’il a invité quelqu’un que tu n’aimes pas ?",
+"b": "Que dirais-tu à un ami qui t’annonce qu’il a changé tous vos plans sans te demander ?",
+"old_a": "Quelle serait ta première réaction si un ami te prête quelque chose de fragile ?",
+"old_b": "Quelle serait ta première réaction si tu reçois une invitation de dernière minute ?",
+"old_type": "expression"
+}
+]
