@@ -1,0 +1,404 @@
+@nb
+1101|Alle velger sine mistenkte (opptil {max}) eller «Ingen inntrenger». Enhver spiller som pekes ut av mer enn halvparten av dem som stemmer, blir anklaget.
+1102|Alle velger sine mistenkte (opptil {max}). Enhver spiller som pekes ut av mer enn halvparten av dem som stemmer, blir anklaget.
+1103|«Ingen inntrenger» er ikke mulig i dette spillet.
+1104|Velg mistenkte ELLER «Ingen inntrenger», ikke begge deler.
+1105|En spiller er valgt to ganger.
+1106|Ukjent spiller.
+1107|Du må velge nøyaktig {n} mistenkt.
+1108|Du må velge nøyaktig {n} mistenkte.
+1109|Velg minst {n} mistenkt.
+1110|Velg minst {n} mistenkte.
+1111|Maks {n} mistenkt.
+1112|Blank stemme er slått av.
+1113|Blank stemme: ingenting skal være valgt.
+1114|Velg mistenkte ELLER «Ingen inntrenger».
+1115|Velg minst én mistenkt.
+1116|Du kan ikke stemme mot deg selv.
+1117|{n} avgitt stemme
+1118|{n} avgitte stemmer
+1119|{n} blank stemme
+1120|{n} blanke stemmer
+1121|Ordførerens stemme teller dobbelt: {n} stemmer totalt.
+1122|Uavgjort ved grensen ({n} stemmer hver): tvilen kommer spillerne som står likt, til gode.
+1123|Ingen stemte: ingen anklage.
+1124|Spilleren med flest stemmer blir anklaget.
+1125|De {n} spillerne med flest stemmer blir anklaget.
+1126|Stemmer som trengs for å anklage: {threshold} (over halvparten av {expressed}).
+1127|Minimum ikke nådd og uavgjort på toppen: ingen ekstra anklage.
+1128|Det annonserte minimumet av mistenkte er ikke nådd: den gjenværende spilleren med flest stemmer blir anklaget.
+1129|Stemmer for «Ingen inntrenger»: {n}.
+1130|Gruppen erklærer: ingen inntrenger.
+1131|Gruppens avgjørelse.
+1132|40 par rundt bordet.
+1133|30 par om jobb og studier.
+1134|40 par for å koble av.
+1135|40 festpar.
+1136|20 par som får deg til å nøle.
+1137|20 helt sprø par.
+1138|30 nesten like par.
+1139|30 par fra stadion og garderoben.
+1140|30 par for filmelskere og serieslukere.
+1141|30 par med rytme.
+1142|30 par med minner fra skolegården.
+1143|30 par hjemmefra.
+1144|30 tilkoblede par.
+1145|30 par i friluft.
+1146|30 enkle par å spille med barn.
+1147|30 par fra jul til sommer.
+1148|30 par med kontrolleren i hånda.
+1149|30 par fra T-banen og nabolaget.
+1150|30 par med fantasi.
+1151|30 par om filmer, serier, stjerner og internett.
+1152|30 par som lukter barndommens mellommåltider.
+1153|40 lynspørsmål, perfekte for Blitz.
+1154|Lag dine egne par.
+1155|Uten reklame
+1156|Fjerner reklamen etter spillet.
+1157|Alle premiumpakker, nåværende og fremtidige, sesongkolleksjonene hele året og Mine spørsmål. Inkluderer ikke «Uten reklame».
+1158|Forbudt overgang: {from} → {to}
+1159|Handlingen er ikke tillatt i fasen {phase} (forventet: {expected}).
+1160|Umulig: alle spillerne er Bedragere.
+1161|En Kameleon har ikke valgt side ennå.
+1162|Det er ikke denne spillerens tur.
+1163|Du kan ikke se kortet ditt igjen i fasen {phase}.
+1164|Spor om inntrengernes spørsmål
+1165|Nøkkelord fra inntrengernes spørsmål
+1166|Spor om de andres spørsmål
+1167|Kan ikke velge side.
+1168|Kameleonen må velge først.
+1169|Transkripsjon utenfor svarfasen.
+1170|Pasient null ble avslørt ved kontrollen i runde {round}, før noen ble smittet.
+1171|Ikke noe virus i dette spillet.
+1172|Denne spilleren kan ikke smittes.
+1173|Dette spillet bruker hemmelig avstemning.
+1174|Avstemningen er allerede stengt.
+1175|Dette spillet bruker felles avstemning.
+1176|Det er ikke denne velgerens tur.
+1177|Pasient null, avslørt ved kontrollen i runde {round}, regnes blant de anklagede.
+1178|slapp unna én gang som mistenkt
+1179|slapp unna {n} ganger som mistenkt
+1180|anklaget én gang
+1181|anklaget {n} ganger
+1182|DETEKTIVEN
+1183|{n} riktig stemme
+1184|{n} riktige stemmer
+1185|BLØFFKONGEN
+1186|HOVEDMISTENKTE
+1187|SPØKELSET
+1188|{n} spill uten å bli anklaget
+1189|{n} spill uten å bli anklaget
+1190|DEN PERFEKTE NARREN
+1191|{n} seier som Narr
+1192|{n} seire som Narr
+1193|DEN URETTMESSIG ANKLAGEDE
+1194|urettmessig anklaget én gang
+1195|urettmessig anklaget {n} ganger
+1196|KAOSMESTEREN
+1197|1 spill i Kaosmodus
+1198|{n} spill i Kaosmodus
+1199|Kveldens stjerne
+1200|{n} poeng
+@fi
+1101|Jokainen valitsee epäiltynsä (enintään {max}) tai ”Ei tunkeilijaa”. Syytetyksi joutuu jokainen pelaaja, jonka yli puolet äänestäjistä nimeää.
+1102|Jokainen valitsee epäiltynsä (enintään {max}). Syytetyksi joutuu jokainen pelaaja, jonka yli puolet äänestäjistä nimeää.
+1103|”Ei tunkeilijaa” ei ole mahdollinen tässä pelissä.
+1104|Valitse epäiltyjä TAI ”Ei tunkeilijaa”, ei molempia.
+1105|Pelaaja on valittu kahdesti.
+1106|Tuntematon pelaaja.
+1107|Sinun on valittava tasan {n} epäilty.
+1108|Sinun on valittava tasan {n} epäiltyä.
+1109|Valitse vähintään {n} epäilty.
+1110|Valitse vähintään {n} epäiltyä.
+1111|Enintään {n} epäilty.
+1112|Tyhjä ääni on poistettu käytöstä.
+1113|Tyhjä ääni: mitään ei saa valita.
+1114|Valitse epäiltyjä TAI ”Ei tunkeilijaa”.
+1115|Valitse vähintään yksi epäilty.
+1116|Et voi äänestää itseäsi vastaan.
+1117|{n} annettu ääni
+1118|{n} annettua ääntä
+1119|{n} tyhjä ääni
+1120|{n} tyhjää ääntä
+1121|Pormestarin ääni lasketaan kahdesti: yhteensä {n} ääntä.
+1122|Tasapeli rajalla ({n} ääntä kullakin): epäselvä tilanne hyödyttää tasoissa olevia pelaajia.
+1123|Kukaan ei äänestänyt: ei syytöstä.
+1124|Eniten ääniä saanut pelaaja on syytetty.
+1125|{n} eniten ääniä saanutta pelaajaa ovat syytettyjä.
+1126|Syyttämiseen tarvittavat äänet: {threshold} (yli puolet {expressed} äänestä).
+1127|Minimiä ei saavutettu ja kärjessä tasapeli: ei lisäsyytöstä.
+1128|Ilmoitettua epäiltyjen minimiä ei saavutettu: jäljellä olevista eniten ääniä saanut pelaaja on syytetty.
+1129|Ääniä vaihtoehdolle ”Ei tunkeilijaa”: {n}.
+1130|Ryhmä toteaa: ei tunkeilijaa.
+1131|Ryhmän päätös.
+1132|40 paria pöydän ääressä.
+1133|30 paria työstä ja opinnoista.
+1134|40 paria irtiottoon.
+1135|40 juhlaparia.
+1136|20 paria, jotka saavat epäröimään.
+1137|20 täysin hullunkurista paria.
+1138|30 lähes samanlaista paria.
+1139|30 paria stadionilta ja pukukopista.
+1140|30 paria leffafaneille ja sarja-ahmijoille.
+1141|30 paria rytmillä.
+1142|30 paria koulun pihan muistoja.
+1143|30 paria kotoa.
+1144|30 verkottunutta paria.
+1145|30 paria ulkoilmassa.
+1146|30 helppoa paria lasten kanssa pelattavaksi.
+1147|30 paria joulusta kesään.
+1148|30 paria ohjain kädessä.
+1149|30 paria metrosta ja korttelista.
+1150|30 paria mielikuvitusta.
+1151|30 paria elokuvista, sarjoista, tähdistä ja netistä.
+1152|30 paria, jotka tuoksuvat lapsuuden välipaloilta.
+1153|40 salamakysymystä, täydellisiä Blitziin.
+1154|Luo omat parisi.
+1155|Ei mainoksia
+1156|Poistaa pelin lopun mainokset.
+1157|Kaikki premium-paketit, nykyiset ja tulevat, sesonkikokoelmat ympäri vuoden sekä Omat kysymykset. Ei sisällä ”Ei mainoksia” -ostosta.
+1158|Kielletty siirtymä: {from} → {to}
+1159|Toiminto ei ole sallittu vaiheessa {phase} (odotettu: {expected}).
+1160|Mahdotonta: kaikki pelaajat ovat Huijareita.
+1161|Kameleontti ei ole vielä valinnut puoltaan.
+1162|Ei ole tämän pelaajan vuoro.
+1163|Et voi katsoa korttiasi uudelleen vaiheessa {phase}.
+1164|Vihje tunkeilijoiden kysymyksestä
+1165|Avainsana tunkeilijoiden kysymyksestä
+1166|Vihje muiden kysymyksestä
+1167|Puolta ei voi valita.
+1168|Kameleontin on valittava ensin.
+1169|Litterointi vastausvaiheen ulkopuolella.
+1170|Potilas nolla jäi kiinni kierroksen {round} tarkastuksessa ennen kuin ehti tartuttaa ketään.
+1171|Tässä pelissä ei ole virusta.
+1172|Tätä pelaajaa ei voi tartuttaa.
+1173|Tässä pelissä käytetään salaista äänestystä.
+1174|Äänestys on jo suljettu.
+1175|Tässä pelissä käytetään yhteistä äänestystä.
+1176|Ei ole tämän äänestäjän vuoro.
+1177|Kierroksen {round} tarkastuksessa kiinni jäänyt potilas nolla lasketaan syytettyjen joukkoon.
+1178|pääsi kerran pakoon epäiltynä
+1179|pääsi {n} kertaa pakoon epäiltynä
+1180|syytetty kerran
+1181|syytetty {n} kertaa
+1182|ETSIVÄ
+1183|{n} oikea ääni
+1184|{n} oikeaa ääntä
+1185|BLUFFIKUNINGAS
+1186|PÄÄEPÄILTY
+1187|AAVE
+1188|{n} peli ilman syytöstä
+1189|{n} peliä ilman syytöstä
+1190|TÄYDELLINEN NARRI
+1191|{n} voitto Narrina
+1192|{n} voittoa Narrina
+1193|SYYTTÖMÄSTI SYYTETTY
+1194|syyttömästi syytetty kerran
+1195|syyttömästi syytetty {n} kertaa
+1196|KAAOKSEN MESTARI
+1197|1 peli Kaaostilassa
+1198|{n} peliä Kaaostilassa
+1199|Illan tähti
+1200|{n} piste
+@hu
+1101|Mindenki kiválasztja a gyanúsítottjait (legfeljebb {max}) vagy a „Nincs betolakodó” lehetőséget. Minden játékost megvádolnak, akit a szavazók több mint fele megnevez.
+1102|Mindenki kiválasztja a gyanúsítottjait (legfeljebb {max}). Minden játékost megvádolnak, akit a szavazók több mint fele megnevez.
+1103|Ebben a játékban a „Nincs betolakodó” nem lehetséges.
+1104|Gyanúsítottakat VAGY „Nincs betolakodó”-t válassz, ne mindkettőt.
+1105|Egy játékos kétszer van kiválasztva.
+1106|Ismeretlen játékos.
+1107|Pontosan {n} gyanúsítottat kell választanod.
+1108|Pontosan {n} gyanúsítottat kell választanod.
+1109|Válassz legalább {n} gyanúsítottat.
+1110|Válassz legalább {n} gyanúsítottat.
+1111|Legfeljebb {n} gyanúsított.
+1112|A tartózkodás ki van kapcsolva.
+1113|Tartózkodás: semmit nem szabad kiválasztani.
+1114|Gyanúsítottakat VAGY „Nincs betolakodó”-t válassz.
+1115|Válassz legalább egy gyanúsítottat.
+1116|Nem szavazhatsz önmagad ellen.
+1117|{n} leadott szavazat
+1118|{n} leadott szavazat
+1119|{n} tartózkodás
+1120|{n} tartózkodás
+1121|A Polgármester szavazata duplán számít: összesen {n} szavazat.
+1122|Holtverseny a határon (fejenként {n} szavazat): a kétség a holtversenyben lévő játékosoknak kedvez.
+1123|Senki sem szavazott: nincs vád.
+1124|A legtöbb szavazatot kapó játékost megvádolják.
+1125|A {n} legtöbb szavazatot kapó játékost megvádolják.
+1126|A vádhoz szükséges szavazatok: {threshold} ({expressed} több mint fele).
+1127|A minimum nem teljesült, és holtverseny van az élen: nincs további vád.
+1128|A bejelentett gyanúsított-minimum nem teljesült: a megmaradt legtöbb szavazatot kapó játékost megvádolják.
+1129|Szavazatok a „Nincs betolakodó” mellett: {n}.
+1130|A csoport kijelenti: nincs betolakodó.
+1131|A csoport döntése.
+1132|40 pár az asztal körül.
+1133|30 pár a munkáról és a tanulásról.
+1134|40 pár a kikapcsolódáshoz.
+1135|40 bulis pár.
+1136|20 pár, amin elgondolkodsz.
+1137|20 teljesen elborult pár.
+1138|30 szinte azonos pár.
+1139|30 pár a stadionból és az öltözőből.
+1140|30 pár filmrajongóknak és sorozatfüggőknek.
+1141|30 pár ritmusban.
+1142|30 pár iskolaudvari emlékekből.
+1143|30 pár otthonról.
+1144|30 kapcsolódó pár.
+1145|30 pár a szabadban.
+1146|30 egyszerű pár gyerekekkel játszáshoz.
+1147|30 pár karácsonytól nyárig.
+1148|30 pár kontrollerrel a kézben.
+1149|30 pár metróból és környékről.
+1150|30 pár fantáziával.
+1151|30 pár filmekről, sorozatokról, sztárokról és a netről.
+1152|30 pár, aminek gyerekkori uzsonnaillata van.
+1153|40 villámkérdés, tökéletes a Blitzhez.
+1154|Készítsd el a saját párjaidat.
+1155|Reklámmentes
+1156|Eltávolítja a játék végi reklámokat.
+1157|Minden prémium csomag, a mostaniak és a jövőbeliek, a szezonális gyűjtemények egész évben és a Saját kérdéseim. A „Reklámmentes” nincs benne.
+1158|Tiltott átmenet: {from} → {to}
+1159|A művelet nem engedélyezett a(z) {phase} fázisban (várt: {expected}).
+1160|Lehetetlen: minden játékos Szélhámos.
+1161|Egy Kaméleon még nem választott oldalt.
+1162|Nem ennek a játékosnak a köre.
+1163|A(z) {phase} fázisban nem nézheted meg újra a kártyádat.
+1164|Nyom a betolakodók kérdéséről
+1165|Kulcsszó a betolakodók kérdéséből
+1166|Nyom a többiek kérdéséről
+1167|Nem lehet oldalt választani.
+1168|A Kaméleonnak kell először választania.
+1169|Átirat a válaszfázison kívül.
+1170|A nulladik pácienst a(z) {round}. körös szűrésen elkapták, mielőtt bárkit megfertőzött volna.
+1171|Ebben a játékban nincs vírus.
+1172|Ezt a játékost nem lehet megfertőzni.
+1173|Ez a játék titkos szavazást használ.
+1174|A szavazás már lezárult.
+1175|Ez a játék közös szavazást használ.
+1176|Nem ennek a szavazónak a köre.
+1177|A(z) {round}. körös szűrésen elkapott nulladik páciens a vádlottak közé számít.
+1178|egyszer megúszta gyanúsítottként
+1179|{n}-szor megúszta gyanúsítottként
+1180|egyszer megvádolták
+1181|{n}-szor megvádolták
+1182|A DETEKTÍV
+1183|{n} helyes szavazat
+1184|{n} helyes szavazat
+1185|A BLÖFFKIRÁLY
+1186|AZ ELSŐSZÁMÚ GYANÚSÍTOTT
+1187|A SZELLEM
+1188|{n} játék vád nélkül
+1189|{n} játék vád nélkül
+1190|A TÖKÉLETES BOLOND
+1191|{n} győzelem Bolondként
+1192|{n} győzelem Bolondként
+1193|AZ ÁRTATLANUL MEGVÁDOLT
+1194|egyszer ártatlanul megvádolták
+1195|{n}-szor ártatlanul megvádolták
+1196|A KÁOSZ MESTERE
+1197|1 játék Káosz módban
+1198|{n} játék Káosz módban
+1199|Az este sztárja
+1200|{n} pont
+@el
+1101|Ο καθένας διαλέγει τους υπόπτους του (έως {max}) ή «Κανένας παρείσακτος». Κάθε παίκτης που κατονομάζεται από περισσότερους από τους μισούς ψηφίζοντες κατηγορείται.
+1102|Ο καθένας διαλέγει τους υπόπτους του (έως {max}). Κάθε παίκτης που κατονομάζεται από περισσότερους από τους μισούς ψηφίζοντες κατηγορείται.
+1103|Το «Κανένας παρείσακτος» δεν είναι δυνατό σε αυτό το παιχνίδι.
+1104|Διάλεξε υπόπτους Ή «Κανένας παρείσακτος», όχι και τα δύο.
+1105|Ένας παίκτης έχει επιλεγεί δύο φορές.
+1106|Άγνωστος παίκτης.
+1107|Πρέπει να διαλέξεις ακριβώς {n} ύποπτο.
+1108|Πρέπει να διαλέξεις ακριβώς {n} υπόπτους.
+1109|Διάλεξε τουλάχιστον {n} ύποπτο.
+1110|Διάλεξε τουλάχιστον {n} υπόπτους.
+1111|Έως {n} ύποπτος.
+1112|Η αποχή είναι απενεργοποιημένη.
+1113|Αποχή: δεν πρέπει να επιλεγεί τίποτα.
+1114|Διάλεξε υπόπτους Ή «Κανένας παρείσακτος».
+1115|Διάλεξε τουλάχιστον έναν ύποπτο.
+1116|Δεν μπορείς να ψηφίσεις εναντίον του εαυτού σου.
+1117|{n} ψήφος
+1118|{n} ψήφοι
+1119|{n} αποχή
+1120|{n} αποχές
+1121|Η ψήφος του Δημάρχου μετράει διπλά: {n} ψήφοι συνολικά.
+1122|Ισοψηφία στο όριο ({n} ψήφοι ο καθένας): η αμφιβολία ευνοεί τους ισόψηφους παίκτες.
+1123|Δεν ψήφισε κανείς: καμία κατηγορία.
+1124|Ο παίκτης με τις περισσότερες ψήφους κατηγορείται.
+1125|Οι {n} παίκτες με τις περισσότερες ψήφους κατηγορούνται.
+1126|Ψήφοι που χρειάζονται για κατηγορία: {threshold} (πάνω από τις μισές από {expressed}).
+1127|Δεν επιτεύχθηκε το ελάχιστο και υπάρχει ισοψηφία στην κορυφή: καμία επιπλέον κατηγορία.
+1128|Δεν επιτεύχθηκε το δηλωμένο ελάχιστο υπόπτων: κατηγορείται ο παίκτης που απομένει με τις περισσότερες ψήφους.
+1129|Ψήφοι για «Κανένας παρείσακτος»: {n}.
+1130|Η ομάδα δηλώνει: κανένας παρείσακτος.
+1131|Απόφαση της ομάδας.
+1132|40 ζευγάρια γύρω από το τραπέζι.
+1133|30 ζευγάρια για τη δουλειά και τις σπουδές.
+1134|40 ζευγάρια για απόδραση.
+1135|40 ζευγάρια για πάρτι.
+1136|20 ζευγάρια που σε κάνουν να διστάζεις.
+1137|20 εντελώς τρελά ζευγάρια.
+1138|30 σχεδόν ίδια ζευγάρια.
+1139|30 ζευγάρια από το γήπεδο και τα αποδυτήρια.
+1140|30 ζευγάρια για σινεφίλ και φανατικούς των σειρών.
+1141|30 ζευγάρια με ρυθμό.
+1142|30 ζευγάρια με αναμνήσεις από το προαύλιο.
+1143|30 ζευγάρια από το σπίτι.
+1144|30 συνδεδεμένα ζευγάρια.
+1145|30 ζευγάρια στο ύπαιθρο.
+1146|30 απλά ζευγάρια για να παίξετε με παιδιά.
+1147|30 ζευγάρια από τα Χριστούγεννα ως το καλοκαίρι.
+1148|30 ζευγάρια με το χειριστήριο στο χέρι.
+1149|30 ζευγάρια από το μετρό και τη γειτονιά.
+1150|30 ζευγάρια φαντασίας.
+1151|30 ζευγάρια για ταινίες, σειρές, σταρ και ίντερνετ.
+1152|30 ζευγάρια που μυρίζουν παιδικό κολατσιό.
+1153|40 ερωτήσεις αστραπή, ιδανικές για Blitz.
+1154|Φτιάξε τα δικά σου ζευγάρια.
+1155|Χωρίς διαφημίσεις
+1156|Αφαιρεί τις διαφημίσεις στο τέλος του παιχνιδιού.
+1157|Όλα τα premium πακέτα, τωρινά και μελλοντικά, οι εποχικές συλλογές όλο τον χρόνο και το «Οι ερωτήσεις μου». Δεν περιλαμβάνει το «Χωρίς διαφημίσεις».
+1158|Απαγορευμένη μετάβαση: {from} → {to}
+1159|Η ενέργεια δεν επιτρέπεται στη φάση {phase} (αναμενόταν: {expected}).
+1160|Αδύνατον: όλοι οι παίκτες είναι Απατεώνες.
+1161|Ένας Χαμαιλέων δεν έχει διαλέξει ακόμα πλευρά.
+1162|Δεν είναι η σειρά αυτού του παίκτη.
+1163|Δεν μπορείς να ξαναδείς την κάρτα σου στη φάση {phase}.
+1164|Στοιχείο για την ερώτηση των παρείσακτων
+1165|Λέξη-κλειδί από την ερώτηση των παρείσακτων
+1166|Στοιχείο για την ερώτηση των άλλων
+1167|Δεν μπορεί να επιλεγεί πλευρά.
+1168|Ο Χαμαιλέων πρέπει να διαλέξει πρώτος.
+1169|Μεταγραφή εκτός φάσης απαντήσεων.
+1170|Ο ασθενής μηδέν πιάστηκε στον έλεγχο του γύρου {round}, πριν μολύνει κανέναν.
+1171|Δεν υπάρχει ιός σε αυτό το παιχνίδι.
+1172|Αυτός ο παίκτης δεν μπορεί να μολυνθεί.
+1173|Αυτό το παιχνίδι χρησιμοποιεί μυστική ψηφοφορία.
+1174|Η ψηφοφορία έχει ήδη κλείσει.
+1175|Αυτό το παιχνίδι χρησιμοποιεί κοινή ψηφοφορία.
+1176|Δεν είναι η σειρά αυτού του ψηφοφόρου.
+1177|Ο ασθενής μηδέν, που πιάστηκε στον έλεγχο του γύρου {round}, μετράει στους κατηγορούμενους.
+1178|ξέφυγε μία φορά ως ύποπτος
+1179|ξέφυγε {n} φορές ως ύποπτος
+1180|κατηγορήθηκε μία φορά
+1181|κατηγορήθηκε {n} φορές
+1182|Ο ΝΤΕΤΕΚΤΙΒ
+1183|{n} σωστή ψήφος
+1184|{n} σωστές ψήφοι
+1185|Ο ΒΑΣΙΛΙΑΣ ΤΗΣ ΜΠΛΟΦΑΣ
+1186|Ο ΥΠ’ ΑΡΙΘΜΟΝ ΕΝΑ ΥΠΟΠΤΟΣ
+1187|ΤΟ ΦΑΝΤΑΣΜΑ
+1188|{n} παιχνίδι χωρίς κατηγορία
+1189|{n} παιχνίδια χωρίς κατηγορία
+1190|Ο ΤΕΛΕΙΟΣ ΓΕΛΩΤΟΠΟΙΟΣ
+1191|{n} νίκη ως Γελωτοποιός
+1192|{n} νίκες ως Γελωτοποιός
+1193|Ο ΑΔΙΚΑ ΚΑΤΗΓΟΡΟΥΜΕΝΟΣ
+1194|κατηγορήθηκε άδικα μία φορά
+1195|κατηγορήθηκε άδικα {n} φορές
+1196|Ο ΑΡΧΟΝΤΑΣ ΤΟΥ ΧΑΟΥΣ
+1197|1 παιχνίδι σε λειτουργία Χάος
+1198|{n} παιχνίδια σε λειτουργία Χάος
+1199|Το αστέρι της βραδιάς
+1200|{n} πόντος

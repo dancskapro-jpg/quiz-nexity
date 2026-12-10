@@ -1,0 +1,404 @@
+@bg
+1101|Всеки избира своите заподозрени (до {max}) или „Няма натрапник“. Обвинен е всеки играч, посочен от повече от половината гласуващи.
+1102|Всеки избира своите заподозрени (до {max}). Обвинен е всеки играч, посочен от повече от половината гласуващи.
+1103|„Няма натрапник“ не е възможно в тази игра.
+1104|Избери заподозрени ИЛИ „Няма натрапник“, не и двете.
+1105|Един играч е избран два пъти.
+1106|Неизвестен играч.
+1107|Трябва да избереш точно {n} заподозрян.
+1108|Трябва да избереш точно {n} заподозрени.
+1109|Избери поне {n} заподозрян.
+1110|Избери поне {n} заподозрени.
+1111|Най-много {n} заподозрян.
+1112|Въздържането е изключено.
+1113|Въздържане: нищо не трябва да е избрано.
+1114|Избери заподозрени ИЛИ „Няма натрапник“.
+1115|Избери поне един заподозрян.
+1116|Не можеш да гласуваш срещу себе си.
+1117|{n} подаден глас
+1118|{n} подадени гласа
+1119|{n} въздържал се
+1120|{n} въздържали се
+1121|Гласът на Кмета се брои двойно: общо {n} гласа.
+1122|Равенство на границата (по {n} гласа): съмнението е в полза на играчите с равен резултат.
+1123|Никой не гласува: няма обвинение.
+1124|Играчът с най-много гласове е обвинен.
+1125|{n}-мата играчи с най-много гласове са обвинени.
+1126|Гласове, нужни за обвинение: {threshold} (над половината от {expressed}).
+1127|Минимумът не е достигнат и има равенство на върха: няма допълнително обвинение.
+1128|Обявеният минимум заподозрени не е достигнат: обвинен е оставащият играч с най-много гласове.
+1129|Гласове за „Няма натрапник“: {n}.
+1130|Групата обявява: няма натрапник.
+1131|Решение на групата.
+1132|40 двойки около масата.
+1133|30 двойки за работата и ученето.
+1134|40 двойки за бягство от ежедневието.
+1135|40 купонджийски двойки.
+1136|20 двойки, които те карат да се колебаеш.
+1137|20 напълно откачени двойки.
+1138|30 почти еднакви двойки.
+1139|30 двойки от стадиона и съблекалнята.
+1140|30 двойки за киномани и сериалоядци.
+1141|30 двойки с ритъм.
+1142|30 двойки спомени от училищния двор.
+1143|30 двойки от вкъщи.
+1144|30 свързани двойки.
+1145|30 двойки на открито.
+1146|30 лесни двойки за игра с деца.
+1147|30 двойки от Коледа до лятото.
+1148|30 двойки с контролер в ръка.
+1149|30 двойки от метрото и квартала.
+1150|30 двойки въображение.
+1151|30 двойки за филми, сериали, звезди и интернет.
+1152|30 двойки, които ухаят на детски закуски.
+1153|40 светкавични въпроса, идеални за Блиц.
+1154|Създай свои двойки.
+1155|Без реклами
+1156|Премахва рекламите в края на играта.
+1157|Всички премиум пакети, сегашни и бъдещи, сезонните колекции през цялата година и „Моите въпроси“. Не включва „Без реклами“.
+1158|Забранен преход: {from} → {to}
+1159|Действието не е позволено във фаза {phase} (очаквано: {expected}).
+1160|Невъзможно: всички играчи са Самозванци.
+1161|Един Хамелеон още не е избрал лагер.
+1162|Не е ред на този играч.
+1163|Не можеш да видиш картата си отново във фаза {phase}.
+1164|Улика за въпроса на натрапниците
+1165|Ключова дума от въпроса на натрапниците
+1166|Улика за въпроса на другите
+1167|Не може да се избере лагер.
+1168|Хамелеонът трябва да избере пръв.
+1169|Транскрипция извън фазата на отговорите.
+1170|Нулевият пациент е хванат при проверката в рунд {round}, преди да зарази някого.
+1171|В тази игра няма вирус.
+1172|Този играч не може да бъде заразен.
+1173|Тази игра използва тайно гласуване.
+1174|Гласуването вече е затворено.
+1175|Тази игра използва общо гласуване.
+1176|Не е ред на този гласоподавател.
+1177|Нулевият пациент, хванат при проверката в рунд {round}, се брои сред обвинените.
+1178|измъкна се веднъж като заподозрян
+1179|измъкна се {n} пъти като заподозрян
+1180|обвинен веднъж
+1181|обвинен {n} пъти
+1182|ДЕТЕКТИВЪТ
+1183|{n} верен глас
+1184|{n} верни гласа
+1185|КРАЛЯТ НА БЛЪФА
+1186|ЗАПОДОЗРЯН НОМЕР ЕДНО
+1187|ПРИЗРАКЪТ
+1188|{n} игра без обвинение
+1189|{n} игри без обвинение
+1190|СЪВЪРШЕНИЯТ ШУТ
+1191|{n} победа като Шут
+1192|{n} победи като Шут
+1193|НЕСПРАВЕДЛИВО ОБВИНЕНИЯТ
+1194|несправедливо обвинен веднъж
+1195|несправедливо обвинен {n} пъти
+1196|ГОСПОДАРЯТ НА ХАОСА
+1197|1 игра в режим „Хаос“
+1198|{n} игри в режим „Хаос“
+1199|Звездата на вечерта
+1200|{n} точка
+@he
+1101|כל אחד בוחר את החשודים שלו (עד {max}) או „אין פולש”. כל שחקן שיותר ממחצית המצביעים בחרו בו מואשם.
+1102|כל אחד בוחר את החשודים שלו (עד {max}). כל שחקן שיותר ממחצית המצביעים בחרו בו מואשם.
+1103|„אין פולש” לא אפשרי במשחק הזה.
+1104|בחרו חשודים או „אין פולש”, לא את שניהם.
+1105|שחקן נבחר פעמיים.
+1106|שחקן לא מוכר.
+1107|צריך לבחור בדיוק {n} חשוד.
+1108|צריך לבחור בדיוק {n} חשודים.
+1109|בחרו לפחות {n} חשוד.
+1110|בחרו לפחות {n} חשודים.
+1111|לכל היותר {n} חשוד.
+1112|הימנעות כבויה.
+1113|הימנעות: אין לבחור כלום.
+1114|בחרו חשודים או „אין פולש”.
+1115|בחרו לפחות חשוד אחד.
+1116|אי אפשר להצביע נגד עצמך.
+1117|{n} קול
+1118|{n} קולות
+1119|{n} נמנע
+1120|{n} נמנעים
+1121|הקול של ראש העיר נספר פעמיים: {n} קולות בסך הכול.
+1122|תיקו בגבול ({n} קולות לכל אחד): הספק לטובת השחקנים בתיקו.
+1123|אף אחד לא הצביע: אין האשמה.
+1124|השחקן שקיבל הכי הרבה קולות מואשם.
+1125|{n} השחקנים שקיבלו הכי הרבה קולות מואשמים.
+1126|קולות נדרשים להאשמה: {threshold} (יותר ממחצית מתוך {expressed}).
+1127|המינימום לא הושג ויש תיקו בראש: אין האשמה נוספת.
+1128|מינימום החשודים שהוכרז לא הושג: השחקן הנותר עם הכי הרבה קולות מואשם.
+1129|קולות ל„אין פולש”: {n}.
+1130|הקבוצה מכריזה: אין פולש.
+1131|החלטת הקבוצה.
+1132|40 זוגות סביב השולחן.
+1133|30 זוגות על עבודה ולימודים.
+1134|40 זוגות לברוח מהשגרה.
+1135|40 זוגות למסיבה.
+1136|20 זוגות שגורמים להסס.
+1137|20 זוגות מטורפים לגמרי.
+1138|30 זוגות כמעט זהים.
+1139|30 זוגות מהאצטדיון ומחדר ההלבשה.
+1140|30 זוגות לחובבי קולנוע ומכורי סדרות.
+1141|30 זוגות עם קצב.
+1142|30 זוגות של זיכרונות מחצר בית הספר.
+1143|30 זוגות מהבית.
+1144|30 זוגות מחוברים.
+1145|30 זוגות באוויר הפתוח.
+1146|30 זוגות פשוטים לשחק עם ילדים.
+1147|30 זוגות מחג המולד ועד הקיץ.
+1148|30 זוגות עם שלט ביד.
+1149|30 זוגות של רכבת תחתית ושכונה.
+1150|30 זוגות של דמיון.
+1151|30 זוגות על סרטים, סדרות, כוכבים ואינטרנט.
+1152|30 זוגות עם ריח של ארוחת עשר מהילדות.
+1153|40 שאלות בזק, מושלמות לבליץ.
+1154|צרו זוגות משלכם.
+1155|בלי פרסומות
+1156|מסיר את הפרסומות בסוף המשחק.
+1157|כל חבילות הפרימיום, הנוכחיות והעתידיות, האוספים העונתיים כל השנה ו„השאלות שלי”. לא כולל „בלי פרסומות”.
+1158|מעבר אסור: {from} → {to}
+1159|פעולה לא מותרת בשלב {phase} (צפוי: {expected}).
+1160|בלתי אפשרי: כל השחקנים הם מתחזים.
+1161|זיקית עדיין לא בחרה צד.
+1162|זה לא התור של השחקן הזה.
+1163|אי אפשר לראות שוב את הקלף שלך בשלב {phase}.
+1164|רמז על השאלה של הפולשים
+1165|מילת מפתח מהשאלה של הפולשים
+1166|רמז על השאלה של האחרים
+1167|אי אפשר לבחור צד.
+1168|הזיקית צריכה לבחור ראשונה.
+1169|תמלול מחוץ לשלב התשובות.
+1170|חולה אפס נתפס בבדיקה של סיבוב {round}, לפני שהדביק מישהו.
+1171|אין נגיף במשחק הזה.
+1172|אי אפשר להדביק את השחקן הזה.
+1173|המשחק הזה משתמש בהצבעה סודית.
+1174|ההצבעה כבר נסגרה.
+1175|המשחק הזה משתמש בהצבעה משותפת.
+1176|זה לא התור של המצביע הזה.
+1177|חולה אפס, שנתפס בבדיקה של סיבוב {round}, נספר בין הנאשמים.
+1178|חמק פעם אחת כחשוד
+1179|חמק {n} פעמים כחשוד
+1180|הואשם פעם אחת
+1181|הואשם {n} פעמים
+1182|הבלש
+1183|{n} הצבעה נכונה
+1184|{n} הצבעות נכונות
+1185|מלך הבלוף
+1186|החשוד מספר אחת
+1187|רוח הרפאים
+1188|{n} משחק בלי להיות מואשם
+1189|{n} משחקים בלי להיות מואשם
+1190|הליצן המושלם
+1191|{n} ניצחון כליצן
+1192|{n} ניצחונות כליצן
+1193|המואשם על לא עוול
+1194|הואשם על לא עוול פעם אחת
+1195|הואשם על לא עוול {n} פעמים
+1196|אמן הכאוס
+1197|משחק אחד במצב כאוס
+1198|{n} משחקים במצב כאוס
+1199|הכוכב של הערב
+1200|{n} נקודה
+@sq
+1101|Secili zgjedh të dyshuarit e vet (deri në {max}) ose „Asnjë ndërhyrës”. Akuzohet çdo lojtar i përmendur nga më shumë se gjysma e votuesve.
+1102|Secili zgjedh të dyshuarit e vet (deri në {max}). Akuzohet çdo lojtar i përmendur nga më shumë se gjysma e votuesve.
+1103|„Asnjë ndërhyrës” nuk është i mundur në këtë lojë.
+1104|Zgjidh të dyshuar OSE „Asnjë ndërhyrës”, jo të dyja.
+1105|Një lojtar është zgjedhur dy herë.
+1106|Lojtar i panjohur.
+1107|Duhet të zgjedhësh saktësisht {n} të dyshuar.
+1108|Duhet të zgjedhësh saktësisht {n} të dyshuar.
+1109|Zgjidh të paktën {n} të dyshuar.
+1110|Zgjidh të paktën {n} të dyshuar.
+1111|Maksimumi {n} i dyshuar.
+1112|Abstenimi është çaktivizuar.
+1113|Abstenim: nuk duhet zgjedhur asgjë.
+1114|Zgjidh të dyshuar OSE „Asnjë ndërhyrës”.
+1115|Zgjidh të paktën një të dyshuar.
+1116|Nuk mund të votosh kundër vetes.
+1117|{n} votë e hedhur
+1118|{n} vota të hedhura
+1119|{n} abstenim
+1120|{n} abstenime
+1121|Vota e Kryetarit vlen dyfish: {n} vota gjithsej.
+1122|Barazim në kufi ({n} vota secili): dyshimi është në favor të lojtarëve në barazim.
+1123|Askush nuk votoi: asnjë akuzë.
+1124|Lojtari me më shumë vota akuzohet.
+1125|{n} lojtarët me më shumë vota akuzohen.
+1126|Vota të nevojshme për akuzë: {threshold} (mbi gjysmën e {expressed}).
+1127|Minimumi nuk u arrit dhe ka barazim në krye: asnjë akuzë shtesë.
+1128|Minimumi i shpallur i të dyshuarve nuk u arrit: akuzohet lojtari i mbetur me më shumë vota.
+1129|Vota për „Asnjë ndërhyrës”: {n}.
+1130|Grupi shpall: asnjë ndërhyrës.
+1131|Vendimi i grupit.
+1132|40 çifte rreth tryezës.
+1133|30 çifte për punën dhe studimet.
+1134|40 çifte për t’u arratisur.
+1135|40 çifte festash.
+1136|20 çifte që të bëjnë të hezitosh.
+1137|20 çifte krejt të çmendura.
+1138|30 çifte pothuajse identike.
+1139|30 çifte nga stadiumi dhe zhveshtorja.
+1140|30 çifte për adhuruesit e filmave dhe serialeve.
+1141|30 çifte me ritëm.
+1142|30 çifte kujtimesh nga oborri i shkollës.
+1143|30 çifte nga shtëpia.
+1144|30 çifte të lidhura.
+1145|30 çifte në ajër të pastër.
+1146|30 çifte të thjeshta për të luajtur me fëmijët.
+1147|30 çifte nga Krishtlindjet te vera.
+1148|30 çifte me levë në dorë.
+1149|30 çifte metroje dhe lagjeje.
+1150|30 çifte imagjinate.
+1151|30 çifte për filma, seriale, yje dhe internet.
+1152|30 çifte që mbajnë erë ushqimesh të fëmijërisë.
+1153|40 pyetje rrufe, perfekte për Blitz.
+1154|Krijo çiftet e tua.
+1155|Pa reklama
+1156|Heq reklamat në fund të lojës.
+1157|Të gjitha paketat premium, të tanishme dhe të ardhshme, koleksionet sezonale gjatë gjithë vitit dhe Pyetjet e mia. Nuk përfshin „Pa reklama”.
+1158|Kalim i ndaluar: {from} → {to}
+1159|Veprim i palejuar në fazën {phase} (pritej: {expected}).
+1160|E pamundur: të gjithë lojtarët janë Mashtrues.
+1161|Një Kameleon nuk ka zgjedhur ende kampin.
+1162|Nuk është radha e këtij lojtari.
+1163|Nuk mund ta shohësh sërish letrën në fazën {phase}.
+1164|E dhënë për pyetjen e ndërhyrësve
+1165|Fjalë kyçe nga pyetja e ndërhyrësve
+1166|E dhënë për pyetjen e të tjerëve
+1167|Nuk mund të zgjidhet kampi.
+1168|Kameleoni duhet të zgjedhë i pari.
+1169|Transkriptim jashtë fazës së përgjigjeve.
+1170|Pacienti zero u kap në kontrollin e raundit {round}, para se të infektonte dikë.
+1171|Asnjë virus në këtë lojë.
+1172|Ky lojtar nuk mund të infektohet.
+1173|Kjo lojë përdor votimin e fshehtë.
+1174|Votimi është mbyllur tashmë.
+1175|Kjo lojë përdor votimin e përbashkët.
+1176|Nuk është radha e këtij votuesi.
+1177|Pacienti zero, i kapur në kontrollin e raundit {round}, llogaritet mes të akuzuarve.
+1178|shpëtoi një herë si i dyshuar
+1179|shpëtoi {n} herë si i dyshuar
+1180|i akuzuar një herë
+1181|i akuzuar {n} herë
+1182|DETEKTIVI
+1183|{n} votë e saktë
+1184|{n} vota të sakta
+1185|MBRETI I BLOFIT
+1186|I DYSHUARI NUMËR NJË
+1187|FANTAZMA
+1188|{n} lojë pa u akuzuar
+1189|{n} lojëra pa u akuzuar
+1190|GAZMORI I PËRSOSUR
+1191|{n} fitore si Gazmor
+1192|{n} fitore si Gazmor
+1193|I AKUZUARI PADREJTËSISHT
+1194|i akuzuar padrejtësisht një herë
+1195|i akuzuar padrejtësisht {n} herë
+1196|MJESHTRI I KAOSIT
+1197|1 lojë në modalitetin Kaos
+1198|{n} lojëra në modalitetin Kaos
+1199|Ylli i mbrëmjes
+1200|{n} pikë
+@bs
+1101|Svako bira svoje osumnjičene (do {max}) ili „Nema uljeza“. Optužen je svaki igrač kojeg označi više od polovine onih koji glasaju.
+1102|Svako bira svoje osumnjičene (do {max}). Optužen je svaki igrač kojeg označi više od polovine onih koji glasaju.
+1103|„Nema uljeza“ nije moguće u ovoj partiji.
+1104|Izaberi osumnjičene ILI „Nema uljeza“, ne oboje.
+1105|Jedan igrač je izabran dvaput.
+1106|Nepoznat igrač.
+1107|Moraš izabrati tačno {n} osumnjičenog.
+1108|Moraš izabrati tačno {n} osumnjičenih.
+1109|Izaberi bar {n} osumnjičenog.
+1110|Izaberi bar {n} osumnjičenih.
+1111|Najviše {n} osumnjičeni.
+1112|Uzdržavanje je isključeno.
+1113|Uzdržavanje: ništa ne smije biti izabrano.
+1114|Izaberi osumnjičene ILI „Nema uljeza“.
+1115|Izaberi bar jednog osumnjičenog.
+1116|Ne možeš glasati protiv sebe.
+1117|{n} dat glas
+1118|{n} datih glasova
+1119|{n} uzdržan
+1120|{n} uzdržanih
+1121|Gradonačelnikov glas se računa dvostruko: ukupno {n} glasova.
+1122|Neriješeno na granici (po {n} glasova): sumnja ide u korist izjednačenih igrača.
+1123|Niko nije glasao: nema optužbe.
+1124|Igrač s najviše glasova je optužen.
+1125|{n} igrača s najviše glasova su optuženi.
+1126|Glasova potrebno za optužbu: {threshold} (više od polovine od {expressed}).
+1127|Minimum nije dostignut i neriješeno je na vrhu: nema dodatne optužbe.
+1128|Najavljeni minimum osumnjičenih nije dostignut: optužen je preostali igrač s najviše glasova.
+1129|Glasova za „Nema uljeza“: {n}.
+1130|Grupa proglašava: nema uljeza.
+1131|Odluka grupe.
+1132|40 parova za stolom.
+1133|30 parova o poslu i studijama.
+1134|40 parova za bijeg od svakodnevice.
+1135|40 parova za žurku.
+1136|20 parova koji te tjeraju da oklijevaš.
+1137|20 potpuno ludih parova.
+1138|30 gotovo istih parova.
+1139|30 parova sa stadiona i iz svlačionice.
+1140|30 parova za filmofile i ovisnike o serijama.
+1141|30 parova s ritmom.
+1142|30 parova uspomena iz školskog dvorišta.
+1143|30 parova od kuće.
+1144|30 umreženih parova.
+1145|30 parova na otvorenom.
+1146|30 jednostavnih parova za igru s djecom.
+1147|30 parova od Božića do ljeta.
+1148|30 parova s kontrolerom u ruci.
+1149|30 parova iz metroa i komšiluka.
+1150|30 parova mašte.
+1151|30 parova o filmovima, serijama, zvijezdama i internetu.
+1152|30 parova koji mirišu na užine iz djetinjstva.
+1153|40 munjevitih pitanja, savršenih za Blitz.
+1154|Napravi svoje parove.
+1155|Bez reklama
+1156|Uklanja reklame na kraju partije.
+1157|Svi premium paketi, sadašnji i budući, sezonske kolekcije tokom cijele godine i Moja pitanja. Ne uključuje „Bez reklama“.
+1158|Zabranjen prelaz: {from} → {to}
+1159|Radnja nije dozvoljena u fazi {phase} (očekivano: {expected}).
+1160|Nemoguće: svi igrači su Varalice.
+1161|Jedan Kameleon još nije izabrao stranu.
+1162|Nije red na ovog igrača.
+1163|Ne možeš ponovo vidjeti svoju kartu u fazi {phase}.
+1164|Trag o pitanju uljeza
+1165|Ključna riječ iz pitanja uljeza
+1166|Trag o pitanju ostalih
+1167|Ne može se izabrati strana.
+1168|Kameleon mora birati prvi.
+1169|Transkripcija izvan faze odgovora.
+1170|Nulti pacijent uhvaćen je na kontroli u rundi {round}, prije nego što je ikoga zarazio.
+1171|U ovoj partiji nema virusa.
+1172|Ovaj igrač ne može biti zaražen.
+1173|Ova partija koristi tajno glasanje.
+1174|Glasanje je već zatvoreno.
+1175|Ova partija koristi zajedničko glasanje.
+1176|Nije red na ovog glasača.
+1177|Nulti pacijent, uhvaćen na kontroli u rundi {round}, računa se među optužene.
+1178|izvukao se jednom kao osumnjičeni
+1179|izvukao se {n} puta kao osumnjičeni
+1180|optužen jednom
+1181|optužen {n} puta
+1182|DETEKTIV
+1183|{n} tačan glas
+1184|{n} tačnih glasova
+1185|KRALJ BLEFA
+1186|OSUMNJIČENI BROJ JEDAN
+1187|DUH
+1188|{n} partija bez optužbe
+1189|{n} partija bez optužbe
+1190|SAVRŠENA DVORSKA LUDA
+1191|{n} pobjeda kao Dvorska luda
+1192|{n} pobjeda kao Dvorska luda
+1193|NEPRAVEDNO OPTUŽENI
+1194|nepravedno optužen jednom
+1195|nepravedno optužen {n} puta
+1196|GOSPODAR HAOSA
+1197|1 partija u načinu Haos
+1198|{n} partija u načinu Haos
+1199|Zvijezda večeri
+1200|{n} bod

@@ -1,0 +1,404 @@
+@eu
+1101|Bakoitzak bere susmagileak aukeratzen ditu (gehienez {max}) edo «Sartzailerik ez». Bozkatzen dutenen erdiak baino gehiagok aipatutako jokalari oro salatua da.
+1102|Bakoitzak bere susmagileak aukeratzen ditu (gehienez {max}). Bozkatzen dutenen erdiak baino gehiagok aipatutako jokalari oro salatua da.
+1103|«Sartzailerik ez» ez da posible partida honetan.
+1104|Aukeratu susmagileak EDO «Sartzailerik ez», ez biak.
+1105|Jokalari bat bi aldiz hautatuta dago.
+1106|Jokalari ezezaguna.
+1107|Zehazki susmagile {n} aukeratu behar duzu.
+1108|Zehazki {n} susmagile aukeratu behar dituzu.
+1109|Aukeratu gutxienez susmagile {n}.
+1110|Aukeratu gutxienez {n} susmagile.
+1111|Gehienez susmagile {n}.
+1112|Abstentzioa desaktibatuta dago.
+1113|Abstentzioa: ez da ezer hautatu behar.
+1114|Aukeratu susmagileak EDO «Sartzailerik ez».
+1115|Aukeratu gutxienez susmagile bat.
+1116|Ezin duzu zure buruaren aurka bozkatu.
+1117|Emandako boto {n}
+1118|Emandako {n} boto
+1119|Abstentzio {n}
+1120|{n} abstentzio
+1121|Alkatearen botoak bikoitza balio du: {n} boto guztira.
+1122|Berdinketa mugan (bakoitzak {n} boto): zalantzak berdinduta dauden jokalariei egiten die mesede.
+1123|Inork ez du bozkatu: salaketarik ez.
+1124|Boto gehien jaso duen jokalaria salatua da.
+1125|Boto gehien jaso dituzten {n} jokalariak salatuak dira.
+1126|Salatzeko behar diren botoak: {threshold} ({expressed}etatik erdia baino gehiago).
+1127|Gutxienekoa ez da iritsi eta berdinketa dago goian: salaketa gehigarririk ez.
+1128|Iragarritako susmagile kopuru minimoa ez da iritsi: boto gehien dituen geratzen den jokalaria salatua da.
+1129|«Sartzailerik ez» aukeraren aldeko botoak: {n}.
+1130|Taldeak adierazten du: sartzailerik ez.
+1131|Taldearen erabakia.
+1132|40 bikote mahai inguruan.
+1133|30 bikote lanari eta ikasketei buruz.
+1134|40 bikote ihes egiteko.
+1135|40 festa-bikote.
+1136|20 bikote zalantzan jartzen zaituztenak.
+1137|20 bikote erabat zoro.
+1138|30 bikote ia berdin.
+1139|30 bikote estadiotik eta aldagelatik.
+1140|30 bikote zinemazaleentzat eta telesail-zaleentzat.
+1141|30 bikote erritmoz.
+1142|30 bikote eskola-patioko oroitzapenez.
+1143|30 bikote etxetik.
+1144|30 bikote konektatu.
+1145|30 bikote aire zabalean.
+1146|30 bikote erraz haurrekin jolasteko.
+1147|30 bikote Gabonetatik udara.
+1148|30 bikote aginte-kontrola eskuan.
+1149|30 bikote metrotik eta auzotik.
+1150|30 bikote irudimenez.
+1151|30 bikote filmei, telesailei, izarrei eta internetari buruz.
+1152|30 bikote haurtzaroko askariaren usainarekin.
+1153|40 galdera tximista, Blitzerako ezin hobeak.
+1154|Sortu zure bikoteak.
+1155|Iragarkirik gabe
+1156|Partidaren amaierako iragarkiak kentzen ditu.
+1157|Premium pakete guztiak, oraingoak eta etorkizunekoak, sasoiko bildumak urte osoan eta Nire galderak. Ez du «Iragarkirik gabe» barne hartzen.
+1158|Trantsizio debekatua: {from} → {to}
+1159|Ekintza ez da onartzen {phase} fasean (espero zena: {expected}).
+1160|Ezinezkoa: jokalari guztiak Iruzurgileak dira.
+1161|Kameleoi batek oraindik ez du aldea aukeratu.
+1162|Ez da jokalari honen txanda.
+1163|Ezin duzu zure karta berriz ikusi {phase} fasean.
+1164|Sartzaileen galderari buruzko arrastoa
+1165|Sartzaileen galderako gako-hitza
+1166|Besteen galderari buruzko arrastoa
+1167|Ezin da aldea aukeratu.
+1168|Kameleoiak aukeratu behar du lehenik.
+1169|Transkripzioa erantzun-fasetik kanpo.
+1170|Zero gaixoa {round}. txandako kontrolean harrapatu dute, inor kutsatu aurretik.
+1171|Ez dago birusik partida honetan.
+1172|Jokalari hau ezin da kutsatu.
+1173|Partida honek bozketa sekretua erabiltzen du.
+1174|Bozketa itxita dago jada.
+1175|Partida honek bozketa bateratua erabiltzen du.
+1176|Ez da hautesle honen txanda.
+1177|Zero gaixoa, {round}. txandako kontrolean harrapatua, salatuen artean zenbatzen da.
+1178|behin ihes egin zuen susmagile gisa
+1179|{n} aldiz ihes egin zuen susmagile gisa
+1180|behin salatua
+1181|{n} aldiz salatua
+1182|DETEKTIBEA
+1183|Boto zuzen {n}
+1184|{n} boto zuzen
+1185|FAROLAREN ERREGEA
+1186|LEHEN SUSMAGILEA
+1187|MAMUA
+1188|Partida {n} salatua izan gabe
+1189|{n} partida salatua izan gabe
+1190|BUFOI PERFEKTUA
+1191|Garaipen {n} Bufoi gisa
+1192|{n} garaipen Bufoi gisa
+1193|BIDEGABE SALATUA
+1194|behin bidegabe salatua
+1195|{n} aldiz bidegabe salatua
+1196|KAOSAREN MAISUA
+1197|Partida 1 Kaos moduan
+1198|{n} partida Kaos moduan
+1199|Gaueko izarra
+1200|Puntu {n}
+@eo
+1101|Ĉiu elektas siajn suspektatojn (ĝis {max}) aŭ «Neniu entrudulo». Akuzita estas ĉiu ludanto nomita de pli ol duono de la voĉdonantoj.
+1102|Ĉiu elektas siajn suspektatojn (ĝis {max}). Akuzita estas ĉiu ludanto nomita de pli ol duono de la voĉdonantoj.
+1103|«Neniu entrudulo» ne eblas en ĉi tiu ludo.
+1104|Elektu suspektatojn AŬ «Neniu entrudulo», ne ambaŭ.
+1105|Ludanto estas elektita dufoje.
+1106|Nekonata ludanto.
+1107|Vi devas elekti ĝuste {n} suspektaton.
+1108|Vi devas elekti ĝuste {n} suspektatojn.
+1109|Elektu almenaŭ {n} suspektaton.
+1110|Elektu almenaŭ {n} suspektatojn.
+1111|Maksimume {n} suspektato.
+1112|Sindeteno estas malŝaltita.
+1113|Sindeteno: nenio estu elektita.
+1114|Elektu suspektatojn AŬ «Neniu entrudulo».
+1115|Elektu almenaŭ unu suspektaton.
+1116|Vi ne povas voĉdoni kontraŭ vi mem.
+1117|{n} donita voĉo
+1118|{n} donitaj voĉoj
+1119|{n} sindeteno
+1120|{n} sindetenoj
+1121|La voĉdono de la Urbestro valoras duoble: {n} voĉoj entute.
+1122|Egaleco ĉe la limo ({n} voĉoj ĉiu): la dubo favoras la egalajn ludantojn.
+1123|Neniu voĉdonis: neniu akuzo.
+1124|La ludanto kun plej multaj voĉoj estas akuzita.
+1125|La {n} ludantoj kun plej multaj voĉoj estas akuzitaj.
+1126|Voĉoj necesaj por akuzi: {threshold} (pli ol duono de {expressed}).
+1127|Minimumo ne atingita kaj egaleco ĉe la supro: neniu aldona akuzo.
+1128|La anoncita minimumo de suspektatoj ne estas atingita: la restanta ludanto kun plej multaj voĉoj estas akuzita.
+1129|Voĉoj por «Neniu entrudulo»: {n}.
+1130|La grupo deklaras: neniu entrudulo.
+1131|Decido de la grupo.
+1132|40 paroj ĉirkaŭ la tablo.
+1133|30 paroj pri laboro kaj studoj.
+1134|40 paroj por forkuri.
+1135|40 festaj paroj.
+1136|20 paroj, kiuj hezitigas vin.
+1137|20 tute frenezaj paroj.
+1138|30 preskaŭ identaj paroj.
+1139|30 paroj el la stadiono kaj la vestejo.
+1140|30 paroj por kinemaniuloj kaj seriemaniuloj.
+1141|30 paroj kun ritmo.
+1142|30 paroj de lernejkortaj memoroj.
+1143|30 paroj el la hejmo.
+1144|30 konektitaj paroj.
+1145|30 paroj en la libera aero.
+1146|30 simplaj paroj por ludi kun infanoj.
+1147|30 paroj de Kristnasko ĝis somero.
+1148|30 paroj kun la regilo en la mano.
+1149|30 paroj de metroo kaj kvartalo.
+1150|30 paroj de imago.
+1151|30 paroj pri filmoj, serioj, steluloj kaj interreto.
+1152|30 paroj, kiuj odoras je infanaj manĝetoj.
+1153|40 fulmaj demandoj, perfektaj por Blitz.
+1154|Kreu viajn proprajn parojn.
+1155|Sen reklamoj
+1156|Forigas la reklamojn je la fino de la ludo.
+1157|Ĉiuj superpagaj pakoj, nunaj kaj estontaj, la sezonaj kolektoj dum la tuta jaro kaj Miaj demandoj. Ne inkluzivas «Sen reklamoj».
+1158|Malpermesita transiro: {from} → {to}
+1159|Ago ne permesata en la fazo {phase} (atendata: {expected}).
+1160|Neeble: ĉiuj ludantoj estas Trompantoj.
+1161|Kameleono ankoraŭ ne elektis flankon.
+1162|Ne estas la vico de ĉi tiu ludanto.
+1163|Vi ne povas revidi vian karton en la fazo {phase}.
+1164|Indico pri la demando de la entruduloj
+1165|Ŝlosilvorto el la demando de la entruduloj
+1166|Indico pri la demando de la aliaj
+1167|Ne eblas elekti flankon.
+1168|La Kameleono devas elekti unua.
+1169|Transskribo ekster la respondfazo.
+1170|La paciento nulo estis kaptita ĉe la kontrolo de raŭndo {round}, antaŭ ol infekti iun.
+1171|Neniu viruso en ĉi tiu ludo.
+1172|Ĉi tiu ludanto ne povas esti infektita.
+1173|Ĉi tiu ludo uzas la sekretan voĉdonon.
+1174|La voĉdono jam estas fermita.
+1175|Ĉi tiu ludo uzas la komunan voĉdonon.
+1176|Ne estas la vico de ĉi tiu voĉdonanto.
+1177|La paciento nulo, kaptita ĉe la kontrolo de raŭndo {round}, kalkuliĝas inter la akuzitoj.
+1178|eskapis unufoje kiel suspektato
+1179|eskapis {n} fojojn kiel suspektato
+1180|akuzita unufoje
+1181|akuzita {n} fojojn
+1182|LA DETEKTIVO
+1183|{n} ĝusta voĉdono
+1184|{n} ĝustaj voĉdonoj
+1185|LA REĜO DE BLUFO
+1186|LA ĈEFA SUSPEKTATO
+1187|LA FANTOMO
+1188|{n} ludo sen esti akuzita
+1189|{n} ludoj sen esti akuzita
+1190|LA PERFEKTA BUFONO
+1191|{n} venko kiel Bufono
+1192|{n} venkoj kiel Bufono
+1193|LA MALJUSTE AKUZITO
+1194|maljuste akuzita unufoje
+1195|maljuste akuzita {n} fojojn
+1196|LA MAJSTRO DE KAOSO
+1197|1 ludo en Kaosa reĝimo
+1198|{n} ludoj en Kaosa reĝimo
+1199|La stelo de la vespero
+1200|{n} poento
+@fo
+1101|Hvør velur sínar grunaðu (upp til {max}) ella „Eingin átrokari“. Hvør spælari, sum meira enn helvtin av teimum, ið atkvøða, nevna, verður skuldsettur.
+1102|Hvør velur sínar grunaðu (upp til {max}). Hvør spælari, sum meira enn helvtin av teimum, ið atkvøða, nevna, verður skuldsettur.
+1103|„Eingin átrokari“ ber ikki til í hesum spælinum.
+1104|Vel grunaðar ELLA „Eingin átrokari“, ikki bæði.
+1105|Ein spælari er valdur tvær ferðir.
+1106|Ókendur spælari.
+1107|Tú mást velja júst {n} grunaðan.
+1108|Tú mást velja júst {n} grunaðar.
+1109|Vel í minsta lagi {n} grunaðan.
+1110|Vel í minsta lagi {n} grunaðar.
+1111|Í mesta lagi {n} grunaður.
+1112|Blonk atkvøða er sløkt.
+1113|Blonk atkvøða: einki má veljast.
+1114|Vel grunaðar ELLA „Eingin átrokari“.
+1115|Vel í minsta lagi ein grunaðan.
+1116|Tú kanst ikki atkvøða ímóti tær sjálvum.
+1117|{n} greidd atkvøða
+1118|{n} greiddar atkvøður
+1119|{n} blonk atkvøða
+1120|{n} blankar atkvøður
+1121|Atkvøða Borgarstjórans telur tvífalt: {n} atkvøður í alt.
+1122|Javnt við markið ({n} atkvøður hvør): ivin kemur teimum javnu spælarunum til góðar.
+1123|Eingin atkvøddi: eingin skuldseting.
+1124|Spælarin við flestum atkvøðum verður skuldsettur.
+1125|Teir {n} spælararnir við flestum atkvøðum verða skuldsettir.
+1126|Atkvøður, sum skulu til at skuldseta: {threshold} (meira enn helvtin av {expressed}).
+1127|Minstamarkið er ikki rokkið og javnt í toppinum: eingin eyka skuldseting.
+1128|Kunngjørda minstamarkið av grunaðum er ikki rokkið: spælarin, sum er eftir við flestum atkvøðum, verður skuldsettur.
+1129|Atkvøður fyri „Eingin átrokari“: {n}.
+1130|Bólkurin lýsir: eingin átrokari.
+1131|Avgerð bólksins.
+1132|40 pør kring borðið.
+1133|30 pør um arbeiði og lestur.
+1134|40 pør at sleppa burtur.
+1135|40 veitslupør.
+1136|20 pør, sum fáa teg at ivast.
+1137|20 heilt ørvitis pør.
+1138|30 næstan eins pør.
+1139|30 pør frá vøllinum og umklæðingarrúminum.
+1140|30 pør til filmsfólk og røðfíggjarar.
+1141|30 pør við rútmu.
+1142|30 pør við minnum frá skúlagarðinum.
+1143|30 pør heimanífrá.
+1144|30 tengd pør.
+1145|30 pør úti í náttúruni.
+1146|30 einføld pør at spæla við børnum.
+1147|30 pør frá jólum til summars.
+1148|30 pør við fjarstýringini í hondini.
+1149|30 pør úr metro og grannalag.
+1150|30 pør við hugflogi.
+1151|30 pør um filmar, røðir, stjørnur og internetið.
+1152|30 pør, sum anga av barnaárs millummáltíðum.
+1153|40 snarspurningar, fullkomnir til Blitz.
+1154|Ger tíni egnu pør.
+1155|Uttan lýsingar
+1156|Tekur lýsingarnar burtur aftan á spælið.
+1157|Allir premiumpakkar, núverandi og komandi, árstíðarsavnini alt árið og Mínir spurningar. Inniheldur ikki „Uttan lýsingar“.
+1158|Bannað skifti: {from} → {to}
+1159|Atgerðin er ikki loyvd í stiginum {phase} (væntað: {expected}).
+1160|Ómøguligt: allir spælarar eru Falskarar.
+1161|Ein Kamelón hevur enn ikki valt lið.
+1162|Tað er ikki tørnurin hjá hesum spælaranum.
+1163|Tú kanst ikki síggja kortið aftur í stiginum {phase}.
+1164|Ábending um spurning átrokaranna
+1165|Lyklaorð úr spurningi átrokaranna
+1166|Ábending um spurning hinna
+1167|Ber ikki til at velja lið.
+1168|Kamelónin má velja fyrst.
+1169|Avskrift uttan fyri svarstigið.
+1170|Sjúklingur null varð fangaður við kanningina í umfari {round}, áðrenn hann smittaði nakran.
+1171|Einki virus í hesum spælinum.
+1172|Hesin spælarin kann ikki smittast.
+1173|Hetta spælið brúkar loyniliga atkvøðugreiðslu.
+1174|Atkvøðugreiðslan er longu stongd.
+1175|Hetta spælið brúkar felags atkvøðugreiðslu.
+1176|Tað er ikki tørnurin hjá hesum veljaranum.
+1177|Sjúklingur null, fangaður við kanningina í umfari {round}, verður roknaður millum tey skuldsettu.
+1178|slapp burtur eina ferð sum grunaður
+1179|slapp burtur {n} ferðir sum grunaður
+1180|skuldsettur eina ferð
+1181|skuldsettur {n} ferðir
+1182|LEYNILØGREGLAN
+1183|{n} røtt atkvøða
+1184|{n} rættar atkvøður
+1185|BLAFFKONGURIN
+1186|HØVUÐSGRUNAÐI
+1187|SPØKILSIÐ
+1188|{n} spæl uttan at verða skuldsettur
+1189|{n} spøl uttan at verða skuldsettur
+1190|FULLKOMNI NARRURIN
+1191|{n} sigur sum Narrur
+1192|{n} sigrar sum Narrur
+1193|TANN ÓRÆTTVÍST SKULDSETTI
+1194|órættvíst skuldsettur eina ferð
+1195|órættvíst skuldsettur {n} ferðir
+1196|KAOSMEISTARIN
+1197|1 spæl í Kaos-hátti
+1198|{n} spøl í Kaos-hátti
+1199|Stjørna kvøldsins
+1200|{n} stig
+@fa
+1101|هر کس مظنون‌هایش را انتخاب می‌کند (تا {max}) یا «هیچ نفوذی‌ای نیست». هر بازیکنی که بیش از نیمی از رأی‌دهندگان نامش را ببرند متهم می‌شود.
+1102|هر کس مظنون‌هایش را انتخاب می‌کند (تا {max}). هر بازیکنی که بیش از نیمی از رأی‌دهندگان نامش را ببرند متهم می‌شود.
+1103|«هیچ نفوذی‌ای نیست» در این بازی ممکن نیست.
+1104|مظنون‌ها یا «هیچ نفوذی‌ای نیست» را انتخاب کن، نه هر دو را.
+1105|یک بازیکن دو بار انتخاب شده است.
+1106|بازیکن ناشناخته.
+1107|باید دقیقاً {n} مظنون انتخاب کنی.
+1108|باید دقیقاً {n} مظنون انتخاب کنی.
+1109|دست‌کم {n} مظنون انتخاب کن.
+1110|دست‌کم {n} مظنون انتخاب کن.
+1111|حداکثر {n} مظنون.
+1112|رأی ممتنع خاموش است.
+1113|رأی ممتنع: نباید چیزی انتخاب شود.
+1114|مظنون‌ها یا «هیچ نفوذی‌ای نیست» را انتخاب کن.
+1115|دست‌کم یک مظنون انتخاب کن.
+1116|نمی‌توانی علیه خودت رأی بدهی.
+1117|{n} رأی داده‌شده
+1118|{n} رأی داده‌شده
+1119|{n} رأی ممتنع
+1120|{n} رأی ممتنع
+1121|رأی شهردار دو برابر حساب می‌شود: در مجموع {n} رأی.
+1122|تساوی در مرز (هر کدام {n} رأی): شک به نفع بازیکن‌های مساوی است.
+1123|کسی رأی نداد: هیچ اتهامی نیست.
+1124|بازیکنی که بیشترین رأی را آورده متهم می‌شود.
+1125|{n} بازیکنی که بیشترین رأی را آورده‌اند متهم می‌شوند.
+1126|رأی لازم برای اتهام: {threshold} (بیش از نیمی از {expressed}).
+1127|حداقل به دست نیامد و در صدر تساوی است: اتهام دیگری نیست.
+1128|حداقل اعلام‌شدهٔ مظنون‌ها به دست نیامد: بازیکنِ باقی‌مانده با بیشترین رأی متهم می‌شود.
+1129|رأی‌ها برای «هیچ نفوذی‌ای نیست»: {n}.
+1130|گروه اعلام می‌کند: هیچ نفوذی‌ای نیست.
+1131|تصمیم گروه.
+1132|۴۰ جفت دور میز.
+1133|۳۰ جفت دربارهٔ کار و درس.
+1134|۴۰ جفت برای فرار از روزمرگی.
+1135|۴۰ جفت مهمانی.
+1136|۲۰ جفت که دودلت می‌کنند.
+1137|۲۰ جفت کاملاً دیوانه‌وار.
+1138|۳۰ جفت تقریباً یکسان.
+1139|۳۰ جفت از ورزشگاه و رختکن.
+1140|۳۰ جفت برای سینمادوست‌ها و معتادان سریال.
+1141|۳۰ جفت پرریتم.
+1142|۳۰ جفت از خاطرات حیاط مدرسه.
+1143|۳۰ جفت از خانه.
+1144|۳۰ جفت متصل.
+1145|۳۰ جفت در هوای آزاد.
+1146|۳۰ جفت ساده برای بازی با بچه‌ها.
+1147|۳۰ جفت از کریسمس تا تابستان.
+1148|۳۰ جفت با دسته در دست.
+1149|۳۰ جفت از مترو و محله.
+1150|۳۰ جفت پر از خیال.
+1151|۳۰ جفت دربارهٔ فیلم، سریال، ستاره‌ها و اینترنت.
+1152|۳۰ جفت با بوی خوراکی‌های کودکی.
+1153|۴۰ سؤال برق‌آسا، عالی برای حالت برق‌آسا.
+1154|جفت‌های خودت را بساز.
+1155|بدون تبلیغ
+1156|تبلیغ‌های آخر بازی را حذف می‌کند.
+1157|همهٔ بسته‌های ویژه، فعلی و آینده، مجموعه‌های فصلی در تمام سال و «سؤال‌های من». شامل «بدون تبلیغ» نمی‌شود.
+1158|گذار ممنوع: {from} → {to}
+1159|این کار در مرحلهٔ {phase} مجاز نیست (مورد انتظار: {expected}).
+1160|غیرممکن: همهٔ بازیکن‌ها شیادند.
+1161|یک آفتاب‌پرست هنوز گروهش را انتخاب نکرده.
+1162|نوبت این بازیکن نیست.
+1163|در مرحلهٔ {phase} نمی‌توانی دوباره کارتت را ببینی.
+1164|سرنخ دربارهٔ سؤال نفوذی‌ها
+1165|کلمهٔ کلیدی از سؤال نفوذی‌ها
+1166|سرنخ دربارهٔ سؤال بقیه
+1167|نمی‌توان گروه را انتخاب کرد.
+1168|آفتاب‌پرست باید اول انتخاب کند.
+1169|رونویسی بیرون از مرحلهٔ جواب.
+1170|بیمار صفر در بازرسی دور {round} گیر افتاد، پیش از آنکه کسی را آلوده کند.
+1171|در این بازی ویروسی نیست.
+1172|این بازیکن را نمی‌توان آلوده کرد.
+1173|این بازی از رأی‌گیری مخفی استفاده می‌کند.
+1174|رأی‌گیری بسته شده است.
+1175|این بازی از رأی‌گیری جمعی استفاده می‌کند.
+1176|نوبت این رأی‌دهنده نیست.
+1177|بیمار صفر که در بازرسی دور {round} گیر افتاد، جزو متهم‌ها حساب می‌شود.
+1178|یک بار به‌عنوان مظنون قسر در رفت
+1179|{n} بار به‌عنوان مظنون قسر در رفت
+1180|یک بار متهم شد
+1181|{n} بار متهم شد
+1182|کارآگاه
+1183|{n} رأی درست
+1184|{n} رأی درست
+1185|سلطان بلوف
+1186|مظنون شمارهٔ یک
+1187|شبح
+1188|{n} بازی بدون متهم شدن
+1189|{n} بازی بدون متهم شدن
+1190|دلقک بی‌نقص
+1191|{n} برد در نقش دلقک
+1192|{n} برد در نقش دلقک
+1193|متهم بی‌گناه
+1194|یک بار به ناحق متهم شد
+1195|{n} بار به ناحق متهم شد
+1196|استاد آشوب
+1197|۱ بازی در حالت آشوب
+1198|{n} بازی در حالت آشوب
+1199|ستارهٔ شب
+1200|{n} امتیاز

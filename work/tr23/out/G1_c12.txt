@@ -1,0 +1,404 @@
+@ca
+1101|Cadascú tria els seus sospitosos (fins a {max}) o «Cap intrús». Queda acusat tot jugador assenyalat per més de la meitat dels votants.
+1102|Cadascú tria els seus sospitosos (fins a {max}). Queda acusat tot jugador assenyalat per més de la meitat dels votants.
+1103|«Cap intrús» no és possible en aquesta partida.
+1104|Tria sospitosos O «Cap intrús», no les dues coses.
+1105|Hi ha un jugador seleccionat dues vegades.
+1106|Jugador desconegut.
+1107|Has de triar exactament {n} sospitós.
+1108|Has de triar exactament {n} sospitosos.
+1109|Tria almenys {n} sospitós.
+1110|Tria almenys {n} sospitosos.
+1111|{n} sospitós com a màxim.
+1112|L’abstenció està desactivada.
+1113|Abstenció: no s’ha de seleccionar res.
+1114|Tria sospitosos O «Cap intrús».
+1115|Tria almenys un sospitós.
+1116|No pots votar contra tu mateix.
+1117|{n} vot emès
+1118|{n} vots emesos
+1119|{n} abstenció
+1120|{n} abstencions
+1121|El vot de l’Alcalde compta doble: {n} vots en total.
+1122|Empat al límit ({n} vots cadascun): el dubte afavoreix els jugadors empatats.
+1123|Ningú no ha votat: cap acusació.
+1124|El jugador més votat queda acusat.
+1125|Els {n} jugadors més votats queden acusats.
+1126|Vots necessaris per acusar: {threshold} (més de la meitat de {expressed}).
+1127|Mínim no assolit i empat al capdamunt: cap acusació addicional.
+1128|Mínim anunciat de sospitosos no assolit: queda acusat el jugador restant més votat.
+1129|Vots per «Cap intrús»: {n}.
+1130|El grup declara: cap intrús.
+1131|Decisió del grup.
+1132|40 parelles al voltant de la taula.
+1133|30 parelles sobre la feina i els estudis.
+1134|40 parelles per evadir-se.
+1135|40 parelles de festa.
+1136|20 parelles que et fan dubtar.
+1137|20 parelles completament esbojarrades.
+1138|30 parelles gairebé idèntiques.
+1139|30 parelles d’estadi i de vestidor.
+1140|30 parelles per a cinèfils i addictes a les sèries.
+1141|30 parelles amb ritme.
+1142|30 parelles de records del pati.
+1143|30 parelles de casa.
+1144|30 parelles connectades.
+1145|30 parelles a l’aire lliure.
+1146|30 parelles senzilles per jugar amb nens.
+1147|30 parelles de Nadal a l’estiu.
+1148|30 parelles amb el comandament a la mà.
+1149|30 parelles de metro i de barri.
+1150|30 parelles d’imaginació.
+1151|30 parelles de pel·lis, sèries, estrelles i internet.
+1152|30 parelles que fan olor de berenar d’infantesa.
+1153|40 preguntes llampec, ideals per al Blitz.
+1154|Crea les teves pròpies parelles.
+1155|Sense anuncis
+1156|Elimina els anuncis de final de partida.
+1157|Tots els packs prèmium, actuals i futurs, les col·leccions de temporada tot l’any i Les meves preguntes. No inclou «Sense anuncis».
+1158|Transició prohibida: {from} → {to}
+1159|Acció no permesa a la fase {phase} (esperada: {expected}).
+1160|Impossible: tots els jugadors són Impostors.
+1161|Un Camaleó encara no ha triat bàndol.
+1162|No és el torn d’aquest jugador.
+1163|No pots tornar a veure la teva carta a la fase {phase}.
+1164|Pista sobre la pregunta dels intrusos
+1165|Paraula clau de la pregunta dels intrusos
+1166|Pista sobre la pregunta dels altres
+1167|No es pot triar bàndol.
+1168|El Camaleó ha de triar primer.
+1169|Transcripció fora de la fase de respostes.
+1170|El pacient zero ha estat descobert en el control de la ronda {round}, abans de contagiar ningú.
+1171|No hi ha virus en aquesta partida.
+1172|Aquest jugador no es pot contagiar.
+1173|Aquesta partida fa servir el vot secret.
+1174|El vot ja està tancat.
+1175|Aquesta partida fa servir el vot conjunt.
+1176|No és el torn d’aquest votant.
+1177|El pacient zero, descobert en el control de la ronda {round}, compta entre els acusats.
+1178|s’ha escapat una vegada com a sospitós
+1179|s’ha escapat {n} vegades com a sospitós
+1180|acusat una vegada
+1181|acusat {n} vegades
+1182|EL DETECTIU
+1183|{n} vot encertat
+1184|{n} vots encertats
+1185|EL REI DEL FAROL
+1186|EL SOSPITÓS NÚMERO U
+1187|EL FANTASMA
+1188|{n} partida sense ser acusat
+1189|{n} partides sense ser acusat
+1190|EL BUFÓ PERFECTE
+1191|{n} victòria com a Bufó
+1192|{n} victòries com a Bufó
+1193|L’ACUSAT INJUSTAMENT
+1194|acusat injustament una vegada
+1195|acusat injustament {n} vegades
+1196|EL MESTRE DEL CAOS
+1197|1 partida en mode Caos
+1198|{n} partides en mode Caos
+1199|L’estrella de la nit
+1200|{n} punt
+@ro
+1101|Fiecare își alege suspecții (până la {max}) sau „Niciun intrus”. Orice jucător numit de peste jumătate dintre cei care votează e acuzat.
+1102|Fiecare își alege suspecții (până la {max}). Orice jucător numit de peste jumătate dintre cei care votează e acuzat.
+1103|„Niciun intrus” nu e posibil în acest joc.
+1104|Alege suspecți SAU „Niciun intrus”, nu ambele.
+1105|Un jucător e selectat de două ori.
+1106|Jucător necunoscut.
+1107|Trebuie să alegi exact {n} suspect.
+1108|Trebuie să alegi exact {n} suspecți.
+1109|Alege cel puțin {n} suspect.
+1110|Alege cel puțin {n} suspecți.
+1111|Cel mult {n} suspect.
+1112|Abținerea e dezactivată.
+1113|Abținere: nu trebuie selectat nimic.
+1114|Alege suspecți SAU „Niciun intrus”.
+1115|Alege cel puțin un suspect.
+1116|Nu poți vota împotriva ta.
+1117|{n} vot exprimat
+1118|{n} voturi exprimate
+1119|{n} abținere
+1120|{n} abțineri
+1121|Votul Primarului contează dublu: {n} voturi în total.
+1122|Egalitate la limită ({n} voturi fiecare): îndoiala îi avantajează pe jucătorii la egalitate.
+1123|Nimeni n-a votat: nicio acuzare.
+1124|Jucătorul cu cele mai multe voturi e acuzat.
+1125|Cei {n} jucători cu cele mai multe voturi sunt acuzați.
+1126|Voturi necesare pentru acuzare: {threshold} (peste jumătate din {expressed}).
+1127|Minim neatins și egalitate în frunte: nicio acuzare suplimentară.
+1128|Minimul anunțat de suspecți neatins: jucătorul rămas cu cele mai multe voturi e acuzat.
+1129|Voturi pentru „Niciun intrus”: {n}.
+1130|Grupul declară: niciun intrus.
+1131|Decizia grupului.
+1132|40 de perechi în jurul mesei.
+1133|30 de perechi despre muncă și studii.
+1134|40 de perechi ca să evadezi.
+1135|40 de perechi de petrecere.
+1136|20 de perechi care te pun pe gânduri.
+1137|20 de perechi complet trăsnite.
+1138|30 de perechi aproape identice.
+1139|30 de perechi de pe stadion și din vestiar.
+1140|30 de perechi pentru cinefili și maratoniști de seriale.
+1141|30 de perechi cu ritm.
+1142|30 de perechi cu amintiri din curtea școlii.
+1143|30 de perechi de acasă.
+1144|30 de perechi conectate.
+1145|30 de perechi în aer liber.
+1146|30 de perechi simple de jucat cu copiii.
+1147|30 de perechi de la Crăciun la vară.
+1148|30 de perechi cu controlerul în mână.
+1149|30 de perechi de metrou și de cartier.
+1150|30 de perechi de imaginație.
+1151|30 de perechi despre filme, seriale, vedete și internet.
+1152|30 de perechi cu miros de gustări din copilărie.
+1153|40 de întrebări fulger, perfecte pentru Blitz.
+1154|Creează-ți propriile perechi.
+1155|Fără reclame
+1156|Elimină reclamele de la finalul jocului.
+1157|Toate pachetele premium, actuale și viitoare, colecțiile sezoniere tot anul și Întrebările mele. Nu include „Fără reclame”.
+1158|Tranziție interzisă: {from} → {to}
+1159|Acțiune nepermisă în faza {phase} (așteptat: {expected}).
+1160|Imposibil: toți jucătorii sunt Impostori.
+1161|Un Cameleon nu și-a ales încă tabăra.
+1162|Nu e rândul acestui jucător.
+1163|Nu-ți mai poți vedea cartea în faza {phase}.
+1164|Indiciu despre întrebarea intrușilor
+1165|Cuvânt cheie din întrebarea intrușilor
+1166|Indiciu despre întrebarea celorlalți
+1167|Nu se poate alege tabăra.
+1168|Cameleonul trebuie să aleagă primul.
+1169|Transcriere în afara fazei de răspuns.
+1170|Pacientul zero, prins la controlul din runda {round}, înainte să infecteze pe cineva.
+1171|Niciun virus în acest joc.
+1172|Acest jucător nu poate fi infectat.
+1173|Acest joc folosește votul secret.
+1174|Votul e deja închis.
+1175|Acest joc folosește votul împreună.
+1176|Nu e rândul acestui votant.
+1177|Pacientul zero, prins la controlul din runda {round}, se numără printre acuzați.
+1178|a scăpat o dată ca suspect
+1179|a scăpat de {n} ori ca suspect
+1180|acuzat o dată
+1181|acuzat de {n} ori
+1182|DETECTIVUL
+1183|{n} vot corect
+1184|{n} voturi corecte
+1185|REGELE BLUFFULUI
+1186|SUSPECTUL NUMĂRUL UNU
+1187|FANTOMA
+1188|{n} joc fără să fie acuzat
+1189|{n} jocuri fără să fie acuzat
+1190|BUFONUL PERFECT
+1191|{n} victorie ca Bufon
+1192|{n} victorii ca Bufon
+1193|ACUZATUL PE NEDREPT
+1194|acuzat pe nedrept o dată
+1195|acuzat pe nedrept de {n} ori
+1196|MAESTRUL HAOSULUI
+1197|1 joc în modul Haos
+1198|{n} jocuri în modul Haos
+1199|Vedeta serii
+1200|{n} punct
+@cs
+1101|Každý vybere své podezřelé (až {max}) nebo „Žádný vetřelec“. Obviněn je každý hráč, kterého označí víc než polovina hlasujících.
+1102|Každý vybere své podezřelé (až {max}). Obviněn je každý hráč, kterého označí víc než polovina hlasujících.
+1103|„Žádný vetřelec“ v této hře není možný.
+1104|Vyber podezřelé NEBO „Žádný vetřelec“, ne obojí.
+1105|Jeden hráč je vybrán dvakrát.
+1106|Neznámý hráč.
+1107|Musíš vybrat přesně {n} podezřelého.
+1108|Musíš vybrat přesně {n} podezřelé.
+1109|Vyber aspoň {n} podezřelého.
+1110|Vyber aspoň {n} podezřelé.
+1111|Nejvýš {n} podezřelý.
+1112|Zdržení se je vypnuté.
+1113|Zdržení se: nesmí být nic vybráno.
+1114|Vyber podezřelé NEBO „Žádný vetřelec“.
+1115|Vyber aspoň jednoho podezřelého.
+1116|Nemůžeš hlasovat proti sobě.
+1117|{n} odevzdaný hlas
+1118|{n} odevzdaných hlasů
+1119|{n} zdržení se
+1120|{n} zdržení se
+1121|Hlas Starosty se počítá dvakrát: celkem {n} hlasů.
+1122|Remíza na hranici ({n} hlasů každý): pochybnost jde ve prospěch hráčů v remíze.
+1123|Nikdo nehlasoval: žádné obvinění.
+1124|Hráč s nejvíce hlasy je obviněn.
+1125|{n} hráčů s nejvíce hlasy je obviněno.
+1126|Hlasů potřebných k obvinění: {threshold} (víc než polovina z {expressed}).
+1127|Minimum nedosaženo a remíza na čele: žádné další obvinění.
+1128|Ohlášené minimum podezřelých nedosaženo: obviněn je zbývající hráč s nejvíce hlasy.
+1129|Hlasů pro „Žádný vetřelec“: {n}.
+1130|Skupina prohlašuje: žádný vetřelec.
+1131|Rozhodnutí skupiny.
+1132|40 dvojic kolem stolu.
+1133|30 dvojic o práci a studiu.
+1134|40 dvojic na únik od všedních dnů.
+1135|40 párty dvojic.
+1136|20 dvojic, nad kterými zaváháš.
+1137|20 úplně ujetých dvojic.
+1138|30 téměř stejných dvojic.
+1139|30 dvojic ze stadionu a šatny.
+1140|30 dvojic pro filmové fanoušky a seriálové maniaky.
+1141|30 dvojic s rytmem.
+1142|30 dvojic vzpomínek ze školního dvora.
+1143|30 dvojic z domova.
+1144|30 připojených dvojic.
+1145|30 dvojic pod širým nebem.
+1146|30 jednoduchých dvojic na hraní s dětmi.
+1147|30 dvojic od Vánoc po léto.
+1148|30 dvojic s ovladačem v ruce.
+1149|30 dvojic z metra a ze čtvrti.
+1150|30 dvojic plných fantazie.
+1151|30 dvojic o filmech, seriálech, hvězdách a internetu.
+1152|30 dvojic, které voní dětskými svačinami.
+1153|40 bleskových otázek, ideálních pro Blitz.
+1154|Vytvoř si vlastní dvojice.
+1155|Bez reklam
+1156|Odstraní reklamy na konci hry.
+1157|Všechny prémiové balíčky, současné i budoucí, sezónní kolekce po celý rok a Moje otázky. Nezahrnuje „Bez reklam“.
+1158|Zakázaný přechod: {from} → {to}
+1159|Akce není povolena ve fázi {phase} (očekáváno: {expected}).
+1160|Nemožné: všichni hráči jsou Podvodníci.
+1161|Chameleon si ještě nevybral stranu.
+1162|Tento hráč není na řadě.
+1163|Ve fázi {phase} už svou kartu znovu neuvidíš.
+1164|Stopa k otázce vetřelců
+1165|Klíčové slovo z otázky vetřelců
+1166|Stopa k otázce ostatních
+1167|Nelze vybrat stranu.
+1168|Chameleon musí vybírat první.
+1169|Přepis mimo fázi odpovědí.
+1170|Pacient nula byl odhalen při kontrole v kole {round}, než stihl někoho nakazit.
+1171|V této hře není žádný virus.
+1172|Tohoto hráče nelze nakazit.
+1173|Tato hra používá tajné hlasování.
+1174|Hlasování je už uzavřené.
+1175|Tato hra používá společné hlasování.
+1176|Tento hlasující není na řadě.
+1177|Pacient nula, odhalený při kontrole v kole {round}, se počítá mezi obviněné.
+1178|jednou unikl jako podezřelý
+1179|{n}× unikl jako podezřelý
+1180|jednou obviněn
+1181|{n}× obviněn
+1182|DETEKTIV
+1183|{n} správný hlas
+1184|{n} správných hlasů
+1185|KRÁL BLAFU
+1186|PODEZŘELÝ ČÍSLO JEDNA
+1187|DUCH
+1188|{n} hra bez obvinění
+1189|{n} her bez obvinění
+1190|DOKONALÝ ŠAŠEK
+1191|{n} výhra jako Šašek
+1192|{n} výher jako Šašek
+1193|NEPRÁVEM OBVINĚNÝ
+1194|jednou neprávem obviněn
+1195|{n}× neprávem obviněn
+1196|MISTR CHAOSU
+1197|1 hra v režimu Chaos
+1198|{n} her v režimu Chaos
+1199|Hvězda večera
+1200|{n} bod
+@da
+1101|Alle vælger deres mistænkte (op til {max}) eller „Ingen ubuden“. Enhver spiller, der udpeges af mere end halvdelen af de stemmende, bliver anklaget.
+1102|Alle vælger deres mistænkte (op til {max}). Enhver spiller, der udpeges af mere end halvdelen af de stemmende, bliver anklaget.
+1103|„Ingen ubuden“ er ikke muligt i dette spil.
+1104|Vælg mistænkte ELLER „Ingen ubuden“, ikke begge dele.
+1105|En spiller er valgt to gange.
+1106|Ukendt spiller.
+1107|Du skal vælge præcis {n} mistænkt.
+1108|Du skal vælge præcis {n} mistænkte.
+1109|Vælg mindst {n} mistænkt.
+1110|Vælg mindst {n} mistænkte.
+1111|Højst {n} mistænkt.
+1112|Blank stemme er slået fra.
+1113|Blank stemme: intet må være valgt.
+1114|Vælg mistænkte ELLER „Ingen ubuden“.
+1115|Vælg mindst én mistænkt.
+1116|Du kan ikke stemme på dig selv.
+1117|{n} afgivet stemme
+1118|{n} afgivne stemmer
+1119|{n} blank stemme
+1120|{n} blanke stemmer
+1121|Borgmesterens stemme tæller dobbelt: {n} stemmer i alt.
+1122|Uafgjort ved grænsen ({n} stemmer hver): tvivlen kommer de lige spillere til gode.
+1123|Ingen har stemt: ingen anklage.
+1124|Spilleren med flest stemmer bliver anklaget.
+1125|De {n} spillere med flest stemmer bliver anklaget.
+1126|Stemmer, der skal til for at anklage: {threshold} (over halvdelen af {expressed}).
+1127|Minimum ikke nået og uafgjort i toppen: ingen ekstra anklage.
+1128|Det annoncerede minimum af mistænkte er ikke nået: den resterende spiller med flest stemmer bliver anklaget.
+1129|Stemmer for „Ingen ubuden“: {n}.
+1130|Gruppen erklærer: ingen ubuden.
+1131|Gruppens beslutning.
+1132|40 par rundt om bordet.
+1133|30 par om arbejde og studier.
+1134|40 par til at komme væk fra det hele.
+1135|40 festpar.
+1136|20 par, der får dig til at tøve.
+1137|20 helt skøre par.
+1138|30 næsten ens par.
+1139|30 par fra stadion og omklædningsrummet.
+1140|30 par til filmnørder og seriejunkier.
+1141|30 par med rytme.
+1142|30 par med minder fra skolegården.
+1143|30 par hjemmefra.
+1144|30 forbundne par.
+1145|30 par i det fri.
+1146|30 enkle par at spille med børn.
+1147|30 par fra jul til sommer.
+1148|30 par med controlleren i hånden.
+1149|30 par fra metroen og kvarteret.
+1150|30 par fantasi.
+1151|30 par om film, serier, stjerner og internettet.
+1152|30 par, der dufter af barndommens eftermiddagssnacks.
+1153|40 lynspørgsmål, perfekte til Blitz.
+1154|Lav dine egne par.
+1155|Uden reklamer
+1156|Fjerner reklamerne efter spillet.
+1157|Alle premiumpakker, nuværende og fremtidige, sæsonkollektionerne hele året og Mine spørgsmål. Inkluderer ikke „Uden reklamer“.
+1158|Forbudt overgang: {from} → {to}
+1159|Handlingen er ikke tilladt i fasen {phase} (forventet: {expected}).
+1160|Umuligt: alle spillere er Bedragere.
+1161|En Kamæleon har endnu ikke valgt side.
+1162|Det er ikke denne spillers tur.
+1163|Du kan ikke se dit kort igen i fasen {phase}.
+1164|Spor om de ubudnes spørgsmål
+1165|Nøgleord fra de ubudnes spørgsmål
+1166|Spor om de andres spørgsmål
+1167|Kan ikke vælge side.
+1168|Kamæleonen skal vælge først.
+1169|Transskription uden for svarfasen.
+1170|Patient nul blev afsløret ved kontrollen i runde {round}, før nogen blev smittet.
+1171|Ingen virus i dette spil.
+1172|Denne spiller kan ikke smittes.
+1173|Dette spil bruger hemmelig afstemning.
+1174|Afstemningen er allerede lukket.
+1175|Dette spil bruger fælles afstemning.
+1176|Det er ikke denne vælgers tur.
+1177|Patient nul, afsløret ved kontrollen i runde {round}, tæller blandt de anklagede.
+1178|slap væk én gang som mistænkt
+1179|slap væk {n} gange som mistænkt
+1180|anklaget én gang
+1181|anklaget {n} gange
+1182|DETEKTIVEN
+1183|{n} rigtig stemme
+1184|{n} rigtige stemmer
+1185|BLUFFKONGEN
+1186|DEN HOVEDMISTÆNKTE
+1187|SPØGELSET
+1188|{n} spil uden at blive anklaget
+1189|{n} spil uden at blive anklaget
+1190|DEN PERFEKTE NAR
+1191|{n} sejr som Nar
+1192|{n} sejre som Nar
+1193|DEN USKYLDIGT ANKLAGEDE
+1194|uskyldigt anklaget én gang
+1195|uskyldigt anklaget {n} gange
+1196|KAOSMESTEREN
+1197|1 spil i Kaostilstand
+1198|{n} spil i Kaostilstand
+1199|Aftenens stjerne
+1200|{n} point
