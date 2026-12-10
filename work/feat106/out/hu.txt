@@ -1,0 +1,159 @@
+1|Az összes csomag, saját kérdések, exkluzív keretek és animációk, részletes statisztikák.
+2|A bolt összes csomagja
+3|Saját kérdések
+4|Exkluzív keretek és animációk
+5|Részletes statisztikák: bővebb profilok és rivalizálás
+6|Fő játékmódok
+7|Klasszikus szerepek
+8|Klasszikus csomag
+9|Korlátlan játék
+10|Privát szoba barátokkal
+11|egyszeri vásárlás
+12|HORS SUJET+ feloldása
+13|Tesztár, nem végleges. Tesztverzió: nincs fizetés, a tartalom csak ezen az eszközön oldódik fel.
+14|Privát szobában a házigazda telefonja futtatja a játékot: a vendégek az ő csomagjaival játszanak, vásárlás nélkül.
+15|A HORS SUJET+ része
+16|Ajánlat megtekintése
+17|Gyenge
+18|Vicces
+19|Lenyűgöző
+20|Milyen volt ez a kérdéspár?
+21|Köszönjük! Az értékelésed ezen a telefonon van mentve.
+22|Nem kötelező: egy koppintás elég.
+23|Párok értékelése
+24|Még nincs értékelt pár.
+25|Az értékelések az eszközön maradnak: semmi sem lesz elküldve. Exportálhatod őket, hogy megtaláld a javítandó és a kedvenc párokat.
+26|Exportálás (CSV)
+27|Másolás
+28|Közös ítélet: minden betolakodót le kellett leplezni, így a többség veszít. Mindenki megtartja a megszerzett pontjait.
+29|Szavazáskor vádolj meg legalább egy betolakodót.
+30|Ne vádolj meg egyetlen ártatlant sem.
+31|Ne kapj egyetlen vádat sem.
+32|Vezesd győzelemre a csapatodat.
+33|Teljesítsd a szereped célját.
+34|Fejezd be a játékot lelepleződés nélkül.
+35|Titkos megbízás (nem kötelező)
+36|Bónusz: +15 XP a profilodra.
+37|Titkos megbízások
+38|Nem kötelező: minden játékos kap a kártyájával egy titkos mini célt. XP-bónusz a profilra, a játék pontjai nem változnak.
+39|Ismerkedés
+40|1 betolakodó, szerepek nélkül. Ideális az első játékhoz.
+41|Klasszikus este
+42|Betolakodók a játékosszám szerint, visszavágó bekapcsolva.
+43|Szerepek és blöff
+44|Játékba lépnek a különleges szerepek, titkos szavazás.
+45|Ismeretlen számú betolakodó, néha nulla.
+46|Expressz
+47|Szűkös idő: 5 mp a válaszra, 20 mp vita.
+48|Gyors beállítások
+49|Egy koppintás, és kész. Ha továbblépsz, minden beállítás elérhető marad.
+50|Csoportjaim
+51|Csoport: {name}
+52|„{name}” frissítése ezekkel a játékosokkal
+53|Mentés csoportként
+54|Új csoport
+55|Még nincs csoport
+56|Mentsd el a barátaidat, a családodat vagy a kollégáidat: játékosok, kedvenc beállítások, rangsor, előzmények, rekordok és rivalizálás.
+57|Csoport létrehozása
+58|A csoportok és statisztikáik ezen a telefonon maradnak.
+59|Előbb adj hozzá legalább 3 játékost a „Ki játszik?” részben.
+60|A csoport neve
+61|A banda
+62|Játékosok: {names}
+63|A jelenlegi játék beállításai lesznek a csoport kedvenc beállításai.
+64|Létrehozás
+65|Csoportom
+66|„{name}” csoport létrehozva.
+67|Legjobb pontszám egy játékban
+68|Leghosszabb győzelmi sorozat
+69|Soha le nem leplezett betolakodó
+70|A legtöbb helyes szavazat
+71|Rivalizálás
+72|Győzelmek az egymás elleni csatákban
+73|A másik helyes megvádolása
+74|Sikeres blöffök a másik ellen
+75|Ebben a csoportban még nem játszottatok együtt.
+76|Átnevezés
+77|Játék ezzel a csoporttal
+78|Játékosok vagy beállítások módosítása
+79|Kedvenc beállítások: a csoport utolsó játékáé.
+80|Kedvenc beállítások: az első játék után mentődnek.
+81|A rangsor a csoporttal játszott játékokkal telik meg.
+82|Rekordok
+83|Rivalizálások
+84|Még nincs játék.
+85|Csoport törlése
+86|Újonc
+87|Kíváncsi
+88|Szószátyár
+89|Szimatoló
+90|Dumagép
+91|Ravasz róka
+92|A blöff mestere
+93|A témán kívüliség legendája
+94|Élő legenda
+95|Keret nélkül
+96|Ezüst
+97|Arany
+98|Szivárvány
+99|Lángok
+100|Hologramos
+101|Galaxis
+102|Konfetti
+103|Csillageső
+104|Tűzijáték
+105|Aranyeső
+106|Sarki fény
+107|Blöff
+108|Következtetés
+109|Diszkréció
+110|Pontosság
+111|{n}. szint
+112|{n}. szint
+113|{a} / {b} XP
+114|Rekordsorozat
+115|Részletes statisztikák
+116|Testreszabás
+117|Cím
+118|Keret
+119|Győzelmi animáció
+120|A szintek címeket, kereteket és győzelmi animációkat oldanak fel. Semmilyen előny a játékban.
+121|A blöff királya
+122|Sherlock
+123|{p}% helyes vád
+124|A bohóc
+125|Az áldozat
+126|Az érinthetetlen
+127|A balek
+128|A manipulátor
+129|{p}% betolakodóként ({w}/{n})
+130|Közveszélyes
+131|Az est plakátjának elkészítése
+132|Plakát készül…
+133|Ezen az eszközön nem készíthető plakát.
+134|Az est plakátja
+135|Oszd meg sztoriban, vagy tartsd lenyomva a képet a mentéshez.
+136|Letöltés
+137|Tartsd lenyomva a képet a mentéshez.
+138|Rangsor, rekordok és rivalizálás a barátok között
+139|A letöltés itt le van tiltva: használd a „Másolás” gombot.
+140|Másolva.
+141|Ezen az eszközön nem lehet másolni.
+142|Csoport frissítve.
+143|Csoport átnevezése
+144|Törlöd: „{name}”?
+145|A csoport, a rangsora és a rivalizálásai eltűnnek erről a telefonról. A játékosok útlevelei megmaradnak.
+146|Értékelt párok ezen a telefonon: {n}.
+147|Értékelt párok ezen a telefonon: {n}.
+148|{n}×
+149|Közös játékok: {n}
+150|Közös játékok: {n}
+151|{n} pont
+152|Teljesített megbízások: {n}
+153|Teljesített megbízások: {n}
+154|lelepleződés nélkül {n}×
+155|átverve {n}×
+156|Téves vádak: {n}
+157|Téves vádak: {n}
+158|Mentett csoportok: {n}
+159|Mentett csoportok: {n}

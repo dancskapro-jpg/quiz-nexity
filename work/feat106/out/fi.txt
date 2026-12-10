@@ -1,0 +1,159 @@
+1|Kaikki paketit, omat kysymykset, yksinoikeudelliset kehykset ja animaatiot, tarkemmat tilastot.
+2|Kaikki kaupan paketit
+3|Omat kysymykset
+4|Yksinoikeudelliset kehykset ja animaatiot
+5|Tarkemmat tilastot: yksityiskohtaiset profiilit ja kilpakumppanuudet
+6|Päätilat
+7|Perusroolit
+8|Klassinen-paketti
+9|Rajattomasti pelejä
+10|Yksityinen huone kavereiden kanssa
+11|kertaosto
+12|Avaa HORS SUJET+
+13|Testihinta, ei lopullinen. Testiversio: ei maksua, sisältö avautuu vain tällä laitteella.
+14|Yksityisessä huoneessa peliä pyörittää isännän puhelin: vieraat pelaavat isännän paketeilla ostamatta mitään.
+15|Sisältyy HORS SUJET+:aan
+16|Katso tarjous
+17|Huono
+18|Hauska
+19|Mahtava
+20|Millainen tämä kysymyspari oli?
+21|Kiitos! Arviosi on tallennettu tähän puhelimeen.
+22|Vapaaehtoinen: yksi napautus riittää.
+23|Parien arviot
+24|Yhtään paria ei ole vielä arvioitu.
+25|Arviot pysyvät laitteella: mitään ei lähetetä. Voit viedä ne ja löytää korjattavat ja suosituimmat parit.
+26|Vie (CSV)
+27|Kopioi
+28|Yhteinen tuomio: kaikki tunkeilijat piti paljastaa, joten enemmistö häviää. Jokainen pitää ansaitsemansa pisteet.
+29|Syytä äänestyksessä vähintään yhtä tunkeilijaa.
+30|Älä syytä ketään syytöntä.
+31|Älä saa yhtään syytöstä.
+32|Vie joukkueesi voittoon.
+33|Täytä roolisi tavoite.
+34|Pelaa peli loppuun paljastumatta.
+35|Salainen sopimus (vapaaehtoinen)
+36|Bonus: +15 XP profiiliisi.
+37|Salaiset sopimukset
+38|Vapaaehtoinen: jokainen pelaaja saa korttinsa mukana salaisen minitavoitteen. XP-bonus profiiliin, pelin pisteet eivät muutu.
+39|Tutustuminen
+40|1 tunkeilija, ei rooleja. Täydellinen ensimmäiseen peliin.
+41|Klassinen ilta
+42|Tunkeilijat pelaajamäärän mukaan, kosto päällä.
+43|Roolit ja bluffi
+44|Erikoisroolit mukaan, salainen äänestys.
+45|Tunkeilijoiden määrä tuntematon, joskus nolla.
+46|Pikapeli
+47|Tiukka aika: 5 s vastata, 20 s keskustella.
+48|Pikavalinnat
+49|Yksi napautus ja valmista. Kaikki asetukset ovat yhä käytössä, jos jatkat.
+50|Omat ryhmät
+51|Ryhmä: {name}
+52|Päivitä ”{name}” näillä pelaajilla
+53|Tallenna ryhmäksi
+54|Uusi ryhmä
+55|Ei vielä ryhmiä
+56|Tallenna kaverit, perhe tai työkaverit: pelaajat, suosikkiasetukset, sijoitukset, historia, ennätykset ja kilpakumppanuudet.
+57|Luo ryhmä
+58|Ryhmät ja niiden tilastot pysyvät tässä puhelimessa.
+59|Lisää ensin vähintään 3 pelaajaa kohdassa ”Kuka pelaa?”.
+60|Ryhmän nimi
+61|Porukka
+62|Pelaajat: {names}
+63|Nykyisen pelin asetuksista tulee ryhmän suosikkiasetukset.
+64|Luo
+65|Oma ryhmä
+66|Ryhmä ”{name}” luotu.
+67|Paras tulos yhdessä pelissä
+68|Pisin voittoputki
+69|Koskaan paljastumaton tunkeilija
+70|Eniten oikeita ääniä
+71|Kilpakumppanuus
+72|Voitot keskinäisissä kohtaamisissa
+73|Oikeat syytökset toista kohtaan
+74|Onnistuneet bluffit toista vastaan
+75|Ette ole vielä pelanneet yhdessä tässä ryhmässä.
+76|Nimeä uudelleen
+77|Pelaa tällä ryhmällä
+78|Muokkaa pelaajia tai asetuksia
+79|Suosikkiasetukset: ryhmän viimeisimmän pelin asetukset.
+80|Suosikkiasetukset: tallennetaan ensimmäisen pelin jälkeen.
+81|Sijoitukset täyttyvät, kun pelaatte tällä ryhmällä.
+82|Ennätykset
+83|Kilpakumppanuudet
+84|Ei vielä pelejä.
+85|Poista tämä ryhmä
+86|Alokas
+87|Utelias
+88|Lörpöttelijä
+89|Vainukoira
+90|Sujuva puhuja
+91|Ovela kettu
+92|Bluffimestari
+93|Aiheen ohi -legenda
+94|Elävä legenda
+95|Ei kehystä
+96|Hopea
+97|Kulta
+98|Sateenkaari
+99|Liekit
+100|Hologrammi
+101|Galaksi
+102|Konfetti
+103|Tähtisade
+104|Ilotulitus
+105|Kultasade
+106|Revontulet
+107|Bluffi
+108|Päättely
+109|Huomaamattomuus
+110|Tarkkuus
+111|taso {n}
+112|Taso {n}
+113|{a} / {b} XP
+114|Ennätysputki
+115|Tarkemmat tilastot
+116|Mukauttaminen
+117|Titteli
+118|Kehys
+119|Voittoanimaatio
+120|Tasot avaavat titteleitä, kehyksiä ja voittoanimaatioita. Ei etua pelissä.
+121|Bluffin kuningas
+122|Sherlock
+123|{p} % oikeita syytöksiä
+124|Pelle
+125|Uhri
+126|Koskematon
+127|Hyväuskoinen
+128|Manipuloija
+129|{p} % tunkeilijana ({w}/{n})
+130|Yleinen vaara
+131|Tee illan juliste
+132|Tehdään julistetta…
+133|Julisteen tekeminen ei onnistu tällä laitteella.
+134|Illan juliste
+135|Jaa se tarinassa tai pidä kuvaa painettuna tallentaaksesi sen.
+136|Lataa
+137|Pidä kuvaa painettuna tallentaaksesi sen.
+138|Sijoitukset, ennätykset ja kilpakumppanuudet kavereiden kesken
+139|Lataus on estetty täällä: käytä ”Kopioi”.
+140|Kopioitu.
+141|Kopiointi ei onnistu tällä laitteella.
+142|Ryhmä päivitetty.
+143|Nimeä ryhmä uudelleen
+144|Poistetaanko ”{name}”?
+145|Ryhmä, sen sijoitukset ja kilpakumppanuudet katoavat tästä puhelimesta. Pelaajien passit säilyvät.
+146|Arvioituja pareja tässä puhelimessa: {n}.
+147|Arvioituja pareja tässä puhelimessa: {n}.
+148|{n}×
+149|Yhteisiä pelejä: {n}
+150|Yhteisiä pelejä: {n}
+151|{n} p
+152|Täytettyjä sopimuksia: {n}
+153|Täytettyjä sopimuksia: {n}
+154|paljastumatta {n}×
+155|huijattu {n}×
+156|Vääriä syytöksiä: {n}
+157|Vääriä syytöksiä: {n}
+158|Tallennettuja ryhmiä: {n}
+159|Tallennettuja ryhmiä: {n}

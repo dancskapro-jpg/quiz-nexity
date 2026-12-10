@@ -1362,7 +1362,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.6"')
+sub('sl="6.3"', 'sl="10.7"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »

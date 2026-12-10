@@ -1,0 +1,159 @@
+1|Barcha paketlar, o‘z savollaring, eksklyuziv ramkalar va animatsiyalar, kengaytirilgan statistika.
+2|Do‘kondagi barcha paketlar
+3|O‘z savollaring
+4|Eksklyuziv ramkalar va animatsiyalar
+5|Kengaytirilgan statistika: batafsil profillar va raqobatlar
+6|Asosiy rejimlar
+7|Klassik rollar
+8|Klassika paketi
+9|Cheksiz o‘yinlar
+10|Do‘stlar bilan shaxsiy xona
+11|bir martalik xarid
+12|HORS SUJET+ ni ochish
+13|Sinov narxi, yakuniy emas. Sinov versiyasi: to‘lov yo‘q, kontent faqat shu qurilmada ochiladi.
+14|Shaxsiy xonada o‘yinni mezbonning telefoni yuritadi: mehmonlar hech narsa sotib olmay, uning paketlari bilan o‘ynaydi.
+15|HORS SUJET+ tarkibida
+16|Taklifni ko‘rish
+17|Yomon
+18|Kulgili
+19|Ajoyib
+20|Bu savol juftligi qanday bo‘ldi?
+21|Rahmat! Bahoying shu telefonda saqlandi.
+22|Ixtiyoriy: bir marta bosish kifoya.
+23|Juftliklar bahosi
+24|Hozircha birorta juftlik baholanmagan.
+25|Baholar qurilmada qoladi: hech narsa yuborilmaydi. Qayta ko‘rib chiqiladigan va eng sevimli juftliklarni topish uchun ularni eksport qilishing mumkin.
+26|Eksport (CSV)
+27|Nusxalash
+28|Umumiy hukm: barcha begonalarni fosh qilish kerak edi, shuning uchun ko‘pchilik yutqazadi. Har kim yig‘gan ochkolarini saqlab qoladi.
+29|Ovoz berishda kamida bitta begonani aybla.
+30|Hech bir begunohni ayblama.
+31|Birorta ham ayblov olma.
+32|O‘z tomoningni g‘alabaga olib chiq.
+33|Rolingning maqsadini bajar.
+34|Fosh bo‘lmay o‘yinni tugat.
+35|Maxfiy shartnoma (ixtiyoriy)
+36|Bonus: profilingga +15 XP.
+37|Maxfiy shartnomalar
+38|Ixtiyoriy: har bir o‘yinchi kartasi bilan birga maxfiy kichik maqsad oladi. Profil uchun XP bonusi, o‘yin ochkolari o‘zgarmaydi.
+39|Tanishuv
+40|1 begona, rollarsiz. Birinchi o‘yin uchun ideal.
+41|Klassik oqshom
+42|Begonalar o‘yinchilar soniga qarab, qasos yoqilgan.
+43|Rollar va blef
+44|Maxsus rollar o‘yinga kiradi, yashirin ovoz berish.
+45|Begonalar soni noma’lum, ba’zan nol.
+46|Ekspress
+47|Qisqa vaqt: javobga 5 s, bahsga 20 s.
+48|Tezkor sozlamalar
+49|Bir bosish va tayyor. Davom etsang, barcha sozlamalar mavjud bo‘lib qoladi.
+50|Mening guruhlarim
+51|Guruh: {name}
+52|«{name}» ni shu o‘yinchilar bilan yangilash
+53|Guruh sifatida saqlash
+54|Yangi guruh
+55|Hozircha guruh yo‘q
+56|Do‘stlaring, oilang yoki hamkasblaringni saqla: o‘yinchilar, sevimli sozlamalar, reyting, tarix, rekordlar va raqobatlar.
+57|Guruh yaratish
+58|Guruhlar va ularning statistikasi shu telefonda qoladi.
+59|Avval «Kim o‘ynaydi?» bo‘limiga kamida 3 o‘yinchi qo‘sh.
+60|Guruh nomi
+61|Oshnalar
+62|O‘yinchilar: {names}
+63|Joriy o‘yin sozlamalari guruhning sevimli sozlamalariga aylanadi.
+64|Yaratish
+65|Mening guruhim
+66|«{name}» guruhi yaratildi.
+67|Bir o‘yindagi eng yaxshi natija
+68|Eng uzun g‘alabalar seriyasi
+69|Hech qachon fosh bo‘lmagan begona
+70|Eng ko‘p to‘g‘ri ovoz
+71|Raqobat
+72|Yuzma-yuz g‘alabalar
+73|Ikkinchisini to‘g‘ri ayblash
+74|Ikkinchisiga qarshi muvaffaqiyatli bleflar
+75|Bu guruhda hali birga o‘ynamagansizlar.
+76|Nomini o‘zgartirish
+77|Shu guruh bilan o‘ynash
+78|O‘yinchilar yoki sozlamalarni o‘zgartirish
+79|Sevimli sozlamalar: guruhning oxirgi o‘yinidagi.
+80|Sevimli sozlamalar: birinchi o‘yindan keyin saqlanadi.
+81|Reyting shu guruh bilan o‘ynalgan o‘yinlar bilan to‘ladi.
+82|Rekordlar
+83|Raqobatlar
+84|Hozircha o‘yin yo‘q.
+85|Bu guruhni o‘chirish
+86|Yangi kelgan
+87|Qiziquvchan
+88|Vaysaqi
+89|O‘tkir izquvar
+90|Shirinso‘z
+91|Ayyor tulki
+92|Blef ustasi
+93|Mavzudan tashqari afsona
+94|Tirik afsona
+95|Ramkasiz
+96|Kumush
+97|Oltin
+98|Kamalak
+99|Alanga
+100|Gologramma
+101|Galaktika
+102|Konfetti
+103|Yulduz yomg‘iri
+104|Mushakbozlik
+105|Oltin yomg‘ir
+106|Qutb shafag‘i
+107|Blef
+108|Deduksiya
+109|Sir saqlash
+110|Aniqlik
+111|{n}-daraja
+112|{n}-daraja
+113|{a} / {b} XP
+114|Rekord seriya
+115|Kengaytirilgan statistika
+116|Shaxsiylashtirish
+117|Unvon
+118|Ramka
+119|G‘alaba animatsiyasi
+120|Darajalar unvonlar, ramkalar va g‘alaba animatsiyalarini ochadi. O‘yinda hech qanday ustunlik yo‘q.
+121|Blef qiroli
+122|Sherlok
+123|{p}% to‘g‘ri ayblov
+124|Masxaraboz
+125|Qurbon
+126|Daxlsiz
+127|Go‘l
+128|Manipulyator
+129|Begona sifatida {p}% ({w}/{n})
+130|Jamoat xavfi
+131|Oqshom posterini yaratish
+132|Poster yaratilmoqda…
+133|Bu qurilmada poster yaratib bo‘lmaydi.
+134|Oqshom posteri
+135|Uni storisda ulash yoki saqlash uchun rasmni uzoq bos.
+136|Yuklab olish
+137|Saqlash uchun rasmni uzoq bos.
+138|Do‘stlar o‘rtasidagi reyting, rekordlar va raqobatlar
+139|Bu yerda yuklab olish bloklangan: «Nusxalash» dan foydalan.
+140|Nusxalandi.
+141|Bu qurilmada nusxalab bo‘lmaydi.
+142|Guruh yangilandi.
+143|Guruh nomini o‘zgartirish
+144|«{name}» o‘chirilsinmi?
+145|Guruh, uning reytingi va raqobatlari bu telefondan yo‘qoladi. O‘yinchilarning pasportlari saqlanadi.
+146|Shu telefonda baholangan juftliklar: {n}.
+147|Shu telefonda baholangan juftliklar: {n}.
+148|{n}×
+149|Birga o‘ynalgan o‘yinlar: {n}
+150|Birga o‘ynalgan o‘yinlar: {n}
+151|{n} ochko
+152|Bajarilgan shartnomalar: {n}
+153|Bajarilgan shartnomalar: {n}
+154|fosh bo‘lmay {n}×
+155|aldangan {n}×
+156|Noto‘g‘ri ayblovlar: {n}
+157|Noto‘g‘ri ayblovlar: {n}
+158|Saqlangan guruhlar: {n}
+159|Saqlangan guruhlar: {n}

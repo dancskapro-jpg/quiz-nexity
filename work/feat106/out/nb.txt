@@ -1,0 +1,159 @@
+1|Alle pakker, egne spørsmål, eksklusive rammer og animasjoner, avansert statistikk.
+2|Alle pakkene i butikken
+3|Egne spørsmål
+4|Eksklusive rammer og animasjoner
+5|Avansert statistikk: detaljerte profiler og rivaliseringer
+6|Hovedmoduser
+7|Klassiske roller
+8|Pakken Klassisk
+9|Ubegrenset antall spill
+10|Privat rom med venner
+11|engangskjøp
+12|Lås opp HORS SUJET+
+13|Testpris, ikke endelig. Testversjon: ingen betaling, innholdet låses bare opp på denne enheten.
+14|I et privat rom er det vertens mobil som kjører spillet: gjestene spiller med vertens pakker uten å kjøpe noe.
+15|Inkludert i HORS SUJET+
+16|Se tilbudet
+17|Dårlig
+18|Morsom
+19|Rå
+20|Hvordan var dette spørsmålsparet?
+21|Takk! Vurderingen din er lagret på denne mobilen.
+22|Valgfritt: ett trykk holder.
+23|Vurderinger av par
+24|Ingen par vurdert ennå.
+25|Vurderingene blir på enheten: ingenting sendes. Du kan eksportere dem for å finne par som må forbedres og favoritter.
+26|Eksporter (CSV)
+27|Kopier
+28|Felles dom: alle inntrengerne måtte avsløres, så flertallet taper. Alle beholder poengene de har tjent.
+29|Anklag minst én inntrenger ved avstemningen.
+30|Ikke anklag noen uskyldige.
+31|Ikke bli anklaget av noen.
+32|Få laget ditt til å vinne.
+33|Oppfyll målet til rollen din.
+34|Fullfør spillet uten å bli avslørt.
+35|Hemmelig kontrakt (valgfritt)
+36|Bonus: +15 XP på profilen din.
+37|Hemmelige kontrakter
+38|Valgfritt: hver spiller får et hemmelig minimål sammen med kortet. XP-bonus til profilen, poengene i spillet endres ikke.
+39|Nybegynner
+40|1 inntrenger, ingen roller. Perfekt for første spill.
+41|Klassisk kveld
+42|Inntrengere etter antall spillere, hevn på.
+43|Roller og bløff
+44|Spesialrollene blir med, hemmelig avstemning.
+45|Ukjent antall inntrengere, noen ganger null.
+46|Ekspress
+47|Knapp tid: 5 s til å svare, 20 s debatt.
+48|Hurtigoppsett
+49|Ett trykk, så er du klar. Alle innstillingene er fortsatt tilgjengelige om du går videre.
+50|Mine grupper
+51|Gruppe: {name}
+52|Oppdater «{name}» med disse spillerne
+53|Lagre som gruppe
+54|Ny gruppe
+55|Ingen grupper ennå
+56|Lagre venner, familie eller kolleger: spillere, favorittinnstillinger, rangering, historikk, rekorder og rivaliseringer.
+57|Opprett en gruppe
+58|Gruppene og statistikken deres blir på denne mobilen.
+59|Legg først til minst 3 spillere under «Hvem spiller?».
+60|Gruppenavn
+61|Gjengen
+62|Spillere: {names}
+63|Innstillingene for spillet som pågår blir gruppens favorittinnstillinger.
+64|Opprett
+65|Min gruppe
+66|Gruppen «{name}» er opprettet.
+67|Beste poengsum i ett spill
+68|Lengste seiersrekke
+69|Aldri avslørt inntrenger
+70|Flest riktige stemmer
+71|Rivalisering
+72|Seire i innbyrdes oppgjør
+73|Riktige anklager mot den andre
+74|Vellykkede bløffer mot den andre
+75|Dere har ikke spilt sammen i denne gruppen ennå.
+76|Gi nytt navn
+77|Spill med denne gruppen
+78|Endre spillere eller innstillinger
+79|Favorittinnstillinger: fra gruppens siste spill.
+80|Favorittinnstillinger: lagres etter første spill.
+81|Rangeringen fylles etter hvert som dere spiller med denne gruppen.
+82|Rekorder
+83|Rivaliseringer
+84|Ingen spill ennå.
+85|Slett denne gruppen
+86|Rekrutt
+87|Nysgjerrig
+88|Skravlebøtte
+89|Sporhund
+90|Glatt i munnen
+91|Lur rev
+92|Bløffmester
+93|Legende i å svare på feil spørsmål
+94|Levende myte
+95|Ingen ramme
+96|Sølv
+97|Gull
+98|Regnbue
+99|Flammer
+100|Holografisk
+101|Galakse
+102|Konfetti
+103|Stjerneregn
+104|Fyrverkeri
+105|Gullregn
+106|Nordlys
+107|Bløff
+108|Deduksjon
+109|Diskresjon
+110|Presisjon
+111|niv. {n}
+112|Nivå {n}
+113|{a} / {b} XP
+114|Rekordrekke
+115|Avansert statistikk
+116|Tilpasning
+117|Tittel
+118|Ramme
+119|Seiersanimasjon
+120|Nivåer låser opp titler, rammer og seiersanimasjoner. Ingen fordel i spillet.
+121|Bløffkongen
+122|Sherlock
+123|{p} % riktige anklager
+124|Klovnen
+125|Offeret
+126|Den urørlige
+127|Den godtroende
+128|Manipulatoren
+129|{p} % som inntrenger ({w}/{n})
+130|Allmenn fare
+131|Lag kveldens plakat
+132|Lager plakaten …
+133|Plakaten kan ikke lages på denne enheten.
+134|Kveldens plakat
+135|Del den i en story, eller hold fingeren på bildet for å lagre det.
+136|Last ned
+137|Hold fingeren på bildet for å lagre det.
+138|Rangering, rekorder og rivaliseringer mellom venner
+139|Nedlasting er blokkert her: bruk «Kopier».
+140|Kopiert.
+141|Kan ikke kopiere på denne enheten.
+142|Gruppen er oppdatert.
+143|Gi gruppen nytt navn
+144|Slette «{name}»?
+145|Gruppen, rangeringen og rivaliseringene forsvinner fra denne mobilen. Spillernes pass beholdes.
+146|{n} par vurdert på denne mobilen.
+147|{n} par vurdert på denne mobilen.
+148|{n}×
+149|{n} spill sammen
+150|{n} spill sammen
+151|{n} p
+152|{n} kontrakt oppfylt
+153|{n} kontrakter oppfylt
+154|uavslørt {n}×
+155|lurt {n}×
+156|{n} feil anklage
+157|{n} feil anklager
+158|{n} lagret gruppe
+159|{n} lagrede grupper

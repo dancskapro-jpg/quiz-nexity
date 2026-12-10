@@ -1,0 +1,159 @@
+1|Ĉiuj pakoj, viaj propraj demandoj, ekskluzivaj kadroj kaj animacioj, detalaj statistikoj.
+2|Ĉiuj pakoj de la vendejo
+3|Propraj demandoj
+4|Ekskluzivaj kadroj kaj animacioj
+5|Detalaj statistikoj: plenaj profiloj kaj rivalecoj
+6|Ĉefaj reĝimoj
+7|Klasikaj roloj
+8|Pako Klasika
+9|Senlimaj ludoj
+10|Privata ĉambro kun amikoj
+11|unufoja aĉeto
+12|Malŝlosi HORS SUJET+
+13|Prova prezo, ne definitiva. Prova versio: neniu pago, la enhavo malŝlosiĝas nur en ĉi tiu aparato.
+14|En privata ĉambro, la telefono de la gastiganto rulas la ludon: la gastoj ludas per ties pakoj sen aĉeti ion ajn.
+15|Inkluzivita en HORS SUJET+
+16|Vidi la oferton
+17|Malbona
+18|Amuza
+19|Nekredebla
+20|Kia estis ĉi tiu demandoparo?
+21|Dankon! Via takso estas konservita en ĉi tiu telefono.
+22|Laŭvola: unu tuŝo sufiĉas.
+23|Taksoj de paroj
+24|Ankoraŭ neniu paro taksita.
+25|La taksoj restas en la aparato: nenio estas sendata. Vi povas eksporti ilin por trovi la reviziendajn kaj la plej ŝatatajn parojn.
+26|Eksporti (CSV)
+27|Kopii
+28|Kolektiva verdikto: necesis malkaŝi ĉiujn entrudulojn, do la plimulto perdas. Ĉiu konservas siajn gajnitajn poentojn.
+29|Akuzu almenaŭ unu entrudulon dum la voĉdono.
+30|Akuzu neniun senkulpulon.
+31|Ricevu neniun akuzon.
+32|Gvidu vian teamon al venko.
+33|Plenumu la celon de via rolo.
+34|Finu la ludon sen esti malkaŝita.
+35|Sekreta kontrakto (laŭvola)
+36|Bonuso: +15 XP en via profilo.
+37|Sekretaj kontraktoj
+38|Laŭvola: ĉiu ludanto ricevas kun sia karto sekretan etan celon. XP-bonuso por la profilo, la poentoj de la ludo ne ŝanĝiĝas.
+39|Malkovro
+40|1 entrudulo, sen roloj. Ideala por unua ludo.
+41|Klasika vespero
+42|Entruduloj laŭ la nombro de ludantoj, venĝo ŝaltita.
+43|Roloj kaj blufo
+44|La specialaj roloj eniras la ludon, sekreta voĉdono.
+45|Nekonata nombro de entruduloj, foje nul.
+46|Ekspresa
+47|Mallonga tempo: 5 s por respondi, 20 s por debato.
+48|Rapidaj agordoj
+49|Unu tuŝo kaj preta. Se vi daŭrigas, ĉiuj agordoj restas haveblaj.
+50|Miaj grupoj
+51|Grupo: {name}
+52|Ĝisdatigi «{name}» per ĉi tiuj ludantoj
+53|Konservi kiel grupon
+54|Nova grupo
+55|Ankoraŭ neniu grupo
+56|Konservu viajn amikojn, familion aŭ kolegojn: ludantoj, ŝatataj agordoj, rangotabelo, historio, rekordoj kaj rivalecoj.
+57|Krei grupon
+58|La grupoj kaj iliaj statistikoj restas en ĉi tiu telefono.
+59|Unue aldonu almenaŭ 3 ludantojn en «Kiu ludas?».
+60|Nomo de la grupo
+61|La bando
+62|Ludantoj: {names}
+63|La agordoj de la nuna ludo fariĝas la ŝatataj agordoj de la grupo.
+64|Krei
+65|Mia grupo
+66|Grupo «{name}» kreita.
+67|Plej bona poentaro en unu ludo
+68|Plej longa venkoserio
+69|Neniam malkaŝita entrudulo
+70|Plej multaj ĝustaj voĉdonoj
+71|Rivaleco
+72|Venkoj en rektaj dueloj
+73|Ĝustaj akuzoj kontraŭ la alia
+74|Sukcesaj blufoj kontraŭ la alia
+75|Vi ankoraŭ ne ludis kune en ĉi tiu grupo.
+76|Renomi
+77|Ludi kun ĉi tiu grupo
+78|Ŝanĝi ludantojn aŭ agordojn
+79|Ŝatataj agordoj: tiuj de la lasta ludo de la grupo.
+80|Ŝatataj agordoj: konservataj post la unua ludo.
+81|La rangotabelo pleniĝas per ludoj luditaj kun ĉi tiu grupo.
+82|Rekordoj
+83|Rivalecoj
+84|Ankoraŭ neniu ludo.
+85|Forigi ĉi tiun grupon
+86|Novulo
+87|Scivolulo
+88|Babilemulo
+89|Flarema detektivo
+90|Belparolanto
+91|Ruza vulpo
+92|Majstro de blufo
+93|Legendo de la ekstertemo
+94|Vivanta legendo
+95|Sen kadro
+96|Arĝento
+97|Oro
+98|Ĉielarko
+99|Flamoj
+100|Hologramo
+101|Galaksio
+102|Konfetoj
+103|Stelpluvo
+104|Artfajraĵo
+105|Orpluvo
+106|Aŭroro
+107|Blufo
+108|Dedukto
+109|Diskreteco
+110|Precizeco
+111|niv. {n}
+112|Nivelo {n}
+113|{a} / {b} XP
+114|Rekorda serio
+115|Detalaj statistikoj
+116|Personigo
+117|Titolo
+118|Kadro
+119|Venko-animacio
+120|La niveloj malŝlosas titolojn, kadrojn kaj venko-animaciojn. Neniu avantaĝo en la ludo.
+121|La reĝo de blufo
+122|Ŝerloko
+123|{p} % ĝustaj akuzoj
+124|La klaŭno
+125|La viktimo
+126|La netuŝebla
+127|La naivulo
+128|La manipulanto
+129|{p} % kiel entrudulo ({w}/{n})
+130|La publika danĝero
+131|Krei la afiŝon de la vespero
+132|Kreante la afiŝon…
+133|Ne eblas krei la afiŝon en ĉi tiu aparato.
+134|Afiŝo de la vespero
+135|Kunhavigu ĝin en rakonto, aŭ longe premu la bildon por konservi ĝin.
+136|Elŝuti
+137|Longe premu la bildon por konservi ĝin.
+138|Rangotabelo, rekordoj kaj rivalecoj inter amikoj
+139|Elŝuto estas blokita ĉi tie: uzu «Kopii».
+140|Kopiita.
+141|Ne eblas kopii en ĉi tiu aparato.
+142|Grupo ĝisdatigita.
+143|Renomi la grupon
+144|Ĉu forigi «{name}»?
+145|La grupo, ĝia rangotabelo kaj rivalecoj malaperas el ĉi tiu telefono. La pasportoj de la ludantoj restas.
+146|Taksitaj paroj en ĉi tiu telefono: {n}.
+147|Taksitaj paroj en ĉi tiu telefono: {n}.
+148|{n}×
+149|Komunaj ludoj: {n}
+150|Komunaj ludoj: {n}
+151|{n} p
+152|Plenumitaj kontraktoj: {n}
+153|Plenumitaj kontraktoj: {n}
+154|nemalkaŝita {n}×
+155|trompita {n}×
+156|Malĝustaj akuzoj: {n}
+157|Malĝustaj akuzoj: {n}
+158|Konservitaj grupoj: {n}
+159|Konservitaj grupoj: {n}

@@ -1,0 +1,159 @@
+1|Të gjitha paketat, pyetjet e tua, korniza dhe animacione ekskluzive, statistika të avancuara.
+2|Të gjitha paketat e dyqanit
+3|Pyetje të personalizuara
+4|Korniza dhe animacione ekskluzive
+5|Statistika të avancuara: profile të detajuara dhe rivalitete
+6|Mënyrat kryesore
+7|Rolet klasike
+8|Paketa Klasike
+9|Lojë pa kufi
+10|Dhomë private me miqtë
+11|blerje e njëhershme
+12|Zhblloko HORS SUJET+
+13|Çmim prove, jo përfundimtar. Version prove: asnjë pagesë, përmbajtja zhbllokohet vetëm në këtë pajisje.
+14|Në një dhomë private, loja drejtohet nga telefoni i nikoqirit: të ftuarit luajnë me paketat e tij pa blerë asgjë.
+15|Përfshihet në HORS SUJET+
+16|Shiko ofertën
+17|E dobët
+18|Qesharake
+19|E mahnitshme
+20|Si ishte ky çift pyetjesh?
+21|Faleminderit! Vlerësimi yt u ruajt në këtë telefon.
+22|Opsionale: mjafton një prekje.
+23|Vlerësimet e çifteve
+24|Ende asnjë çift i vlerësuar.
+25|Vlerësimet mbeten në pajisje: nuk dërgohet asgjë. Mund t’i eksportosh për të gjetur çiftet që duhen rishikuar dhe të preferuarat.
+26|Eksporto (CSV)
+27|Kopjo
+28|Vendim kolektiv: duheshin zbuluar të gjithë ndërhyrësit, prandaj shumica humbet. Secili i mban pikët e fituara.
+29|Akuzo të paktën një ndërhyrës gjatë votimit.
+30|Mos akuzo asnjë të pafajshëm.
+31|Mos merr asnjë akuzë.
+32|Çoje kampin tënd drejt fitores.
+33|Përmbush objektivin e rolit tënd.
+34|Mbaroje lojën pa u zbuluar.
+35|Kontratë e fshehtë (opsionale)
+36|Bonus: +15 XP në profilin tënd.
+37|Kontrata të fshehta
+38|Opsionale: çdo lojtar merr me kartën e tij një mini-objektiv të fshehtë. Bonus XP për profilin, pikët e lojës nuk ndryshojnë.
+39|Njohje
+40|1 ndërhyrës, pa role. Ideale për lojën e parë.
+41|Mbrëmje klasike
+42|Ndërhyrës sipas numrit të lojtarëve, hakmarrja aktive.
+43|Role dhe blof
+44|Hyjnë në lojë rolet speciale, votim i fshehtë.
+45|Numër i panjohur ndërhyrësish, ndonjëherë zero.
+46|Ekspres
+47|Kohë e ngushtë: 5 s për përgjigje, 20 s debat.
+48|Konfigurime të shpejta
+49|Një prekje dhe gati. Nëse vazhdon, të gjitha cilësimet mbeten në dispozicion.
+50|Grupet e mia
+51|Grupi: {name}
+52|Përditëso «{name}» me këta lojtarë
+53|Ruaje si grup
+54|Grup i ri
+55|Ende asnjë grup
+56|Ruaj miqtë, familjen ose kolegët: lojtarët, cilësimet e preferuara, renditjen, historikun, rekordet dhe rivalitetet.
+57|Krijo një grup
+58|Grupet dhe statistikat e tyre mbeten në këtë telefon.
+59|Shto fillimisht të paktën 3 lojtarë te «Kush luan?».
+60|Emri i grupit
+61|Shoqëria
+62|Lojtarët: {names}
+63|Cilësimet e lojës aktuale bëhen cilësimet e preferuara të grupit.
+64|Krijo
+65|Grupi im
+66|Grupi «{name}» u krijua.
+67|Rezultati më i mirë në një lojë
+68|Seria më e gjatë e fitoreve
+69|Ndërhyrës që s’u zbulua kurrë
+70|Më shumë vota të sakta
+71|Rivalitet
+72|Fitore ballë për ballë
+73|Akuza të sakta ndaj tjetrit
+74|Blofe të suksesshme ndaj tjetrit
+75|Ende nuk keni luajtur bashkë në këtë grup.
+76|Riemërto
+77|Luaj me këtë grup
+78|Ndrysho lojtarët ose cilësimet
+79|Cilësimet e preferuara: ato të lojës së fundit të grupit.
+80|Cilësimet e preferuara: ruhen pas lojës së parë.
+81|Renditja mbushet me lojërat e luajtura me këtë grup.
+82|Rekordet
+83|Rivalitetet
+84|Ende asnjë lojë.
+85|Fshije këtë grup
+86|Rekrut
+87|Kureshtar
+88|Llafazan
+89|Zagar
+90|Gojëmjaltë
+91|Dhelpër dinake
+92|Mjeshtër i blofit
+93|Legjenda e jashtë temës
+94|Legjendë e gjallë
+95|Pa kornizë
+96|Argjend
+97|Ar
+98|Ylber
+99|Flakë
+100|Hologramike
+101|Galaktikë
+102|Konfeti
+103|Shi yjesh
+104|Fishekzjarre
+105|Shi i artë
+106|Agim polar
+107|Blof
+108|Deduksion
+109|Diskrecion
+110|Saktësi
+111|niv. {n}
+112|Niveli {n}
+113|{a} / {b} XP
+114|Seria rekord
+115|Statistika të avancuara
+116|Personalizim
+117|Titulli
+118|Korniza
+119|Animacioni i fitores
+120|Nivelet zhbllokojnë tituj, korniza dhe animacione fitoreje. Asnjë avantazh në lojë.
+121|Mbreti i blofit
+122|Sherlok
+123|{p}% akuza të sakta
+124|Klouni
+125|Viktima
+126|I paprekshmi
+127|Naivi
+128|Manipuluesi
+129|{p}% si ndërhyrës ({w}/{n})
+130|Rreziku publik
+131|Krijo posterin e mbrëmjes
+132|Po krijohet posteri…
+133|Posteri nuk mund të krijohet në këtë pajisje.
+134|Posteri i mbrëmjes
+135|Ndaje në story, ose mbaj shtypur imazhin për ta ruajtur.
+136|Shkarko
+137|Mbaj shtypur imazhin për ta ruajtur.
+138|Renditje, rekorde dhe rivalitete mes miqsh
+139|Shkarkimi është i bllokuar këtu: përdor «Kopjo».
+140|U kopjua.
+141|Kopjimi nuk është i mundur në këtë pajisje.
+142|Grupi u përditësua.
+143|Riemërto grupin
+144|Të fshihet «{name}»?
+145|Grupi, renditja dhe rivalitetet e tij zhduken nga ky telefon. Pasaportat e lojtarëve ruhen.
+146|Çifte të vlerësuara në këtë telefon: {n}.
+147|Çifte të vlerësuara në këtë telefon: {n}.
+148|{n}×
+149|Lojëra bashkë: {n}
+150|Lojëra bashkë: {n}
+151|{n} pikë
+152|Kontrata të përmbushura: {n}
+153|Kontrata të përmbushura: {n}
+154|pa u zbuluar {n}×
+155|i mashtruar {n}×
+156|Akuza të gabuara: {n}
+157|Akuza të gabuara: {n}
+158|Grupe të ruajtura: {n}
+159|Grupe të ruajtura: {n}

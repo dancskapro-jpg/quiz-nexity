@@ -1,0 +1,159 @@
+1|Svi paketi, tvoja pitanja, ekskluzivni okviri i animacije, napredna statistika.
+2|Svi paketi iz prodavnice
+3|Vlastita pitanja
+4|Ekskluzivni okviri i animacije
+5|Napredna statistika: detaljni profili i rivalstva
+6|Glavni načini igre
+7|Klasične uloge
+8|Paket Klasik
+9|Neograničen broj partija
+10|Privatna soba s prijateljima
+11|jednokratna kupovina
+12|Otključaj HORS SUJET+
+13|Probna cijena, nije konačna. Probna verzija: bez plaćanja, sadržaj se otključava samo na ovom uređaju.
+14|U privatnoj sobi igru pokreće telefon domaćina: gosti igraju s njegovim paketima bez ikakve kupovine.
+15|Uključeno u HORS SUJET+
+16|Pogledaj ponudu
+17|Loše
+18|Smiješno
+19|Nevjerovatno
+20|Kakav je bio ovaj par pitanja?
+21|Hvala! Tvoja ocjena je sačuvana na ovom telefonu.
+22|Neobavezno: dovoljan je jedan dodir.
+23|Ocjene parova
+24|Još nijedan par nije ocijenjen.
+25|Ocjene ostaju na uređaju: ništa se ne šalje. Možeš ih izvesti da pronađeš parove za doradu i omiljene.
+26|Izvezi (CSV)
+27|Kopiraj
+28|Zajednička presuda: trebalo je raskrinkati sve uljeze, pa većina gubi. Svako zadržava osvojene bodove.
+29|Na glasanju optuži barem jednog uljeza.
+30|Ne optužuj nijednog nevinog.
+31|Ne dobij nijednu optužbu.
+32|Dovedi svoj tim do pobjede.
+33|Ispuni cilj svoje uloge.
+34|Završi partiju a da te ne raskrinkaju.
+35|Tajni ugovor (neobavezno)
+36|Bonus: +15 XP na tvom profilu.
+37|Tajni ugovori
+38|Neobavezno: svaki igrač uz kartu dobija tajni mini cilj. XP bonus za profil, bodovi partije se ne mijenjaju.
+39|Upoznavanje
+40|1 uljez, bez uloga. Idealno za prvu partiju.
+41|Klasično veče
+42|Uljezi prema broju igrača, osveta uključena.
+43|Uloge i blef
+44|U igru ulaze posebne uloge, tajno glasanje.
+45|Nepoznat broj uljeza, ponekad nula.
+46|Ekspres
+47|Tijesno vrijeme: 5 s za odgovor, 20 s rasprave.
+48|Brza podešavanja
+49|Jedan dodir i spremno. Ako nastaviš, sva podešavanja ostaju dostupna.
+50|Moje grupe
+51|Grupa: {name}
+52|Ažuriraj „{name}” ovim igračima
+53|Sačuvaj kao grupu
+54|Nova grupa
+55|Još nema grupa
+56|Sačuvaj prijatelje, porodicu ili kolege: igrači, omiljena podešavanja, poredak, historija, rekordi i rivalstva.
+57|Napravi grupu
+58|Grupe i njihova statistika ostaju na ovom telefonu.
+59|Prvo dodaj najmanje 3 igrača u „Ko igra?”.
+60|Naziv grupe
+61|Ekipa
+62|Igrači: {names}
+63|Podešavanja trenutne partije postaju omiljena podešavanja grupe.
+64|Napravi
+65|Moja grupa
+66|Grupa „{name}” je napravljena.
+67|Najbolji rezultat u jednoj partiji
+68|Najduži niz pobjeda
+69|Nikad raskrinkani uljez
+70|Najviše tačnih glasova
+71|Rivalstvo
+72|Pobjede u međusobnim duelima
+73|Tačne optužbe drugog
+74|Uspješni blefovi protiv drugog
+75|U ovoj grupi još niste igrali zajedno.
+76|Preimenuj
+77|Igraj s ovom grupom
+78|Promijeni igrače ili podešavanja
+79|Omiljena podešavanja: ona iz zadnje partije grupe.
+80|Omiljena podešavanja: čuvaju se nakon prve partije.
+81|Poredak se puni partijama odigranim s ovom grupom.
+82|Rekordi
+83|Rivalstva
+84|Još nema partija.
+85|Obriši ovu grupu
+86|Regrut
+87|Znatiželjnik
+88|Brbljivac
+89|Njuškalo
+90|Slatkorječivi
+91|Lukava lisica
+92|Majstor blefa
+93|Legenda promašene teme
+94|Živa legenda
+95|Bez okvira
+96|Srebro
+97|Zlato
+98|Duga
+99|Plamen
+100|Holografski
+101|Galaksija
+102|Konfete
+103|Kiša zvijezda
+104|Vatromet
+105|Zlatna kiša
+106|Polarna svjetlost
+107|Blef
+108|Dedukcija
+109|Diskrecija
+110|Preciznost
+111|niv. {n}
+112|Nivo {n}
+113|{a} / {b} XP
+114|Rekordni niz
+115|Napredna statistika
+116|Prilagođavanje
+117|Titula
+118|Okvir
+119|Animacija pobjede
+120|Nivoi otključavaju titule, okvire i animacije pobjede. Nikakva prednost u igri.
+121|Kralj blefa
+122|Sherlock
+123|{p} % tačnih optužbi
+124|Klaun
+125|Žrtva
+126|Nedodirljivi
+127|Naivko
+128|Manipulator
+129|{p} % kao uljez ({w}/{n})
+130|Javna opasnost
+131|Napravi plakat večeri
+132|Pravim plakat…
+133|Na ovom uređaju nije moguće napraviti plakat.
+134|Plakat večeri
+135|Podijeli ga u story ili drži prst na slici da je sačuvaš.
+136|Preuzmi
+137|Drži prst na slici da je sačuvaš.
+138|Poredak, rekordi i rivalstva među prijateljima
+139|Preuzimanje je ovdje blokirano: koristi „Kopiraj”.
+140|Kopirano.
+141|Kopiranje nije moguće na ovom uređaju.
+142|Grupa je ažurirana.
+143|Preimenuj grupu
+144|Obrisati „{name}”?
+145|Grupa, njen poredak i rivalstva nestaju s ovog telefona. Pasoši igrača ostaju sačuvani.
+146|Ocijenjeni parovi na ovom telefonu: {n}.
+147|Ocijenjeni parovi na ovom telefonu: {n}.
+148|{n}×
+149|Zajedničke partije: {n}
+150|Zajedničke partije: {n}
+151|{n} b.
+152|Ispunjeni ugovori: {n}
+153|Ispunjeni ugovori: {n}
+154|neotkriven {n}×
+155|prevaren {n}×
+156|Pogrešne optužbe: {n}
+157|Pogrešne optužbe: {n}
+158|Sačuvane grupe: {n}
+159|Sačuvane grupe: {n}

@@ -1,0 +1,159 @@
+1|Tots els paquets, les teves preguntes, marcs i animacions exclusius, estadístiques avançades.
+2|Tots els paquets de la botiga
+3|Preguntes personalitzades
+4|Marcs i animacions exclusius
+5|Estadístiques avançades: perfils detallats i rivalitats
+6|Modes principals
+7|Rols clàssics
+8|Paquet Clàssic
+9|Partides il·limitades
+10|Sala privada amb amics
+11|compra única
+12|Desbloqueja HORS SUJET+
+13|Preu de prova, no definitiu. Versió de prova: cap pagament, el contingut es desbloqueja només en aquest dispositiu.
+14|En una sala privada, el mòbil de l’amfitrió fa funcionar la partida: els convidats juguen amb els seus paquets sense comprar res.
+15|Inclòs a HORS SUJET+
+16|Veure l’oferta
+17|Dolenta
+18|Divertida
+19|Increïble
+20|Com era aquesta parella de preguntes?
+21|Gràcies! La teva nota s’ha desat en aquest mòbil.
+22|Opcional: n’hi ha prou amb un toc.
+23|Notes de les parelles
+24|Encara no hi ha cap parella valorada.
+25|Les notes es queden al dispositiu: no s’envia res. Pots exportar-les per trobar les parelles que cal revisar i les preferides.
+26|Exporta (CSV)
+27|Copia
+28|Veredicte col·lectiu: calia desemmascarar tots els intrusos, la majoria perd. Cadascú conserva els punts guanyats.
+29|Acusa almenys un intrús en la votació.
+30|No acusis cap innocent.
+31|Que ningú no t’acusi.
+32|Fes guanyar el teu bàndol.
+33|Compleix l’objectiu del teu rol.
+34|Acaba la partida sense ser desemmascarat.
+35|Contracte secret (opcional)
+36|Bonus: +15 XP al teu perfil.
+37|Contractes secrets
+38|Opcional: cada jugador rep un miniobjectiu secret amb la seva carta. Bonus d’XP per al perfil, sense canviar els punts de la partida.
+39|Descoberta
+40|1 intrús, sense rols. Ideal per a una primera partida.
+41|Vetllada clàssica
+42|Intrusos segons el nombre de jugadors, revenja activada.
+43|Rols i farols
+44|Entren en joc els rols especials, vot secret.
+45|Nombre d’intrusos desconegut, de vegades zero.
+46|Exprés
+47|Temps just: 5 s per respondre, 20 s de debat.
+48|Configuracions ràpides
+49|Un toc i a punt. Tots els ajustos continuen disponibles si continues.
+50|Els meus grups
+51|Grup: {name}
+52|Actualitza «{name}» amb aquests jugadors
+53|Desa com a grup
+54|Grup nou
+55|Encara no hi ha cap grup
+56|Desa els teus amics, la família o els companys: jugadors, ajustos preferits, classificació, historial, rècords i rivalitats.
+57|Crea un grup
+58|Els grups i les seves estadístiques es queden en aquest mòbil.
+59|Primer afegeix almenys 3 jugadors a «Qui juga?».
+60|Nom del grup
+61|La colla
+62|Jugadors: {names}
+63|Els ajustos de la partida actual passen a ser els preferits del grup.
+64|Crea
+65|El meu grup
+66|Grup «{name}» creat.
+67|Millor puntuació en una partida
+68|Ratxa de victòries més llarga
+69|Intrús mai descobert
+70|Més vots encertats
+71|Rivalitat
+72|Victòries en l’enfrontament
+73|Acusacions correctes a l’altre
+74|Farols reeixits davant l’altre
+75|Encara no heu jugat junts en aquest grup.
+76|Canvia el nom
+77|Juga amb aquest grup
+78|Canvia jugadors o ajustos
+79|Ajustos preferits: els de l’última partida del grup.
+80|Ajustos preferits: es desen després de la primera partida.
+81|La classificació s’omple amb les partides jugades amb aquest grup.
+82|Rècords
+83|Rivalitats
+84|Encara no hi ha partides.
+85|Elimina aquest grup
+86|Recluta
+87|Curiós
+88|Xerraire
+89|Sabuesso
+90|Bon parlador
+91|Guineu astuta
+92|Mestre del farol
+93|Llegenda del fora de tema
+94|Mite vivent
+95|Sense marc
+96|Plata
+97|Or
+98|Arc de Sant Martí
+99|Flames
+100|Hologràfic
+101|Galàxia
+102|Confeti
+103|Pluja d’estrelles
+104|Focs artificials
+105|Pluja d’or
+106|Aurora
+107|Farol
+108|Deducció
+109|Discreció
+110|Precisió
+111|niv. {n}
+112|Nivell {n}
+113|{a} / {b} XP
+114|Ratxa rècord
+115|Estadístiques avançades
+116|Personalització
+117|Títol
+118|Marc
+119|Animació de victòria
+120|Els nivells desbloquegen títols, marcs i animacions de victòria. Cap avantatge en el joc.
+121|El rei del farol
+122|Sherlock
+123|{p} % d’acusacions correctes
+124|El pallasso
+125|La víctima
+126|L’intocable
+127|El pardal
+128|El manipulador
+129|{p} % com a intrús ({w}/{n})
+130|El perill públic
+131|Crea el pòster de la vetllada
+132|Creant el pòster…
+133|No es pot crear el pòster en aquest dispositiu.
+134|Pòster de la vetllada
+135|Comparteix-lo en una història o mantén premuda la imatge per desar-la.
+136|Baixa
+137|Mantén premuda la imatge per desar-la.
+138|Classificació, rècords i rivalitats entre amics
+139|La baixada està bloquejada aquí: fes servir «Copia».
+140|Copiat.
+141|No es pot copiar en aquest dispositiu.
+142|Grup actualitzat.
+143|Canvia el nom del grup
+144|Vols eliminar «{name}»?
+145|El grup, la seva classificació i les rivalitats desapareixen d’aquest mòbil. Els passaports dels jugadors es conserven.
+146|{n} parella valorada en aquest mòbil.
+147|{n} parelles valorades en aquest mòbil.
+148|{n}×
+149|{n} partida junts
+150|{n} partides junts
+151|{n} pt
+152|{n} contracte complert
+153|{n} contractes complerts
+154|mai descobert {n}×
+155|enganyat {n}×
+156|{n} acusació falsa
+157|{n} acusacions falses
+158|{n} grup desat
+159|{n} grups desats

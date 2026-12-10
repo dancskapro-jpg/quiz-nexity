@@ -1,0 +1,159 @@
+1|Allir pakkar, tínir egnu spurningar, serligar rammur og animatiónir, víðkaðar hagtøl.
+2|Allir pakkar í handlinum
+3|Egnar spurningar
+4|Serligar rammur og animatiónir
+5|Víðkaðar hagtøl: nágreinilig vangamyndir og kappingar
+6|Høvuðsstøður
+7|Klassisk leiklutir
+8|Pakkin Klassiskur
+9|Óavmarkað spøl
+10|Privat rúm við vinum
+11|eingangskeyp
+12|Lat upp HORS SUJET+
+13|Royndarprísur, ikki endaligur. Royndarútgáva: eingin gjalding, innihaldið verður latið upp bara á hesi eind.
+14|Í privatum rúmi er tað telefonin hjá vertinum, sum koyrir spælið: gestirnir spæla við hansara pakkum uttan at keypa nakað.
+15|Íroknað í HORS SUJET+
+16|Síggj tilboðið
+17|Vánalig
+18|Stuttlig
+19|Ótrúlig
+20|Hvussu var hetta spurningaparið?
+21|Takk! Metingin hjá tær er goymd á hesi telefon.
+22|Valfrítt: eitt trýst er nóg mikið.
+23|Metingar av pørum
+24|Eingi pør eru mett enn.
+25|Metingarnar verða verandi á eindini: einki verður sent. Tú kanst útflyta tær fyri at finna pør, ið skulu umarbeiðast, og tey bestu.
+26|Útflyt (CSV)
+27|Avrita
+28|Felags dómur: allir átrokarar skuldu avdúkast, so meirilutin tapir. Hvør heldur sínar vunnu stig.
+29|Ákæra í minsta lagi ein átrokara við atkvøðuna.
+30|Ákæra ongan sakleysan.
+31|Fá onga ákæru.
+32|Leið lið títt til sigur.
+33|Rokk málið hjá leiklutinum hjá tær.
+34|Enda spælið uttan at verða avdúkaður.
+35|Loyniligur sáttmáli (valfrítt)
+36|Bonus: +15 XP á vangamyndina hjá tær.
+37|Loyniligir sáttmálar
+38|Valfrítt: hvør spælari fær eitt loyniligt smámál við kortinum. XP-bonus á vangamyndina, stigini í spælinum broytast ikki.
+39|Kunning
+40|1 átrokari, ongir leiklutir. Fullkomið til fyrsta spæl.
+41|Klassiskt kvøld
+42|Átrokarar eftir tali av spælarum, hevnd tendrað.
+43|Leiklutir og bluff
+44|Serligu leiklutirnir koma við, loynilig atkvøða.
+45|Ókent tal av átrokarum, onkuntíð null.
+46|Skjót
+47|Stutt tíð: 5 s at svara, 20 s at kjakast.
+48|Skjótar uppsetingar
+49|Eitt trýst og klárt. Halda tú fram, eru allar stillingar framvegis tøkar.
+50|Mínir bólkar
+51|Bólkur: {name}
+52|Dagfør „{name}“ við hesum spælarum
+53|Goym sum bólk
+54|Nýggjur bólkur
+55|Eingir bólkar enn
+56|Goym vinir, familju ella starvsfelagar: spælarar, yndisstillingar, støðutalva, søga, met og kappingar.
+57|Stovna bólk
+58|Bólkarnir og hagtøl teirra verða verandi á hesi telefon.
+59|Legg fyrst í minsta lagi 3 spælarar afturat í „Hvør spælir?“.
+60|Navn á bólkinum
+61|Gongdin
+62|Spælarar: {names}
+63|Stillingarnar í núverandi spæli verða yndisstillingar bólksins.
+64|Stovna
+65|Bólkur mín
+66|Bólkurin „{name}“ er stovnaður.
+67|Besta úrslit í einum spæli
+68|Longsta røð av sigrum
+69|Átrokari, ið aldri varð avdúkaður
+70|Flest røttar atkvøður
+71|Kapping
+72|Sigrar í beinleiðis dystum
+73|Røttar ákærur móti hinum
+74|Eydnað bluff móti hinum
+75|Tit hava ikki spælt saman í hesum bólki enn.
+76|Umnevn
+77|Spæl við hesum bólki
+78|Broyt spælarar ella stillingar
+79|Yndisstillingar: tær frá seinasta spæli bólksins.
+80|Yndisstillingar: verða goymdar eftir fyrsta spæl.
+81|Støðutalvan fyllist við spølunum við hesum bólki.
+82|Met
+83|Kappingar
+84|Eingi spøl enn.
+85|Strika henda bólkin
+86|Nýliðin
+87|Forvitin
+88|Prátari
+89|Sporhundur
+90|Orðhagur
+91|Lúgvisligur revur
+92|Meistari í bluffi
+93|Søgnin um skeivt evni
+94|Livandi søgn
+95|Eingin ramma
+96|Silvur
+97|Gull
+98|Ælabogi
+99|Logar
+100|Hologramm
+101|Vetrarbreyt
+102|Konfetti
+103|Stjørnuregn
+104|Flogeldur
+105|Gullregn
+106|Norðlýsi
+107|Bluff
+108|Niðurstøða
+109|Varsemi
+110|Neyvleiki
+111|stig {n}
+112|Stig {n}
+113|{a} / {b} XP
+114|Metrøð
+115|Víðkaðar hagtøl
+116|Tillaging
+117|Heiti
+118|Ramma
+119|Sigursanimatión
+120|Stigini lata upp heiti, rammur og sigursanimatiónir. Eingin fyrimunur í spælinum.
+121|Kongurin í bluffi
+122|Sherlock
+123|{p} % røttar ákærur
+124|Klovnurin
+125|Offrið
+126|Hin ósnertiligi
+127|Bláoygdi
+128|Manipulatorurin
+129|{p} % sum átrokari ({w}/{n})
+130|Almenni vandin
+131|Ger plakatin fyri kvøldið
+132|Plakaturin verður gjørdur…
+133|Ikki gjørligt at gera plakat á hesi eind.
+134|Plakatur fyri kvøldið
+135|Deil hann í story, ella trýst leingi á myndina fyri at goyma hana.
+136|Tak niður
+137|Trýst leingi á myndina fyri at goyma hana.
+138|Støðutalva, met og kappingar millum vinir
+139|Niðurtøkan er forðað her: brúka „Avrita“.
+140|Avritað.
+141|Ikki gjørligt at avrita á hesi eind.
+142|Bólkurin er dagførdur.
+143|Umnevn bólkin
+144|Strika „{name}“?
+145|Bólkurin, støðutalva hansara og kappingar hvørva av hesi telefon. Pass spælaranna verða varðveitt.
+146|Mett pør á hesi telefon: {n}.
+147|Mett pør á hesi telefon: {n}.
+148|{n}×
+149|Spøl saman: {n}
+150|Spøl saman: {n}
+151|{n} st.
+152|Uppfyltir sáttmálar: {n}
+153|Uppfyltir sáttmálar: {n}
+154|óavdúkaður {n}×
+155|narraður {n}×
+156|Skeivar ákærur: {n}
+157|Skeivar ákærur: {n}
+158|Goymdir bólkar: {n}
+159|Goymdir bólkar: {n}

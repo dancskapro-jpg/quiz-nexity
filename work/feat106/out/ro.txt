@@ -1,0 +1,159 @@
+1|Toate pachetele, întrebările tale, rame și animații exclusive, statistici avansate.
+2|Toate pachetele din magazin
+3|Întrebări personalizate
+4|Rame și animații exclusive
+5|Statistici avansate: profiluri detaliate și rivalități
+6|Moduri principale
+7|Roluri clasice
+8|Pachetul Clasic
+9|Partide nelimitate
+10|Cameră privată cu prietenii
+11|achiziție unică
+12|Deblochează HORS SUJET+
+13|Preț de test, nu definitiv. Versiune de test: nicio plată, conținutul se deblochează doar pe acest dispozitiv.
+14|Într-o cameră privată, telefonul gazdei rulează jocul: invitații joacă cu pachetele gazdei fără să cumpere nimic.
+15|Inclus în HORS SUJET+
+16|Vezi oferta
+17|Slabă
+18|Amuzantă
+19|Incredibilă
+20|Cum a fost perechea asta de întrebări?
+21|Mulțumim! Nota ta e salvată pe acest telefon.
+22|Opțional: o atingere e de ajuns.
+23|Notele perechilor
+24|Nicio pereche notată deocamdată.
+25|Notele rămân pe dispozitiv: nu se trimite nimic. Le poți exporta ca să găsești perechile de revizuit și pe cele preferate.
+26|Exportă (CSV)
+27|Copiază
+28|Verdict colectiv: trebuiau demascați toți intrușii, majoritatea pierde. Fiecare își păstrează punctele câștigate.
+29|Acuză cel puțin un intrus la vot.
+30|Nu acuza niciun nevinovat.
+31|Nu primi nicio acuzație.
+32|Fă-ți tabăra să câștige.
+33|Îndeplinește obiectivul rolului tău.
+34|Termină partida fără să fii demascat.
+35|Contract secret (opțional)
+36|Bonus: +15 XP pe profilul tău.
+37|Contracte secrete
+38|Opțional: fiecare jucător primește un mini-obiectiv secret odată cu cartea. Bonus de XP pentru profil, punctele partidei nu se schimbă.
+39|Descoperire
+40|1 intrus, fără roluri. Ideal pentru prima partidă.
+41|Seară clasică
+42|Intruși după numărul de jucători, revanșă activată.
+43|Roluri și cacealmale
+44|Intră în joc rolurile speciale, vot secret.
+45|Număr de intruși necunoscut, uneori zero.
+46|Expres
+47|Timp scurt: 5 s pentru răspuns, 20 s de dezbatere.
+48|Configurări rapide
+49|O atingere și e gata. Toate setările rămân disponibile dacă continui.
+50|Grupurile mele
+51|Grup: {name}
+52|Actualizează „{name}” cu acești jucători
+53|Salvează ca grup
+54|Grup nou
+55|Niciun grup deocamdată
+56|Salvează prietenii, familia sau colegii: jucători, setări preferate, clasament, istoric, recorduri și rivalități.
+57|Creează un grup
+58|Grupurile și statisticile lor rămân pe acest telefon.
+59|Adaugă întâi cel puțin 3 jucători la „Cine joacă?”.
+60|Numele grupului
+61|Gașca
+62|Jucători: {names}
+63|Setările partidei curente devin setările preferate ale grupului.
+64|Creează
+65|Grupul meu
+66|Grupul „{name}” a fost creat.
+67|Cel mai bun scor într-o partidă
+68|Cea mai lungă serie de victorii
+69|Intrus niciodată demascat
+70|Cele mai multe voturi corecte
+71|Rivalitate
+72|Victorii în confruntare
+73|Acuzații corecte ale celuilalt
+74|Cacealmale reușite față de celălalt
+75|Nu ați jucat încă împreună în acest grup.
+76|Redenumește
+77|Joacă cu acest grup
+78|Modifică jucătorii sau setările
+79|Setări preferate: cele din ultima partidă a grupului.
+80|Setări preferate: salvate după prima partidă.
+81|Clasamentul se umple pe măsură ce jucați cu acest grup.
+82|Recorduri
+83|Rivalități
+84|Nicio partidă deocamdată.
+85|Șterge acest grup
+86|Recrut
+87|Curios
+88|Vorbăreț
+89|Copoi
+90|Vorbă dulce
+91|Vulpe vicleană
+92|Maestrul cacealmalei
+93|Legenda ieșirii din subiect
+94|Mit viu
+95|Fără ramă
+96|Argint
+97|Aur
+98|Curcubeu
+99|Flăcări
+100|Holografică
+101|Galaxie
+102|Confetti
+103|Ploaie de stele
+104|Artificii
+105|Ploaie de aur
+106|Auroră
+107|Cacealma
+108|Deducție
+109|Discreție
+110|Precizie
+111|niv. {n}
+112|Nivelul {n}
+113|{a} / {b} XP
+114|Serie record
+115|Statistici avansate
+116|Personalizare
+117|Titlu
+118|Ramă
+119|Animație de victorie
+120|Nivelurile deblochează titluri, rame și animații de victorie. Niciun avantaj în joc.
+121|Regele cacealmalei
+122|Sherlock
+123|{p} % acuzații corecte
+124|Clovnul
+125|Victima
+126|Intangibilul
+127|Fraierul
+128|Manipulatorul
+129|{p} % ca intrus ({w}/{n})
+130|Pericolul public
+131|Creează afișul serii
+132|Se creează afișul…
+133|Afișul nu poate fi creat pe acest dispozitiv.
+134|Afișul serii
+135|Distribuie-l într-un story sau ține apăsat pe imagine ca s-o salvezi.
+136|Descarcă
+137|Ține apăsat pe imagine ca s-o salvezi.
+138|Clasament, recorduri și rivalități între prieteni
+139|Descărcarea e blocată aici: folosește „Copiază”.
+140|Copiat.
+141|Copierea nu e posibilă pe acest dispozitiv.
+142|Grup actualizat.
+143|Redenumește grupul
+144|Ștergi „{name}”?
+145|Grupul, clasamentul și rivalitățile lui dispar de pe acest telefon. Pașapoartele jucătorilor rămân.
+146|Perechi notate pe acest telefon: {n}.
+147|Perechi notate pe acest telefon: {n}.
+148|×{n}
+149|Partide împreună: {n}
+150|Partide împreună: {n}
+151|{n} p
+152|Contracte îndeplinite: {n}
+153|Contracte îndeplinite: {n}
+154|nedemascat ×{n}
+155|păcălit ×{n}
+156|Acuzații greșite: {n}
+157|Acuzații greșite: {n}
+158|Grupuri salvate: {n}
+159|Grupuri salvate: {n}

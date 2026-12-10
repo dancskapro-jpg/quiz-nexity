@@ -1,0 +1,159 @@
+1|Všechny balíčky, vlastní otázky, exkluzivní rámečky a animace, pokročilé statistiky.
+2|Všechny balíčky z obchodu
+3|Vlastní otázky
+4|Exkluzivní rámečky a animace
+5|Pokročilé statistiky: podrobné profily a rivalita
+6|Hlavní režimy
+7|Klasické role
+8|Balíček Klasika
+9|Neomezené hraní
+10|Soukromá místnost s přáteli
+11|jednorázový nákup
+12|Odemknout HORS SUJET+
+13|Testovací cena, není konečná. Testovací verze: žádná platba, obsah se odemkne jen na tomto zařízení.
+14|V soukromé místnosti hru řídí telefon hostitele: hosté hrají s jeho balíčky, aniž by cokoli kupovali.
+15|Součást HORS SUJET+
+16|Zobrazit nabídku
+17|Slabá
+18|Vtipná
+19|Úžasná
+20|Jaká byla tahle dvojice otázek?
+21|Díky! Hodnocení je uložené v tomto telefonu.
+22|Nepovinné: stačí jedno klepnutí.
+23|Hodnocení dvojic
+24|Zatím žádná ohodnocená dvojice.
+25|Hodnocení zůstávají v zařízení: nic se neodesílá. Můžeš je exportovat a najít dvojice k úpravě i oblíbené.
+26|Exportovat (CSV)
+27|Kopírovat
+28|Společný verdikt: bylo třeba odhalit všechny vetřelce, většina prohrává. Každý si nechává získané body.
+29|Při hlasování obviň aspoň jednoho vetřelce.
+30|Neobviň žádného nevinného.
+31|Nenech se nikým obvinit.
+32|Doveď svůj tým k vítězství.
+33|Splň cíl své role.
+34|Dohraj hru, aniž by tě odhalili.
+35|Tajná zakázka (nepovinné)
+36|Bonus: +15 XP do profilu.
+37|Tajné zakázky
+38|Nepovinné: každý hráč dostane s kartou tajný minicíl. Bonus XP do profilu, body ve hře se nemění.
+39|Seznámení
+40|1 vetřelec, bez rolí. Ideální na první hru.
+41|Klasický večer
+42|Vetřelci podle počtu hráčů, odveta zapnutá.
+43|Role a blufování
+44|Do hry vstupují speciální role, tajné hlasování.
+45|Počet vetřelců neznámý, někdy nula.
+46|Expres
+47|Málo času: 5 s na odpověď, 20 s na debatu.
+48|Rychlé nastavení
+49|Jedno klepnutí a je hotovo. Když budeš pokračovat, všechna nastavení zůstanou k dispozici.
+50|Moje skupiny
+51|Skupina: {name}
+52|Aktualizovat „{name}“ těmito hráči
+53|Uložit jako skupinu
+54|Nová skupina
+55|Zatím žádné skupiny
+56|Ulož si kamarády, rodinu nebo kolegy: hráče, oblíbená nastavení, žebříček, historii, rekordy a rivalitu.
+57|Vytvořit skupinu
+58|Skupiny a jejich statistiky zůstávají v tomto telefonu.
+59|Nejdřív přidej aspoň 3 hráče v části „Kdo hraje?“.
+60|Název skupiny
+61|Parta
+62|Hráči: {names}
+63|Nastavení aktuální hry se stanou oblíbeným nastavením skupiny.
+64|Vytvořit
+65|Moje skupina
+66|Skupina „{name}“ vytvořena.
+67|Nejlepší skóre v jedné hře
+68|Nejdelší série výher
+69|Nikdy neodhalený vetřelec
+70|Nejvíc správných hlasů
+71|Rivalita
+72|Výhry ve vzájemném souboji
+73|Správná obvinění toho druhého
+74|Povedené blufy proti tomu druhému
+75|V této skupině jste spolu ještě nehráli.
+76|Přejmenovat
+77|Hrát s touto skupinou
+78|Změnit hráče nebo nastavení
+79|Oblíbené nastavení: z poslední hry skupiny.
+80|Oblíbené nastavení: uloží se po první hře.
+81|Žebříček se plní s hrami této skupiny.
+82|Rekordy
+83|Rivality
+84|Zatím žádné hry.
+85|Smazat tuto skupinu
+86|Nováček
+87|Zvědavec
+88|Kecal
+89|Slídil
+90|Výřečný
+91|Mazaná liška
+92|Mistr blufu
+93|Legenda mimo téma
+94|Živá legenda
+95|Bez rámečku
+96|Stříbrný
+97|Zlatý
+98|Duhový
+99|Plameny
+100|Holografický
+101|Galaxie
+102|Konfety
+103|Hvězdný déšť
+104|Ohňostroj
+105|Zlatý déšť
+106|Polární záře
+107|Bluf
+108|Dedukce
+109|Nenápadnost
+110|Přesnost
+111|úr. {n}
+112|Úroveň {n}
+113|{a} / {b} XP
+114|Rekordní série
+115|Pokročilé statistiky
+116|Přizpůsobení
+117|Titul
+118|Rámeček
+119|Vítězná animace
+120|Úrovně odemykají tituly, rámečky a vítězné animace. Žádná výhoda ve hře.
+121|Král blufu
+122|Sherlock
+123|{p} % správných obvinění
+124|Klaun
+125|Oběť
+126|Nedotknutelný
+127|Důvěřivec
+128|Manipulátor
+129|{p} % jako vetřelec ({w}/{n})
+130|Veřejné nebezpečí
+131|Vytvořit plakát večera
+132|Vytvářím plakát…
+133|Na tomto zařízení nejde plakát vytvořit.
+134|Plakát večera
+135|Sdílej ho v příběhu, nebo podrž prst na obrázku a ulož ho.
+136|Stáhnout
+137|Podrž prst na obrázku a ulož ho.
+138|Žebříček, rekordy a rivalita mezi kamarády
+139|Stahování je tu zablokované: použij „Kopírovat“.
+140|Zkopírováno.
+141|Na tomto zařízení nejde kopírovat.
+142|Skupina aktualizována.
+143|Přejmenovat skupinu
+144|Smazat „{name}“?
+145|Skupina, její žebříček a rivality z tohoto telefonu zmizí. Pasy hráčů zůstanou zachované.
+146|Ohodnocené dvojice v tomto telefonu: {n}.
+147|Ohodnocené dvojice v tomto telefonu: {n}.
+148|×{n}
+149|Společné hry: {n}
+150|Společné hry: {n}
+151|{n} b.
+152|Splněné zakázky: {n}
+153|Splněné zakázky: {n}
+154|neodhalen ×{n}
+155|napálen ×{n}
+156|Chybná obvinění: {n}
+157|Chybná obvinění: {n}
+158|Uložené skupiny: {n}
+159|Uložené skupiny: {n}

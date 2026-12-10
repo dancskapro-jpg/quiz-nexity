@@ -1,0 +1,159 @@
+1|Pakete guztiak, zure galderak, marko eta animazio esklusiboak, estatistika aurreratuak.
+2|Dendako pakete guztiak
+3|Galdera pertsonalizatuak
+4|Marko eta animazio esklusiboak
+5|Estatistika aurreratuak: profil zehatzak eta lehiak
+6|Modu nagusiak
+7|Rol klasikoak
+8|Klasikoa paketea
+9|Partida mugagabeak
+10|Gela pribatua lagunekin
+11|behin betiko erosketa
+12|Desblokeatu HORS SUJET+
+13|Proba-prezioa, ez behin betikoa. Proba-bertsioa: ordainketarik ez, edukia gailu honetan bakarrik desblokeatzen da.
+14|Gela pribatu batean, ostalariaren telefonoak darama partida: gonbidatuek haren paketeekin jokatzen dute, ezer erosi gabe.
+15|HORS SUJET+-en barne
+16|Ikusi eskaintza
+17|Txarra
+18|Barregarria
+19|Ikaragarria
+20|Nolakoa izan da galdera-bikote hau?
+21|Eskerrik asko! Zure balorazioa telefono honetan gorde da.
+22|Aukerakoa: ukitu bat nahikoa da.
+23|Bikoteen balorazioak
+24|Oraindik ez da bikoterik baloratu.
+25|Balorazioak gailuan geratzen dira: ez da ezer bidaltzen. Esporta ditzakezu berrikusi beharreko bikoteak eta gogokoenak aurkitzeko.
+26|Esportatu (CSV)
+27|Kopiatu
+28|Talde-epaia: sartzaile guztiak agerian utzi behar ziren, beraz gehiengoak galtzen du. Bakoitzak irabazitako puntuak gordetzen ditu.
+29|Bozketan, salatu gutxienez sartzaile bat.
+30|Ez salatu errugaberik.
+31|Ez jaso salaketarik.
+32|Eraman zure taldea garaipenera.
+33|Bete zure rolaren helburua.
+34|Amaitu partida agerian geratu gabe.
+35|Kontratu sekretua (aukerakoa)
+36|Hobaria: +15 XP zure profilean.
+37|Kontratu sekretuak
+38|Aukerakoa: jokalari bakoitzak helburu txiki sekretu bat jasotzen du bere txartelarekin. XP hobaria profilerako, partidako puntuak aldatu gabe.
+39|Ezagutza
+40|Sartzaile 1, rolik gabe. Lehen partida baterako ezin hobea.
+41|Gau klasikoa
+42|Sartzaileak jokalari kopuruaren arabera, mendekua aktibatuta.
+43|Rolak eta faroa
+44|Rol bereziak jokoan sartzen dira, bozketa sekretua.
+45|Sartzaile kopuru ezezaguna, batzuetan zero.
+46|Expressa
+47|Denbora estua: 5 s erantzuteko, 20 s eztabaidarako.
+48|Konfigurazio azkarrak
+49|Ukitu bat eta prest. Jarraituz gero, ezarpen guztiak eskuragarri daude.
+50|Nire taldeak
+51|Taldea: {name}
+52|Eguneratu «{name}» jokalari hauekin
+53|Gorde talde gisa
+54|Talde berria
+55|Oraindik ez dago talderik
+56|Gorde lagunak, familia edo lankideak: jokalariak, ezarpen gogokoenak, sailkapena, historia, errekorrak eta lehiak.
+57|Sortu talde bat
+58|Taldeak eta haien estatistikak telefono honetan geratzen dira.
+59|Gehitu lehenik gutxienez 3 jokalari «Nor ari da jokatzen?» atalean.
+60|Taldearen izena
+61|Koadrila
+62|Jokalariak: {names}
+63|Uneko partidaren ezarpenak taldearen ezarpen gogokoenak bihurtzen dira.
+64|Sortu
+65|Nire taldea
+66|«{name}» taldea sortu da.
+67|Partida bateko puntuaziorik onena
+68|Garaipen-segidarik luzeena
+69|Inoiz agerian geratu ez den sartzailea
+70|Boto zuzen gehien
+71|Lehia
+72|Aurrez aurreko garaipenak
+73|Bestearen salaketa zuzenak
+74|Bestearen aurkako faro arrakastatsuak
+75|Oraindik ez duzue elkarrekin jokatu talde honetan.
+76|Berrizendatu
+77|Jokatu talde honekin
+78|Aldatu jokalariak edo ezarpenak
+79|Ezarpen gogokoenak: taldearen azken partidakoak.
+80|Ezarpen gogokoenak: lehen partidaren ondoren gordetzen dira.
+81|Sailkapena talde honekin jokatutako partidekin betetzen da.
+82|Errekorrak
+83|Lehiak
+84|Oraindik ez dago partidarik.
+85|Ezabatu talde hau
+86|Hasiberria
+87|Jakin-mina
+88|Berritsua
+89|Usnazale fina
+90|Hizlari trebea
+91|Azeri maltzurra
+92|Faroaren maisua
+93|Gaiz kanpoko kondaira
+94|Kondaira bizia
+95|Markorik gabe
+96|Zilarra
+97|Urrea
+98|Ostadarra
+99|Garrak
+100|Holografikoa
+101|Galaxia
+102|Konfetiak
+103|Izar-euria
+104|Su artifizialak
+105|Urre-euria
+106|Aurora
+107|Faroa
+108|Dedukzioa
+109|Diskrezioa
+110|Zehaztasuna
+111|{n}. maila
+112|{n}. maila
+113|{a} / {b} XP
+114|Errekor-segida
+115|Estatistika aurreratuak
+116|Pertsonalizazioa
+117|Titulua
+118|Markoa
+119|Garaipen-animazioa
+120|Mailek tituluak, markoak eta garaipen-animazioak desblokeatzen dituzte. Jokoan abantailarik ez.
+121|Faroaren erregea
+122|Sherlock
+123|% {p} salaketa zuzen
+124|Pailazoa
+125|Biktima
+126|Ukiezina
+127|Inozoa
+128|Manipulatzailea
+129|% {p} sartzaile gisa ({w}/{n})
+130|Arrisku publikoa
+131|Sortu gaueko kartela
+132|Kartela sortzen…
+133|Ezin da kartela sortu gailu honetan.
+134|Gaueko kartela
+135|Partekatu story batean, edo sakatu luze irudian gordetzeko.
+136|Deskargatu
+137|Sakatu luze irudian gordetzeko.
+138|Sailkapena, errekorrak eta lehiak lagunen artean
+139|Deskarga blokeatuta dago hemen: erabili «Kopiatu».
+140|Kopiatuta.
+141|Ezin da kopiatu gailu honetan.
+142|Taldea eguneratu da.
+143|Berrizendatu taldea
+144|«{name}» ezabatu?
+145|Taldea, bere sailkapena eta lehiak telefono honetatik desagertzen dira. Jokalarien pasaporteak gordetzen dira.
+146|Baloratutako bikoteak telefono honetan: {n}.
+147|Baloratutako bikoteak telefono honetan: {n}.
+148|{n}×
+149|Elkarrekin jokatutako partidak: {n}
+150|Elkarrekin jokatutako partidak: {n}
+151|{n} pt
+152|Betetako kontratuak: {n}
+153|Betetako kontratuak: {n}
+154|agerian geratu gabe {n}×
+155|engainatua {n}×
+156|Salaketa okerrak: {n}
+157|Salaketa okerrak: {n}
+158|Gordetako taldeak: {n}
+159|Gordetako taldeak: {n}
