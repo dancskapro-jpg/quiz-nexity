@@ -1,0 +1,404 @@
+@bg
+1601|{name} играе на своя телефон.
+1602|{n} свързан телефон
+1603|{n} свързани телефона
+1604|Напиши отговора си, без да преписваш въпроса.
+1605|Напиши името си.
+1606|Покажи на телевизор
+1607|Всеки гледа картата си на своя телефон.
+1608|Копирай линка за телевизора
+1609|Цвят {n}
+1610|Рисунка
+1611|Рисунката на {name}
+1612|Предавай с Chromecast
+1613|Не може да се предава от този браузър. Отвори линка за телевизора на телевизора.
+1614|Предаването започна.
+1615|Раздаване на картите
+1616|Изчакване
+1617|Изпратено!
+1618|Готов съм
+1619|Галерията
+1620|Не дублирай екрана на телефона на телевизора: тайните въпроси ще се виждат.
+1621|Нов опит след няколко секунди…
+1622|Отговори с рисунка.
+1623|Отвори този линк на телевизора (в браузъра му) или на устройство, свързано с телевизора: компютър или таблет, чрез AirPlay или Chromecast. Гласуването и разкриването се показват в едър план; въпросите остават тайни на телефоните.
+1624|Готово
+1625|Време за рисуване
+1626|Телевизорът е свързан
+1627|Телевизорът е свързан.
+1628|Телевизорът е изключен.
+1629|Поле за рисуване
+1630|{n} с
+1631|Твой ред е да рисуваш
+1632|Друг цвят
+1633|Кръг
+1634|Продължи без изчакване
+1635|Да продължим ли без изчакване?
+1636|Продължи без {name}
+1637|Изпрати рисунката ми
+1638|Запълнени фигури
+1639|Гума
+1640|Играй без реклами
+1641|Рисунките пристигат на екрана на домакина.
+1642|Неизпратените още рисунки няма да са в галерията.
+1643|Линия
+1644|Кофа с боя
+1645|Правоъгълник
+1646|Повтори
+1647|Химикалка
+1648|Дебелина на химикалката
+1649|Всички рисуват едновременно…
+1650|Триъгълник
+1651|Виж галерията
+1652|секунди
+1653|{name} няма свързан телефон: рисува тук.
+1654|Всеки рисува отговора си срещу часовника: подавайте си телефона или рисувайте всички едновременно онлайн. Галерията се появява в спора. Идеално, ако не всички говорят един и същ език.
+1655|Всеки получава таен въпрос. Мнозинството има един и същ; един или няколко натрапници получават различен, без да знаят.
+1656|Като нормалния режим, но броят на натрапниците се тегли и остава таен: може би нито един, може би няколко.
+1657|Като нормалния режим, но отговаряте с рисунка вместо с думи.
+1658|Разкрийте нулевия пациент, за да спрете епидемията. От 5 играчи.
+1659|Онлайн всички рисуват едновременно на своя телефон. Иначе телефонът обикаля и всеки рисува поред.
+1660|Между рундовете тайно предава въпроса си на друг играч, който се заразява.
+1661|Мнозинството печели, когато цялата Глутница е елиминирана. Глутницата печели, когато е толкова многобройна, колкото останалите.
+1662|През нощта, от 2-ри рунд: телефонът обикаля, Глутницата избира жертва, останалите докосват името на заподозрян.
+1663|Въпросът на мнозинството никога не се показва преди гласуването.
+1664|Последният оцелял печели.
+1665|През деня: нова двойка въпроси, отговори, спор и гласуване. Играчът с най-много гласове отпада и ролята му се разкрива.
+1666|Нормалният режим на бързи обороти: 5 секунди за отговор и 20 секунди за спор.
+1667|Рисунките се събират в галерия за спора. В този режим няма въпроси за цени.
+1668|Продължителностите могат да се настроят в опциите.
+1669|Отпадналите стават призраци: виждат всички роли, но вече не могат да говорят.
+1670|Дори натрапниците не знаят, че са такива: разчитате само на отговорите и разговора.
+1671|Гласувате, за да разкриете натрапниците. Броят им се обявява.
+1672|Няколко игри подред. Всеки играч има 3 живота.
+1673|Без онлайн режим телефонът обикаля и всеки рисува поред. Онлайн всички рисуват едновременно на своя телефон.
+1674|Всеки отговаря на глас, после спорите.
+1675|В началото само един натрапник: нулевият пациент.
+1676|Ако те обвинят при гласуването, губиш живот, независимо дали си натрапник.
+1677|Няма отговор
+1678|Вярно?
+1679|Тази нощ Глутницата елиминира {name}.
+1680|Тази нощ никой не беше елиминиран.
+1681|Избери
+1682|Как се играе?
+1683|Ясно
+1684|Всичко е наред
+1685|Последен Дъх
+1686|Последен Дъх: останалите, гледайте встрани.
+1687|Последен Дъх: {name} има 15 секунди да познае въпроса на мнозинството.
+1688|Успешен Последен Дъх
+1689|Дуо
+1690|Призраци
+1691|Край на играта
+1692|Глутницата
+1693|Тече игра с Глутницата
+1694|Глутницата печели!
+1695|Мнозинството печели!
+1696|Нощ
+1697|Пада нощ. Всеки държи телефона няколко секунди и го подава нататък.
+1698|Нощ · рунд {n}
+1699|Предположението на {name}
+1700|Въпросът на мнозинството…
+@he
+1601|{name} משחק בטלפון שלו.
+1602|{n} טלפון מחובר
+1603|{n} טלפונים מחוברים
+1604|כתבו את התשובה, בלי להעתיק את השאלה.
+1605|כתבו את השם הפרטי שלכם.
+1606|הצגה בטלוויזיה
+1607|כל אחד מסתכל על הקלף שלו בטלפון שלו.
+1608|העתקת קישור לטלוויזיה
+1609|צבע {n}
+1610|ציור
+1611|הציור של {name}
+1612|שידור עם Chromecast
+1613|אי אפשר לשדר מהדפדפן הזה. פתחו את הקישור לטלוויזיה בטלוויזיה.
+1614|השידור התחיל.
+1615|חלוקת הקלפים
+1616|בהמתנה
+1617|נשלח!
+1618|סיימתי
+1619|הגלריה
+1620|אל תשקפו את מסך הטלפון לטלוויזיה: השאלות הסודיות יראו.
+1621|ננסה שוב בעוד כמה שניות…
+1622|ענו בציור.
+1623|פתחו את הקישור הזה בטלוויזיה (בדפדפן שלה) או במכשיר שמחובר לטלוויזיה: מחשב או טאבלט, דרך AirPlay או Chromecast. ההצבעה והחשיפה מוצגות בגדול; השאלות נשארות סודיות בטלפונים.
+1624|מוכן
+1625|זמן ציור
+1626|הטלוויזיה מחוברת
+1627|הטלוויזיה מחוברת.
+1628|הטלוויזיה התנתקה.
+1629|אזור ציור
+1630|{n} שנ׳
+1631|תורך לצייר
+1632|צבע אחר
+1633|עיגול
+1634|להמשיך בלי לחכות
+1635|להמשיך בלי לחכות?
+1636|להמשיך בלי {name}
+1637|לשלוח את הציור שלי
+1638|צורות מלאות
+1639|מחק
+1640|לשחק בלי פרסומות
+1641|הציורים מגיעים למסך של המארח.
+1642|ציורים שעוד לא נשלחו לא יופיעו בגלריה.
+1643|קו
+1644|דלי צבע
+1645|מלבן
+1646|ביצוע מחדש
+1647|עט
+1648|עובי העט
+1649|כולם מציירים בו־זמנית…
+1650|משולש
+1651|לצפות בגלריה
+1652|שניות
+1653|ל־{name} אין טלפון מחובר: הוא מצייר כאן.
+1654|כל אחד מצייר את התשובה נגד השעון: מעבירים את הטלפון, או שכולם מציירים יחד אונליין. הגלריה מופיעה בדיון. מושלם אם לא כולם מדברים אותה שפה.
+1655|כל אחד מקבל שאלה סודית. לרוב יש אותה שאלה; פולש אחד או יותר מקבלים שאלה אחרת בלי לדעת.
+1656|כמו המצב הרגיל, אבל מספר הפולשים מוגרל ונשאר סודי: אולי אף אחד, אולי כמה.
+1657|כמו המצב הרגיל, אבל עונים בציור במקום בדיבור.
+1658|חשפו את חולה אפס כדי לעצור את המגפה. מ־5 שחקנים.
+1659|אונליין, כולם מציירים בו־זמנית בטלפון שלהם. אחרת, הטלפון עובר בין כולם וכל אחד מצייר בתורו.
+1660|בין הסיבובים, הוא מעביר בסוד את השאלה שלו לשחקן אחר, שנדבק.
+1661|הרוב מנצח כשכל הלהקה הודחה. הלהקה מנצחת כשהיא גדולה כמו האחרים.
+1662|בלילה, מהסיבוב השני: הטלפון עובר בין כולם, הלהקה בוחרת קורבן, האחרים לוחצים על שם של חשוד.
+1663|השאלה של הרוב לא מוצגת אף פעם לפני ההצבעה.
+1664|השורד האחרון מנצח.
+1665|ביום: זוג שאלות חדש, תשובות, דיון והצבעה. השחקן שקיבל הכי הרבה קולות מודח והתפקיד שלו נחשף.
+1666|המצב הרגיל בהילוך מהיר: 5 שניות לענות ו־20 שניות לדיון.
+1667|הציורים נאספים בגלריה לקראת הדיון. אין שאלות מחיר במצב הזה.
+1668|אפשר לשנות את משכי הזמן באפשרויות.
+1669|המודחים הופכים לרוחות רפאים: הם רואים את כל התפקידים אבל כבר לא מדברים.
+1670|אפילו הפולשים לא יודעים שהם פולשים: נשענים רק על התשובות והדיון.
+1671|מצביעים כדי לחשוף את הפולשים. מספרם מוכרז.
+1672|כמה משחקים ברצף. לכל שחקן 3 חיים.
+1673|בלי מצב אונליין, הטלפון עובר בין כולם וכל אחד מצייר בתורו. אונליין, כולם מציירים בו־זמנית בטלפון שלהם.
+1674|כל אחד עונה בקול, ואז מתדיינים.
+1675|פולש יחיד בהתחלה: חולה אפס.
+1676|האשמה בהצבעה עולה בחיים, בין אם אתה פולש ובין אם לא.
+1677|אין תשובה
+1678|נכון?
+1679|הלילה הלהקה הדיחה את {name}.
+1680|הלילה אף אחד לא הודח.
+1681|לבחור
+1682|איך משחקים?
+1683|הבנתי
+1684|הכול בסדר
+1685|נשימה אחרונה
+1686|נשימה אחרונה: כל השאר, תסתכלו הצידה.
+1687|נשימה אחרונה: ל־{name} יש 15 שניות לנחש את השאלה של הרוב.
+1688|נשימה אחרונה הצליחה
+1689|דואו
+1690|רוחות רפאים
+1691|המשחק נגמר
+1692|הלהקה
+1693|משחק להקה פעיל
+1694|הלהקה מנצחת!
+1695|הרוב מנצח!
+1696|לילה
+1697|הלילה יורד. כל אחד מחזיק את הטלפון כמה שניות ומעביר הלאה.
+1698|לילה · סיבוב {n}
+1699|הניחוש של {name}
+1700|השאלה של הרוב…
+@sq
+1601|{name} luan në telefonin e vet.
+1602|{n} telefon i lidhur
+1603|{n} telefona të lidhur
+1604|Shkruaj përgjigjen, pa e kopjuar pyetjen.
+1605|Shkruaj emrin.
+1606|Shfaq në televizor
+1607|Secili e sheh letrën në telefonin e vet.
+1608|Kopjo lidhjen e TV-së
+1609|Ngjyra {n}
+1610|Vizatim
+1611|Vizatimi i {name}
+1612|Transmeto me Chromecast
+1613|Nuk mund të transmetohet nga ky shfletues. Hap lidhjen e TV-së në televizor.
+1614|Transmetimi nisi.
+1615|Shpërndarja e letrave
+1616|Në pritje
+1617|U dërgua!
+1618|Mbarova
+1619|Galeria
+1620|Mos e pasqyro ekranin e telefonit në televizor: pyetjet sekrete do të dukeshin.
+1621|Riprovim pas pak sekondash…
+1622|Përgjigju duke vizatuar.
+1623|Hap këtë lidhje në televizor (në shfletuesin e tij) ose në një pajisje të lidhur me televizorin: kompjuter ose tablet, me AirPlay ose Chromecast. Votimi dhe zbulimi shfaqen në madhësi të madhe; pyetjet mbeten sekrete në telefona.
+1624|Gati
+1625|Koha për të vizatuar
+1626|TV e lidhur
+1627|TV e lidhur.
+1628|TV e shkëputur.
+1629|Zona e vizatimit
+1630|{n} s
+1631|Radha jote të vizatosh
+1632|Ngjyrë tjetër
+1633|Rreth
+1634|Vazhdo pa pritur
+1635|Të vazhdojmë pa pritur?
+1636|Vazhdo pa {name}
+1637|Dërgo vizatimin tim
+1638|Forma të mbushura
+1639|Gomë
+1640|Luaj pa reklama
+1641|Vizatimet po mbërrijnë në ekranin e nikoqirit.
+1642|Vizatimet që nuk janë dërguar ende nuk do të jenë në galeri.
+1643|Vijë
+1644|Kovë boje
+1645|Drejtkëndësh
+1646|Ribëj
+1647|Stilolaps
+1648|Trashësia e stilolapsit
+1649|Të gjithë vizatojnë njëkohësisht…
+1650|Trekëndësh
+1651|Shiko galerinë
+1652|sekonda
+1653|{name} nuk ka telefon të lidhur: vizaton këtu.
+1654|Secili vizaton përgjigjen kundër kohës: kaloni telefonin, ose vizatoni të gjithë njëkohësisht online. Galeria shfaqet në debat. Ideale nëse jo të gjithë flasin të njëjtën gjuhë.
+1655|Secili merr një pyetje sekrete. Shumica ka të njëjtën; një ose më shumë ndërhyrës marrin një tjetër pa e ditur.
+1656|Si modaliteti Normal, por numri i ndërhyrësve hidhet në short dhe mbetet sekret: ndoshta asnjë, ndoshta disa.
+1657|Si modaliteti Normal, por përgjigjeni duke vizatuar në vend që të flisni.
+1658|Demaskoni pacientin zero për të ndalur epideminë. Nga 5 lojtarë.
+1659|Online, të gjithë vizatojnë njëkohësisht në telefon. Përndryshe telefoni kalon dorë më dorë dhe secili vizaton me radhë.
+1660|Midis raundeve, ia kalon fshehurazi pyetjen e tij një lojtari tjetër, i cili infektohet.
+1661|Shumica fiton kur e gjithë Tufa eliminohet. Tufa fiton kur është po aq e madhe sa të tjerët.
+1662|Natën, nga raundi i 2-të: telefoni kalon nga të gjithë, Tufa zgjedh një viktimë, të tjerët prekin emrin e një të dyshuari.
+1663|Pyetja e shumicës nuk shfaqet kurrë para votimit.
+1664|Fiton i mbijetuari i fundit.
+1665|Ditën: një çift i ri pyetjesh, përgjigje, debat, pastaj votim. Lojtari me më shumë vota eliminohet dhe roli i tij zbulohet.
+1666|Modaliteti Normal i përshpejtuar: 5 sekonda për t’u përgjigjur dhe 20 sekonda për debat.
+1667|Vizatimet mblidhen në një galeri për debatin. Pa pyetje çmimesh në këtë modalitet.
+1668|Kohëzgjatjet rregullohen te opsionet.
+1669|Të eliminuarit bëhen fantazma: shohin të gjitha rolet, por nuk mund të flasin më.
+1670|Edhe ndërhyrësit nuk e dinë që janë: mbështeteni vetëm te përgjigjet dhe diskutimi.
+1671|Votoni për të demaskuar ndërhyrësit. Numri i tyre shpallet.
+1672|Disa lojëra me radhë. Çdo lojtar ka 3 jetë.
+1673|Pa modalitetin online, telefoni kalon dorë më dorë dhe secili vizaton me radhë. Online, të gjithë vizatojnë njëkohësisht në telefon.
+1674|Secili përgjigjet me zë, pastaj debatoni.
+1675|Vetëm një ndërhyrës në fillim: pacienti zero.
+1676|Të akuzohesh në votim të kushton një jetë, qofsh ndërhyrës apo jo.
+1677|Asnjë përgjigje
+1678|E saktë?
+1679|Këtë natë Tufa eliminoi {name}.
+1680|Këtë natë nuk u eliminua askush.
+1681|Zgjidh
+1682|Si luhet?
+1683|E kuptova
+1684|Gjithçka në rregull
+1685|Fryma e Fundit
+1686|Fryma e Fundit: të tjerët, kthejeni shikimin.
+1687|Fryma e Fundit: {name} ka 15 sekonda për të gjetur pyetjen e shumicës.
+1688|Fryma e Fundit ia doli
+1689|Duo
+1690|Fantazma
+1691|Loja mbaroi
+1692|Tufa
+1693|Lojë me Tufën në vazhdim
+1694|Fiton Tufa!
+1695|Fiton shumica!
+1696|Natë
+1697|Bie nata. Secili e mban telefonin disa sekonda, pastaj ia jep tjetrit.
+1698|Natë · raundi {n}
+1699|Hamendja e {name}
+1700|Pyetja e shumicës…
+@bs
+1601|{name} igra na svom telefonu.
+1602|{n} povezan telefon
+1603|{n} povezanih telefona
+1604|Napiši svoj odgovor, bez prepisivanja pitanja.
+1605|Napiši svoje ime.
+1606|Prikaži na televizoru
+1607|Svako gleda svoju kartu na svom telefonu.
+1608|Kopiraj link za TV
+1609|Boja {n}
+1610|Crtež
+1611|Crtež igrača {name}
+1612|Emituj preko Chromecasta
+1613|Ne može se emitovati iz ovog preglednika. Otvori link za TV na televizoru.
+1614|Emitovanje je počelo.
+1615|Dijeljenje karata
+1616|Čekanje
+1617|Poslano!
+1618|Gotov sam
+1619|Galerija
+1620|Ne preslikavaj ekran telefona na televizor: tajna pitanja bi se vidjela.
+1621|Novi pokušaj za nekoliko sekundi…
+1622|Odgovori crtežom.
+1623|Otvori ovaj link na televizoru (u njegovom pregledniku) ili na uređaju povezanom s televizorom: računaru ili tabletu, preko AirPlaya ili Chromecasta. Glasanje i otkrivanje prikazuju se u velikom; pitanja ostaju tajna na telefonima.
+1624|Spremno
+1625|Vrijeme za crtanje
+1626|TV povezan
+1627|TV povezan.
+1628|TV isključen.
+1629|Prostor za crtanje
+1630|{n} s
+1631|Ti crtaš
+1632|Druga boja
+1633|Krug
+1634|Nastavi bez čekanja
+1635|Nastaviti bez čekanja?
+1636|Nastavi bez igrača {name}
+1637|Pošalji moj crtež
+1638|Popunjeni oblici
+1639|Gumica
+1640|Igraj bez reklama
+1641|Crteži stižu na domaćinov ekran.
+1642|Crteži koji još nisu poslani neće biti u galeriji.
+1643|Linija
+1644|Kanta boje
+1645|Pravougaonik
+1646|Ponovi
+1647|Olovka
+1648|Debljina olovke
+1649|Svi crtaju u isto vrijeme…
+1650|Trougao
+1651|Pogledaj galeriju
+1652|sekundi
+1653|{name} nema povezan telefon: crta ovdje.
+1654|Svako crta svoj odgovor protiv sata: dodajte telefon u krug ili crtajte svi odjednom online. Galerija se pojavljuje u raspravi. Idealno ako ne govore svi isti jezik.
+1655|Svako dobija tajno pitanje. Većina ima isto; jedan ili više uljeza dobija drugačije, a da to ne zna.
+1656|Kao Normalni način, ali broj uljeza se izvlači i ostaje tajna: možda nijedan, možda nekoliko.
+1657|Kao Normalni način, ali odgovarate crtežom umjesto riječima.
+1658|Razotkrijte nultog pacijenta da zaustavite epidemiju. Od 5 igrača.
+1659|Online svi crtaju u isto vrijeme na svom telefonu. Inače telefon ide u krug i svaki igrač crta redom.
+1660|Između rundi tajno predaje svoje pitanje drugom igraču, koji postaje zaražen.
+1661|Većina pobjeđuje kad je cijeli Čopor eliminisan. Čopor pobjeđuje kad je brojan kao ostali.
+1662|Noću, od 2. runde: telefon ide u krug, Čopor bira žrtvu, ostali dodiruju ime osumnjičenog.
+1663|Pitanje većine se nikad ne prikazuje prije glasanja.
+1664|Pobjeđuje posljednji preživjeli.
+1665|Danju: novi par pitanja, odgovori, rasprava, pa glasanje. Igrač s najviše glasova ispada i otkriva se njegova uloga.
+1666|Normalni način na brzinu: 5 sekundi za odgovor i 20 sekundi za raspravu.
+1667|Crteži se skupljaju u galeriju za raspravu. U ovom načinu nema pitanja o cijenama.
+1668|Trajanja se mogu podesiti u opcijama.
+1669|Eliminisani postaju duhovi: vide sve uloge, ali više ne smiju govoriti.
+1670|Ni uljezi ne znaju da su uljezi: oslanjate se samo na odgovore i razgovor.
+1671|Glasate da razotkrijete uljeze. Njihov broj se najavljuje.
+1672|Nekoliko partija zaredom. Svaki igrač ima 3 života.
+1673|Bez online načina telefon ide u krug i svako crta redom. Online svi crtaju u isto vrijeme na svom telefonu.
+1674|Svako odgovara naglas, pa onda raspravljate.
+1675|Na početku samo jedan uljez: nulti pacijent.
+1676|Optužba na glasanju košta život, bio ti uljez ili ne.
+1677|Nema odgovora
+1678|Tačno?
+1679|Noćas je Čopor eliminisao igrača {name}.
+1680|Noćas niko nije eliminisan.
+1681|Izaberi
+1682|Kako se igra?
+1683|Razumijem
+1684|Sve je u redu
+1685|Posljednji Dah
+1686|Posljednji Dah: ostali, skrenite pogled.
+1687|Posljednji Dah: {name} ima 15 sekundi da pogodi pitanje većine.
+1688|Posljednji Dah je uspio
+1689|Duo
+1690|Duhovi
+1691|Kraj igre
+1692|Čopor
+1693|Partija s Čoporom u toku
+1694|Čopor pobjeđuje!
+1695|Većina pobjeđuje!
+1696|Noć
+1697|Pada noć. Svako drži telefon nekoliko sekundi, pa ga dodaje dalje.
+1698|Noć · runda {n}
+1699|Pretpostavka igrača {name}
+1700|Pitanje većine…

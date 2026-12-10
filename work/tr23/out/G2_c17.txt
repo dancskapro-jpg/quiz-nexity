@@ -1,0 +1,404 @@
+@nb
+1601|{name} spiller på sin telefon.
+1602|{n} telefon tilkoblet
+1603|{n} telefoner tilkoblet
+1604|Skriv svaret ditt, uten å kopiere spørsmålet.
+1605|Skriv fornavnet ditt.
+1606|Vis på en TV
+1607|Alle ser kortet sitt på sin egen telefon.
+1608|Kopier TV-lenke
+1609|Farge {n}
+1610|Tegning
+1611|{name} sin tegning
+1612|Cast med Chromecast
+1613|Kan ikke caste fra denne nettleseren. Åpne TV-lenken på TV-en.
+1614|Casting startet.
+1615|Kortene deles ut
+1616|Venter
+1617|Sendt!
+1618|Jeg er ferdig
+1619|Galleriet
+1620|Ikke speil telefonskjermen til TV-en: de hemmelige spørsmålene ville vært synlige.
+1621|Prøver igjen om noen sekunder …
+1622|Svar ved å tegne.
+1623|Åpne denne lenken på TV-en (i nettleseren dens) eller på en enhet koblet til TV-en: en datamaskin eller et nettbrett, via AirPlay eller Chromecast. Avstemningen og avsløringen vises stort; spørsmålene forblir hemmelige på telefonene.
+1624|Klar
+1625|Tegnetid
+1626|TV tilkoblet
+1627|TV tilkoblet.
+1628|TV frakoblet.
+1629|Tegneområde
+1630|{n} s
+1631|Din tur til å tegne
+1632|Annen farge
+1633|Sirkel
+1634|Fortsett uten å vente
+1635|Fortsette uten å vente?
+1636|Fortsett uten {name}
+1637|Send tegningen min
+1638|Fylte former
+1639|Viskelær
+1640|Spill uten reklame
+1641|Tegningene kommer fram på vertens skjerm.
+1642|Tegninger som ikke er sendt ennå, kommer ikke med i galleriet.
+1643|Linje
+1644|Malingsspann
+1645|Rektangel
+1646|Gjør om
+1647|Penn
+1648|Pennstørrelse
+1649|Alle tegner samtidig …
+1650|Trekant
+1651|Se galleriet
+1652|sekunder
+1653|{name} har ingen telefon tilkoblet: tegner her.
+1654|Alle tegner svaret sitt på tid: send telefonen rundt, eller tegn alle samtidig på nett. Galleriet vises i debatten. Perfekt hvis ikke alle snakker samme språk.
+1655|Alle får et hemmelig spørsmål. Flertallet har det samme; én eller flere inntrengere får et annet uten å vite det.
+1656|Som Normal modus, men antallet inntrengere trekkes og holdes hemmelig: kanskje ingen, kanskje flere.
+1657|Som Normal modus, men man svarer ved å tegne i stedet for å snakke.
+1658|Avslør pasient null for å stoppe smitten. Fra 5 spillere.
+1659|På nett tegner alle samtidig på sin telefon. Ellers går telefonen rundt, og hver spiller tegner etter tur.
+1660|Mellom rundene gir pasient null i hemmelighet spørsmålet sitt videre til en annen spiller, som blir smittet.
+1661|Flertallet vinner når hele Flokken er eliminert. Flokken vinner når den er like tallsterk som de andre.
+1662|Om natta, fra runde 2: telefonen går rundt, Flokken velger et offer, de andre trykker på navnet til en mistenkt.
+1663|Flertallets spørsmål vises aldri før avstemningen.
+1664|Den siste overlevende vinner.
+1665|Om dagen: et nytt spørsmålspar, svar, debatt og så avstemning. Spilleren med flest stemmer elimineres, og rollen avsløres.
+1666|Normal modus i full fart: 5 sekunder til å svare og 20 sekunder til å debattere.
+1667|Tegningene samles i et galleri til debatten. Ingen prisspørsmål i denne modusen.
+1668|Tidene kan justeres i innstillingene.
+1669|Eliminerte spillere blir spøkelser: de ser alle rollene, men kan ikke lenger snakke.
+1670|Selv inntrengerne vet ikke at de er det: dere kan bare stole på svarene og diskusjonen.
+1671|Dere stemmer for å avsløre inntrengerne. Antallet blir annonsert.
+1672|Flere spill på rad. Hver spiller har 3 liv.
+1673|Uten nettmodus går telefonen rundt, og hver spiller tegner etter tur. På nett tegner alle samtidig på sin telefon.
+1674|Alle svarer høyt, og så debatterer dere.
+1675|Bare én inntrenger fra start: pasient null.
+1676|Å bli anklaget i avstemningen koster et liv, enten du er inntrenger eller ikke.
+1677|Ingen svar
+1678|Riktig?
+1679|I natt eliminerte Flokken {name}.
+1680|I natt ble ingen eliminert.
+1681|Velg
+1682|Hvordan spiller man?
+1683|Skjønner
+1684|Alt i orden
+1685|Siste Åndedrag
+1686|Siste Åndedrag: alle andre, se bort.
+1687|Siste Åndedrag: {name} har 15 sekunder på å gjette flertallets spørsmål.
+1688|Siste Åndedrag lyktes
+1689|Duo
+1690|Spøkelser
+1691|Spillet er over
+1692|Flokken
+1693|Flokkspill pågår
+1694|Flokken vinner!
+1695|Flertallet vinner!
+1696|Natt
+1697|Natta faller på. Alle holder telefonen i noen sekunder og sender den videre.
+1698|Natt · runde {n}
+1699|{name} sin gjetning
+1700|Flertallets spørsmål …
+@fi
+1601|{name} pelaa omalla puhelimellaan.
+1602|{n} puhelin yhdistetty
+1603|{n} puhelinta yhdistetty
+1604|Kirjoita vastauksesi kopioimatta kysymystäsi.
+1605|Kirjoita etunimesi.
+1606|Näytä televisiossa
+1607|Jokainen katsoo korttiaan omasta puhelimestaan.
+1608|Kopioi TV-linkki
+1609|Väri {n}
+1610|Piirros
+1611|Pelaajan {name} piirros
+1612|Suoratoista Chromecastilla
+1613|Tästä selaimesta ei voi suoratoistaa. Avaa TV-linkki televisiossa.
+1614|Suoratoisto alkoi.
+1615|Korttien jako
+1616|Odotetaan
+1617|Lähetetty!
+1618|Valmis
+1619|Galleria
+1620|Älä peilaa puhelimen näyttöä televisioon: salaiset kysymykset näkyisivät.
+1621|Yritetään uudelleen muutaman sekunnin päästä…
+1622|Vastaa piirtämällä.
+1623|Avaa tämä linkki televisiossa (sen selaimessa) tai televisioon yhdistetyllä laitteella: tietokoneella tai tabletilla AirPlayn tai Chromecastin kautta. Äänestys ja paljastus näkyvät isona; kysymykset pysyvät salassa puhelimissa.
+1624|Valmiina
+1625|Piirtämisen aika
+1626|TV yhdistetty
+1627|TV yhdistetty.
+1628|TV:n yhteys katkesi.
+1629|Piirtoalue
+1630|{n} s
+1631|Sinun vuorosi piirtää
+1632|Muu väri
+1633|Ympyrä
+1634|Jatka odottamatta
+1635|Jatketaanko odottamatta?
+1636|Jatka ilman pelaajaa {name}
+1637|Lähetä piirrokseni
+1638|Täytetyt muodot
+1639|Pyyhekumi
+1640|Pelaa ilman mainoksia
+1641|Piirrokset saapuvat isännän näytölle.
+1642|Lähettämättömät piirrokset eivät tule galleriaan.
+1643|Viiva
+1644|Maaliämpäri
+1645|Suorakulmio
+1646|Tee uudelleen
+1647|Kynä
+1648|Kynän koko
+1649|Kaikki piirtävät yhtä aikaa…
+1650|Kolmio
+1651|Katso galleria
+1652|sekuntia
+1653|Pelaajalla {name} ei ole yhdistettyä puhelinta: hän piirtää tässä.
+1654|Jokainen piirtää vastauksensa kelloa vastaan: kierrättäkää puhelinta tai piirtäkää kaikki yhtä aikaa verkossa. Galleria näkyy keskustelussa. Täydellinen, jos kaikki eivät puhu samaa kieltä.
+1655|Jokainen saa salaisen kysymyksen. Enemmistöllä on sama; yksi tai useampi tunkeilija saa eri kysymyksen tietämättään.
+1656|Kuten Normaali-tila, mutta tunkeilijoiden määrä arvotaan ja pysyy salaisena: ehkä ei yhtään, ehkä useita.
+1657|Kuten Normaali-tila, mutta vastataan piirtämällä puhumisen sijaan.
+1658|Paljastakaa potilas nolla epidemian pysäyttämiseksi. Vähintään 5 pelaajaa.
+1659|Verkossa kaikki piirtävät yhtä aikaa omalla puhelimellaan. Muuten puhelin kiertää ja jokainen piirtää vuorollaan.
+1660|Kierrosten välissä hän antaa salaa kysymyksensä toiselle pelaajalle, joka saa tartunnan.
+1661|Enemmistö voittaa, kun koko Lauma on eliminoitu. Lauma voittaa, kun sitä on yhtä monta kuin muita.
+1662|Yöllä, 2. kierroksesta alkaen: puhelin kiertää, Lauma valitsee uhrin, muut napauttavat epäillyn nimeä.
+1663|Enemmistön kysymystä ei koskaan näytetä ennen äänestystä.
+1664|Viimeinen eloonjäänyt voittaa.
+1665|Päivällä: uusi kysymyspari, vastaukset, keskustelu ja äänestys. Eniten ääniä saanut pelaaja putoaa ja hänen roolinsa paljastetaan.
+1666|Normaali-tila pikakelauksella: 5 sekuntia vastaamiseen ja 20 sekuntia keskusteluun.
+1667|Piirrokset kootaan galleriaan keskustelua varten. Tässä tilassa ei ole hintakysymyksiä.
+1668|Kestoja voi säätää asetuksista.
+1669|Pudonneista tulee aaveita: he näkevät kaikki roolit mutta eivät saa enää puhua.
+1670|Tunkeilijatkaan eivät tiedä olevansa tunkeilijoita: luotatte vain vastauksiin ja keskusteluun.
+1671|Äänestätte tunkeilijoiden paljastamiseksi. Heidän määränsä ilmoitetaan.
+1672|Useita pelejä peräkkäin. Jokaisella pelaajalla on 3 elämää.
+1673|Ilman verkkotilaa puhelin kiertää ja jokainen piirtää vuorollaan. Verkossa kaikki piirtävät yhtä aikaa omalla puhelimellaan.
+1674|Jokainen vastaa ääneen, sitten keskustelette.
+1675|Alussa vain yksi tunkeilija: potilas nolla.
+1676|Syytetyksi joutuminen äänestyksessä maksaa elämän, olit tunkeilija tai et.
+1677|Ei vastausta
+1678|Oikein?
+1679|Viime yönä Lauma eliminoi pelaajan {name}.
+1680|Viime yönä ketään ei eliminoitu.
+1681|Valitse
+1682|Miten pelataan?
+1683|Selvä
+1684|Kaikki kunnossa
+1685|Viimeinen Henkäys
+1686|Viimeinen Henkäys: muut, katsokaa poispäin.
+1687|Viimeinen Henkäys: pelaajalla {name} on 15 sekuntia aikaa arvata enemmistön kysymys.
+1688|Viimeinen Henkäys onnistui
+1689|Duo
+1690|Aaveet
+1691|Peli päättyi
+1692|Lauma
+1693|Laumapeli käynnissä
+1694|Lauma voittaa!
+1695|Enemmistö voittaa!
+1696|Yö
+1697|Yö laskeutuu. Jokainen pitää puhelinta muutaman sekunnin ja antaa sen eteenpäin.
+1698|Yö · kierros {n}
+1699|Pelaajan {name} arvaus
+1700|Enemmistön kysymys…
+@hu
+1601|{name} a saját telefonján játszik.
+1602|{n} csatlakozott telefon
+1603|{n} csatlakozott telefon
+1604|Írd be a válaszodat, a kérdésed lemásolása nélkül.
+1605|Írd be a keresztneved.
+1606|Megjelenítés tévén
+1607|Mindenki a saját telefonján nézi a kártyáját.
+1608|TV-link másolása
+1609|{n}. szín
+1610|Rajz
+1611|{name} rajza
+1612|Kivetítés Chromecasttal
+1613|Ebből a böngészőből nem lehet kivetíteni. Nyisd meg a TV-linket a tévén.
+1614|A kivetítés elindult.
+1615|Kártyaosztás
+1616|Várakozás
+1617|Elküldve!
+1618|Kész vagyok
+1619|A galéria
+1620|Ne tükrözd a telefonod képernyőjét a tévére: látszanának a titkos kérdések.
+1621|Újrapróbálkozás néhány másodperc múlva…
+1622|Válaszolj rajzzal.
+1623|Nyisd meg ezt a linket a tévén (a böngészőjében) vagy egy tévéhez csatlakoztatott eszközön: számítógépen vagy tableten, AirPlay vagy Chromecast segítségével. A szavazás és a leleplezés nagyban jelenik meg; a kérdések titokban maradnak a telefonokon.
+1624|Kész
+1625|Rajzolás ideje
+1626|Tévé csatlakoztatva
+1627|Tévé csatlakoztatva.
+1628|Tévé lecsatlakoztatva.
+1629|Rajzterület
+1630|{n} mp
+1631|Te rajzolsz
+1632|Más szín
+1633|Kör
+1634|Folytatás várakozás nélkül
+1635|Folytatod várakozás nélkül?
+1636|Folytatás nélküle: {name}
+1637|Rajzom elküldése
+1638|Kitöltött alakzatok
+1639|Radír
+1640|Játék reklámok nélkül
+1641|A rajzok a házigazda képernyőjére érkeznek.
+1642|A még el nem küldött rajzok nem kerülnek a galériába.
+1643|Vonal
+1644|Festékesvödör
+1645|Téglalap
+1646|Újra
+1647|Toll
+1648|Tollvastagság
+1649|Mindenki egyszerre rajzol…
+1650|Háromszög
+1651|Galéria megtekintése
+1652|másodperc
+1653|{name} telefonja nincs csatlakoztatva: itt rajzol.
+1654|Mindenki időre rajzolja le a válaszát: adjátok körbe a telefont, vagy rajzoljatok egyszerre online. A galéria a vitában jelenik meg. Tökéletes, ha nem mindenki beszéli ugyanazt a nyelvet.
+1655|Mindenki titkos kérdést kap. A többségé ugyanaz; egy vagy több betolakodó másikat kap, anélkül hogy tudná.
+1656|Mint a Normál mód, de a betolakodók számát sorsolják, és titokban marad: talán egy sem, talán több.
+1657|Mint a Normál mód, de beszéd helyett rajzzal válaszoltok.
+1658|Leplezzétek le a nulladik pácienst, hogy megállítsátok a járványt. 5 játékostól.
+1659|Online mindenki egyszerre rajzol a saját telefonján. Különben a telefon körbejár, és mindenki sorban rajzol.
+1660|A körök között titokban átadja a kérdését egy másik játékosnak, aki megfertőződik.
+1661|A többség nyer, ha az egész Falkát kiejtették. A Falka nyer, ha ugyanannyian vannak, mint a többiek.
+1662|Éjjel, a 2. körtől: a telefon körbejár, a Falka áldozatot választ, a többiek egy gyanúsított nevére koppintanak.
+1663|A többség kérdését a szavazás előtt soha nem mutatjuk meg.
+1664|Az utolsó túlélő nyer.
+1665|Nappal: új kérdéspár, válaszok, vita, majd szavazás. A legtöbb szavazatot kapó játékos kiesik, és kiderül a szerepe.
+1666|A Normál mód gyorsítva: 5 másodperc a válaszra és 20 másodperc a vitára.
+1667|A rajzok egy galériába kerülnek a vitához. Ebben a módban nincsenek árkérdések.
+1668|Az időtartamok a beállításokban módosíthatók.
+1669|A kiesettek szellemek lesznek: minden szerepet látnak, de már nem beszélhetnek.
+1670|Még a betolakodók sem tudják, hogy azok: csak a válaszokra és a beszélgetésre hagyatkozhattok.
+1671|Szavazással leplezitek le a betolakodókat. A számukat bejelentik.
+1672|Több játék egymás után. Minden játékosnak 3 élete van.
+1673|Online mód nélkül a telefon körbejár, és mindenki sorban rajzol. Online mindenki egyszerre rajzol a saját telefonján.
+1674|Mindenki hangosan válaszol, aztán vitatkoztok.
+1675|Kezdetben egyetlen betolakodó: a nulladik páciens.
+1676|Ha megvádolnak a szavazáson, egy életedbe kerül, akár betolakodó vagy, akár nem.
+1677|Nincs válasz
+1678|Helyes?
+1679|Az éjjel a Falka kiejtette: {name}.
+1680|Az éjjel senki sem esett ki.
+1681|Választás
+1682|Hogyan kell játszani?
+1683|Értem
+1684|Minden rendben
+1685|Utolsó Lehelet
+1686|Utolsó Lehelet: a többiek forduljanak el.
+1687|Utolsó Lehelet: {name} 15 másodpercet kap, hogy kitalálja a többség kérdését.
+1688|Sikeres Utolsó Lehelet
+1689|Duó
+1690|Szellemek
+1691|Vége a játéknak
+1692|A Falka
+1693|Falka-játék folyamatban
+1694|A Falka nyer!
+1695|A többség nyer!
+1696|Éjszaka
+1697|Leszáll az éj. Mindenki néhány másodpercig fogja a telefont, aztán továbbadja.
+1698|Éjszaka · {n}. kör
+1699|{name} tippje
+1700|A többség kérdése…
+@el
+1601|Ο/Η {name} παίζει στο κινητό του/της.
+1602|{n} συνδεδεμένο κινητό
+1603|{n} συνδεδεμένα κινητά
+1604|Γράψε την απάντησή σου, χωρίς να αντιγράψεις την ερώτησή σου.
+1605|Γράψε το μικρό σου όνομα.
+1606|Προβολή σε τηλεόραση
+1607|Ο καθένας βλέπει την κάρτα του στο κινητό του.
+1608|Αντιγραφή συνδέσμου TV
+1609|Χρώμα {n}
+1610|Ζωγραφιά
+1611|Η ζωγραφιά του/της {name}
+1612|Μετάδοση με Chromecast
+1613|Δεν γίνεται μετάδοση από αυτό το πρόγραμμα περιήγησης. Άνοιξε τον σύνδεσμο TV στην τηλεόραση.
+1614|Η μετάδοση ξεκίνησε.
+1615|Μοίρασμα καρτών
+1616|Αναμονή
+1617|Στάλθηκε!
+1618|Τελείωσα
+1619|Η γκαλερί
+1620|Μην κάνεις κατοπτρισμό της οθόνης του κινητού στην τηλεόραση: οι μυστικές ερωτήσεις θα φαίνονταν.
+1621|Νέα προσπάθεια σε λίγα δευτερόλεπτα…
+1622|Απάντα ζωγραφίζοντας.
+1623|Άνοιξε αυτόν τον σύνδεσμο στην τηλεόραση (στο πρόγραμμα περιήγησής της) ή σε συσκευή συνδεδεμένη με την τηλεόραση: υπολογιστή ή τάμπλετ, μέσω AirPlay ή Chromecast. Η ψηφοφορία και η αποκάλυψη εμφανίζονται σε μεγάλο μέγεθος· οι ερωτήσεις μένουν μυστικές στα κινητά.
+1624|Έτοιμο
+1625|Ώρα για ζωγραφική
+1626|Η TV συνδέθηκε
+1627|Η TV συνδέθηκε.
+1628|Η TV αποσυνδέθηκε.
+1629|Περιοχή ζωγραφικής
+1630|{n} δ.
+1631|Σειρά σου να ζωγραφίσεις
+1632|Άλλο χρώμα
+1633|Κύκλος
+1634|Συνέχεια χωρίς αναμονή
+1635|Συνέχεια χωρίς αναμονή;
+1636|Συνέχεια χωρίς τον/την {name}
+1637|Στείλε τη ζωγραφιά μου
+1638|Γεμάτα σχήματα
+1639|Γόμα
+1640|Παίξε χωρίς διαφημίσεις
+1641|Οι ζωγραφιές φτάνουν στην οθόνη του οικοδεσπότη.
+1642|Οι ζωγραφιές που δεν έχουν σταλεί ακόμα δεν θα είναι στη γκαλερί.
+1643|Γραμμή
+1644|Κουβάς μπογιάς
+1645|Ορθογώνιο
+1646|Επανάληψη
+1647|Πένα
+1648|Πάχος πένας
+1649|Όλοι ζωγραφίζουν ταυτόχρονα…
+1650|Τρίγωνο
+1651|Δες τη γκαλερί
+1652|δευτερόλεπτα
+1653|Ο/Η {name} δεν έχει συνδεδεμένο κινητό: ζωγραφίζει εδώ.
+1654|Ο καθένας ζωγραφίζει την απάντησή του με χρονόμετρο: δώστε το κινητό γύρω-γύρω ή ζωγραφίστε όλοι μαζί online. Η γκαλερί εμφανίζεται στη συζήτηση. Ιδανικό αν δεν μιλάτε όλοι την ίδια γλώσσα.
+1655|Ο καθένας παίρνει μια μυστική ερώτηση. Η πλειοψηφία έχει την ίδια· ένας ή περισσότεροι παρείσακτοι παίρνουν διαφορετική χωρίς να το ξέρουν.
+1656|Όπως η Κανονική λειτουργία, αλλά ο αριθμός των παρείσακτων κληρώνεται και μένει μυστικός: ίσως κανένας, ίσως αρκετοί.
+1657|Όπως η Κανονική λειτουργία, αλλά απαντάτε ζωγραφίζοντας αντί να μιλάτε.
+1658|Ξεσκεπάστε τον ασθενή μηδέν για να σταματήσει η επιδημία. Από 5 παίκτες.
+1659|Online, όλοι ζωγραφίζουν ταυτόχρονα στο κινητό τους. Αλλιώς, το κινητό κάνει τον γύρο και ο καθένας ζωγραφίζει με τη σειρά.
+1660|Ανάμεσα στους γύρους, δίνει κρυφά την ερώτησή του σε άλλον παίκτη, που μολύνεται.
+1661|Η πλειοψηφία κερδίζει όταν όλη η Αγέλη αποκλειστεί. Η Αγέλη κερδίζει όταν είναι τόσοι όσοι και οι υπόλοιποι.
+1662|Τη νύχτα, από τον 2ο γύρο: το κινητό κάνει τον γύρο, η Αγέλη διαλέγει ένα θύμα, οι άλλοι πατούν το όνομα ενός υπόπτου.
+1663|Η ερώτηση της πλειοψηφίας δεν εμφανίζεται ποτέ πριν από την ψηφοφορία.
+1664|Ο τελευταίος επιζών κερδίζει.
+1665|Τη μέρα: νέο ζευγάρι ερωτήσεων, απαντήσεις, συζήτηση και ψηφοφορία. Ο παίκτης με τις περισσότερες ψήφους αποκλείεται και ο ρόλος του αποκαλύπτεται.
+1666|Η Κανονική λειτουργία σε γρήγορη κίνηση: 5 δευτερόλεπτα για απάντηση και 20 για συζήτηση.
+1667|Οι ζωγραφιές συγκεντρώνονται σε γκαλερί για τη συζήτηση. Χωρίς ερωτήσεις τιμών σε αυτή τη λειτουργία.
+1668|Οι διάρκειες ρυθμίζονται στις επιλογές.
+1669|Όσοι αποκλείονται γίνονται φαντάσματα: βλέπουν όλους τους ρόλους αλλά δεν μπορούν πια να μιλήσουν.
+1670|Ούτε οι παρείσακτοι δεν ξέρουν ότι είναι: βασίζεστε μόνο στις απαντήσεις και στη συζήτηση.
+1671|Ψηφίζετε για να ξεσκεπάσετε τους παρείσακτους. Ο αριθμός τους ανακοινώνεται.
+1672|Πολλά παιχνίδια στη σειρά. Κάθε παίκτης έχει 3 ζωές.
+1673|Χωρίς online λειτουργία, το κινητό κάνει τον γύρο και ο καθένας ζωγραφίζει με τη σειρά. Online, όλοι ζωγραφίζουν ταυτόχρονα στο κινητό τους.
+1674|Ο καθένας απαντά φωναχτά, μετά συζητάτε.
+1675|Ένας μόνο παρείσακτος στην αρχή: ο ασθενής μηδέν.
+1676|Αν σε κατηγορήσουν στην ψηφοφορία, χάνεις μια ζωή, είτε είσαι παρείσακτος είτε όχι.
+1677|Καμία απάντηση
+1678|Σωστό;
+1679|Απόψε η Αγέλη απέκλεισε τον/την {name}.
+1680|Απόψε δεν αποκλείστηκε κανείς.
+1681|Επιλογή
+1682|Πώς παίζεται;
+1683|Κατάλαβα
+1684|Όλα καλά
+1685|Τελευταία Πνοή
+1686|Τελευταία Πνοή: οι υπόλοιποι, κοιτάξτε αλλού.
+1687|Τελευταία Πνοή: ο/η {name} έχει 15 δευτερόλεπτα να μαντέψει την ερώτηση της πλειοψηφίας.
+1688|Επιτυχημένη Τελευταία Πνοή
+1689|Ντουέτο
+1690|Φαντάσματα
+1691|Τέλος παιχνιδιού
+1692|Η Αγέλη
+1693|Παιχνίδι Αγέλης σε εξέλιξη
+1694|Η Αγέλη κερδίζει!
+1695|Η πλειοψηφία κερδίζει!
+1696|Νύχτα
+1697|Πέφτει η νύχτα. Ο καθένας κρατά το κινητό λίγα δευτερόλεπτα και μετά το δίνει παρακάτω.
+1698|Νύχτα · γύρος {n}
+1699|Η μαντεψιά του/της {name}
+1700|Η ερώτηση της πλειοψηφίας…

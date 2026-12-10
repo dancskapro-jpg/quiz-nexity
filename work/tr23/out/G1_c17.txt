@@ -1,0 +1,404 @@
+@ca
+1601|{name} juga amb el seu mòbil.
+1602|{n} mòbil connectat
+1603|{n} mòbils connectats
+1604|Escriu la resposta, sense copiar la pregunta.
+1605|Escriu el teu nom.
+1606|Mostrar en una tele
+1607|Cadascú mira la seva carta al seu mòbil.
+1608|Copiar l’enllaç de la tele
+1609|Color {n}
+1610|Dibuix
+1611|Dibuix de {name}
+1612|Emetre amb Chromecast
+1613|No es pot emetre des d’aquest navegador. Obre l’enllaç de la tele a la tele.
+1614|Emissió iniciada.
+1615|Repartiment de cartes
+1616|En espera
+1617|Enviat!
+1618|He acabat
+1619|La galeria
+1620|No dupliquis la pantalla del mòbil a la tele: les preguntes secretes es veurien.
+1621|Es tornarà a provar d’aquí a uns segons…
+1622|Respon dibuixant.
+1623|Obre aquest enllaç a la tele (al seu navegador) o en un aparell connectat a la tele: un ordinador o una tauleta, amb AirPlay o Chromecast. El vot i la revelació es veuen en gran; les preguntes queden secretes als mòbils.
+1624|A punt
+1625|Hora de dibuixar
+1626|Tele connectada
+1627|Tele connectada.
+1628|Tele desconnectada.
+1629|Zona de dibuix
+1630|{n} s
+1631|Et toca dibuixar
+1632|Un altre color
+1633|Cercle
+1634|Continuar sense esperar
+1635|Vols continuar sense esperar?
+1636|Continuar sense {name}
+1637|Enviar el meu dibuix
+1638|Formes plenes
+1639|Goma
+1640|Jugar sense anuncis
+1641|Els dibuixos arriben a la pantalla de l’amfitrió.
+1642|Els dibuixos que encara no s’hagin enviat no sortiran a la galeria.
+1643|Línia
+1644|Pot de pintura
+1645|Rectangle
+1646|Refer
+1647|Llapis
+1648|Gruix del llapis
+1649|Tothom dibuixa alhora…
+1650|Triangle
+1651|Veure la galeria
+1652|segons
+1653|{name} no té cap mòbil connectat: dibuixa aquí.
+1654|Cadascú dibuixa la resposta contra rellotge: es passa el mòbil, o tothom dibuixa alhora en línia. La galeria apareix al debat. Ideal si no tothom parla el mateix idioma.
+1655|Cadascú rep una pregunta secreta. La majoria comparteix la mateixa; un o més intrusos en reben una de diferent sense saber-ho.
+1656|Com el mode Normal, però el nombre d’intrusos es sorteja i és secret: potser cap, potser uns quants.
+1657|Com el mode Normal, però es respon dibuixant en lloc de parlar.
+1658|Desemmascareu el pacient zero per aturar l’epidèmia. A partir de 5 jugadors.
+1659|En línia, tothom dibuixa alhora al seu mòbil. Si no, el mòbil fa la volta i cada jugador dibuixa per torns.
+1660|Entre rondes, passa en secret la seva pregunta a un altre jugador, que queda contagiat.
+1661|La majoria guanya quan tota la Manada és eliminada. La Manada guanya quan és tan nombrosa com els altres.
+1662|De nit, a partir de la 2a ronda: el mòbil fa la volta, la Manada tria una víctima, els altres toquen el nom d’un sospitós.
+1663|La pregunta de la majoria no es mostra mai abans del vot.
+1664|L’últim supervivent guanya.
+1665|De dia: una nova parella de preguntes, respostes, debat i vot. El jugador més votat queda eliminat i es revela el seu rol.
+1666|El mode Normal accelerat: 5 segons per respondre i 20 segons per debatre.
+1667|Els dibuixos es recullen en una galeria per al debat. En aquest mode no hi ha preguntes de preus.
+1668|Les durades es poden ajustar a les opcions.
+1669|Els eliminats es converteixen en fantasmes: veuen tots els rols però ja no poden parlar.
+1670|Ni tan sols els intrusos saben que ho són: només compten les respostes i la discussió.
+1671|Voteu per desemmascarar els intrusos. Se n’anuncia el nombre.
+1672|Diverses partides seguides. Cada jugador té 3 vides.
+1673|Sense mode en línia, el mòbil fa la volta i cada jugador dibuixa per torns. En línia, tothom dibuixa alhora al seu mòbil.
+1674|Cadascú respon en veu alta i després debateu.
+1675|Un sol intrús al principi: el pacient zero.
+1676|Ser acusat al vot costa una vida, siguis intrús o no.
+1677|Cap resposta
+1678|Correcte?
+1679|Aquesta nit, la Manada ha eliminat {name}.
+1680|Aquesta nit no s’ha eliminat ningú.
+1681|Triar
+1682|Com es juga?
+1683|Entesos
+1684|Tot correcte
+1685|Últim Alè
+1686|Últim Alè: els altres, aparteu la mirada.
+1687|Últim Alè: {name} té 15 segons per endevinar la pregunta de la majoria.
+1688|Últim Alè aconseguit
+1689|Duo
+1690|Fantasmes
+1691|Fi de la partida
+1692|La Manada
+1693|Partida de la Manada en curs
+1694|La Manada guanya!
+1695|La majoria guanya!
+1696|Nit
+1697|Cau la nit. Cadascú agafa el mòbil uns segons i després el passa.
+1698|Nit · ronda {n}
+1699|La proposta de {name}
+1700|La pregunta de la majoria…
+@ro
+1601|{name} joacă pe telefonul lui.
+1602|{n} telefon conectat
+1603|{n} telefoane conectate
+1604|Scrie-ți răspunsul, fără să copiezi întrebarea.
+1605|Scrie-ți prenumele.
+1606|Afișează pe un televizor
+1607|Fiecare își vede cartea pe telefonul lui.
+1608|Copiază linkul pentru TV
+1609|Culoarea {n}
+1610|Desen
+1611|Desenul lui {name}
+1612|Transmite cu Chromecast
+1613|Nu se poate transmite din acest browser. Deschide linkul pentru TV pe televizor.
+1614|Transmisie pornită.
+1615|Se împart cărțile
+1616|În așteptare
+1617|Trimis!
+1618|Am terminat
+1619|Galeria
+1620|Nu oglindi ecranul telefonului pe televizor: întrebările secrete s-ar vedea.
+1621|Reîncercare în câteva secunde…
+1622|Răspunde desenând.
+1623|Deschide acest link pe televizor (în browserul lui) sau pe un dispozitiv conectat la TV: un computer sau o tabletă, prin AirPlay sau Chromecast. Votul și dezvăluirea apar mare; întrebările rămân secrete pe telefoane.
+1624|Gata
+1625|E timpul să desenezi
+1626|TV conectat
+1627|TV conectat.
+1628|TV deconectat.
+1629|Zona de desen
+1630|{n} s
+1631|E rândul tău să desenezi
+1632|Altă culoare
+1633|Cerc
+1634|Continuă fără să aștepți
+1635|Continui fără să aștepți?
+1636|Continuă fără {name}
+1637|Trimite desenul meu
+1638|Forme pline
+1639|Radieră
+1640|Joacă fără reclame
+1641|Desenele ajung pe ecranul gazdei.
+1642|Desenele netrimise încă nu vor apărea în galerie.
+1643|Linie
+1644|Găleată de vopsea
+1645|Dreptunghi
+1646|Refă
+1647|Creion
+1648|Grosimea creionului
+1649|Toată lumea desenează în același timp…
+1650|Triunghi
+1651|Vezi galeria
+1652|secunde
+1653|{name} nu are telefon conectat: desenează aici.
+1654|Fiecare își desenează răspunsul contra cronometru: dați telefonul din mână în mână sau desenați toți odată online. Galeria apare în dezbatere. Ideal dacă nu toți vorbiți aceeași limbă.
+1655|Fiecare primește o întrebare secretă. Majoritatea o are pe aceeași; unul sau mai mulți intruși primesc una diferită fără să știe.
+1656|Ca modul Normal, dar numărul de intruși e tras la sorți și rămâne secret: poate niciunul, poate mai mulți.
+1657|Ca modul Normal, dar răspunzi desenând în loc să vorbești.
+1658|Demascați pacientul zero ca să opriți epidemia. De la 5 jucători.
+1659|Online, toată lumea desenează în același timp pe telefon. Altfel, telefonul trece pe la toți și fiecare desenează pe rând.
+1660|Între runde, își transmite în secret întrebarea altui jucător, care devine infectat.
+1661|Majoritatea câștigă când toată Haita e eliminată. Haita câștigă când e la fel de numeroasă ca ceilalți.
+1662|Noaptea, din runda 2: telefonul trece pe la toți, Haita alege o victimă, ceilalți ating numele unui suspect.
+1663|Întrebarea majorității nu e afișată niciodată înainte de vot.
+1664|Ultimul supraviețuitor câștigă.
+1665|Ziua: o nouă pereche de întrebări, răspunsuri, dezbatere, apoi vot. Jucătorul cu cele mai multe voturi e eliminat și rolul lui e dezvăluit.
+1666|Modul Normal în viteză: 5 secunde pentru răspuns și 20 de secunde pentru dezbatere.
+1667|Desenele sunt adunate într-o galerie pentru dezbatere. Fără întrebări despre prețuri în acest mod.
+1668|Duratele se pot ajusta din opțiuni.
+1669|Cei eliminați devin fantome: văd toate rolurile, dar nu mai pot vorbi.
+1670|Nici măcar intrușii nu știu că sunt: contează doar răspunsurile și discuția.
+1671|Votați ca să-i demascați pe intruși. Numărul lor e anunțat.
+1672|Mai multe jocuri la rând. Fiecare jucător are 3 vieți.
+1673|Fără modul online, telefonul trece pe la toți și fiecare desenează pe rând. Online, toată lumea desenează în același timp pe telefon.
+1674|Fiecare răspunde cu voce tare, apoi dezbateți.
+1675|Un singur intrus la început: pacientul zero.
+1676|Să fii acuzat la vot te costă o viață, fie că ești intrus sau nu.
+1677|Niciun răspuns
+1678|Corect?
+1679|Azi-noapte, Haita l-a eliminat pe {name}.
+1680|Azi-noapte nu a fost eliminat nimeni.
+1681|Alege
+1682|Cum se joacă?
+1683|Am înțeles
+1684|Totul e în regulă
+1685|Ultima Suflare
+1686|Ultima Suflare: ceilalți, întoarceți privirea.
+1687|Ultima Suflare: {name} are 15 secunde să ghicească întrebarea majorității.
+1688|Ultima Suflare reușită
+1689|Duo
+1690|Fantome
+1691|Joc terminat
+1692|Haita
+1693|Joc cu Haita în desfășurare
+1694|Haita câștigă!
+1695|Majoritatea câștigă!
+1696|Noapte
+1697|Se lasă noaptea. Fiecare ține telefonul câteva secunde, apoi îl dă mai departe.
+1698|Noapte · runda {n}
+1699|Propunerea lui {name}
+1700|Întrebarea majorității…
+@cs
+1601|{name} hraje na svém telefonu.
+1602|{n} připojený telefon
+1603|{n} připojených telefonů
+1604|Napiš svou odpověď, bez opisování otázky.
+1605|Napiš své křestní jméno.
+1606|Zobrazit na televizi
+1607|Každý se dívá na svou kartu ve svém telefonu.
+1608|Kopírovat odkaz pro TV
+1609|Barva {n}
+1610|Kresba
+1611|Kresba hráče {name}
+1612|Odeslat přes Chromecast
+1613|Z tohoto prohlížeče nelze odesílat. Otevři odkaz pro TV v televizi.
+1614|Odesílání zahájeno.
+1615|Rozdávání karet
+1616|Čeká se
+1617|Odesláno!
+1618|Hotovo
+1619|Galerie
+1620|Nezrcadli obrazovku telefonu na televizi: tajné otázky by byly vidět.
+1621|Nový pokus za pár sekund…
+1622|Odpověz kresbou.
+1623|Otevři tento odkaz v televizi (v jejím prohlížeči) nebo na zařízení připojeném k televizi: počítači nebo tabletu, přes AirPlay nebo Chromecast. Hlasování a odhalení se zobrazí ve velkém; otázky zůstanou tajné v telefonech.
+1624|Připraveno
+1625|Čas kreslit
+1626|TV připojena
+1627|TV připojena.
+1628|TV odpojena.
+1629|Kreslicí plocha
+1630|{n} s
+1631|Kreslíš ty
+1632|Jiná barva
+1633|Kruh
+1634|Pokračovat bez čekání
+1635|Pokračovat bez čekání?
+1636|Pokračovat bez hráče {name}
+1637|Odeslat moji kresbu
+1638|Vyplněné tvary
+1639|Guma
+1640|Hrát bez reklam
+1641|Kresby přicházejí na obrazovku hostitele.
+1642|Kresby, které ještě nebyly odeslány, nebudou v galerii.
+1643|Čára
+1644|Plechovka s barvou
+1645|Obdélník
+1646|Znovu
+1647|Tužka
+1648|Tloušťka tužky
+1649|Všichni kreslí zároveň…
+1650|Trojúhelník
+1651|Zobrazit galerii
+1652|sekundy
+1653|{name} nemá připojený telefon: kreslí tady.
+1654|Každý kreslí svou odpověď na čas: posílejte telefon dokola, nebo kreslete všichni zároveň online. Galerie se objeví v debatě. Ideální, když nemluvíte všichni stejným jazykem.
+1655|Každý dostane tajnou otázku. Většina má stejnou; jeden nebo více vetřelců dostane jinou, aniž by o tom věděli.
+1656|Jako režim Normální, ale počet vetřelců se losuje a zůstává tajný: možná žádný, možná několik.
+1657|Jako režim Normální, ale místo mluvení odpovídáte kresbou.
+1658|Odhalte pacienta nula a zastavte epidemii. Od 5 hráčů.
+1659|Online kreslí všichni zároveň na svém telefonu. Jinak telefon putuje dokola a každý hráč kreslí postupně.
+1660|Mezi koly tajně předá svou otázku jinému hráči, který se tím nakazí.
+1661|Většina vyhrává, když je celá Smečka vyřazena. Smečka vyhrává, když je stejně početná jako ostatní.
+1662|V noci, od 2. kola: telefon koluje, Smečka vybere oběť, ostatní ťuknou na jméno podezřelého.
+1663|Otázka většiny se před hlasováním nikdy nezobrazí.
+1664|Vyhrává poslední přeživší.
+1665|Ve dne: nová dvojice otázek, odpovědi, debata a hlasování. Hráč s nejvíce hlasy je vyřazen a jeho role odhalena.
+1666|Normální režim na zrychlený chod: 5 sekund na odpověď a 20 sekund na debatu.
+1667|Kresby se sbírají do galerie pro debatu. V tomto režimu nejsou otázky na ceny.
+1668|Délky se dají upravit v nastavení.
+1669|Vyřazení se stávají duchy: vidí všechny role, ale už nesmějí mluvit.
+1670|Ani vetřelci nevědí, že jimi jsou: spoléháte jen na odpovědi a diskusi.
+1671|Hlasujete, abyste odhalili vetřelce. Jejich počet je oznámen.
+1672|Několik her za sebou. Každý hráč má 3 životy.
+1673|Bez online režimu telefon putuje dokola a každý kreslí postupně. Online kreslí všichni zároveň na svém telefonu.
+1674|Každý odpoví nahlas, pak debatujete.
+1675|Na začátku jediný vetřelec: pacient nula.
+1676|Obvinění při hlasování stojí život, ať jsi vetřelec, nebo ne.
+1677|Žádná odpověď
+1678|Správně?
+1679|Dnes v noci Smečka vyřadila hráče {name}.
+1680|Dnes v noci nebyl nikdo vyřazen.
+1681|Vybrat
+1682|Jak se hraje?
+1683|Rozumím
+1684|Vše v pořádku
+1685|Poslední Dech
+1686|Poslední Dech: ostatní, odvraťte zrak.
+1687|Poslední Dech: {name} má 15 sekund na uhodnutí otázky většiny.
+1688|Poslední Dech vyšel
+1689|Duo
+1690|Duchové
+1691|Konec hry
+1692|Smečka
+1693|Probíhá hra se Smečkou
+1694|Smečka vyhrává!
+1695|Většina vyhrává!
+1696|Noc
+1697|Padá noc. Každý podrží telefon pár sekund a pak ho předá dál.
+1698|Noc · kolo {n}
+1699|Tip hráče {name}
+1700|Otázka většiny…
+@da
+1601|{name} spiller på sin telefon.
+1602|{n} telefon tilsluttet
+1603|{n} telefoner tilsluttet
+1604|Skriv dit svar uden at kopiere dit spørgsmål.
+1605|Skriv dit fornavn.
+1606|Vis på et tv
+1607|Alle ser deres kort på deres egen telefon.
+1608|Kopiér tv-link
+1609|Farve {n}
+1610|Tegning
+1611|{name}s tegning
+1612|Cast med Chromecast
+1613|Kan ikke caste fra denne browser. Åbn tv-linket på tv’et.
+1614|Casting startet.
+1615|Kortene deles ud
+1616|Venter
+1617|Sendt!
+1618|Jeg er færdig
+1619|Galleriet
+1620|Spejl ikke telefonskærmen til tv’et: de hemmelige spørgsmål ville kunne ses.
+1621|Prøver igen om et par sekunder…
+1622|Svar ved at tegne.
+1623|Åbn dette link på tv’et (i dets browser) eller på en enhed, der er forbundet til tv’et: en computer eller tablet via AirPlay eller Chromecast. Afstemningen og afsløringen vises stort; spørgsmålene forbliver hemmelige på telefonerne.
+1624|Klar
+1625|Tegnetid
+1626|Tv forbundet
+1627|Tv forbundet.
+1628|Tv afbrudt.
+1629|Tegneområde
+1630|{n} s
+1631|Din tur til at tegne
+1632|Anden farve
+1633|Cirkel
+1634|Fortsæt uden at vente
+1635|Fortsætte uden at vente?
+1636|Fortsæt uden {name}
+1637|Send min tegning
+1638|Udfyldte former
+1639|Viskelæder
+1640|Spil uden reklamer
+1641|Tegningerne kommer frem på værtens skærm.
+1642|Tegninger, der ikke er sendt endnu, kommer ikke med i galleriet.
+1643|Linje
+1644|Malerspand
+1645|Rektangel
+1646|Gentag
+1647|Pen
+1648|Penstørrelse
+1649|Alle tegner samtidig…
+1650|Trekant
+1651|Se galleriet
+1652|sekunder
+1653|{name} har ingen telefon tilsluttet: vedkommende tegner her.
+1654|Alle tegner deres svar på tid: send telefonen rundt, eller tegn alle samtidig online. Galleriet vises i debatten. Perfekt, hvis ikke alle taler samme sprog.
+1655|Alle får et hemmeligt spørgsmål. Flertallet har det samme; en eller flere ubudne får et andet uden at vide det.
+1656|Som Normal tilstand, men antallet af ubudne trækkes tilfældigt og forbliver hemmeligt: måske ingen, måske flere.
+1657|Som Normal tilstand, men man svarer ved at tegne i stedet for at tale.
+1658|Afslør patient nul for at stoppe smitten. Fra 5 spillere.
+1659|Online tegner alle samtidig på deres telefon. Ellers går telefonen rundt, og hver spiller tegner efter tur.
+1660|Mellem runderne giver patient nul i hemmelighed sit spørgsmål videre til en anden spiller, som bliver smittet.
+1661|Flertallet vinder, når hele Flokken er elimineret. Flokken vinder, når den er lige så talstærk som de andre.
+1662|Om natten, fra runde 2: telefonen går rundt, Flokken vælger et offer, de andre trykker på navnet på en mistænkt.
+1663|Flertallets spørgsmål vises aldrig før afstemningen.
+1664|Den sidste overlevende vinder.
+1665|Om dagen: et nyt spørgsmålspar, svar, debat og afstemning. Spilleren med flest stemmer elimineres, og rollen afsløres.
+1666|Normal tilstand i overhalingsbanen: 5 sekunder til at svare og 20 sekunder til at debattere.
+1667|Tegningerne samles i et galleri til debatten. Ingen prisspørgsmål i denne tilstand.
+1668|Tiderne kan justeres i indstillingerne.
+1669|Eliminerede spillere bliver spøgelser: de ser alle roller, men må ikke længere tale.
+1670|Selv de ubudne ved ikke, at de er det: I kan kun stole på svarene og diskussionen.
+1671|I stemmer for at afsløre de ubudne. Antallet bliver annonceret.
+1672|Flere spil i træk. Hver spiller har 3 liv.
+1673|Uden onlinetilstand går telefonen rundt, og hver spiller tegner efter tur. Online tegner alle samtidig på deres telefon.
+1674|Alle svarer højt, og så debatterer I.
+1675|Kun én ubuden fra start: patient nul.
+1676|At blive anklaget ved afstemningen koster et liv, uanset om du er ubuden eller ej.
+1677|Intet svar
+1678|Korrekt?
+1679|I nat eliminerede Flokken {name}.
+1680|I nat blev ingen elimineret.
+1681|Vælg
+1682|Hvordan spiller man?
+1683|Forstået
+1684|Alt i orden
+1685|Sidste Åndedrag
+1686|Sidste Åndedrag: alle andre, kig væk.
+1687|Sidste Åndedrag: {name} har 15 sekunder til at gætte flertallets spørgsmål.
+1688|Sidste Åndedrag lykkedes
+1689|Duo
+1690|Spøgelser
+1691|Spillet er slut
+1692|Flokken
+1693|Flokspil i gang
+1694|Flokken vinder!
+1695|Flertallet vinder!
+1696|Nat
+1697|Natten falder på. Alle holder telefonen et par sekunder og sender den så videre.
+1698|Nat · runde {n}
+1699|{name}s gæt
+1700|Flertallets spørgsmål…
