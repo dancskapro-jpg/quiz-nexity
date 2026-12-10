@@ -1,0 +1,404 @@
+@ca
+1201|{n} punts
+1202|Millor intrús
+1203|Millor investigador
+1204|{n} punt guanyat a la majoria
+1205|{n} punts guanyats a la majoria
+1206|El més acusat
+1207|Millor Bufó
+1208|{n} victòria
+1209|{n} victòries
+1210|El més discret
+1211|Resultat demanat sense vot.
+1212|+1: ningú no anava fora de tema, ben vist
+1213|+{n}: sospitós desemmascarat
+1214|+{n}: sospitosos desemmascarats
+1215|+1: has vist que no hi havia cap intrús
+1216|+{n}: vot encertat
+1217|+{n}: vots encertats
+1218|+2: no desemmascarat
+1219|+{n}: innocent acusat per error
+1220|+{n}: innocents acusats per error
+1221|+1: Revenja aconseguida
+1222|+3: el Titella ha dit la resposta imposada sense ser acusat
+1223|+3: el Bufó ha aconseguit que l’acusessin
+1224|+{n}: control fallat pel grup
+1225|+{n}: controls fallats pel grup
+1226|+{n}: contagiat mai desemmascarat
+1227|+{n}: contagiats mai desemmascarats
+1228|0 punts
+1229|Ningú no anava fora de tema… i ho has vist!
+1230|No hi havia cap intrús. Heu acusat innocents!
+1231|Tots els sospitosos han estat desemmascarats!
+1232|El sospitós ha estat desemmascarat!
+1233|{n} de {total} sospitosos desemmascarat, però ho han pagat innocents.
+1234|{n} de {total} sospitosos desemmascarats, però ho han pagat innocents.
+1235|{n} de {total} sospitosos desemmascarat.
+1236|{n} de {total} sospitosos desemmascarats.
+1237|Els sospitosos se’n surten!
+1238|El sospitós se’n surt!
+1239|La diferència és una paraula ben petita. Escolta els matisos.
+1240|Una paraula que comença per «{letter}», de {n} lletres.
+1241|«{word}»
+1242|Tema: {theme}. Resposta esperada: {kind}.
+1243|Resposta esperada: {kind}.
+1244|La majoria respon amb {kind}. La diferència amb la teva pregunta és molt subtil.
+1245|La majoria respon amb {kind}. Una paraula de la seva pregunta comença per «{letter}».
+1246|tres i mig
+1247|2 minuts
+1248|95 minuts
+1249|un segon
+1250|3 hores
+1251|les 4 de la matinada
+1252|les 15.47
+1253|les dotze en punt
+1254|dos quarts d’una de la nit
+1255|Islàndia
+1256|Mongòlia
+1257|el Perú
+1258|Finlàndia
+1259|Reykjavík
+1260|Tombuctú
+1261|Manlleu
+1262|Ulan Bator
+1263|en un far
+1264|dalt d’una grua
+1265|en un cobert
+1266|en un vaixell
+1267|un tamboret
+1268|un colador
+1269|un paraigua
+1270|una brúixola
+1271|sardines
+1272|una carxofa
+1273|una sopa freda
+1274|un rave
+1275|el cúrling
+1276|la ceràmica
+1277|el iodel
+1278|el tir amb arc
+1279|una llama
+1280|un eriçó
+1281|una medusa
+1282|un peresós
+1283|beix
+1284|verd poma
+1285|malva
+1286|gris ratolí
+1287|un ponxo
+1288|esclops
+1289|un barret de pompó
+1290|una capa
+1291|ensinistrador de dofins
+1292|faroner
+1293|bufador de vidre
+1294|astronauta
+1295|3 anys
+1296|67 anys
+1297|12 anys
+1298|45 anys
+1299|2 euros
+1300|500 euros
+@ro
+1201|{n} puncte
+1202|Cel mai bun intrus
+1203|Cel mai bun anchetator
+1204|{n} punct câștigat în majoritate
+1205|{n} puncte câștigate în majoritate
+1206|Cel mai acuzat
+1207|Cel mai bun Bufon
+1208|{n} victorie
+1209|{n} victorii
+1210|Cel mai discret
+1211|Rezultat cerut fără vot.
+1212|+1: nimeni nu era pe lângă subiect, bine văzut
+1213|+{n}: suspect demascat
+1214|+{n}: suspecți demascați
+1215|+1: ai văzut că nu era niciun intrus
+1216|+{n}: vot corect
+1217|+{n}: voturi corecte
+1218|+2: nedemascat
+1219|+{n}: nevinovat acuzat greșit
+1220|+{n}: nevinovați acuzați greșit
+1221|+1: Revanșă reușită
+1222|+3: Marioneta a dat răspunsul impus fără să fie acuzată
+1223|+3: Bufonul a reușit să fie acuzat
+1224|+{n}: control ratat de grup
+1225|+{n}: controale ratate de grup
+1226|+{n}: infectat niciodată demascat
+1227|+{n}: infectați niciodată demascați
+1228|0 puncte
+1229|Nimeni nu era pe lângă subiect… și ai văzut asta!
+1230|Nu era niciun intrus. Ați acuzat nevinovați!
+1231|Toți suspecții sunt demascați!
+1232|Suspectul e demascat!
+1233|{n} din {total} suspecți demascat, dar au plătit nevinovații.
+1234|{n} din {total} suspecți demascați, dar au plătit nevinovații.
+1235|{n} din {total} suspecți demascat.
+1236|{n} din {total} suspecți demascați.
+1237|Suspecții scapă!
+1238|Suspectul scapă!
+1239|Diferența ține de un cuvânt minuscul. Ascultă nuanțele.
+1240|Un cuvânt care începe cu „{letter}”, din {n} litere.
+1241|„{word}”
+1242|Temă: {theme}. Răspuns așteptat: {kind}.
+1243|Răspuns așteptat: {kind}.
+1244|Majoritatea răspunde cu {kind}. Diferența față de întrebarea ta e foarte subtilă.
+1245|Majoritatea răspunde cu {kind}. Un cuvânt din întrebarea lor începe cu „{letter}”.
+1246|trei și jumătate
+1247|2 minute
+1248|95 de minute
+1249|o secundă
+1250|3 ore
+1251|4 dimineața
+1252|15:47
+1253|ora 12 fix
+1254|douăsprezece și jumătate noaptea
+1255|Islanda
+1256|Mongolia
+1257|Peru
+1258|Finlanda
+1259|Reykjavik
+1260|Timbuktu
+1261|Caracal
+1262|Ulan Bator
+1263|într-un far
+1264|în vârful unei macarale
+1265|într-o magazie
+1266|pe un vapor
+1267|un taburet
+1268|o strecurătoare
+1269|o umbrelă
+1270|o busolă
+1271|sardine
+1272|o anghinare
+1273|o supă rece
+1274|o ridiche
+1275|curlingul
+1276|olăritul
+1277|iodlerul
+1278|tirul cu arcul
+1279|o lamă
+1280|un arici
+1281|o meduză
+1282|un leneș
+1283|bej
+1284|verde măr
+1285|mov
+1286|gri șoarece
+1287|un poncho
+1288|saboți
+1289|o căciulă cu moț
+1290|o pelerină
+1291|dresor de delfini
+1292|paznic de far
+1293|suflător de sticlă
+1294|astronaut
+1295|3 ani
+1296|67 de ani
+1297|12 ani
+1298|45 de ani
+1299|2 lei
+1300|500 de lei
+@cs
+1201|{n} bodů
+1202|Nejlepší vetřelec
+1203|Nejlepší vyšetřovatel
+1204|{n} bod získaný ve většině
+1205|{n} bodů získaných ve většině
+1206|Nejčastěji obviněný
+1207|Nejlepší Šašek
+1208|{n} výhra
+1209|{n} výher
+1210|Nejnenápadnější
+1211|Výsledek vyžádán bez hlasování.
+1212|+1: nikdo nebyl mimo téma, dobrý postřeh
+1213|+{n}: odhalený podezřelý
+1214|+{n}: odhalení podezřelí
+1215|+1: poznal jsi, že tu není žádný vetřelec
+1216|+{n}: správný hlas
+1217|+{n}: správné hlasy
+1218|+2: neodhalen
+1219|+{n}: neprávem obviněný nevinný
+1220|+{n}: neprávem obvinění nevinní
+1221|+1: Odveta vyšla
+1222|+3: Loutka řekla vnucenou odpověď a nebyla obviněna
+1223|+3: Šaškovi se podařilo být obviněn
+1224|+{n}: kontrola, kterou skupina propásla
+1225|+{n}: kontroly, které skupina propásla
+1226|+{n}: nakažený, který nebyl odhalen
+1227|+{n}: nakažení, kteří nebyli odhaleni
+1228|0 bodů
+1229|Nikdo nebyl mimo téma… a ty jsi to poznal!
+1230|Žádný vetřelec tu nebyl. Obvinili jste nevinné!
+1231|Všichni podezřelí jsou odhaleni!
+1232|Podezřelý je odhalen!
+1233|Odhalen {n} z {total} podezřelých, ale doplatili na to nevinní.
+1234|Odhaleno {n} z {total} podezřelých, ale doplatili na to nevinní.
+1235|Odhalen {n} z {total} podezřelých.
+1236|Odhaleno {n} z {total} podezřelých.
+1237|Podezřelí vyvázli!
+1238|Podezřelý vyvázl!
+1239|Rozdíl je v jednom drobném slovíčku. Poslouchej nuance.
+1240|Slovo začínající na „{letter}“, má {n} písmen.
+1241|„{word}“
+1242|Téma: {theme}. Očekávaná odpověď: {kind}.
+1243|Očekávaná odpověď: {kind}.
+1244|Většina odpovídá: {kind}. Rozdíl oproti tvé otázce je velmi jemný.
+1245|Většina odpovídá: {kind}. Jedno slovo v jejich otázce začíná na „{letter}“.
+1246|tři a půl
+1247|2 minuty
+1248|95 minut
+1249|jedna sekunda
+1250|3 hodiny
+1251|4 ráno
+1252|15:47
+1253|přesně poledne
+1254|půl jedné v noci
+1255|Island
+1256|Mongolsko
+1257|Peru
+1258|Finsko
+1259|Reykjavík
+1260|Timbuktu
+1261|Horní Dolní
+1262|Ulánbátar
+1263|v majáku
+1264|nahoře na jeřábu
+1265|v kůlně
+1266|na lodi
+1267|stolička
+1268|cedník
+1269|deštník
+1270|kompas
+1271|sardinky
+1272|artyčok
+1273|studená polévka
+1274|ředkvička
+1275|curling
+1276|hrnčířství
+1277|jódlování
+1278|lukostřelba
+1279|lama
+1280|ježek
+1281|medúza
+1282|lenochod
+1283|béžová
+1284|jablkově zelená
+1285|fialová
+1286|myší šedá
+1287|pončo
+1288|dřeváky
+1289|čepice s bambulí
+1290|pláštěnka
+1291|cvičitel delfínů
+1292|strážce majáku
+1293|sklář
+1294|astronaut
+1295|3 roky
+1296|67 let
+1297|12 let
+1298|45 let
+1299|2 koruny
+1300|500 korun
+@da
+1201|{n} point
+1202|Bedste ubudne
+1203|Bedste efterforsker
+1204|{n} point vundet i flertallet
+1205|{n} point vundet i flertallet
+1206|Mest anklagede
+1207|Bedste Nar
+1208|{n} sejr
+1209|{n} sejre
+1210|Mest diskrete
+1211|Resultat anmodet uden afstemning.
+1212|+1: ingen var ved siden af, godt set
+1213|+{n}: mistænkt afsløret
+1214|+{n}: mistænkte afsløret
+1215|+1: du så, at der ikke var nogen ubuden
+1216|+{n}: rigtig stemme
+1217|+{n}: rigtige stemmer
+1218|+2: ikke afsløret
+1219|+{n}: uskyldig anklaget ved en fejl
+1220|+{n}: uskyldige anklaget ved en fejl
+1221|+1: Hævn lykkedes
+1222|+3: Marionetten sagde det påtvungne svar uden at blive anklaget
+1223|+3: Narren fik sig selv anklaget
+1224|+{n}: kontrol misset af gruppen
+1225|+{n}: kontroller misset af gruppen
+1226|+{n}: smittet aldrig afsløret
+1227|+{n}: smittede aldrig afsløret
+1228|0 point
+1229|Ingen var ved siden af… og du så det!
+1230|Der var ingen ubuden. I anklagede uskyldige!
+1231|Alle de mistænkte er afsløret!
+1232|Den mistænkte er afsløret!
+1233|{n} af {total} mistænkte afsløret, men uskyldige betalte prisen.
+1234|{n} af {total} mistænkte afsløret, men uskyldige betalte prisen.
+1235|{n} af {total} mistænkte afsløret.
+1236|{n} af {total} mistænkte afsløret.
+1237|De mistænkte slipper fra det!
+1238|Den mistænkte slipper fra det!
+1239|Forskellen ligger i ét lillebitte ord. Lyt efter nuancerne.
+1240|Et ord, der starter med „{letter}“, på {n} bogstaver.
+1241|„{word}“
+1242|Tema: {theme}. Forventet svar: {kind}.
+1243|Forventet svar: {kind}.
+1244|Flertallet svarer med {kind}. Forskellen fra dit spørgsmål er meget subtil.
+1245|Flertallet svarer med {kind}. Et ord i deres spørgsmål starter med „{letter}“.
+1246|tre en halv
+1247|2 minutter
+1248|95 minutter
+1249|et sekund
+1250|3 timer
+1251|kl. 4 om natten
+1252|kl. 15.47
+1253|præcis kl. 12
+1254|halv et om natten
+1255|Island
+1256|Mongoliet
+1257|Peru
+1258|Finland
+1259|Reykjavik
+1260|Timbuktu
+1261|Hjørring
+1262|Ulaanbaatar
+1263|i et fyrtårn
+1264|oppe i en kran
+1265|i et skur
+1266|på en båd
+1267|en taburet
+1268|et dørslag
+1269|en paraply
+1270|et kompas
+1271|sardiner
+1272|en artiskok
+1273|kold suppe
+1274|en radise
+1275|curling
+1276|keramik
+1277|jodling
+1278|bueskydning
+1279|en lama
+1280|et pindsvin
+1281|en vandmand
+1282|et dovendyr
+1283|beige
+1284|æblegrøn
+1285|lilla
+1286|musegrå
+1287|en poncho
+1288|træsko
+1289|en hue med kvast
+1290|en kappe
+1291|delfintræner
+1292|fyrpasser
+1293|glaspuster
+1294|astronaut
+1295|3 år
+1296|67 år
+1297|12 år
+1298|45 år
+1299|2 kroner
+1300|500 kroner

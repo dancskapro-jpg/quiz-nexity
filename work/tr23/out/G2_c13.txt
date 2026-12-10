@@ -1,0 +1,404 @@
+@nb
+1201|{n} poeng
+1202|Beste inntrenger
+1203|Beste etterforsker
+1204|{n} poeng vunnet i flertallet
+1205|{n} poeng vunnet i flertallet
+1206|Mest anklaget
+1207|Beste Narr
+1208|{n} seier
+1209|{n} seire
+1210|Mest diskré
+1211|Resultat forespurt uten avstemning.
+1212|+1: ingen var på jordet, godt sett
+1213|+{n}: mistenkt avslørt
+1214|+{n}: mistenkte avslørt
+1215|+1: du så at det ikke var noen inntrenger
+1216|+{n}: riktig stemme
+1217|+{n}: riktige stemmer
+1218|+2: ikke avslørt
+1219|+{n}: uskyldig anklaget ved en feil
+1220|+{n}: uskyldige anklaget ved en feil
+1221|+1: Hevn lyktes
+1222|+3: Marionetten sa det påtvungne svaret uten å bli anklaget
+1223|+3: Narren klarte å bli anklaget
+1224|+{n}: kontroll gruppen gikk glipp av
+1225|+{n}: kontroller gruppen gikk glipp av
+1226|+{n}: smittet aldri avslørt
+1227|+{n}: smittede aldri avslørt
+1228|0 poeng
+1229|Ingen var på jordet … og du så det!
+1230|Det var ingen inntrenger. Dere anklaget uskyldige!
+1231|Alle de mistenkte er avslørt!
+1232|Den mistenkte er avslørt!
+1233|{n} av {total} mistenkte avslørt, men uskyldige betalte prisen.
+1234|{n} av {total} mistenkte avslørt, men uskyldige betalte prisen.
+1235|{n} av {total} mistenkte avslørt.
+1236|{n} av {total} mistenkte avslørt.
+1237|De mistenkte slipper unna!
+1238|Den mistenkte slipper unna!
+1239|Forskjellen ligger i ett bitte lite ord. Lytt etter nyansene.
+1240|Et ord som begynner på «{letter}», med {n} bokstaver.
+1241|«{word}»
+1242|Tema: {theme}. Forventet svar: {kind}.
+1243|Forventet svar: {kind}.
+1244|Flertallet svarer med {kind}. Forskjellen fra spørsmålet ditt er veldig subtil.
+1245|Flertallet svarer med {kind}. Et ord i spørsmålet deres begynner på «{letter}».
+1246|tre og en halv
+1247|2 minutter
+1248|95 minutter
+1249|ett sekund
+1250|3 timer
+1251|kl. 4 om natta
+1252|kl. 15.47
+1253|presis kl. 12
+1254|halv ett om natta
+1255|Island
+1256|Mongolia
+1257|Peru
+1258|Finland
+1259|Reykjavik
+1260|Timbuktu
+1261|Kongsvinger
+1262|Ulaanbaatar
+1263|i et fyrtårn
+1264|på toppen av en kran
+1265|i et skur
+1266|på en båt
+1267|en krakk
+1268|et dørslag
+1269|en paraply
+1270|et kompass
+1271|sardiner
+1272|en artisjokk
+1273|kald suppe
+1274|en reddik
+1275|curling
+1276|keramikk
+1277|jodling
+1278|bueskyting
+1279|en lama
+1280|et pinnsvin
+1281|en manet
+1282|et dovendyr
+1283|beige
+1284|eplegrønn
+1285|lilla
+1286|musegrå
+1287|en poncho
+1288|tresko
+1289|en topplue med dusk
+1290|en kappe
+1291|delfintrener
+1292|fyrvokter
+1293|glassblåser
+1294|astronaut
+1295|3 år
+1296|67 år
+1297|12 år
+1298|45 år
+1299|2 kroner
+1300|500 kroner
+@fi
+1201|{n} pistettä
+1202|Paras tunkeilija
+1203|Paras tutkija
+1204|{n} piste enemmistössä
+1205|{n} pistettä enemmistössä
+1206|Eniten syytetty
+1207|Paras Narri
+1208|{n} voitto
+1209|{n} voittoa
+1210|Huomaamattomin
+1211|Tulosta pyydetty ilman äänestystä.
+1212|+1: kukaan ei ollut aiheen vieressä, hyvin huomattu
+1213|+{n}: epäilty paljastettu
+1214|+{n}: epäiltyä paljastettu
+1215|+1: huomasit, ettei tunkeilijaa ollut
+1216|+{n}: oikea ääni
+1217|+{n}: oikeaa ääntä
+1218|+2: ei paljastunut
+1219|+{n}: viaton syytetty virheellisesti
+1220|+{n}: viatonta syytetty virheellisesti
+1221|+1: Kosto onnistui
+1222|+3: Marionetti sanoi pakotetun vastauksen joutumatta syytetyksi
+1223|+3: Narri onnistui joutumaan syytetyksi
+1224|+{n}: ryhmältä ohi mennyt tarkastus
+1225|+{n}: ryhmältä ohi menneet tarkastukset
+1226|+{n}: tartunnan saanut, jota ei paljastettu
+1227|+{n}: tartunnan saaneet, joita ei paljastettu
+1228|0 pistettä
+1229|Kukaan ei ollut aiheen vieressä… ja sinä huomasit sen!
+1230|Tunkeilijaa ei ollut. Syytitte viattomia!
+1231|Kaikki epäillyt on paljastettu!
+1232|Epäilty on paljastettu!
+1233|{n}/{total} epäillyistä paljastettu, mutta viattomat maksoivat hinnan.
+1234|{n}/{total} epäillyistä paljastettu, mutta viattomat maksoivat hinnan.
+1235|{n}/{total} epäillyistä paljastettu.
+1236|{n}/{total} epäillyistä paljastettu.
+1237|Epäillyt pääsevät pälkähästä!
+1238|Epäilty pääsee pälkähästä!
+1239|Ero on yhdessä pikkuruisessa sanassa. Kuuntele vivahteita.
+1240|Sana, joka alkaa kirjaimella ”{letter}”, {n} kirjainta.
+1241|”{word}”
+1242|Aihe: {theme}. Odotettu vastaus: {kind}.
+1243|Odotettu vastaus: {kind}.
+1244|Enemmistö vastaa: {kind}. Ero sinun kysymykseesi on hyvin hienovarainen.
+1245|Enemmistö vastaa: {kind}. Eräs sana heidän kysymyksessään alkaa kirjaimella ”{letter}”.
+1246|kolme ja puoli
+1247|2 minuuttia
+1248|95 minuuttia
+1249|yksi sekunti
+1250|3 tuntia
+1251|kello 4 aamuyöllä
+1252|kello 15.47
+1253|tasan kello 12
+1254|puoli yksi yöllä
+1255|Islanti
+1256|Mongolia
+1257|Peru
+1258|Suomi
+1259|Reykjavík
+1260|Timbuktu
+1261|Kerava
+1262|Ulan Bator
+1263|majakassa
+1264|nosturin huipulla
+1265|vajassa
+1266|veneessä
+1267|jakkara
+1268|siivilä
+1269|sateenvarjo
+1270|kompassi
+1271|sardiinit
+1272|artisokka
+1273|kylmä keitto
+1274|retiisi
+1275|curling
+1276|keramiikka
+1277|jodlaus
+1278|jousiammunta
+1279|laama
+1280|siili
+1281|meduusa
+1282|laiskiainen
+1283|beige
+1284|omenanvihreä
+1285|liila
+1286|hiirenharmaa
+1287|poncho
+1288|puukengät
+1289|tupsupipo
+1290|viitta
+1291|delfiinikouluttaja
+1292|majakanvartija
+1293|lasinpuhaltaja
+1294|astronautti
+1295|3 vuotta
+1296|67 vuotta
+1297|12 vuotta
+1298|45 vuotta
+1299|2 euroa
+1300|500 euroa
+@hu
+1201|{n} pont
+1202|Legjobb betolakodó
+1203|Legjobb nyomozó
+1204|{n} pont a többségben
+1205|{n} pont a többségben
+1206|A legtöbbet vádolt
+1207|Legjobb Bolond
+1208|{n} győzelem
+1209|{n} győzelem
+1210|A legdiszkrétebb
+1211|Eredmény kérve szavazás nélkül.
+1212|+1: senki sem volt témán kívül, jól láttad
+1213|+{n}: leleplezett gyanúsított
+1214|+{n}: leleplezett gyanúsított
+1215|+1: rájöttél, hogy nem volt betolakodó
+1216|+{n}: helyes szavazat
+1217|+{n}: helyes szavazat
+1218|+2: nem leplezték le
+1219|+{n}: tévesen megvádolt ártatlan
+1220|+{n}: tévesen megvádolt ártatlan
+1221|+1: sikeres Visszavágó
+1222|+3: a Báb kimondta a kötelező választ, és nem vádolták meg
+1223|+3: a Bolondnak sikerült elérnie, hogy megvádolják
+1224|+{n}: a csoport által elszalasztott szűrés
+1225|+{n}: a csoport által elszalasztott szűrés
+1226|+{n}: soha le nem leplezett fertőzött
+1227|+{n}: soha le nem leplezett fertőzött
+1228|0 pont
+1229|Senki sem volt témán kívül… és te rájöttél!
+1230|Nem volt betolakodó. Ártatlanokat vádoltatok meg!
+1231|Minden gyanúsítottat lelepleztek!
+1232|A gyanúsítottat leleplezték!
+1233|{total} gyanúsítottból {n} lelepleződött, de ártatlanok fizették meg az árát.
+1234|{total} gyanúsítottból {n} lelepleződött, de ártatlanok fizették meg az árát.
+1235|{total} gyanúsítottból {n} lelepleződött.
+1236|{total} gyanúsítottból {n} lelepleződött.
+1237|A gyanúsítottak megúszták!
+1238|A gyanúsított megúszta!
+1239|A különbség egy apró szócskán múlik. Figyelj az árnyalatokra.
+1240|„{letter}” betűvel kezdődő, {n} betűs szó.
+1241|„{word}”
+1242|Téma: {theme}. Várt válasz: {kind}.
+1243|Várt válasz: {kind}.
+1244|A többség ezzel válaszol: {kind}. A különbség a te kérdésedhez képest nagyon finom.
+1245|A többség ezzel válaszol: {kind}. A kérdésük egyik szava „{letter}” betűvel kezdődik.
+1246|három és fél
+1247|2 perc
+1248|95 perc
+1249|egy másodperc
+1250|3 óra
+1251|hajnali 4
+1252|15:47
+1253|pontban dél
+1254|éjjel fél egy
+1255|Izland
+1256|Mongólia
+1257|Peru
+1258|Finnország
+1259|Reykjavík
+1260|Timbuktu
+1261|Kukutyin
+1262|Ulánbátor
+1263|egy világítótoronyban
+1264|egy daru tetején
+1265|egy fészerben
+1266|egy hajón
+1267|egy hokedli
+1268|egy szűrő
+1269|egy esernyő
+1270|egy iránytű
+1271|szardínia
+1272|egy articsóka
+1273|hideg leves
+1274|egy retek
+1275|curling
+1276|fazekasság
+1277|jódlizás
+1278|íjászat
+1279|egy láma
+1280|egy sün
+1281|egy medúza
+1282|egy lajhár
+1283|bézs
+1284|almazöld
+1285|mályva
+1286|egérszürke
+1287|egy poncsó
+1288|fapapucs
+1289|egy bojtos sapka
+1290|egy köpeny
+1291|delfinidomár
+1292|világítótorony-őr
+1293|üvegfúvó
+1294|űrhajós
+1295|3 éves
+1296|67 éves
+1297|12 éves
+1298|45 éves
+1299|2 forint
+1300|500 forint
+@el
+1201|{n} πόντοι
+1202|Καλύτερος παρείσακτος
+1203|Καλύτερος ερευνητής
+1204|{n} πόντος στην πλειοψηφία
+1205|{n} πόντοι στην πλειοψηφία
+1206|Ο πιο κατηγορούμενος
+1207|Καλύτερος Γελωτοποιός
+1208|{n} νίκη
+1209|{n} νίκες
+1210|Ο πιο διακριτικός
+1211|Ζητήθηκε αποτέλεσμα χωρίς ψηφοφορία.
+1212|+1: κανείς δεν ήταν εκτός θέματος, καλά το είδες
+1213|+{n}: ύποπτος αποκαλύφθηκε
+1214|+{n}: ύποπτοι αποκαλύφθηκαν
+1215|+1: είδες ότι δεν υπήρχε παρείσακτος
+1216|+{n}: σωστή ψήφος
+1217|+{n}: σωστές ψήφοι
+1218|+2: δεν αποκαλύφθηκε
+1219|+{n}: αθώος κατηγορήθηκε κατά λάθος
+1220|+{n}: αθώοι κατηγορήθηκαν κατά λάθος
+1221|+1: πετυχημένη Εκδίκηση
+1222|+3: η Μαριονέτα είπε την επιβεβλημένη απάντηση χωρίς να κατηγορηθεί
+1223|+3: ο Γελωτοποιός κατάφερε να κατηγορηθεί
+1224|+{n}: έλεγχος που ξέφυγε από την ομάδα
+1225|+{n}: έλεγχοι που ξέφυγαν από την ομάδα
+1226|+{n}: μολυσμένος που δεν αποκαλύφθηκε ποτέ
+1227|+{n}: μολυσμένοι που δεν αποκαλύφθηκαν ποτέ
+1228|0 πόντοι
+1229|Κανείς δεν ήταν εκτός θέματος… και το είδες!
+1230|Δεν υπήρχε παρείσακτος. Κατηγορήσατε αθώους!
+1231|Όλοι οι ύποπτοι αποκαλύφθηκαν!
+1232|Ο ύποπτος αποκαλύφθηκε!
+1233|{n} από {total} υπόπτους αποκαλύφθηκε, αλλά το πλήρωσαν αθώοι.
+1234|{n} από {total} υπόπτους αποκαλύφθηκαν, αλλά το πλήρωσαν αθώοι.
+1235|{n} από {total} υπόπτους αποκαλύφθηκε.
+1236|{n} από {total} υπόπτους αποκαλύφθηκαν.
+1237|Οι ύποπτοι τη γλιτώνουν!
+1238|Ο ύποπτος τη γλιτώνει!
+1239|Η διαφορά κρύβεται σε μια μικρούλα λέξη. Πρόσεξε τις αποχρώσεις.
+1240|Λέξη που αρχίζει από «{letter}», με {n} γράμματα.
+1241|«{word}»
+1242|Θέμα: {theme}. Αναμενόμενη απάντηση: {kind}.
+1243|Αναμενόμενη απάντηση: {kind}.
+1244|Η πλειοψηφία απαντά με {kind}. Η διαφορά από τη δική σου ερώτηση είναι πολύ λεπτή.
+1245|Η πλειοψηφία απαντά με {kind}. Μια λέξη της ερώτησής τους αρχίζει από «{letter}».
+1246|τρεισήμισι
+1247|2 λεπτά
+1248|95 λεπτά
+1249|ένα δευτερόλεπτο
+1250|3 ώρες
+1251|4 τα ξημερώματα
+1252|15:47
+1253|12 ακριβώς το μεσημέρι
+1254|μισή μετά τα μεσάνυχτα
+1255|Ισλανδία
+1256|Μογγολία
+1257|Περού
+1258|Φινλανδία
+1259|Ρέικιαβικ
+1260|Τιμπουκτού
+1261|Λιβαδειά
+1262|Ουλάν Μπατόρ
+1263|σε έναν φάρο
+1264|στην κορυφή ενός γερανού
+1265|σε μια αποθήκη
+1266|σε ένα καράβι
+1267|ένα σκαμπό
+1268|ένα σουρωτήρι
+1269|μια ομπρέλα
+1270|μια πυξίδα
+1271|σαρδέλες
+1272|μια αγκινάρα
+1273|κρύα σούπα
+1274|ένα ραπανάκι
+1275|κέρλινγκ
+1276|κεραμική
+1277|γιόντελ
+1278|τοξοβολία
+1279|ένα λάμα
+1280|ένας σκαντζόχοιρος
+1281|μια μέδουσα
+1282|ένας βραδύποδας
+1283|μπεζ
+1284|πράσινο μήλου
+1285|μοβ
+1286|γκρι ποντικί
+1287|ένα πόντσο
+1288|τσόκαρα
+1289|ένας σκούφος με φούντα
+1290|μια κάπα
+1291|εκπαιδευτής δελφινιών
+1292|φαροφύλακας
+1293|υαλουργός
+1294|αστροναύτης
+1295|3 χρονών
+1296|67 χρονών
+1297|12 χρονών
+1298|45 χρονών
+1299|2 ευρώ
+1300|500 ευρώ

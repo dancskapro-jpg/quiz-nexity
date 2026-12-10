@@ -1,0 +1,404 @@
+@bg
+1201|{n} точки
+1202|Най-добър натрапник
+1203|Най-добър следовател
+1204|{n} точка, спечелена в мнозинството
+1205|{n} точки, спечелени в мнозинството
+1206|Най-често обвиняван
+1207|Най-добър Шут
+1208|{n} победа
+1209|{n} победи
+1210|Най-дискретен
+1211|Поискан резултат без гласуване.
+1212|+1: никой не беше извън темата, браво
+1213|+{n}: разкрит заподозрян
+1214|+{n}: разкрити заподозрени
+1215|+1: видя, че няма натрапник
+1216|+{n}: верен глас
+1217|+{n}: верни гласа
+1218|+2: неразкрит
+1219|+{n}: невинен, обвинен по грешка
+1220|+{n}: невинни, обвинени по грешка
+1221|+1: успешен Реванш
+1222|+3: Марионетката каза наложения отговор, без да бъде обвинена
+1223|+3: Шутът успя да бъде обвинен
+1224|+{n}: проверка, пропусната от групата
+1225|+{n}: проверки, пропуснати от групата
+1226|+{n}: заразен, който така и не беше разкрит
+1227|+{n}: заразени, които така и не бяха разкрити
+1228|0 точки
+1229|Никой не беше извън темата… и ти го видя!
+1230|Нямаше натрапник. Обвинихте невинни!
+1231|Всички заподозрени са разкрити!
+1232|Заподозреният е разкрит!
+1233|Разкрит {n} от {total} заподозрени, но невинни платиха цената.
+1234|Разкрити {n} от {total} заподозрени, но невинни платиха цената.
+1235|Разкрит {n} от {total} заподозрени.
+1236|Разкрити {n} от {total} заподозрени.
+1237|Заподозрените се измъкват!
+1238|Заподозреният се измъква!
+1239|Разликата е в една мъничка дума. Слушай нюансите.
+1240|Дума, започваща с „{letter}“, от {n} букви.
+1241|„{word}“
+1242|Тема: {theme}. Очакван отговор: {kind}.
+1243|Очакван отговор: {kind}.
+1244|Мнозинството отговаря с {kind}. Разликата с твоя въпрос е много фина.
+1245|Мнозинството отговаря с {kind}. Една дума в техния въпрос започва с „{letter}“.
+1246|три и половина
+1247|2 минути
+1248|95 минути
+1249|една секунда
+1250|3 часа
+1251|4 сутринта
+1252|15:47
+1253|точно по обед
+1254|дванайсет и половина през нощта
+1255|Исландия
+1256|Монголия
+1257|Перу
+1258|Финландия
+1259|Рейкявик
+1260|Тимбукту
+1261|Мездра
+1262|Улан Батор
+1263|във фар
+1264|на върха на кран
+1265|в барака
+1266|на лодка
+1267|табуретка
+1268|гевгир
+1269|чадър
+1270|компас
+1271|сардини
+1272|артишок
+1273|студена супа
+1274|репичка
+1275|кърлинг
+1276|грънчарство
+1277|йоделиране
+1278|стрелба с лък
+1279|лама
+1280|таралеж
+1281|медуза
+1282|ленивец
+1283|бежово
+1284|ябълково зелено
+1285|лилаво
+1286|мишо сиво
+1287|пончо
+1288|дървени сабо
+1289|шапка с помпон
+1290|наметало
+1291|дресьор на делфини
+1292|пазач на фар
+1293|стъклодувач
+1294|астронавт
+1295|3 години
+1296|67 години
+1297|12 години
+1298|45 години
+1299|2 евро
+1300|500 евро
+@he
+1201|{n} נקודות
+1202|הפולש הטוב ביותר
+1203|החוקר הטוב ביותר
+1204|{n} נקודה שהושגה ברוב
+1205|{n} נקודות שהושגו ברוב
+1206|המואשם הכי הרבה
+1207|הליצן הטוב ביותר
+1208|{n} ניצחון
+1209|{n} ניצחונות
+1210|הכי דיסקרטי
+1211|התבקשה תוצאה בלי הצבעה.
+1212|+1: אף אחד לא היה מחוץ לנושא, יפה זיהית
+1213|+{n}: חשוד נחשף
+1214|+{n}: חשודים נחשפו
+1215|+1: ראית שלא היה פולש
+1216|+{n}: הצבעה נכונה
+1217|+{n}: הצבעות נכונות
+1218|+2: לא נחשף
+1219|+{n}: חף מפשע הואשם בטעות
+1220|+{n}: חפים מפשע הואשמו בטעות
+1221|+1: הנקמה הצליחה
+1222|+3: הבובה אמרה את התשובה הכפויה בלי להיות מואשמת
+1223|+3: הליצן הצליח להיות מואשם
+1224|+{n}: בדיקה שהקבוצה פספסה
+1225|+{n}: בדיקות שהקבוצה פספסה
+1226|+{n}: נדבק שלא נחשף אף פעם
+1227|+{n}: נדבקים שלא נחשפו אף פעם
+1228|0 נקודות
+1229|אף אחד לא היה מחוץ לנושא… ואתה ראית את זה!
+1230|לא היה פולש. האשמתם חפים מפשע!
+1231|כל החשודים נחשפו!
+1232|החשוד נחשף!
+1233|{n} מתוך {total} חשודים נחשף, אבל חפים מפשע שילמו את המחיר.
+1234|{n} מתוך {total} חשודים נחשפו, אבל חפים מפשע שילמו את המחיר.
+1235|{n} מתוך {total} חשודים נחשף.
+1236|{n} מתוך {total} חשודים נחשפו.
+1237|החשודים יוצאים מזה!
+1238|החשוד יוצא מזה!
+1239|ההבדל טמון במילה אחת קטנטנה. הקשיבו לניואנסים.
+1240|מילה שמתחילה ב־„{letter}”, בת {n} אותיות.
+1241|„{word}”
+1242|נושא: {theme}. תשובה צפויה: {kind}.
+1243|תשובה צפויה: {kind}.
+1244|הרוב עונה ב{kind}. ההבדל מהשאלה שלך עדין מאוד.
+1245|הרוב עונה ב{kind}. מילה בשאלה שלהם מתחילה ב־„{letter}”.
+1246|שלוש וחצי
+1247|2 דקות
+1248|95 דקות
+1249|שנייה אחת
+1250|3 שעות
+1251|4 לפנות בוקר
+1252|15:47
+1253|בשתים עשרה בדיוק
+1254|שתים עשרה וחצי בלילה
+1255|איסלנד
+1256|מונגוליה
+1257|פרו
+1258|פינלנד
+1259|רייקיאוויק
+1260|טימבוקטו
+1261|ירוחם
+1262|אולן בטור
+1263|במגדלור
+1264|בראש מנוף
+1265|במחסן
+1266|על סירה
+1267|שרפרף
+1268|מסננת
+1269|מטרייה
+1270|מצפן
+1271|סרדינים
+1272|ארטישוק
+1273|מרק קר
+1274|צנונית
+1275|קרלינג
+1276|קדרות
+1277|יודל
+1278|קשתות
+1279|לאמה
+1280|קיפוד
+1281|מדוזה
+1282|עצלן
+1283|בז׳
+1284|ירוק תפוח
+1285|סגול בהיר
+1286|אפור עכבר
+1287|פונצ׳ו
+1288|קבקבי עץ
+1289|כובע גרב עם פונפון
+1290|גלימה
+1291|מאלף דולפינים
+1292|שומר מגדלור
+1293|מנפח זכוכית
+1294|אסטרונאוט
+1295|בן 3
+1296|בן 67
+1297|בן 12
+1298|בן 45
+1299|2 שקלים
+1300|500 שקלים
+@sq
+1201|{n} pikë
+1202|Ndërhyrësi më i mirë
+1203|Hetuesi më i mirë
+1204|{n} pikë e fituar në shumicë
+1205|{n} pikë të fituara në shumicë
+1206|Më i akuzuari
+1207|Gazmori më i mirë
+1208|{n} fitore
+1209|{n} fitore
+1210|Më i matur
+1211|Rezultat i kërkuar pa votim.
+1212|+1: askush nuk ishte jashtë teme, bravo
+1213|+{n}: i dyshuar i demaskuar
+1214|+{n}: të dyshuar të demaskuar
+1215|+1: e kuptove që nuk kishte ndërhyrës
+1216|+{n}: votë e saktë
+1217|+{n}: vota të sakta
+1218|+2: i pademaskuar
+1219|+{n}: i pafajshëm i akuzuar gabimisht
+1220|+{n}: të pafajshëm të akuzuar gabimisht
+1221|+1: Hakmarrje e suksesshme
+1222|+3: Kukulla tha përgjigjen e imponuar pa u akuzuar
+1223|+3: Gazmori arriti të akuzohej
+1224|+{n}: kontroll i humbur nga grupi
+1225|+{n}: kontrolle të humbura nga grupi
+1226|+{n}: i infektuar që s’u demaskua kurrë
+1227|+{n}: të infektuar që s’u demaskuan kurrë
+1228|0 pikë
+1229|Askush nuk ishte jashtë teme… dhe ti e pe!
+1230|Nuk kishte ndërhyrës. Akuzuat të pafajshëm!
+1231|Të gjithë të dyshuarit u demaskuan!
+1232|I dyshuari u demaskua!
+1233|{n} nga {total} të dyshuar u demaskua, por çmimin e paguan të pafajshmit.
+1234|{n} nga {total} të dyshuar u demaskuan, por çmimin e paguan të pafajshmit.
+1235|{n} nga {total} të dyshuar u demaskua.
+1236|{n} nga {total} të dyshuar u demaskuan.
+1237|Të dyshuarit shpëtojnë!
+1238|I dyshuari shpëton!
+1239|Ndryshimi qëndron te një fjalë e vockël. Dëgjo nuancat.
+1240|Një fjalë që nis me „{letter}”, me {n} shkronja.
+1241|„{word}”
+1242|Tema: {theme}. Përgjigjja e pritur: {kind}.
+1243|Përgjigjja e pritur: {kind}.
+1244|Shumica përgjigjet me {kind}. Ndryshimi nga pyetja jote është shumë i hollë.
+1245|Shumica përgjigjet me {kind}. Një fjalë në pyetjen e tyre nis me „{letter}”.
+1246|tre e gjysmë
+1247|2 minuta
+1248|95 minuta
+1249|një sekondë
+1250|3 orë
+1251|ora 4 e mëngjesit
+1252|15:47
+1253|ora 12 fiks
+1254|dymbëdhjetë e gjysmë e natës
+1255|Islanda
+1256|Mongolia
+1257|Peruja
+1258|Finlanda
+1259|Rejkjaviku
+1260|Timbuktu
+1261|Peqini
+1262|Ulan-Batori
+1263|në një far
+1264|në majë të një vinçi
+1265|në një kasolle
+1266|në një varkë
+1267|një stol
+1268|një kulesë
+1269|një çadër
+1270|një busull
+1271|sardele
+1272|një angjinare
+1273|supë e ftohtë
+1274|një rrepkë
+1275|kurlingu
+1276|poçaria
+1277|jodeli
+1278|harkëtaria
+1279|një llama
+1280|një iriq
+1281|një kandil deti
+1282|një përtac
+1283|bezhë
+1284|jeshile molle
+1285|vjollcë e çelët
+1286|gri miu
+1287|një pançë
+1288|nallane
+1289|një kësulë me xhufkë
+1290|një pelerinë
+1291|stërvitës delfinësh
+1292|roje fari
+1293|fryrës xhami
+1294|astronaut
+1295|3 vjeç
+1296|67 vjeç
+1297|12 vjeç
+1298|45 vjeç
+1299|2 lekë
+1300|500 lekë
+@bs
+1201|{n} bodova
+1202|Najbolji uljez
+1203|Najbolji istražitelj
+1204|{n} bod osvojen u većini
+1205|{n} bodova osvojenih u većini
+1206|Najčešće optužen
+1207|Najbolja Dvorska luda
+1208|{n} pobjeda
+1209|{n} pobjeda
+1210|Najdiskretniji
+1211|Rezultat zatražen bez glasanja.
+1212|+1: niko nije bio mimo teme, dobro uočeno
+1213|+{n}: razotkriven osumnjičeni
+1214|+{n}: razotkriveni osumnjičeni
+1215|+1: vidio si da nije bilo uljeza
+1216|+{n}: tačan glas
+1217|+{n}: tačnih glasova
+1218|+2: nerazotkriven
+1219|+{n}: greškom optužen nevini
+1220|+{n}: greškom optuženi nevini
+1221|+1: uspješna Osveta
+1222|+3: Marioneta je rekla nametnuti odgovor, a nije optužena
+1223|+3: Dvorska luda je uspjela da bude optužena
+1224|+{n}: kontrola koju je grupa propustila
+1225|+{n}: kontrole koje je grupa propustila
+1226|+{n}: zaraženi koji nikad nije razotkriven
+1227|+{n}: zaraženi koji nikad nisu razotkriveni
+1228|0 bodova
+1229|Niko nije bio mimo teme… i ti si to vidio!
+1230|Nije bilo uljeza. Optužili ste nevine!
+1231|Svi osumnjičeni su razotkriveni!
+1232|Osumnjičeni je razotkriven!
+1233|Razotkriven {n} od {total} osumnjičenih, ali su cijenu platili nevini.
+1234|Razotkriveno {n} od {total} osumnjičenih, ali su cijenu platili nevini.
+1235|Razotkriven {n} od {total} osumnjičenih.
+1236|Razotkriveno {n} od {total} osumnjičenih.
+1237|Osumnjičeni se izvlače!
+1238|Osumnjičeni se izvlači!
+1239|Razlika je u jednoj sitnoj riječi. Slušaj nijanse.
+1240|Riječ koja počinje sa „{letter}“, od {n} slova.
+1241|„{word}“
+1242|Tema: {theme}. Očekivani odgovor: {kind}.
+1243|Očekivani odgovor: {kind}.
+1244|Većina odgovara: {kind}. Razlika u odnosu na tvoje pitanje je vrlo suptilna.
+1245|Većina odgovara: {kind}. Jedna riječ u njihovom pitanju počinje sa „{letter}“.
+1246|tri i po
+1247|2 minute
+1248|95 minuta
+1249|jedna sekunda
+1250|3 sata
+1251|4 ujutro
+1252|15:47
+1253|tačno u podne
+1254|pola jedan iza ponoći
+1255|Island
+1256|Mongolija
+1257|Peru
+1258|Finska
+1259|Reykjavik
+1260|Timbuktu
+1261|Zavidovići
+1262|Ulan Bator
+1263|u svjetioniku
+1264|na vrhu dizalice
+1265|u šupi
+1266|na brodu
+1267|hoklica
+1268|cjediljka
+1269|kišobran
+1270|kompas
+1271|sardine
+1272|artičoka
+1273|hladna supa
+1274|rotkvica
+1275|karling
+1276|grnčarstvo
+1277|jodlanje
+1278|streličarstvo
+1279|lama
+1280|jež
+1281|meduza
+1282|ljenivac
+1283|bež
+1284|zelena kao jabuka
+1285|lila
+1286|mišje siva
+1287|pončo
+1288|klompe
+1289|kapa s pomponom
+1290|ogrtač
+1291|dreser delfina
+1292|čuvar svjetionika
+1293|duvač stakla
+1294|astronaut
+1295|3 godine
+1296|67 godina
+1297|12 godina
+1298|45 godina
+1299|2 KM
+1300|500 KM

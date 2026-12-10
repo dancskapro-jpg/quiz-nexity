@@ -1,0 +1,404 @@
+@eu
+1201|{n} puntu
+1202|Sartzaile onena
+1203|Ikertzaile onena
+1204|Puntu {n} gehiengoan irabazita
+1205|{n} puntu gehiengoan irabazita
+1206|Gehien salatua
+1207|Bufoi onena
+1208|Garaipen {n}
+1209|{n} garaipen
+1210|Diskretuena
+1211|Emaitza bozketarik gabe eskatu da.
+1212|+1: inor ez zegoen gaiz kanpo, ondo ikusita
+1213|+{n}: susmagile bat agerian
+1214|+{n}: susmagileak agerian
+1215|+1: ikusi duzu ez zegoela sartzailerik
+1216|+{n}: boto zuzena
+1217|+{n}: boto zuzenak
+1218|+2: agerian geratu gabe
+1219|+{n}: errugabe bat oker salatua
+1220|+{n}: errugabeak oker salatuak
+1221|+1: Mendekua lortuta
+1222|+3: Txotxongiloak erantzun inposatua esan du salatua izan gabe
+1223|+3: Bufoiak salatua izatea lortu du
+1224|+{n}: taldeak galdutako kontrola
+1225|+{n}: taldeak galdutako kontrolak
+1226|+{n}: inoiz agerian geratu ez den kutsatua
+1227|+{n}: inoiz agerian geratu ez diren kutsatuak
+1228|0 puntu
+1229|Inor ez zegoen gaiz kanpo… eta zuk ikusi duzu!
+1230|Ez zegoen sartzailerik. Errugabeak salatu dituzue!
+1231|Susmagile guztiak agerian geratu dira!
+1232|Susmagilea agerian geratu da!
+1233|{total} susmagiletatik {n} agerian, baina errugabeek ordaindu dute.
+1234|{total} susmagiletatik {n} agerian, baina errugabeek ordaindu dute.
+1235|{total} susmagiletatik {n} agerian.
+1236|{total} susmagiletatik {n} agerian.
+1237|Susmagileek ihes egiten dute!
+1238|Susmagileak ihes egiten du!
+1239|Aldea hitz txiki-txiki batean dago. Entzun ñabardurak.
+1240|«{letter}» letraz hasten den hitza, {n} letrakoa.
+1241|«{word}»
+1242|Gaia: {theme}. Espero den erantzuna: {kind}.
+1243|Espero den erantzuna: {kind}.
+1244|Gehiengoak {kind} erantzuten du. Zure galderarekiko aldea oso fina da.
+1245|Gehiengoak {kind} erantzuten du. Haien galderako hitz bat «{letter}» letraz hasten da.
+1246|hiru eta erdi
+1247|2 minutu
+1248|95 minutu
+1249|segundo bat
+1250|3 ordu
+1251|goizaldeko 4ak
+1252|15:47
+1253|eguerdiko 12ak puntuan
+1254|gaueko hamabi eta erdiak
+1255|Islandia
+1256|Mongolia
+1257|Peru
+1258|Finlandia
+1259|Reykjavik
+1260|Tonbuktu
+1261|Lesaka
+1262|Ulan Bator
+1263|itsasargi batean
+1264|garabi baten goialdean
+1265|txabola batean
+1266|itsasontzi batean
+1267|aulkitxo bat
+1268|iragazki bat
+1269|aterki bat
+1270|iparrorratz bat
+1271|sardinak
+1272|orburu bat
+1273|zopa hotza
+1274|errefau bat
+1275|curlinga
+1276|zeramika
+1277|jodela
+1278|arku-tiroa
+1279|lama bat
+1280|triku bat
+1281|marmoka bat
+1282|nagi bat
+1283|beixa
+1284|sagar-berdea
+1285|malba
+1286|sagu-grisa
+1287|poncho bat
+1288|eskalapoiak
+1289|txapel borladun bat
+1290|kapa bat
+1291|izurde-hezitzailea
+1292|itsasargizaina
+1293|beira-putzailea
+1294|astronauta
+1295|3 urte
+1296|67 urte
+1297|12 urte
+1298|45 urte
+1299|2 euro
+1300|500 euro
+@eo
+1201|{n} poentoj
+1202|Plej bona entrudulo
+1203|Plej bona esploranto
+1204|{n} poento gajnita en la plimulto
+1205|{n} poentoj gajnitaj en la plimulto
+1206|Plej ofte akuzita
+1207|Plej bona Bufono
+1208|{n} venko
+1209|{n} venkoj
+1210|Plej diskreta
+1211|Rezulto petita sen voĉdono.
+1212|+1: neniu estis ekster la temo, bone vidite
+1213|+{n}: malkaŝita suspektato
+1214|+{n}: malkaŝitaj suspektatoj
+1215|+1: vi vidis, ke ne estis entrudulo
+1216|+{n}: ĝusta voĉdono
+1217|+{n}: ĝustaj voĉdonoj
+1218|+2: ne malkaŝita
+1219|+{n}: senkulpulo erare akuzita
+1220|+{n}: senkulpuloj erare akuzitaj
+1221|+1: sukcesa Venĝo
+1222|+3: la Marioneto diris la truditan respondon sen esti akuzita
+1223|+3: la Bufono sukcesis esti akuzita
+1224|+{n}: kontrolo maltrafita de la grupo
+1225|+{n}: kontroloj maltrafitaj de la grupo
+1226|+{n}: infektito neniam malkaŝita
+1227|+{n}: infektitoj neniam malkaŝitaj
+1228|0 poentoj
+1229|Neniu estis ekster la temo… kaj vi vidis tion!
+1230|Ne estis entrudulo. Vi akuzis senkulpulojn!
+1231|Ĉiuj suspektatoj estas malkaŝitaj!
+1232|La suspektato estas malkaŝita!
+1233|{n} el {total} suspektatoj malkaŝita, sed senkulpuloj pagis la prezon.
+1234|{n} el {total} suspektatoj malkaŝitaj, sed senkulpuloj pagis la prezon.
+1235|{n} el {total} suspektatoj malkaŝita.
+1236|{n} el {total} suspektatoj malkaŝitaj.
+1237|La suspektatoj eskapas!
+1238|La suspektato eskapas!
+1239|La diferenco kuŝas en eta vorteto. Aŭskultu la nuancojn.
+1240|Vorto komenciĝanta per «{letter}», el {n} literoj.
+1241|«{word}»
+1242|Temo: {theme}. Atendata respondo: {kind}.
+1243|Atendata respondo: {kind}.
+1244|La plimulto respondas per {kind}. La diferenco de via demando estas tre subtila.
+1245|La plimulto respondas per {kind}. Vorto en ilia demando komenciĝas per «{letter}».
+1246|tri kaj duono
+1247|2 minutoj
+1248|95 minutoj
+1249|unu sekundo
+1250|3 horoj
+1251|la 4a matene
+1252|la 15:47
+1253|ĝuste tagmeze
+1254|la duona unua nokte
+1255|Islando
+1256|Mongolio
+1257|Peruo
+1258|Finnlando
+1259|Rejkjaviko
+1260|Timbuktuo
+1261|Bjalistoko
+1262|Ulanbatoro
+1263|en lumturo
+1264|supre de gruo
+1265|en ŝedo
+1266|sur ŝipo
+1267|tabureto
+1268|kribrilo
+1269|ombrelo
+1270|kompaso
+1271|sardeloj
+1272|artiŝoko
+1273|malvarma supo
+1274|rafaneto
+1275|kurlingo
+1276|ceramikado
+1277|jodlado
+1278|arkpafado
+1279|lamo
+1280|erinaco
+1281|meduzo
+1282|bradipo
+1283|beĝa
+1284|pomverda
+1285|malva
+1286|musgriza
+1287|ponĉo
+1288|lignoŝuoj
+1289|pompona ĉapo
+1290|mantelo
+1291|dresisto de delfenoj
+1292|lumturisto
+1293|vitroblovisto
+1294|astronaŭto
+1295|3-jara
+1296|67-jara
+1297|12-jara
+1298|45-jara
+1299|2 eŭroj
+1300|500 eŭroj
+@fo
+1201|{n} stig
+1202|Besti átrokarin
+1203|Besti kannarin
+1204|{n} stig vunnið í meirilutanum
+1205|{n} stig vunnin í meirilutanum
+1206|Mest skuldsetti
+1207|Besti Narrurin
+1208|{n} sigur
+1209|{n} sigrar
+1210|Mest diskreti
+1211|Úrslit biðin um uttan atkvøðugreiðslu.
+1212|+1: eingin var burturvið, væl sæð
+1213|+{n}: grunaður avdúkaður
+1214|+{n}: grunaðir avdúkaðir
+1215|+1: tú sást, at eingin átrokari var
+1216|+{n}: rætt atkvøða
+1217|+{n}: rættar atkvøður
+1218|+2: ikki avdúkaður
+1219|+{n}: sakleysur skuldsettur av misgáum
+1220|+{n}: sakleysir skuldsettir av misgáum
+1221|+1: Hevndin eydnaðist
+1222|+3: Marionettin segði álagda svarið uttan at verða skuldsettur
+1223|+3: Narrurin fekk seg skuldsettan
+1224|+{n}: kanning, sum bólkurin misti
+1225|+{n}: kanningar, sum bólkurin misti
+1226|+{n}: smittaður, ið aldri varð avdúkaður
+1227|+{n}: smittaðir, ið aldri vórðu avdúkaðir
+1228|0 stig
+1229|Eingin var burturvið… og tú sást tað!
+1230|Eingin átrokari var. Tit skuldsettu sakleys!
+1231|Allir grunaðir eru avdúkaðir!
+1232|Hin grunaði er avdúkaður!
+1233|{n} av {total} grunaðum avdúkaður, men sakleys goldu prísin.
+1234|{n} av {total} grunaðum avdúkaðir, men sakleys goldu prísin.
+1235|{n} av {total} grunaðum avdúkaður.
+1236|{n} av {total} grunaðum avdúkaðir.
+1237|Hinir grunaðu sleppa undan!
+1238|Hin grunaði sleppur undan!
+1239|Munurin liggur í einum pinkulítlum orði. Lurta eftir smámununum.
+1240|Eitt orð, sum byrjar við „{letter}“, við {n} bókstavum.
+1241|„{word}“
+1242|Evni: {theme}. Væntað svar: {kind}.
+1243|Væntað svar: {kind}.
+1244|Meirilutin svarar við {kind}. Munurin frá tínum spurningi er sera fínur.
+1245|Meirilutin svarar við {kind}. Eitt orð í teirra spurningi byrjar við „{letter}“.
+1246|trý og hálvt
+1247|2 minuttir
+1248|95 minuttir
+1249|eitt sekund
+1250|3 tímar
+1251|klokkan 4 um náttina
+1252|klokkan 15.47
+1253|júst klokkan 12
+1254|hálvgum eitt um náttina
+1255|Ísland
+1256|Mongolia
+1257|Peru
+1258|Finnland
+1259|Reykjavík
+1260|Timbuktu
+1261|Sandavágur
+1262|Ulaanbaatar
+1263|í einum vita
+1264|uppi á einum krana
+1265|í einum skúri
+1266|á einum báti
+1267|ein krakkur
+1268|eitt sil
+1269|ein regnskjól
+1270|ein kompass
+1271|sardinur
+1272|ein artiskokk
+1273|køld súpa
+1274|ein radisa
+1275|curling
+1276|keramikkur
+1277|jodling
+1278|bogaskjóting
+1279|ein lama
+1280|ein bustaigil
+1281|ein klára
+1282|eitt dovindjór
+1283|beige
+1284|epligrønt
+1285|ljósviolett
+1286|músagrátt
+1287|ein poncho
+1288|træskógvar
+1289|ein húgva við dúski
+1290|ein kápa
+1291|delfinvenjari
+1292|vitavørður
+1293|glasblásari
+1294|geimfari
+1295|3 ár
+1296|67 ár
+1297|12 ár
+1298|45 ár
+1299|2 krónur
+1300|500 krónur
+@fa
+1201|{n} امتیاز
+1202|بهترین نفوذی
+1203|بهترین کارآگاه
+1204|{n} امتیاز در اکثریت
+1205|{n} امتیاز در اکثریت
+1206|بیشترین متهم‌شده
+1207|بهترین دلقک
+1208|{n} برد
+1209|{n} برد
+1210|بی‌سروصداترین
+1211|نتیجه بدون رأی‌گیری درخواست شد.
+1212|+۱: هیچ‌کس خارج از موضوع نبود، خوب دیدی
+1213|+{n}: مظنون افشاشده
+1214|+{n}: مظنون افشاشده
+1215|+۱: دیدی که نفوذی‌ای در کار نبود
+1216|+{n}: رأی درست
+1217|+{n}: رأی درست
+1218|+۲: افشا نشد
+1219|+{n}: بی‌گناهی که به اشتباه متهم شد
+1220|+{n}: بی‌گناهانی که به اشتباه متهم شدند
+1221|+۱: انتقام موفق
+1222|+۳: عروسک خیمه‌شب‌بازی جواب تحمیلی را گفت و متهم نشد
+1223|+۳: دلقک موفق شد متهم شود
+1224|+{n}: بازرسی‌ای که گروه از دست داد
+1225|+{n}: بازرسی‌هایی که گروه از دست داد
+1226|+{n}: آلوده‌ای که هرگز افشا نشد
+1227|+{n}: آلوده‌هایی که هرگز افشا نشدند
+1228|۰ امتیاز
+1229|هیچ‌کس خارج از موضوع نبود… و تو دیدی!
+1230|نفوذی‌ای در کار نبود. بی‌گناه‌ها را متهم کردید!
+1231|همهٔ مظنون‌ها افشا شدند!
+1232|مظنون افشا شد!
+1233|{n} از {total} مظنون افشا شد، اما بی‌گناهان تاوانش را دادند.
+1234|{n} از {total} مظنون افشا شدند، اما بی‌گناهان تاوانش را دادند.
+1235|{n} از {total} مظنون افشا شد.
+1236|{n} از {total} مظنون افشا شدند.
+1237|مظنون‌ها قسر در می‌روند!
+1238|مظنون قسر در می‌رود!
+1239|تفاوت در یک کلمهٔ خیلی کوچک است. به ظرافت‌ها گوش بده.
+1240|کلمه‌ای که با «{letter}» شروع می‌شود، {n} حرفی.
+1241|«{word}»
+1242|موضوع: {theme}. جواب مورد انتظار: {kind}.
+1243|جواب مورد انتظار: {kind}.
+1244|اکثریت با {kind} جواب می‌دهد. تفاوت با سؤال تو خیلی ظریف است.
+1245|اکثریت با {kind} جواب می‌دهد. یکی از کلمه‌های سؤالشان با «{letter}» شروع می‌شود.
+1246|سه و نیم
+1247|۲ دقیقه
+1248|۹۵ دقیقه
+1249|یک ثانیه
+1250|۳ ساعت
+1251|ساعت ۴ صبح
+1252|۱۵:۴۷
+1253|ساعت ۱۲ ظهر سر وقت
+1254|دوازده و نیم شب
+1255|ایسلند
+1256|مغولستان
+1257|پرو
+1258|فنلاند
+1259|ریکیاویک
+1260|تیمبوکتو
+1261|سیرجان
+1262|اولان‌باتور
+1263|در یک فانوس دریایی
+1264|بالای یک جرثقیل
+1265|در یک انباری
+1266|روی یک قایق
+1267|یک چهارپایه
+1268|یک آبکش
+1269|یک چتر
+1270|یک قطب‌نما
+1271|ساردین
+1272|یک کنگر فرنگی
+1273|سوپ سرد
+1274|یک تربچه
+1275|کرلینگ
+1276|سفالگری
+1277|یودل‌خوانی
+1278|تیراندازی با کمان
+1279|یک لاما
+1280|یک جوجه‌تیغی
+1281|یک عروس دریایی
+1282|یک تنبل
+1283|بژ
+1284|سبز سیبی
+1285|بنفش کم‌رنگ
+1286|طوسی موشی
+1287|یک پانچو
+1288|کفش چوبی
+1289|یک کلاه منگوله‌دار
+1290|یک شنل
+1291|مربی دلفین
+1292|نگهبان فانوس دریایی
+1293|شیشه‌گر
+1294|فضانورد
+1295|۳ ساله
+1296|۶۷ ساله
+1297|۱۲ ساله
+1298|۴۵ ساله
+1299|۲ هزار تومان
+1300|۵۰۰ هزار تومان
