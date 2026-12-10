@@ -1,0 +1,404 @@
+@ca
+501|Passaports
+502|Crear i actualitzar els passaports
+503|Un passaport per nom, actualitzat al final de cada partida. Sense compte: es queda en aquest mòbil.
+504|Desactivat: no es creen passaports nous i els existents deixen de canviar. Les estadístiques generals i l’historial continuen.
+505|Cap passaport
+506|Acabeu una partida: cada jugador tindrà el seu.
+507|Activa els passaports per crear-los a la propera partida.
+508|{n} victòria
+509|{n} victòries
+510|Esborrar el passaport de {name}
+511|Esborrar tots els passaports
+512|Esborrar un passaport elimina les estadístiques d’aquell nom en aquest mòbil. L’historial de partides es conserva. Un passaport esborrat es torna a crear si aquell nom torna a jugar (tret que els passaports estiguin desactivats).
+513|Mode privat activat
+514|Les partides noves no actualitzen els passaports.
+515|Esborrar el passaport de {name}?
+516|Les seves estadístiques s’esborraran d’aquest mòbil. L’historial de partides es conserva.
+517|Esborrar
+518|Passaport esborrat.
+519|Esborrar tots els passaports?
+520|S’esborrarà {n} passaport d’aquest mòbil. L’historial de partides es conserva.
+521|S’esborraran {n} passaports d’aquest mòbil. L’historial de partides es conserva.
+522|Esborrar-ho tot
+523|S’han esborrat tots els passaports.
+524|Passaport
+525|Passaport HORS SUJET
+526|Primera partida: {date}
+527|Canviar l’avatar
+528|partida
+529|victòria · {pct}%
+530|victòries · {pct}%
+531|punts
+532|millor ratxa
+533|sospitós sense ser descobert
+534|vots secrets encertats
+535|Títols
+536|Rols preferits
+537|Encara cap rol especial jugat.
+538|Col·lecció de rols · {got}/{total}
+539|Última partida: {date}.
+540|Bufó aconseguit {n} vegades.
+541|Revenges guanyades: {n}.
+542|Esborrar aquest passaport
+543|Avatar de {name}
+544|Les seves estadístiques s’esborraran d’aquest dispositiu. L’historial de partides es conserva.
+545|Ara mateix no es pot carregar aquest idioma.
+546|{n} parella
+547|Desbloquejat
+548|Desbloquejar
+549|Botiga
+550|Versió de prova
+551|Les compres integrades (App Store, Google Play) no estan connectades en aquesta versió web. «Desbloquejar» obre el contingut en aquest dispositiu, gratis, perquè el puguis provar. Els preus mostrats són de referència.
+552|Sempre gratis
+553|Desbloquejar-ho tot
+554|Gratuïtes durant la seva temporada, incloses tot l’any a «Desbloquejar-ho tot». Sense compra separada.
+555|{n} parella · gratis {window}
+556|{n} parelles · gratis {window}
+557|Gratis
+558|Desbloquejat
+559|Fora de temporada
+560|Opcions
+561|«Sense anuncis»: aquesta versió no conté cap anunci. Aquest producte està previst per a l’aplicació mòbil.
+562|Restaurar les compres
+563|Desbloquejar «{title}»?
+564|Versió de prova: sense pagament. El contingut es desbloqueja només en aquest dispositiu.
+565|Desbloqueja gratis
+566|{title} desbloquejat.
+567|{n} element desbloquejat en aquest dispositiu.
+568|{n} elements desbloquejats en aquest dispositiu.
+569|No hi ha compres per restaurar en aquest dispositiu.
+570|Les meves preguntes
+571|Les teves pròpies parelles
+572|Escriu les teves preguntes, amb les teves bromes i referències. Es barregen amb els packs oficials.
+573|Contingut «Les meves preguntes» per desbloquejar a la botiga.
+574|{n} activa
+575|{n} actives
+576|Recents
+577|Ordenar
+578|Encara cap parella
+579|Exemple: «Quant de temps trigues a preparar-te?» / «Quant de temps trigues a arribar a la feina?»
+580|nivell {n}
+581|Activa
+582|Inactiva
+583|Per jugar-hi, marca el pack «Les meves preguntes» a les opcions de partida.
+584|Afegir una parella
+585|Esborrar aquesta parella?
+586|S’eliminarà definitivament d’aquest dispositiu.
+587|Editar la parella
+588|Parella nova
+589|Pregunta A
+590|Quin país t’agradaria visitar?
+591|Pregunta B, gairebé igual
+592|En quin país t’agradaria viure?
+593|Tipus de resposta
+594|Nivell
+595|Consell: les dues preguntes han de demanar el mateix tipus de resposta (dues durades, dos països…).
+596|Desar
+597|Estadístiques
+598|Les partides noves no es registren.
+599|partides acabades
+600|jugadors
+@ro
+501|Pașapoarte
+502|Creează și actualizează pașapoartele
+503|Un pașaport pentru fiecare nume, actualizat la finalul fiecărui joc. Fără cont: rămâne pe acest telefon.
+504|Oprit: nu se creează pașapoarte noi, iar cele existente nu se mai schimbă. Statisticile generale și istoricul continuă.
+505|Niciun pașaport
+506|Terminați un joc: fiecare jucător va primi unul.
+507|Activează pașapoartele ca să le creezi la jocul următor.
+508|{n} victorie
+509|{n} victorii
+510|Șterge pașaportul lui {name}
+511|Șterge toate pașapoartele
+512|Ștergerea unui pașaport șterge statisticile acelui nume de pe acest telefon. Istoricul jocurilor se păstrează. Un pașaport șters se recreează dacă acel nume joacă din nou (dacă pașapoartele nu sunt oprite).
+513|Mod privat activat
+514|Jocurile noi nu actualizează pașapoartele.
+515|Ștergi pașaportul lui {name}?
+516|Statisticile lui vor fi șterse de pe acest telefon. Istoricul jocurilor se păstrează.
+517|Șterge
+518|Pașaport șters.
+519|Ștergi toate pașapoartele?
+520|{n} pașaport va fi șters de pe acest telefon. Istoricul jocurilor se păstrează.
+521|{n} pașapoarte vor fi șterse de pe acest telefon. Istoricul jocurilor se păstrează.
+522|Șterge tot
+523|Toate pașapoartele au fost șterse.
+524|Pașaport
+525|Pașaport HORS SUJET
+526|Primul joc: {date}
+527|Schimbă avatarul
+528|joc
+529|victorie · {pct}%
+530|victorii · {pct}%
+531|puncte
+532|cea mai bună serie
+533|suspect fără să fie prins
+534|voturi secrete corecte
+535|Titluri
+536|Roluri preferate
+537|Niciun rol special jucat încă.
+538|Colecția de roluri · {got}/{total}
+539|Ultimul joc: {date}.
+540|Bufon reușit de {n} ori.
+541|Revanșe câștigate: {n}.
+542|Șterge acest pașaport
+543|Avatarul lui {name}
+544|Statisticile lui vor fi șterse de pe acest dispozitiv. Istoricul jocurilor se păstrează.
+545|Limba aceasta nu poate fi încărcată acum.
+546|{n} pereche
+547|Deblocat
+548|Deblochează
+549|Magazin
+550|Versiune de test
+551|Achizițiile în aplicație (App Store, Google Play) nu sunt conectate în această versiune web. „Deblochează” deschide conținutul pe acest dispozitiv, gratuit, ca să-l încerci. Prețurile afișate sunt orientative.
+552|Mereu gratuit
+553|Deblochează tot
+554|Gratuite în sezonul lor, incluse tot anul în „Deblochează tot”. Fără achiziție separată.
+555|{n} pereche · gratuit {window}
+556|{n} perechi · gratuit {window}
+557|Gratuit
+558|Deblocat
+559|În afara sezonului
+560|Opțiuni
+561|„Fără reclame”: această versiune nu conține nicio reclamă. Acest produs e prevăzut pentru aplicația mobilă.
+562|Restaurează achizițiile
+563|Deblochezi „{title}”?
+564|Versiune de test: fără plată. Conținutul se deblochează doar pe acest dispozitiv.
+565|Deblochează gratuit
+566|{title} deblocat.
+567|{n} element deblocat pe acest dispozitiv.
+568|{n} elemente deblocate pe acest dispozitiv.
+569|Nicio achiziție de restaurat pe acest dispozitiv.
+570|Întrebările mele
+571|Perechile tale
+572|Scrie-ți propriile întrebări, cu glumele și referințele voastre. Se amestecă cu pachetele oficiale.
+573|Conținut „Întrebările mele” de deblocat în magazin.
+574|{n} activă
+575|{n} active
+576|Recente
+577|Sortează
+578|Nicio pereche încă
+579|Exemplu: „Cât îți ia să te pregătești?” / „Cât îți ia să ajungi la birou?”
+580|nivelul {n}
+581|Activă
+582|Inactivă
+583|Ca să joci cu ele, bifează pachetul „Întrebările mele” în opțiunile jocului.
+584|Adaugă o pereche
+585|Ștergi această pereche?
+586|Va fi eliminată definitiv de pe acest dispozitiv.
+587|Editează perechea
+588|Pereche nouă
+589|Întrebarea A
+590|Ce țară ai vrea să vizitezi?
+591|Întrebarea B, aproape la fel
+592|În ce țară ai vrea să locuiești?
+593|Tip de răspuns
+594|Nivel
+595|Sfat: ambele întrebări trebuie să ceară același tip de răspuns (două durate, două țări…).
+596|Salvează
+597|Statistici
+598|Jocurile noi nu sunt înregistrate.
+599|jocuri terminate
+600|jucători
+@cs
+501|Pasy
+502|Vytvářet a aktualizovat pasy
+503|Jeden pas na jméno, aktualizovaný na konci každé hry. Bez účtu: zůstává v tomto telefonu.
+504|Vypnuto: nové pasy se nevytvářejí a stávající se už nemění. Celkové statistiky a historie pokračují.
+505|Žádné pasy
+506|Dohrajte hru: každý hráč dostane svůj.
+507|Zapni pasy a vytvoří se v příští hře.
+508|{n} výhra
+509|{n} výher
+510|Smazat pas hráče {name}
+511|Smazat všechny pasy
+512|Smazání pasu vymaže statistiky daného jména v tomto telefonu. Historie her zůstane. Smazaný pas se znovu vytvoří, pokud to jméno opět zahraje (pokud nejsou pasy vypnuté).
+513|Soukromý režim zapnut
+514|Nové hry neaktualizují pasy.
+515|Smazat pas hráče {name}?
+516|Jeho statistiky se z tohoto telefonu vymažou. Historie her zůstane.
+517|Smazat
+518|Pas smazán.
+519|Smazat všechny pasy?
+520|Z tohoto telefonu se smaže {n} pas. Historie her zůstane.
+521|Z tohoto telefonu se smaže {n} pasů. Historie her zůstane.
+522|Smazat vše
+523|Všechny pasy byly smazány.
+524|Pas
+525|Pas HORS SUJET
+526|První hra: {date}
+527|Změnit avatar
+528|hra
+529|výhra · {pct} %
+530|výher · {pct} %
+531|bodů
+532|nejlepší série
+533|podezřelý, a nechytili ho
+534|správné tajné hlasy
+535|Tituly
+536|Oblíbené role
+537|Zatím žádná speciální role.
+538|Sbírka rolí · {got}/{total}
+539|Poslední hra: {date}.
+540|Šašek se povedl {n}×.
+541|Vyhrané odvety: {n}.
+542|Smazat tento pas
+543|Avatar hráče {name}
+544|Jeho statistiky se z tohoto zařízení smažou. Historie her zůstane.
+545|Tento jazyk teď nelze načíst.
+546|{n} dvojice
+547|Odemčeno
+548|Odemknout
+549|Obchod
+550|Testovací verze
+551|Nákupy v aplikaci (App Store, Google Play) nejsou v této webové verzi připojené. „Odemknout“ zpřístupní obsah na tomto zařízení zdarma, abys ho mohl vyzkoušet. Zobrazené ceny jsou orientační.
+552|Vždy zdarma
+553|Odemknout vše
+554|Zdarma během své sezóny, celý rok součástí „Odemknout vše“. Bez samostatného nákupu.
+555|{n} dvojice · zdarma {window}
+556|{n} dvojic · zdarma {window}
+557|Zdarma
+558|Odemčeno
+559|Mimo sezónu
+560|Možnosti
+561|„Bez reklam“: tato verze neobsahuje žádné reklamy. Tento produkt je plánován pro mobilní aplikaci.
+562|Obnovit nákupy
+563|Odemknout „{title}“?
+564|Testovací verze: žádná platba. Obsah se odemkne jen na tomto zařízení.
+565|Odemknout zdarma
+566|{title} odemčeno.
+567|Na tomto zařízení odemčena {n} položka.
+568|Na tomto zařízení odemčeno {n} položek.
+569|Na tomto zařízení nejsou žádné nákupy k obnovení.
+570|Moje otázky
+571|Tvoje vlastní dvojice
+572|Napiš si vlastní otázky, se svými vtipy a narážkami. Promíchají se s oficiálními balíčky.
+573|Obsah „Moje otázky“ k odemčení v obchodě.
+574|{n} aktivní
+575|{n} aktivních
+576|Nedávné
+577|Řadit
+578|Zatím žádné dvojice
+579|Příklad: „Jak dlouho se chystáš?“ / „Jak dlouho ti trvá cesta do práce?“
+580|úroveň {n}
+581|Aktivní
+582|Neaktivní
+583|Chceš-li s nimi hrát, zaškrtni balíček „Moje otázky“ v možnostech hry.
+584|Přidat dvojici
+585|Smazat tuto dvojici?
+586|Z tohoto zařízení bude trvale odstraněna.
+587|Upravit dvojici
+588|Nová dvojice
+589|Otázka A
+590|Kterou zemi bys chtěl navštívit?
+591|Otázka B, skoro stejná
+592|Ve které zemi bys chtěl žít?
+593|Typ odpovědi
+594|Úroveň
+595|Tip: obě otázky by měly vyžadovat stejný typ odpovědi (dvě doby, dvě země…).
+596|Uložit
+597|Statistiky
+598|Nové hry se nezaznamenávají.
+599|dohraných her
+600|hráčů
+@da
+501|Pas
+502|Opret og opdater pas
+503|Ét pas pr. navn, opdateret i slutningen af hvert spil. Ingen konto: det bliver på denne telefon.
+504|Fra: ingen nye pas, og de eksisterende ændres ikke længere. Samlet statistik og historik fortsætter.
+505|Ingen pas
+506|Spil et spil færdigt: hver spiller får sit eget.
+507|Slå pas til for at oprette dem i næste spil.
+508|{n} sejr
+509|{n} sejre
+510|Slet {name}s pas
+511|Slet alle pas
+512|Når et pas slettes, slettes statistikken for det navn på denne telefon. Spilhistorikken bevares. Et slettet pas oprettes igen, hvis navnet spiller igen (medmindre pas er slået fra).
+513|Privat tilstand slået til
+514|Nye spil opdaterer ikke passene.
+515|Slet {name}s pas?
+516|Statistikken slettes fra denne telefon. Spilhistorikken bevares.
+517|Slet
+518|Pas slettet.
+519|Slet alle pas?
+520|{n} pas slettes fra denne telefon. Spilhistorikken bevares.
+521|{n} pas slettes fra denne telefon. Spilhistorikken bevares.
+522|Slet alt
+523|Alle pas er slettet.
+524|Pas
+525|HORS SUJET-pas
+526|Første spil: {date}
+527|Skift avatar
+528|spil
+529|sejr · {pct} %
+530|sejre · {pct} %
+531|point
+532|bedste stime
+533|mistænkt uden at blive opdaget
+534|rigtige hemmelige stemmer
+535|Titler
+536|Yndlingsroller
+537|Ingen særlig rolle spillet endnu.
+538|Rollesamling · {got}/{total}
+539|Sidste spil: {date}.
+540|Narren lykkedes {n} gange.
+541|Vundne hævne: {n}.
+542|Slet dette pas
+543|{name}s avatar
+544|Statistikken slettes fra denne enhed. Spilhistorikken bevares.
+545|Kunne ikke indlæse dette sprog lige nu.
+546|{n} par
+547|Låst op
+548|Lås op
+549|Butik
+550|Testversion
+551|Køb i appen (App Store, Google Play) er ikke forbundet i denne webversion. „Lås op“ åbner indholdet på denne enhed, gratis, så du kan prøve det. De viste priser er vejledende.
+552|Altid gratis
+553|Lås alt op
+554|Gratis i deres sæson, med hele året i „Lås alt op“. Intet separat køb.
+555|{n} par · gratis {window}
+556|{n} par · gratis {window}
+557|Gratis
+558|Låst op
+559|Uden for sæsonen
+560|Tilvalg
+561|„Uden reklamer“: denne version indeholder slet ingen reklamer. Produktet er planlagt til mobilappen.
+562|Gendan køb
+563|Lås „{title}“ op?
+564|Testversion: ingen betaling. Indholdet låses kun op på denne enhed.
+565|Lås op gratis
+566|{title} låst op.
+567|{n} element låst op på denne enhed.
+568|{n} elementer låst op på denne enhed.
+569|Ingen køb at gendanne på denne enhed.
+570|Mine spørgsmål
+571|Dine egne par
+572|Skriv jeres egne spørgsmål med jeres jokes og referencer. De blandes med de officielle pakker.
+573|Indholdet „Mine spørgsmål“ låses op i butikken.
+574|{n} aktiv
+575|{n} aktive
+576|Seneste
+577|Sortér
+578|Ingen par endnu
+579|Eksempel: „Hvor lang tid tager det dig at gøre dig klar?“ / „Hvor lang tid tager det at komme på arbejde?“
+580|niveau {n}
+581|Aktiv
+582|Inaktiv
+583|For at spille med dem skal du sætte flueben ved pakken „Mine spørgsmål“ i spilindstillingerne.
+584|Tilføj et par
+585|Slet dette par?
+586|Det fjernes permanent fra denne enhed.
+587|Rediger par
+588|Nyt par
+589|Spørgsmål A
+590|Hvilket land vil du gerne besøge?
+591|Spørgsmål B, næsten det samme
+592|Hvilket land vil du gerne bo i?
+593|Svartype
+594|Niveau
+595|Tip: begge spørgsmål skal kræve samme slags svar (to varigheder, to lande…).
+596|Gem
+597|Statistik
+598|Nye spil registreres ikke.
+599|afsluttede spil
+600|spillere

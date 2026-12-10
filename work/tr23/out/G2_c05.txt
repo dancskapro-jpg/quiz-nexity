@@ -1,0 +1,404 @@
+@nb
+401|{title}: gratis samling akkurat nå. De andre er med i «Lås opp alt».
+402|Hver samling er gratis i sin sesong (neste: {title}, om {n} dag) og med hele året i «Lås opp alt».
+403|Hver samling er gratis i sin sesong (neste: {title}, om {n} dager) og med hele året i «Lås opp alt».
+404|Hver samling er gratis i sin sesong og med hele året i «Lås opp alt».
+405|ganske lette
+406|ganske subtile
+407|middels vanskelige
+408|Ny gruppe: {level} spørsmål til å begynne med. Nivået justeres etter hvert spill.
+409|Foretrukket: {level} spørsmål.
+410|Vanskelighetsgraden er satt manuelt: tilpasningen av spørsmål er satt på pause.
+411|{n} spill spilt av denne gruppen. {diff}
+412|{n} spill spilt av denne gruppen. {diff}
+413| og
+414|Nøytral
+415|Utenfor temaet
+416|På temaet
+417|Avslør alt
+418|Dommen …
+419|Avslør
+420|Gruppen anklaget
+421|Anklaget
+422|Ingen
+423|Gruppen erklærte: ingen inntrenger.
+424|Ingen spiller fikk nok stemmer.
+425|Avslør rollene
+426|Hvem var hvem
+427|runde {n}
+428|motstandernes side
+429|flertallets side
+430|«{said}»
+431|Avslør spørsmålene
+432|Speilrunde
+433|Flertallet
+434|Alternativt spørsmål (ingen hadde det)
+435|{names} hadde ikke noe spørsmål.
+436|{names} hadde ikke noe spørsmål.
+437|{names} hadde flertallets spørsmål … men spilte for inntrengerne.
+438|{names} hadde flertallets spørsmål … men spilte for inntrengerne.
+439|Se dommen
+440|Flertallet vinner
+441|Delvis seier
+442|Flertallet taper
+443|Resultat
+444|Del resultatet
+445|{name} klarte Narrens nummer!
+446|{name} vinner Hevnen sin (+1).
+447|{name} bommer på Hevnen sin.
+448|{name}, Forræderen, sådde tvil (+{n}).
+449|{name}, Forræderen, slapp gjennom nettet (+{n}).
+450|{name}, Marionetten, sa det tvungne svaret uten å bli anklaget (+3).
+451|Pasient null: <strong>{name}</strong>
+452|smittet etter runde {n}: <strong>{name}</strong>
+453|{name} var Ordføreren: stemmen talte dobbelt.
+454|−1 liv
+455|Ute
+456|Slik ble stemmene talt
+457|Kveldens oppsummering
+458|Se vinneren
+459|Neste spill
+460|Spill igjen
+461|Avslutt økten
+462|Endre reglene
+463|Hjem
+464|Avslutte økten?
+465|Rangeringen gjøres etter nåværende liv.
+466|Stopp
+467|Opptelling
+468|Kan ikke lage bildet på denne enheten.
+469|Del kvelden
+470|Vis navn
+471|Bare hvis alle er enige.
+472|Stående bilde til deling
+473|Trykk lenge på bildet for å lagre eller sende det. Ingen bilder eller lyd tas opp.
+474|Kveldens oppsummering
+475|Del
+476|Ingen spill ennå i kveld
+477|Oppsummeringen fylles ut etter hvert som spillene er ferdige.
+478|spill
+479|riktige anklager (hemmelig avstemning)
+480|riktige anklager
+481|Trofeer
+482|Titler
+483|Rangering
+484|{n} spill
+485|{n} spill
+486|{n} poeng
+487|Kvelden startet kl. {time}. En ny kveld starter etter 8 timer uten spill.
+488|Start en ny kveld
+489|Ny kveld?
+490|Oppsummeringen starter på nytt. Totalstatistikken beholdes.
+491|Start på nytt
+492|Overlevelsesøkt
+493|{n} spill spilt. Hvert spill er fortsatt en egen runde.
+494|{n} spill spilt. Hvert spill er fortsatt en egen runde.
+495|Tilskuer
+496|Tilskuere lytter og kommenterer, men får ikke lenger kort og stemmer ikke.
+497|Økten er over
+498|Delt seier
+499|Siste overlevende
+500|Ved likhet: gjenværende liv, så færrest anklager, så poeng.
+@fi
+401|{title}: kokoelma on nyt ilmainen. Muut sisältyvät ”Avaa kaikki” -pakettiin.
+402|Jokainen kokoelma on ilmainen kautensa aikana (seuraava: {title}, {n} päivän päästä) ja sisältyy ympäri vuoden ”Avaa kaikki” -pakettiin.
+403|Jokainen kokoelma on ilmainen kautensa aikana (seuraava: {title}, {n} päivän päästä) ja sisältyy ympäri vuoden ”Avaa kaikki” -pakettiin.
+404|Jokainen kokoelma on ilmainen kautensa aikana ja sisältyy ympäri vuoden ”Avaa kaikki” -pakettiin.
+405|melko helppoja
+406|melko hienovaraisia
+407|keskivaikeita
+408|Uusi ryhmä: aluksi {level} kysymyksiä. Taso mukautuu jokaisen pelin jälkeen.
+409|Suosituimmat: {level} kysymykset.
+410|Vaikeustaso on asetettu käsin: kysymysten mukautus on tauolla.
+411|Tämä ryhmä on pelannut {n} pelin. {diff}
+412|Tämä ryhmä on pelannut {n} peliä. {diff}
+413| ja
+414|Neutraali
+415|Aiheen ohi
+416|Aiheessa
+417|Paljasta kaikki
+418|Tuomio…
+419|Paljasta
+420|Ryhmä syytti
+421|Syytetty
+422|Ei kukaan
+423|Ryhmä julisti: ei tunkeilijaa.
+424|Kukaan pelaaja ei saanut tarpeeksi ääniä.
+425|Paljasta roolit
+426|Kuka oli kuka
+427|kierros {n}
+428|vastapuoli
+429|enemmistön puoli
+430|”{said}”
+431|Paljasta kysymykset
+432|Peilikierros
+433|Enemmistö
+434|Vaihtoehtoinen kysymys (kenelläkään ei ollut sitä)
+435|Pelaajalla {names} ei ollut kysymystä.
+436|Pelaajilla {names} ei ollut kysymystä.
+437|{names} sai enemmistön kysymyksen… mutta pelasi tunkeilijoiden puolella.
+438|{names} saivat enemmistön kysymyksen… mutta pelasivat tunkeilijoiden puolella.
+439|Näytä tuomio
+440|Enemmistö voittaa
+441|Osittainen voitto
+442|Enemmistö häviää
+443|Tulos
+444|Jaa tulos
+445|{name} onnistui Narrin tempussa!
+446|{name} voittaa Kostonsa (+1).
+447|{name} epäonnistuu Kostossaan.
+448|{name}, Petturi, kylvi epäilystä (+{n}).
+449|{name}, Petturi, livahti verkon läpi (+{n}).
+450|{name}, Marionetti, sanoi pakotetun vastauksensa joutumatta syytetyksi (+3).
+451|Potilas nolla: <strong>{name}</strong>
+452|tartunta kierroksen {n} jälkeen: <strong>{name}</strong>
+453|{name} oli Pormestari: hänen äänensä laskettiin kahdesti.
+454|−1 elämä
+455|Pudonnut
+456|Miten äänet laskettiin
+457|Illan yhteenveto
+458|Näytä voittaja
+459|Seuraava peli
+460|Pelaa uudelleen
+461|Lopeta sarja
+462|Vaihda sääntöjä
+463|Alkuun
+464|Lopetetaanko sarja?
+465|Sijoitus määräytyy nykyisten elämien mukaan.
+466|Lopeta
+467|Ääntenlasku
+468|Kuvaa ei voi luoda tällä laitteella.
+469|Jaa ilta
+470|Näytä nimet
+471|Vain jos kaikki suostuvat.
+472|Pystykuva jaettavaksi
+473|Paina kuvaa pitkään tallentaaksesi tai lähettääksesi sen. Kuvaa tai ääntä ei tallenneta.
+474|Illan yhteenveto
+475|Jaa
+476|Ei vielä pelejä tänä iltana
+477|Yhteenveto täyttyy sitä mukaa kuin pelejä päättyy.
+478|peliä
+479|osuneet syytökset (salainen äänestys)
+480|osuneet syytökset
+481|Pokaalit
+482|Tittelit
+483|Sijoitus
+484|{n} peli
+485|{n} peliä
+486|{n} p
+487|Ilta alkoi klo {time}. Uusi ilta alkaa 8 tunnin pelitauon jälkeen.
+488|Aloita uusi ilta
+489|Uusi ilta?
+490|Yhteenveto alkaa alusta. Kokonaistilastot säilyvät.
+491|Aloita alusta
+492|Selviytymissarja
+493|{n} peli pelattu. Jokainen peli on edelleen erillinen kierros.
+494|{n} peliä pelattu. Jokainen peli on edelleen erillinen kierros.
+495|Katsoja
+496|Katsojat kuuntelevat ja kommentoivat, mutta eivät enää saa korttia eivätkä äänestä.
+497|Sarja päättyi
+498|Jaettu voitto
+499|Viimeinen selviytyjä
+500|Tasapelissä: jäljellä olevat elämät, sitten vähiten syytöksiä, sitten pisteet.
+@hu
+401|{title}: most ingyenes kollekció. A többi a „Minden feloldása” része.
+402|Minden kollekció ingyenes a saját szezonjában (következő: {title}, {n} nap múlva), és egész évben része a „Minden feloldása” csomagnak.
+403|Minden kollekció ingyenes a saját szezonjában (következő: {title}, {n} nap múlva), és egész évben része a „Minden feloldása” csomagnak.
+404|Minden kollekció ingyenes a saját szezonjában, és egész évben része a „Minden feloldása” csomagnak.
+405|elég könnyű
+406|elég finom
+407|közepesen nehéz
+408|Új csoport: kezdetnek {level} kérdések. A szint minden játék után igazodik.
+409|Előnyben: {level} kérdések.
+410|A nehézség kézzel van beállítva: a kérdések igazítása szünetel.
+411|Ez a csoport {n} játékot játszott. {diff}
+412|Ez a csoport {n} játékot játszott. {diff}
+413| és
+414|Semleges
+415|Témán kívül
+416|Témában
+417|Mindent felfed
+418|Az ítélet…
+419|Felfedés
+420|A csoport megvádolta
+421|Vádolt
+422|Senki
+423|A csoport kijelentette: nincs betolakodó.
+424|Egyik játékos sem kapott elég szavazatot.
+425|Szerepek felfedése
+426|Ki kicsoda volt
+427|{n}. kör
+428|ellenfelek oldala
+429|többség oldala
+430|„{said}”
+431|Kérdések felfedése
+432|Tükörkör
+433|A többség
+434|Alternatív kérdés (senkinél sem volt)
+435|{names} nem kapott kérdést.
+436|{names} nem kaptak kérdést.
+437|{names} a többség kérdését kapta… mégis a betolakodóknak játszott.
+438|{names} a többség kérdését kapták… mégis a betolakodóknak játszottak.
+439|Az ítélet megtekintése
+440|A többség nyer
+441|Részleges győzelem
+442|A többség veszít
+443|Eredmény
+444|Eredmény megosztása
+445|{name} bemutatta a Bolond mutatványát!
+446|{name} megnyeri a Visszavágót (+1).
+447|{name} elrontja a Visszavágót.
+448|{name}, az Áruló, kételyt keltett (+{n}).
+449|{name}, az Áruló, kicsúszott a háló alól (+{n}).
+450|{name}, a Báb, elmondta a kötelező válaszát, és senki sem vádolta meg (+3).
+451|Nulladik páciens: <strong>{name}</strong>
+452|megfertőződött a(z) {n}. kör után: <strong>{name}</strong>
+453|{name} volt a Polgármester: a szavazata duplán számított.
+454|−1 élet
+455|Kiesett
+456|Így számoltuk a szavazatokat
+457|Az este összefoglalója
+458|A győztes megtekintése
+459|Következő játék
+460|Új játék
+461|Sorozat befejezése
+462|Szabályok módosítása
+463|Kezdőlap
+464|Befejezed a sorozatot?
+465|A rangsor a jelenlegi életek alapján készül.
+466|Leállítás
+467|Szavazatszámlálás
+468|Ezen az eszközön nem készíthető kép.
+469|Az este megosztása
+470|Nevek mutatása
+471|Csak ha mindenki beleegyezik.
+472|Függőleges megosztható kép
+473|Tartsd lenyomva a képet a mentéshez vagy küldéshez. Nem készül fénykép vagy hangfelvétel.
+474|Az este összefoglalója
+475|Megosztás
+476|Ma este még nem volt játék
+477|Az összefoglaló a befejezett játékokkal telik meg.
+478|játék
+479|helyes vádak (titkos szavazás)
+480|helyes vádak
+481|Trófeák
+482|Címek
+483|Rangsor
+484|{n} játék
+485|{n} játék
+486|{n} pont
+487|Az este {time}-kor kezdődött. Új este kezdődik 8 óra játék nélküli szünet után.
+488|Új este indítása
+489|Új este?
+490|Az összefoglaló elölről kezdődik. Az összesített statisztika megmarad.
+491|Újrakezdés
+492|Túlélés-sorozat
+493|{n} játék lejátszva. Minden játék továbbra is külön forduló.
+494|{n} játék lejátszva. Minden játék továbbra is külön forduló.
+495|Néző
+496|A nézők hallgatnak és kommentálnak, de már nem kapnak kártyát és nem szavaznak.
+497|A sorozat vége
+498|Közös győzelem
+499|Utolsó túlélő
+500|Holtverseny esetén: megmaradt életek, aztán a legkevesebb vád, aztán a pontok.
+@el
+401|{title}: δωρεάν συλλογή αυτή τη στιγμή. Οι άλλες περιλαμβάνονται στο «Ξεκλείδωμα όλων».
+402|Κάθε συλλογή είναι δωρεάν στην εποχή της (επόμενη: {title}, σε {n} ημέρα) και περιλαμβάνεται όλο τον χρόνο στο «Ξεκλείδωμα όλων».
+403|Κάθε συλλογή είναι δωρεάν στην εποχή της (επόμενη: {title}, σε {n} ημέρες) και περιλαμβάνεται όλο τον χρόνο στο «Ξεκλείδωμα όλων».
+404|Κάθε συλλογή είναι δωρεάν στην εποχή της και περιλαμβάνεται όλο τον χρόνο στο «Ξεκλείδωμα όλων».
+405|αρκετά εύκολες
+406|αρκετά λεπτές
+407|μέτριας δυσκολίας
+408|Νέα παρέα: για αρχή, ερωτήσεις {level}. Το επίπεδο θα προσαρμόζεται μετά από κάθε παιχνίδι.
+409|Προτιμώνται ερωτήσεις {level}.
+410|Η δυσκολία ορίστηκε χειροκίνητα: η προσαρμογή των ερωτήσεων είναι σε παύση.
+411|{n} παιχνίδι από αυτή την παρέα. {diff}
+412|{n} παιχνίδια από αυτή την παρέα. {diff}
+413| και
+414|Ουδέτερο
+415|Εκτός θέματος
+416|Εντός θέματος
+417|Αποκάλυψη όλων
+418|Η ετυμηγορία…
+419|Αποκάλυψη
+420|Η ομάδα κατηγόρησε
+421|Κατηγορούμενος
+422|Κανένας
+423|Η ομάδα δήλωσε: κανένας παρείσακτος.
+424|Κανένας παίκτης δεν πήρε αρκετές ψήφους.
+425|Αποκάλυψη ρόλων
+426|Ποιος ήταν ποιος
+427|γύρος {n}
+428|πλευρά αντιπάλων
+429|πλευρά πλειοψηφίας
+430|«{said}»
+431|Αποκάλυψη ερωτήσεων
+432|Γύρος καθρέφτης
+433|Η πλειοψηφία
+434|Εναλλακτική ερώτηση (δεν την είχε κανείς)
+435|Ο/Η {names} δεν είχε ερώτηση.
+436|Οι {names} δεν είχαν ερώτηση.
+437|Ο/Η {names} είχε την ερώτηση της πλειοψηφίας… αλλά έπαιζε για τους παρείσακτους.
+438|Οι {names} είχαν την ερώτηση της πλειοψηφίας… αλλά έπαιζαν για τους παρείσακτους.
+439|Δες την ετυμηγορία
+440|Κερδίζει η πλειοψηφία
+441|Μερική νίκη
+442|Χάνει η πλειοψηφία
+443|Αποτέλεσμα
+444|Μοιράσου το αποτέλεσμα
+445|Ο/Η {name} πέτυχε το νούμερο του Γελωτοποιού!
+446|Ο/Η {name} κερδίζει την Εκδίκηση (+1).
+447|Ο/Η {name} αποτυγχάνει στην Εκδίκηση.
+448|Ο/Η {name}, ο Προδότης, έσπειρε αμφιβολίες (+{n}).
+449|Ο/Η {name}, ο Προδότης, ξέφυγε από τα δίχτυα (+{n}).
+450|Ο/Η {name}, η Μαριονέτα, είπε την υποχρεωτική απάντηση χωρίς να κατηγορηθεί (+3).
+451|Ασθενής μηδέν: <strong>{name}</strong>
+452|μολύνθηκε μετά τον γύρο {n}: <strong>{name}</strong>
+453|Ο/Η {name} ήταν ο Δήμαρχος: η ψήφος του μέτρησε διπλά.
+454|−1 ζωή
+455|Αποκλείστηκε
+456|Πώς μετρήθηκαν οι ψήφοι
+457|Σύνοψη της βραδιάς
+458|Δες τον νικητή
+459|Επόμενο παιχνίδι
+460|Ξαναπαίξε
+461|Τέλος σειράς
+462|Αλλαγή κανόνων
+463|Αρχική
+464|Τέλος της σειράς;
+465|Η κατάταξη θα γίνει με βάση τις τρέχουσες ζωές.
+466|Διακοπή
+467|Καταμέτρηση
+468|Δεν είναι δυνατή η δημιουργία της εικόνας σε αυτή τη συσκευή.
+469|Μοιράσου τη βραδιά
+470|Εμφάνιση ονομάτων
+471|Μόνο αν συμφωνούν όλοι.
+472|Κάθετη εικόνα για κοινοποίηση
+473|Πάτα παρατεταμένα την εικόνα για να την αποθηκεύσεις ή να τη στείλεις. Δεν καταγράφεται φωτογραφία ή ήχος.
+474|Σύνοψη της βραδιάς
+475|Κοινοποίηση
+476|Κανένα παιχνίδι ακόμα απόψε
+477|Η σύνοψη γεμίζει όσο τελειώνουν τα παιχνίδια.
+478|παιχνίδια
+479|σωστές κατηγορίες (μυστική ψηφοφορία)
+480|σωστές κατηγορίες
+481|Τρόπαια
+482|Τίτλοι
+483|Κατάταξη
+484|{n} παιχνίδι
+485|{n} παιχνίδια
+486|{n} πόντοι
+487|Η βραδιά ξεκίνησε στις {time}. Νέα βραδιά ξεκινά μετά από 8 ώρες χωρίς παιχνίδι.
+488|Ξεκίνα νέα βραδιά
+489|Νέα βραδιά;
+490|Η σύνοψη ξεκινά από το μηδέν. Τα συνολικά στατιστικά διατηρούνται.
+491|Από την αρχή
+492|Σειρά Επιβίωσης
+493|{n} παιχνίδι παίχτηκε. Κάθε παιχνίδι παραμένει ξεχωριστός γύρος.
+494|{n} παιχνίδια παίχτηκαν. Κάθε παιχνίδι παραμένει ξεχωριστός γύρος.
+495|Θεατής
+496|Οι θεατές ακούν και σχολιάζουν, αλλά δεν παίρνουν πια κάρτα ούτε ψηφίζουν.
+497|Τέλος σειράς
+498|Κοινή νίκη
+499|Τελευταίος επιζών
+500|Ισοβαθμία: ζωές που απομένουν, μετά λιγότερες κατηγορίες, μετά πόντοι.

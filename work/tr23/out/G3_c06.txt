@@ -1,0 +1,404 @@
+@bg
+501|Паспорти
+502|Създавай и обновявай паспорти
+503|Един паспорт на име, обновяван в края на всяка игра. Без профил: остава на този телефон.
+504|Изключено: не се създават нови паспорти, а съществуващите спират да се променят. Общата статистика и историята продължават.
+505|Няма паспорти
+506|Завършете игра: всеки играч ще получи свой.
+507|Включи паспортите, за да се създадат в следващата игра.
+508|{n} победа
+509|{n} победи
+510|Изтрий паспорта на {name}
+511|Изтрий всички паспорти
+512|Изтриването на паспорт изтрива статистиката на това име от телефона. Историята на игрите се запазва. Изтрит паспорт се създава отново, ако името играе пак (освен ако паспортите са изключени).
+513|Частен режим включен
+514|Новите игри не обновяват паспортите.
+515|Да се изтрие ли паспортът на {name}?
+516|Статистиката му ще бъде изтрита от този телефон. Историята на игрите се запазва.
+517|Изтрий
+518|Паспортът е изтрит.
+519|Да се изтрият ли всички паспорти?
+520|{n} паспорт ще бъде изтрит от този телефон. Историята на игрите се запазва.
+521|{n} паспорта ще бъдат изтрити от този телефон. Историята на игрите се запазва.
+522|Изтрий всички
+523|Всички паспорти са изтрити.
+524|Паспорт
+525|Паспорт HORS SUJET
+526|Първа игра: {date}
+527|Смени аватара
+528|игра
+529|победа · {pct}%
+530|победи · {pct}%
+531|точки
+532|най-добра серия
+533|заподозрян, без да бъде хванат
+534|верни тайни гласове
+535|Титли
+536|Любими роли
+537|Още няма изиграна специална роля.
+538|Колекция от роли · {got}/{total}
+539|Последна игра: {date}.
+540|Номерът на Шута успя {n} пъти.
+541|Спечелени реванши: {n}.
+542|Изтрий този паспорт
+543|Аватар на {name}
+544|Статистиката му ще бъде изтрита от това устройство. Историята на игрите се запазва.
+545|Този език не може да се зареди в момента.
+546|{n} двойка
+547|Отключено
+548|Отключи
+549|Магазин
+550|Тестова версия
+551|Покупките в приложението (App Store, Google Play) не са свързани в тази уеб версия. „Отключи“ отваря съдържанието на това устройство безплатно, за да го пробваш. Показаните цени са ориентировъчни.
+552|Винаги безплатно
+553|Отключи всичко
+554|Безплатни през сезона си, включени през цялата година в „Отключи всичко“. Без отделна покупка.
+555|{n} двойка · безплатно {window}
+556|{n} двойки · безплатно {window}
+557|Безплатно
+558|Отключено
+559|Извън сезона
+560|Опции
+561|„Без реклами“: тази версия не съдържа никакви реклами. Продуктът е предвиден за мобилното приложение.
+562|Възстанови покупките
+563|Да се отключи ли „{title}“?
+564|Тестова версия: без плащане. Съдържанието се отключва само на това устройство.
+565|Отключи безплатно
+566|{title} е отключено.
+567|{n} елемент е отключен на това устройство.
+568|{n} елемента са отключени на това устройство.
+569|Няма покупки за възстановяване на това устройство.
+570|Моите въпроси
+571|Твоите собствени двойки
+572|Напиши свои въпроси с вашите шеги и препратки. Смесват се с официалните пакети.
+573|Съдържанието „Моите въпроси“ се отключва в магазина.
+574|{n} активна
+575|{n} активни
+576|Последни
+577|Подреди
+578|Още няма двойки
+579|Пример: „Колко време ти трябва, за да се приготвиш?“ / „Колко време ти трябва до работа?“
+580|ниво {n}
+581|Активна
+582|Неактивна
+583|За да играеш с тях, отметни пакета „Моите въпроси“ в опциите на играта.
+584|Добави двойка
+585|Да се изтрие ли тази двойка?
+586|Ще бъде премахната завинаги от това устройство.
+587|Редактирай двойката
+588|Нова двойка
+589|Въпрос A
+590|Коя държава би искал да посетиш?
+591|Въпрос B, почти същият
+592|В коя държава би искал да живееш?
+593|Вид отговор
+594|Ниво
+595|Съвет: двата въпроса трябва да изискват един и същ вид отговор (две продължителности, две държави…).
+596|Запази
+597|Статистика
+598|Новите игри не се записват.
+599|завършени игри
+600|играчи
+@he
+501|דרכונים
+502|ליצור ולעדכן דרכונים
+503|דרכון אחד לכל שם, מתעדכן בסוף כל משחק. בלי חשבון: הוא נשאר בטלפון הזה.
+504|כבוי: לא נוצרים דרכונים חדשים, והקיימים מפסיקים להשתנות. הסטטיסטיקה הכללית וההיסטוריה ממשיכות.
+505|אין דרכונים
+506|סיימו משחק: כל שחקן יקבל את שלו.
+507|הפעילו את הדרכונים כדי ליצור אותם במשחק הבא.
+508|ניצחון {n}
+509|{n} ניצחונות
+510|למחוק את הדרכון של {name}
+511|למחוק את כל הדרכונים
+512|מחיקת דרכון מוחקת את הסטטיסטיקה של השם הזה בטלפון. היסטוריית המשחקים נשמרת. דרכון שנמחק ייווצר מחדש אם השם הזה ישחק שוב (אלא אם הדרכונים כבויים).
+513|מצב פרטי פעיל
+514|משחקים חדשים לא מעדכנים את הדרכונים.
+515|למחוק את הדרכון של {name}?
+516|הסטטיסטיקה שלו תימחק מהטלפון הזה. היסטוריית המשחקים נשמרת.
+517|מחיקה
+518|הדרכון נמחק.
+519|למחוק את כל הדרכונים?
+520|דרכון {n} יימחק מהטלפון הזה. היסטוריית המשחקים נשמרת.
+521|{n} דרכונים יימחקו מהטלפון הזה. היסטוריית המשחקים נשמרת.
+522|למחוק הכול
+523|כל הדרכונים נמחקו.
+524|דרכון
+525|דרכון HORS SUJET
+526|משחק ראשון: {date}
+527|לשנות אווטאר
+528|משחק
+529|ניצחון · {pct}%
+530|ניצחונות · {pct}%
+531|נקודות
+532|הרצף הטוב ביותר
+533|חשוד בלי להיתפס
+534|הצבעות סודיות נכונות
+535|תארים
+536|תפקידים אהובים
+537|עוד לא שוחק תפקיד מיוחד.
+538|אוסף תפקידים · {got}/{total}
+539|משחק אחרון: {date}.
+540|הליצן הצליח {n} פעמים.
+541|נקמות שנוצחו: {n}.
+542|למחוק את הדרכון הזה
+543|האווטאר של {name}
+544|הסטטיסטיקה שלו תימחק מהמכשיר הזה. היסטוריית המשחקים נשמרת.
+545|אי אפשר לטעון את השפה הזו כרגע.
+546|זוג {n}
+547|פתוח
+548|לפתוח
+549|חנות
+550|גרסת ניסיון
+551|רכישות בתוך האפליקציה (App Store,‏ Google Play) לא מחוברות בגרסת הרשת הזו. „לפתוח“ פותח את התוכן במכשיר הזה, בחינם, כדי שתוכלו לנסות. המחירים המוצגים הם מחירי ייחוס.
+552|תמיד בחינם
+553|לפתוח הכול
+554|חינם בעונה שלהם, כלולים כל השנה ב„לפתוח הכול“. בלי רכישה נפרדת.
+555|זוג {n} · חינם {window}
+556|{n} זוגות · חינם {window}
+557|חינם
+558|פתוח
+559|מחוץ לעונה
+560|אפשרויות
+561|„בלי פרסומות“: בגרסה הזו אין פרסומות בכלל. המוצר מתוכנן לאפליקציה בנייד.
+562|שחזור רכישות
+563|לפתוח את „{title}“?
+564|גרסת ניסיון: בלי תשלום. התוכן נפתח רק במכשיר הזה.
+565|פתיחה בחינם
+566|{title} נפתח.
+567|פריט {n} נפתח במכשיר הזה.
+568|{n} פריטים נפתחו במכשיר הזה.
+569|אין רכישות לשחזור במכשיר הזה.
+570|השאלות שלי
+571|הזוגות שלכם
+572|כתבו שאלות משלכם, עם הבדיחות וההקשרים שלכם. הן מתערבבות עם החבילות הרשמיות.
+573|את התוכן „השאלות שלי“ פותחים בחנות.
+574|{n} פעיל
+575|{n} פעילים
+576|אחרונים
+577|מיון
+578|עוד אין זוגות
+579|דוגמה: „כמה זמן לוקח לך להתארגן?“ / „כמה זמן לוקח לך להגיע לעבודה?“
+580|רמה {n}
+581|פעיל
+582|לא פעיל
+583|כדי לשחק איתם, סמנו את החבילה „השאלות שלי“ באפשרויות המשחק.
+584|להוסיף זוג
+585|למחוק את הזוג הזה?
+586|הוא יוסר לצמיתות מהמכשיר הזה.
+587|עריכת זוג
+588|זוג חדש
+589|שאלה A
+590|איזו מדינה היית רוצה לבקר?
+591|שאלה B, כמעט אותו דבר
+592|באיזו מדינה היית רוצה לגור?
+593|סוג תשובה
+594|רמה
+595|טיפ: שתי השאלות צריכות לבקש אותו סוג של תשובה (שני משכי זמן, שתי מדינות…).
+596|שמירה
+597|סטטיסטיקה
+598|משחקים חדשים לא נרשמים.
+599|משחקים שהסתיימו
+600|שחקנים
+@sq
+501|Pasaportat
+502|Krijo dhe përditëso pasaportat
+503|Një pasaportë për çdo emër, e përditësuar në fund të çdo loje. Pa llogari: mbetet në këtë telefon.
+504|Fikur: nuk krijohen pasaporta të reja dhe ato ekzistuese nuk ndryshojnë më. Statistikat e përgjithshme dhe historiku vazhdojnë.
+505|Asnjë pasaportë
+506|Mbaroni një lojë: çdo lojtar do të marrë të vetën.
+507|Aktivizo pasaportat për t’i krijuar në lojën e ardhshme.
+508|{n} fitore
+509|{n} fitore
+510|Fshi pasaportën e {name}
+511|Fshi të gjitha pasaportat
+512|Fshirja e një pasaporte fshin statistikat e atij emri në këtë telefon. Historiku i lojërave ruhet. Një pasaportë e fshirë krijohet sërish nëse ai emër luan përsëri (përveç nëse pasaportat janë fikur).
+513|Modaliteti privat aktiv
+514|Lojërat e reja nuk përditësojnë pasaportat.
+515|Të fshihet pasaporta e {name}?
+516|Statistikat e tij do të fshihen nga ky telefon. Historiku i lojërave ruhet.
+517|Fshi
+518|Pasaporta u fshi.
+519|Të fshihen të gjitha pasaportat?
+520|{n} pasaportë do të fshihet nga ky telefon. Historiku i lojërave ruhet.
+521|{n} pasaporta do të fshihen nga ky telefon. Historiku i lojërave ruhet.
+522|Fshi të gjitha
+523|Të gjitha pasaportat u fshinë.
+524|Pasaporta
+525|Pasaporta HORS SUJET
+526|Loja e parë: {date}
+527|Ndrysho avatarin
+528|lojë
+529|fitore · {pct}%
+530|fitore · {pct}%
+531|pikë
+532|seria më e mirë
+533|i dyshuar pa u kapur
+534|vota sekrete të sakta
+535|Titujt
+536|Rolet e preferuara
+537|Ende asnjë rol i veçantë.
+538|Koleksioni i roleve · {got}/{total}
+539|Loja e fundit: {date}.
+540|Gazmori ia doli {n} herë.
+541|Hakmarrje të fituara: {n}.
+542|Fshi këtë pasaportë
+543|Avatari i {name}
+544|Statistikat e tij do të fshihen nga kjo pajisje. Historiku i lojërave ruhet.
+545|Kjo gjuhë nuk mund të ngarkohet tani.
+546|{n} çift
+547|E zhbllokuar
+548|Zhblloko
+549|Dyqan
+550|Version provë
+551|Blerjet brenda aplikacionit (App Store, Google Play) nuk janë të lidhura në këtë version web. „Zhblloko“ hap përmbajtjen në këtë pajisje, falas, që ta provosh. Çmimet e shfaqura janë orientuese.
+552|Gjithmonë falas
+553|Zhblloko gjithçka
+554|Falas gjatë sezonit të tyre, të përfshira gjithë vitin te „Zhblloko gjithçka“. Pa blerje të veçantë.
+555|{n} çift · falas {window}
+556|{n} çifte · falas {window}
+557|Falas
+558|E zhbllokuar
+559|Jashtë sezonit
+560|Opsione
+561|„Pa reklama“: ky version nuk ka asnjë reklamë. Ky produkt është parashikuar për aplikacionin celular.
+562|Rikthe blerjet
+563|Të zhbllokohet „{title}“?
+564|Version provë: pa pagesë. Përmbajtja zhbllokohet vetëm në këtë pajisje.
+565|Zhblloko falas
+566|{title} u zhbllokua.
+567|{n} element u zhbllokua në këtë pajisje.
+568|{n} elemente u zhbllokuan në këtë pajisje.
+569|S’ka blerje për t’u rikthyer në këtë pajisje.
+570|Pyetjet e mia
+571|Çiftet e tua
+572|Shkruaj pyetjet e tua, me shakatë dhe referencat tuaja. Përzihen me paketat zyrtare.
+573|Përmbajtja „Pyetjet e mia“ zhbllokohet në dyqan.
+574|{n} aktiv
+575|{n} aktive
+576|Të fundit
+577|Rendit
+578|Ende asnjë çift
+579|Shembull: „Sa kohë të duhet për t’u bërë gati?“ / „Sa kohë të duhet për të shkuar në punë?“
+580|niveli {n}
+581|Aktiv
+582|Joaktiv
+583|Për të luajtur me to, shëno paketën „Pyetjet e mia“ te opsionet e lojës.
+584|Shto një çift
+585|Të fshihet ky çift?
+586|Do të hiqet përgjithmonë nga kjo pajisje.
+587|Ndrysho çiftin
+588|Çift i ri
+589|Pyetja A
+590|Cilin vend do të doje të vizitoje?
+591|Pyetja B, pothuajse e njëjtë
+592|Në cilin vend do të doje të jetoje?
+593|Lloji i përgjigjes
+594|Niveli
+595|Këshillë: të dyja pyetjet duhet të kërkojnë të njëjtin lloj përgjigjeje (dy kohëzgjatje, dy vende…).
+596|Ruaj
+597|Statistikat
+598|Lojërat e reja nuk regjistrohen.
+599|lojëra të mbaruara
+600|lojtarë
+@bs
+501|Pasoši
+502|Kreiraj i ažuriraj pasoše
+503|Jedan pasoš po imenu, ažurira se na kraju svake igre. Bez računa: ostaje na ovom telefonu.
+504|Isključeno: ne prave se novi pasoši, a postojeći se više ne mijenjaju. Ukupna statistika i historija se nastavljaju.
+505|Nema pasoša
+506|Završite igru: svaki igrač će dobiti svoj.
+507|Uključi pasoše da se naprave u sljedećoj igri.
+508|{n} pobjeda
+509|{n} pobjeda
+510|Obriši pasoš igrača {name}
+511|Obriši sve pasoše
+512|Brisanje pasoša briše statistiku tog imena s ovog telefona. Historija igara se čuva. Obrisani pasoš se ponovo pravi ako to ime opet igra (osim ako su pasoši isključeni).
+513|Privatni način uključen
+514|Nove igre ne ažuriraju pasoše.
+515|Obrisati pasoš igrača {name}?
+516|Njegova statistika bit će obrisana s ovog telefona. Historija igara se čuva.
+517|Obriši
+518|Pasoš obrisan.
+519|Obrisati sve pasoše?
+520|{n} pasoš bit će obrisan s ovog telefona. Historija igara se čuva.
+521|{n} pasoša bit će obrisano s ovog telefona. Historija igara se čuva.
+522|Obriši sve
+523|Svi pasoši su obrisani.
+524|Pasoš
+525|HORS SUJET pasoš
+526|Prva igra: {date}
+527|Promijeni avatar
+528|igra
+529|pobjeda · {pct}%
+530|pobjeda · {pct}%
+531|bodova
+532|najbolji niz
+533|osumnjičeni, a da nije uhvaćen
+534|tačni tajni glasovi
+535|Titule
+536|Omiljene uloge
+537|Još nije igrana nijedna posebna uloga.
+538|Kolekcija uloga · {got}/{total}
+539|Posljednja igra: {date}.
+540|Dvorska luda uspjela {n} puta.
+541|Dobijene osvete: {n}.
+542|Obriši ovaj pasoš
+543|Avatar igrača {name}
+544|Njegova statistika bit će obrisana s ovog uređaja. Historija igara se čuva.
+545|Ovaj jezik se trenutno ne može učitati.
+546|{n} par
+547|Otključano
+548|Otključaj
+549|Prodavnica
+550|Probna verzija
+551|Kupovine u aplikaciji (App Store, Google Play) nisu povezane u ovoj web verziji. „Otključaj“ otvara sadržaj na ovom uređaju, besplatno, da ga možeš isprobati. Prikazane cijene su okvirne.
+552|Uvijek besplatno
+553|Otključaj sve
+554|Besplatne tokom svoje sezone, uključene cijele godine u „Otključaj sve“. Bez posebne kupovine.
+555|{n} par · besplatno {window}
+556|{n} parova · besplatno {window}
+557|Besplatno
+558|Otključano
+559|Van sezone
+560|Opcije
+561|„Bez reklama“: ova verzija nema nikakvih reklama. Ovaj proizvod je predviđen za mobilnu aplikaciju.
+562|Vrati kupovine
+563|Otključati „{title}“?
+564|Probna verzija: bez plaćanja. Sadržaj se otključava samo na ovom uređaju.
+565|Otključaj besplatno
+566|{title} otključano.
+567|{n} stavka otključana na ovom uređaju.
+568|{n} stavki otključano na ovom uređaju.
+569|Nema kupovina za vraćanje na ovom uređaju.
+570|Moja pitanja
+571|Tvoji vlastiti parovi
+572|Napiši svoja pitanja, s vašim šalama i referencama. Miješaju se sa zvaničnim paketima.
+573|Sadržaj „Moja pitanja“ otključava se u prodavnici.
+574|{n} aktivan
+575|{n} aktivnih
+576|Nedavno
+577|Sortiraj
+578|Još nema parova
+579|Primjer: „Koliko ti treba da se spremiš?“ / „Koliko ti treba do posla?“
+580|nivo {n}
+581|Aktivan
+582|Neaktivan
+583|Da igraš s njima, označi paket „Moja pitanja“ u opcijama igre.
+584|Dodaj par
+585|Obrisati ovaj par?
+586|Bit će trajno uklonjen s ovog uređaja.
+587|Uredi par
+588|Novi par
+589|Pitanje A
+590|Koju zemlju bi volio posjetiti?
+591|Pitanje B, skoro isto
+592|U kojoj zemlji bi volio živjeti?
+593|Vrsta odgovora
+594|Nivo
+595|Savjet: oba pitanja trebaju tražiti istu vrstu odgovora (dva trajanja, dvije zemlje…).
+596|Sačuvaj
+597|Statistika
+598|Nove igre se ne bilježe.
+599|završene igre
+600|igrača

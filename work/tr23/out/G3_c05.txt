@@ -1,0 +1,404 @@
+@bg
+401|{title}: безплатна колекция в момента. Другите са включени в „Отключи всичко“.
+402|Всяка колекция е безплатна през своя сезон (следваща: {title}, след {n} ден) и е включена през цялата година в „Отключи всичко“.
+403|Всяка колекция е безплатна през своя сезон (следваща: {title}, след {n} дни) и е включена през цялата година в „Отключи всичко“.
+404|Всяка колекция е безплатна през своя сезон и е включена през цялата година в „Отключи всичко“.
+405|доста лесни
+406|доста фини
+407|средно трудни
+408|Нова група: за начало {level} въпроси. Нивото ще се нагажда след всяка игра.
+409|Предпочитат се {level} въпроси.
+410|Трудността е зададена ръчно: нагаждането на въпросите е на пауза.
+411|{n} изиграна игра от тази група. {diff}
+412|{n} изиграни игри от тази група. {diff}
+413| и
+414|Неутрален
+415|Извън темата
+416|В темата
+417|Разкрий всичко
+418|Присъдата…
+419|Разкрий
+420|Групата обвини
+421|Обвинен
+422|Никой
+423|Групата обяви: няма натрапник.
+424|Никой играч не получи достатъчно гласове.
+425|Разкрий ролите
+426|Кой кой беше
+427|рунд {n}
+428|страната на противниците
+429|страната на мнозинството
+430|„{said}“
+431|Разкрий въпросите
+432|Огледален рунд
+433|Мнозинството
+434|Алтернативен въпрос (никой не го имаше)
+435|{names} нямаше въпрос.
+436|{names} нямаха въпрос.
+437|{names} имаше въпроса на мнозинството… но играеше за натрапниците.
+438|{names} имаха въпроса на мнозинството… но играеха за натрапниците.
+439|Виж присъдата
+440|Мнозинството печели
+441|Частична победа
+442|Мнозинството губи
+443|Резултат
+444|Сподели резултата
+445|{name} успя с номера на Шута!
+446|{name} печели своя Реванш (+1).
+447|{name} пропуска своя Реванш.
+448|{name}, Предателят, посея съмнение (+{n}).
+449|{name}, Предателят, се измъкна през мрежата (+{n}).
+450|{name}, Марионетката, каза задължителния си отговор, без да бъде обвинен (+3).
+451|Нулев пациент: <strong>{name}</strong>
+452|заразен след рунд {n}: <strong>{name}</strong>
+453|{name} беше Кметът: гласът му се брои двойно.
+454|−1 живот
+455|Отпаднал
+456|Как бяха преброени гласовете
+457|Обобщение на вечерта
+458|Виж победителя
+459|Следваща игра
+460|Играй пак
+461|Край на поредицата
+462|Промени правилата
+463|Начало
+464|Да приключи ли поредицата?
+465|Класирането ще е според текущите животи.
+466|Спри
+467|Преброяване
+468|Изображението не може да се създаде на това устройство.
+469|Сподели вечерта
+470|Покажи имената
+471|Само ако всички са съгласни.
+472|Вертикално изображение за споделяне
+473|Задръж върху изображението, за да го запазиш или изпратиш. Не се записва снимка или звук.
+474|Обобщение на вечерта
+475|Сподели
+476|Още няма игри тази вечер
+477|Обобщението се попълва, докато игрите приключват.
+478|игри
+479|верни обвинения (тайно гласуване)
+480|верни обвинения
+481|Трофеи
+482|Титли
+483|Класиране
+484|{n} игра
+485|{n} игри
+486|{n} т.
+487|Вечерта започна в {time}. Нова вечер започва след 8 часа без игра.
+488|Започни нова вечер
+489|Нова вечер?
+490|Обобщението започва отначало. Общата статистика се запазва.
+491|Отначало
+492|Поредица „Оцеляване“
+493|{n} изиграна игра. Всяка игра остава отделен рунд.
+494|{n} изиграни игри. Всяка игра остава отделен рунд.
+495|Зрител
+496|Зрителите слушат и коментират, но вече не получават карта и не гласуват.
+497|Край на поредицата
+498|Обща победа
+499|Последен оцелял
+500|При равенство: оставащи животи, после най-малко обвинения, после точки.
+@he
+401|{title}: אוסף חינמי עכשיו. האחרים כלולים ב„לפתוח הכול“.
+402|כל אוסף חינמי בעונה שלו (הבא: {title}, בעוד יום {n}) וכלול כל השנה ב„לפתוח הכול“.
+403|כל אוסף חינמי בעונה שלו (הבא: {title}, בעוד {n} ימים) וכלול כל השנה ב„לפתוח הכול“.
+404|כל אוסף חינמי בעונה שלו וכלול כל השנה ב„לפתוח הכול“.
+405|די קלות
+406|די עדינות
+407|ברמת קושי בינונית
+408|קבוצה חדשה: בהתחלה שאלות {level}. הרמה תותאם אחרי כל משחק.
+409|עדיפות לשאלות {level}.
+410|רמת הקושי נקבעה ידנית: התאמת השאלות מושהית.
+411|משחק {n} שוחק בקבוצה הזו. {diff}
+412|{n} משחקים שוחקו בקבוצה הזו. {diff}
+413| ו
+414|ניטרלי
+415|מחוץ לנושא
+416|בנושא
+417|לחשוף הכול
+418|פסק הדין…
+419|לחשוף
+420|הקבוצה האשימה
+421|מואשם
+422|אף אחד
+423|הקבוצה הכריזה: אין פולש.
+424|אף שחקן לא קיבל מספיק קולות.
+425|לחשוף את התפקידים
+426|מי היה מי
+427|סיבוב {n}
+428|צד היריבים
+429|צד הרוב
+430|„{said}“
+431|לחשוף את השאלות
+432|סיבוב מראה
+433|הרוב
+434|שאלה חלופית (לאף אחד לא הייתה)
+435|ל־{names} לא הייתה שאלה.
+436|ל־{names} לא הייתה שאלה.
+437|ל־{names} הייתה שאלת הרוב… אבל הוא שיחק בשביל הפולשים.
+438|ל־{names} הייתה שאלת הרוב… אבל הם שיחקו בשביל הפולשים.
+439|לפסק הדין
+440|הרוב מנצח
+441|ניצחון חלקי
+442|הרוב מפסיד
+443|תוצאה
+444|לשתף את התוצאה
+445|{name} הצליח בתעלול של הליצן!
+446|{name} זוכה בנקמה שלו (‎+1).
+447|{name} מחמיץ את הנקמה שלו.
+448|{name}, הבוגד, זרע ספק (‎+{n}).
+449|{name}, הבוגד, חמק מבין האצבעות (‎+{n}).
+450|{name}, הבובה, אמר את התשובה הכפויה בלי שהאשימו אותו (‎+3).
+451|חולה אפס: <strong>{name}</strong>
+452|נדבק אחרי סיבוב {n}: <strong>{name}</strong>
+453|{name} היה ראש העיר: הקול שלו נספר פעמיים.
+454|‎−1 חיים
+455|הודח
+456|איך נספרו הקולות
+457|סיכום הערב
+458|לראות את המנצח
+459|משחק הבא
+460|לשחק שוב
+461|לסיים את הסדרה
+462|לשנות את החוקים
+463|בית
+464|לסיים את הסדרה?
+465|הדירוג ייקבע לפי החיים הנוכחיים.
+466|עצירה
+467|ספירת קולות
+468|אי אפשר ליצור את התמונה במכשיר הזה.
+469|לשתף את הערב
+470|להציג שמות
+471|רק אם כולם מסכימים.
+472|תמונה אנכית לשיתוף
+473|לחיצה ארוכה על התמונה כדי לשמור או לשלוח אותה. לא מוקלטים תמונה או קול.
+474|סיכום הערב
+475|שיתוף
+476|עוד אין משחקים הערב
+477|הסיכום מתמלא ככל שהמשחקים מסתיימים.
+478|משחקים
+479|האשמות נכונות (הצבעה סודית)
+480|האשמות נכונות
+481|גביעים
+482|תארים
+483|דירוג
+484|משחק {n}
+485|{n} משחקים
+486|{n} נק׳
+487|הערב התחיל ב־{time}. ערב חדש מתחיל אחרי 8 שעות בלי משחק.
+488|להתחיל ערב חדש
+489|ערב חדש?
+490|הסיכום מתחיל מאפס. הסטטיסטיקה הכללית נשמרת.
+491|להתחיל מחדש
+492|סדרת הישרדות
+493|שוחק משחק {n}. כל משחק נשאר סיבוב נפרד.
+494|שוחקו {n} משחקים. כל משחק נשאר סיבוב נפרד.
+495|צופה
+496|צופים מקשיבים ומגיבים, אבל כבר לא מקבלים קלף ולא מצביעים.
+497|סוף הסדרה
+498|ניצחון משותף
+499|השורד האחרון
+500|שוויון: חיים שנותרו, אחר כך הכי מעט האשמות, אחר כך נקודות.
+@sq
+401|{title}: koleksion falas tani. Të tjerat përfshihen te „Zhblloko gjithçka“.
+402|Çdo koleksion është falas gjatë sezonit të vet (tjetri: {title}, pas {n} dite) dhe përfshihet gjithë vitin te „Zhblloko gjithçka“.
+403|Çdo koleksion është falas gjatë sezonit të vet (tjetri: {title}, pas {n} ditësh) dhe përfshihet gjithë vitin te „Zhblloko gjithçka“.
+404|Çdo koleksion është falas gjatë sezonit të vet dhe përfshihet gjithë vitin te „Zhblloko gjithçka“.
+405|mjaft të lehta
+406|mjaft delikate
+407|me vështirësi mesatare
+408|Grup i ri: pyetje {level} për fillim. Niveli do të përshtatet pas çdo loje.
+409|Preferohen pyetje {level}.
+410|Vështirësia është vendosur me dorë: përshtatja e pyetjeve është në pauzë.
+411|{n} lojë e luajtur nga ky grup. {diff}
+412|{n} lojëra të luajtura nga ky grup. {diff}
+413| dhe
+414|Neutral
+415|Jashtë teme
+416|Në temë
+417|Zbulo gjithçka
+418|Vendimi…
+419|Zbulo
+420|Grupi akuzoi
+421|I akuzuar
+422|Askush
+423|Grupi deklaroi: asnjë ndërhyrës.
+424|Asnjë lojtar nuk mori mjaft vota.
+425|Zbulo rolet
+426|Kush ishte kush
+427|raundi {n}
+428|ana e kundërshtarëve
+429|ana e shumicës
+430|„{said}“
+431|Zbulo pyetjet
+432|Raund pasqyrë
+433|Shumica
+434|Pyetje alternative (s’e kishte askush)
+435|{names} nuk kishte pyetje.
+436|{names} nuk kishin pyetje.
+437|{names} kishte pyetjen e shumicës… por luante për ndërhyrësit.
+438|{names} kishin pyetjen e shumicës… por luanin për ndërhyrësit.
+439|Shiko vendimin
+440|Shumica fiton
+441|Fitore e pjesshme
+442|Shumica humbet
+443|Rezultati
+444|Ndaje rezultatin
+445|{name} ia doli me numrin e Gazmorit!
+446|{name} fiton Hakmarrjen (+1).
+447|{name} e humbet Hakmarrjen.
+448|{name}, Tradhtari, mbolli dyshimin (+{n}).
+449|{name}, Tradhtari, iu shmang rrjetës (+{n}).
+450|{name}, Kukulla, tha përgjigjen e detyruar pa u akuzuar (+3).
+451|Pacienti zero: <strong>{name}</strong>
+452|i infektuar pas raundit {n}: <strong>{name}</strong>
+453|{name} ishte Kryetari: vota e tij vlente dyfish.
+454|−1 jetë
+455|I eliminuar
+456|Si u numërua vota
+457|Përmbledhja e mbrëmjes
+458|Shiko fituesin
+459|Loja tjetër
+460|Luaj përsëri
+461|Përfundo seancën
+462|Ndrysho rregullat
+463|Kreu
+464|Të përfundojë seanca?
+465|Renditja do të bëhet sipas jetëve aktuale.
+466|Ndalo
+467|Numërimi
+468|Imazhi nuk mund të krijohet në këtë pajisje.
+469|Ndaje mbrëmjen
+470|Shfaq emrat
+471|Vetëm nëse të gjithë pajtohen.
+472|Imazh vertikal për ndarje
+473|Mbaj shtypur imazhin për ta ruajtur ose dërguar. Nuk regjistrohet asnjë foto apo zë.
+474|Përmbledhja e mbrëmjes
+475|Ndaj
+476|Ende asnjë lojë sonte
+477|Përmbledhja mbushet ndërsa mbarojnë lojërat.
+478|lojëra
+479|akuza të sakta (votim sekret)
+480|akuza të sakta
+481|Trofetë
+482|Titujt
+483|Renditja
+484|{n} lojë
+485|{n} lojëra
+486|{n} pikë
+487|Mbrëmja nisi në {time}. Një mbrëmje e re nis pas 8 orësh pa lojë.
+488|Nis një mbrëmje të re
+489|Mbrëmje e re?
+490|Përmbledhja nis nga zero. Statistikat e përgjithshme ruhen.
+491|Fillo nga e para
+492|Seancë Mbijetese
+493|{n} lojë e luajtur. Çdo lojë mbetet raund më vete.
+494|{n} lojëra të luajtura. Çdo lojë mbetet raund më vete.
+495|Spektator
+496|Spektatorët dëgjojnë e komentojnë, por nuk marrin më kartë dhe nuk votojnë.
+497|Fundi i seancës
+498|Fitore e përbashkët
+499|I mbijetuari i fundit
+500|Barazim: jetët e mbetura, pastaj më pak herë i akuzuar, pastaj pikët.
+@bs
+401|{title}: kolekcija je trenutno besplatna. Ostale su uključene u „Otključaj sve“.
+402|Svaka kolekcija je besplatna tokom svoje sezone (sljedeća: {title}, za {n} dan) i uključena je cijele godine u „Otključaj sve“.
+403|Svaka kolekcija je besplatna tokom svoje sezone (sljedeća: {title}, za {n} dana) i uključena je cijele godine u „Otključaj sve“.
+404|Svaka kolekcija je besplatna tokom svoje sezone i uključena je cijele godine u „Otključaj sve“.
+405|prilično laka
+406|prilično suptilna
+407|srednje teška
+408|Nova grupa: za početak {level} pitanja. Nivo će se prilagođavati nakon svake igre.
+409|Preferiraju se {level} pitanja.
+410|Težina je postavljena ručno: prilagođavanje pitanja je pauzirano.
+411|{n} odigrana igra u ovoj grupi. {diff}
+412|{n} odigranih igara u ovoj grupi. {diff}
+413| i
+414|Neutralno
+415|Van teme
+416|U temi
+417|Otkrij sve
+418|Presuda…
+419|Otkrij
+420|Grupa je optužila
+421|Optužen
+422|Niko
+423|Grupa je proglasila: nema uljeza.
+424|Nijedan igrač nije dobio dovoljno glasova.
+425|Otkrij uloge
+426|Ko je bio ko
+427|runda {n}
+428|strana protivnika
+429|strana većine
+430|„{said}“
+431|Otkrij pitanja
+432|Runda ogledala
+433|Većina
+434|Alternativno pitanje (niko ga nije imao)
+435|{names} nije imao pitanje.
+436|{names} nisu imali pitanje.
+437|{names} je imao pitanje većine… ali je igrao za uljeze.
+438|{names} su imali pitanje većine… ali su igrali za uljeze.
+439|Pogledaj presudu
+440|Većina pobjeđuje
+441|Djelimična pobjeda
+442|Većina gubi
+443|Rezultat
+444|Podijeli rezultat
+445|{name} je izveo Dvorsku ludu!
+446|{name} dobija svoju Osvetu (+1).
+447|{name} promašuje svoju Osvetu.
+448|{name}, Izdajnik, posijao je sumnju (+{n}).
+449|{name}, Izdajnik, provukao se kroz mrežu (+{n}).
+450|{name}, Marioneta, izgovorio je nametnuti odgovor a da nije optužen (+3).
+451|Nulti pacijent: <strong>{name}</strong>
+452|zaražen nakon runde {n}: <strong>{name}</strong>
+453|{name} je bio Gradonačelnik: njegov glas se računao dvostruko.
+454|−1 život
+455|Eliminisan
+456|Kako je glasanje prebrojano
+457|Sažetak večeri
+458|Pogledaj pobjednika
+459|Sljedeća igra
+460|Igraj ponovo
+461|Završi seriju
+462|Promijeni pravila
+463|Početna
+464|Završiti seriju?
+465|Poredak će se odrediti prema trenutnim životima.
+466|Zaustavi
+467|Prebrojavanje
+468|Slika se ne može napraviti na ovom uređaju.
+469|Podijeli veče
+470|Prikaži imena
+471|Samo ako se svi slažu.
+472|Uspravna slika za dijeljenje
+473|Dugo pritisni sliku da je sačuvaš ili pošalješ. Ne snima se nikakva fotografija ni zvuk.
+474|Sažetak večeri
+475|Podijeli
+476|Još nema igara večeras
+477|Sažetak se popunjava kako se igre završavaju.
+478|igre
+479|tačne optužbe (tajno glasanje)
+480|tačne optužbe
+481|Trofeji
+482|Titule
+483|Poredak
+484|{n} igra
+485|{n} igara
+486|{n} bod.
+487|Veče je počelo u {time}. Novo veče počinje nakon 8 sati bez igre.
+488|Započni novo veče
+489|Novo veče?
+490|Sažetak kreće od nule. Ukupna statistika se čuva.
+491|Kreni ispočetka
+492|Serija Preživljavanje
+493|{n} odigrana igra. Svaka igra ostaje zasebna runda.
+494|{n} odigranih igara. Svaka igra ostaje zasebna runda.
+495|Gledalac
+496|Gledaoci slušaju i komentarišu, ali više ne dobijaju kartu i ne glasaju.
+497|Kraj serije
+498|Zajednička pobjeda
+499|Posljednji preživjeli
+500|Neriješeno: preostali životi, zatim najmanje optužbi, zatim bodovi.

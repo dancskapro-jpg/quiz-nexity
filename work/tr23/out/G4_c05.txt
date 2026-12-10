@@ -1,0 +1,404 @@
+@eu
+401|{title}: bilduma doan dago orain. Besteak «Desblokeatu dena» barruan daude.
+402|Bilduma bakoitza doan dago bere denboraldian (hurrengoa: {title}, egun {n} barru) eta urte osoan «Desblokeatu dena» barruan dago.
+403|Bilduma bakoitza doan dago bere denboraldian (hurrengoa: {title}, {n} egun barru) eta urte osoan «Desblokeatu dena» barruan dago.
+404|Bilduma bakoitza doan dago bere denboraldian eta urte osoan «Desblokeatu dena» barruan dago.
+405|nahiko errazak
+406|nahiko finak
+407|zailtasun ertainekoak
+408|Talde berria: hasteko, galdera {level}. Maila partida bakoitzaren ondoren egokituko da.
+409|Galdera {level} hobesten dira.
+410|Zailtasuna eskuz ezarri da: galderen egokitzapena etenda dago.
+411|Talde honek partida {n} jokatu du. {diff}
+412|Talde honek {n} partida jokatu ditu. {diff}
+413| eta
+414|Neutroa
+415|Gaitik kanpo
+416|Gaian
+417|Agerian jarri dena
+418|Epaia…
+419|Agerian jarri
+420|Taldeak salatu du
+421|Salatua
+422|Inor ez
+423|Taldeak adierazi du: sartzailerik ez.
+424|Jokalari batek ere ez du boto nahikorik jaso.
+425|Agerian jarri rolak
+426|Nor zen nor
+427|{n}. txanda
+428|aurkarien aldea
+429|gehiengoaren aldea
+430|«{said}»
+431|Agerian jarri galderak
+432|Ispilu-txanda
+433|Gehiengoa
+434|Galdera alternatiboa (inork ez zuen)
+435|{names}(e)k ez zuen galderarik.
+436|{names}(e)k ez zuten galderarik.
+437|{names}(e)k gehiengoaren galdera zuen… baina sartzaileen alde jokatzen zuen.
+438|{names}(e)k gehiengoaren galdera zuten… baina sartzaileen alde jokatzen zuten.
+439|Ikusi epaia
+440|Gehiengoak irabazi du
+441|Garaipen partziala
+442|Gehiengoak galdu du
+443|Emaitza
+444|Partekatu emaitza
+445|{name}(e)k Bufoiaren trikimailua lortu du!
+446|{name}(e)k bere Mendekua irabazi du (+1).
+447|{name}(e)k bere Mendekua huts egin du.
+448|{name} Traidoreak zalantza erein du (+{n}).
+449|{name} Traidoreak saretik ihes egin du (+{n}).
+450|{name} Txotxongiloak bere derrigorrezko erantzuna esan du salatua izan gabe (+3).
+451|Zero gaixoa: <strong>{name}</strong>
+452|{n}. txandaren ondoren kutsatua: <strong>{name}</strong>
+453|{name} Alkatea zen: bere botoak bikoitza balio zuen.
+454|−1 bizitza
+455|Kanporatua
+456|Nola zenbatu den bozketa
+457|Gauaren laburpena
+458|Ikusi irabazlea
+459|Hurrengo partida
+460|Berriro jokatu
+461|Amaitu saioa
+462|Aldatu arauak
+463|Hasiera
+464|Saioa amaitu?
+465|Sailkapena egungo bizitzen arabera egingo da.
+466|Gelditu
+467|Zenbaketa
+468|Ezin da irudia sortu gailu honetan.
+469|Partekatu gaua
+470|Erakutsi izenak
+471|Denak ados badaude bakarrik.
+472|Partekatzeko irudi bertikala
+473|Sakatu luze irudia gordetzeko edo bidaltzeko. Ez da argazkirik edo soinurik grabatzen.
+474|Gauaren laburpena
+475|Partekatu
+476|Oraindik ez da partidarik izan gaur gauean
+477|Laburpena partidak amaitu ahala betetzen da.
+478|partida
+479|salaketa zuzenak (bozketa sekretua)
+480|salaketa zuzenak
+481|Trofeoak
+482|Tituluak
+483|Sailkapena
+484|Partida {n}
+485|{n} partida
+486|{n} pt
+487|Gaua {time}(e)tan hasi da. Gau berri bat hasten da partidarik gabeko 8 orduren ondoren.
+488|Hasi gau berri bat
+489|Gau berria?
+490|Laburpena zerotik hasten da. Estatistika orokorrak gordetzen dira.
+491|Berriro hasi
+492|Biziraupen-saioa
+493|Partida {n} jokatuta. Partida bakoitza txanda bereizia da oraindik.
+494|{n} partida jokatuta. Partida bakoitza txanda bereizia da oraindik.
+495|Ikuslea
+496|Ikusleek entzun eta iruzkintzen dute, baina ez dute txartelik jasotzen ezta bozkatzen ere.
+497|Saioaren amaiera
+498|Garaipen partekatua
+499|Azken bizirauzlea
+500|Berdinketa: geratzen diren bizitzak, gero salaketa gutxien, gero puntuak.
+@eo
+401|{title}: senpaga kolekto nun. La aliaj estas inkluzivitaj en „Malŝlosi ĉion“.
+402|Ĉiu kolekto estas senpaga dum sia sezono (sekva: {title}, post {n} tago) kaj inkluzivita la tutan jaron en „Malŝlosi ĉion“.
+403|Ĉiu kolekto estas senpaga dum sia sezono (sekva: {title}, post {n} tagoj) kaj inkluzivita la tutan jaron en „Malŝlosi ĉion“.
+404|Ĉiu kolekto estas senpaga dum sia sezono kaj inkluzivita la tutan jaron en „Malŝlosi ĉion“.
+405|sufiĉe facilaj
+406|sufiĉe subtilaj
+407|mezmalfacilaj
+408|Nova grupo: komence {level} demandoj. La nivelo alĝustiĝos post ĉiu ludo.
+409|Preferataj: {level} demandoj.
+410|La malfacileco estas agordita permane: la alĝustigo de demandoj estas paŭzigita.
+411|{n} ludo ludita de ĉi tiu grupo. {diff}
+412|{n} ludoj luditaj de ĉi tiu grupo. {diff}
+413| kaj
+414|Neŭtrala
+415|Ekster la temo
+416|En la temo
+417|Malkaŝi ĉion
+418|La verdikto…
+419|Malkaŝi
+420|La grupo akuzis
+421|Akuzito
+422|Neniu
+423|La grupo deklaris: neniu entrudulo.
+424|Neniu ludanto ricevis sufiĉe da voĉoj.
+425|Malkaŝi la rolojn
+426|Kiu estis kiu
+427|raŭndo {n}
+428|flanko de la kontraŭuloj
+429|flanko de la plimulto
+430|„{said}“
+431|Malkaŝi la demandojn
+432|Spegula raŭndo
+433|La plimulto
+434|Alternativa demando (neniu havis ĝin)
+435|{names} ne havis demandon.
+436|{names} ne havis demandon.
+437|{names} havis la demandon de la plimulto… sed ludis por la entruduloj.
+438|{names} havis la demandon de la plimulto… sed ludis por la entruduloj.
+439|Vidi la verdikton
+440|La plimulto venkas
+441|Parta venko
+442|La plimulto malvenkas
+443|Rezulto
+444|Kunhavigi la rezulton
+445|{name} sukcesis la numeron de la Bufono!
+446|{name} gajnas sian Venĝon (+1).
+447|{name} maltrafas sian Venĝon.
+448|{name}, la Perfidulo, semis dubon (+{n}).
+449|{name}, la Perfidulo, glitis tra la reto (+{n}).
+450|{name}, la Marioneto, diris sian truditan respondon sen esti akuzita (+3).
+451|Paciento nulo: <strong>{name}</strong>
+452|infektita post raŭndo {n}: <strong>{name}</strong>
+453|{name} estis la Urbestro: ria voĉdono kalkuliĝis duoble.
+454|−1 vivo
+455|Eliminita
+456|Kiel la voĉdono estis kalkulita
+457|Resumo de la vespero
+458|Vidi la venkinton
+459|Sekva ludo
+460|Reludi
+461|Fini la serion
+462|Ŝanĝi la regulojn
+463|Hejmo
+464|Ĉu fini la serion?
+465|La rangigo estos laŭ la nunaj vivoj.
+466|Ĉesi
+467|Kalkulado
+468|Ne eblas krei la bildon en ĉi tiu aparato.
+469|Kunhavigi la vesperon
+470|Montri la nomojn
+471|Nur se ĉiuj konsentas.
+472|Vertikala bildo por kunhavigi
+473|Longe premu la bildon por konservi aŭ sendi ĝin. Neniu foto aŭ sono estas registrata.
+474|Resumo de la vespero
+475|Kunhavigi
+476|Ankoraŭ neniu ludo ĉi-vespere
+477|La resumo pleniĝas dum la ludoj finiĝas.
+478|ludoj
+479|ĝustaj akuzoj (sekreta voĉdono)
+480|ĝustaj akuzoj
+481|Trofeoj
+482|Titoloj
+483|Rangigo
+484|{n} ludo
+485|{n} ludoj
+486|{n} p.
+487|La vespero komenciĝis je {time}. Nova vespero komenciĝas post 8 horoj sen ludo.
+488|Komenci novan vesperon
+489|Ĉu nova vespero?
+490|La resumo rekomenciĝas de nulo. La ĝeneralaj statistikoj restas.
+491|Rekomenci
+492|Postviva serio
+493|{n} ludo ludita. Ĉiu ludo restas aparta raŭndo.
+494|{n} ludoj luditaj. Ĉiu ludo restas aparta raŭndo.
+495|Spektanto
+496|Spektantoj aŭskultas kaj komentas, sed ne plu ricevas karton nek voĉdonas.
+497|Fino de la serio
+498|Kunhavata venko
+499|Lasta postvivanto
+500|Egaleco: restantaj vivoj, poste plej malmultaj akuzoj, poste poentoj.
+@fo
+401|{title}: ókeypis savn júst nú. Hini eru við í „Lat alt upp“.
+402|Hvørt savn er ókeypis í síni árstíð (næsta: {title}, um {n} dag) og við alt árið í „Lat alt upp“.
+403|Hvørt savn er ókeypis í síni árstíð (næsta: {title}, um {n} dagar) og við alt árið í „Lat alt upp“.
+404|Hvørt savn er ókeypis í síni árstíð og við alt árið í „Lat alt upp“.
+405|rættiliga lættir
+406|rættiliga fínir
+407|miðal torførir
+408|Nýggjur bólkur: {level} spurningar at byrja við. Støðið verður tillagað eftir hvørt spæl.
+409|Fremstir eru {level} spurningar.
+410|Torleikin er settur við hond: tillaging av spurningum er steðgað.
+411|{n} spæl spælt av hesum bólki. {diff}
+412|{n} spøl spælt av hesum bólki. {diff}
+413| og
+414|Hálvlutin
+415|Uttan fyri evnið
+416|Við evnið
+417|Avdúka alt
+418|Dómurin…
+419|Avdúka
+420|Bólkurin skuldsetti
+421|Skuldsettur
+422|Eingin
+423|Bólkurin lýsti: eingin átrokari.
+424|Eingin spælari fekk nóg nógvar atkvøður.
+425|Avdúka leiklutirnar
+426|Hvør var hvør
+427|umfar {n}
+428|síða mótstøðumannanna
+429|síða meirilutans
+430|„{said}“
+431|Avdúka spurningarnar
+432|Spegilsumfar
+433|Meirilutin
+434|Annar spurningur (eingin hevði hann)
+435|{names} hevði ongan spurning.
+436|{names} høvdu ongan spurning.
+437|{names} hevði spurning meirilutans… men spældi fyri átrokararnar.
+438|{names} høvdu spurning meirilutans… men spældu fyri átrokararnar.
+439|Sí dómin
+440|Meirilutin vinnur
+441|Partvísur sigur
+442|Meirilutin tapir
+443|Úrslit
+444|Deil úrslitið
+445|{name} klárdi nummarið hjá Narrinum!
+446|{name} vinnur sína Hevnd (+1).
+447|{name} missir sína Hevnd.
+448|{name}, Svikarin, sáaði iva (+{n}).
+449|{name}, Svikarin, slapp gjøgnum netið (+{n}).
+450|{name}, Marionettin, segði sítt kravda svar uttan at verða skuldsettur (+3).
+451|Sjúklingur null: <strong>{name}</strong>
+452|smittaður eftir umfar {n}: <strong>{name}</strong>
+453|{name} var Borgarstjórin: atkvøðan taldi dupult.
+454|−1 lív
+455|Úti
+456|Soleiðis vórðu atkvøðurnar taldar
+457|Samandráttur av kvøldinum
+458|Sí vinnaran
+459|Næsta spæl
+460|Spæl aftur
+461|Enda røðina
+462|Broyt reglurnar
+463|Heim
+464|Enda røðina?
+465|Raðfestingin verður eftir núverandi lívum.
+466|Steðga
+467|Teljing
+468|Myndin kann ikki gerast á hesi eind.
+469|Deil kvøldið
+470|Vís nøvn
+471|Bert um øll eru samd.
+472|Standandi mynd at deila
+473|Trýst leingi á myndina fyri at goyma ella senda hana. Eingin mynd ella ljóð verður tikið upp.
+474|Samandráttur av kvøldinum
+475|Deil
+476|Enn eingi spøl í kvøld
+477|Samandrátturin fyllist, so hvørt sum spølini enda.
+478|spøl
+479|røttar skuldsetingar (loynilig atkvøðugreiðsla)
+480|røttar skuldsetingar
+481|Steypar
+482|Heitir
+483|Raðfesting
+484|{n} spæl
+485|{n} spøl
+486|{n} stig
+487|Kvøldið byrjaði kl. {time}. Eitt nýtt kvøld byrjar eftir 8 tímar uttan spæl.
+488|Byrja eitt nýtt kvøld
+489|Nýtt kvøld?
+490|Samandrátturin byrjar av nýggjum. Samlaðu hagtølini verða varðveitt.
+491|Byrja av nýggjum
+492|Yvirlivingarrøð
+493|{n} spæl spælt. Hvørt spæl er framvegis eitt sjálvstøðugt umfar.
+494|{n} spøl spælt. Hvørt spæl er framvegis eitt sjálvstøðugt umfar.
+495|Áskoðari
+496|Áskoðarar lurta og gera viðmerkingar, men fáa ikki longur kort og atkvøða ikki.
+497|Røðin er liðug
+498|Deildur sigur
+499|Seinasti yvirlivari
+500|Javnt: lív eftir, so fægstu ferðir skuldsettur, so stig.
+@fa
+401|{title}: مجموعهٔ رایگانِ همین حالا. بقیه جزو «باز کردن همه» هستند.
+402|هر مجموعه در فصل خودش رایگان است (بعدی: {title}، {n} روز دیگر) و تمام سال جزو «باز کردن همه» است.
+403|هر مجموعه در فصل خودش رایگان است (بعدی: {title}، {n} روز دیگر) و تمام سال جزو «باز کردن همه» است.
+404|هر مجموعه در فصل خودش رایگان است و تمام سال جزو «باز کردن همه» است.
+405|نسبتاً آسان
+406|نسبتاً ظریف
+407|با سختی متوسط
+408|گروه تازه: برای شروع سؤال‌های {level}. سطح بعد از هر بازی تنظیم می‌شود.
+409|سؤال‌های {level} ترجیح داده می‌شوند.
+410|سختی دستی تنظیم شده: تنظیم خودکار سؤال‌ها متوقف است.
+411|{n} بازی توسط این گروه. {diff}
+412|{n} بازی توسط این گروه. {diff}
+413| و
+414|خنثی
+415|پرت
+416|در موضوع
+417|افشای همه
+418|حکم…
+419|افشا
+420|گروه متهم کرد
+421|متهم
+422|هیچ‌کس
+423|گروه اعلام کرد: نفوذی‌ای نیست.
+424|هیچ بازیکنی رأی کافی نیاورد.
+425|افشای نقش‌ها
+426|چه کسی چه کسی بود
+427|دور {n}
+428|طرف مخالفان
+429|طرف اکثریت
+430|«{said}»
+431|افشای سؤال‌ها
+432|دور آینه‌ای
+433|اکثریت
+434|سؤال جایگزین (هیچ‌کس نداشت)
+435|{names} سؤالی نداشت.
+436|{names} سؤالی نداشتند.
+437|{names} سؤال اکثریت را داشت… اما برای نفوذی‌ها بازی می‌کرد.
+438|{names} سؤال اکثریت را داشتند… اما برای نفوذی‌ها بازی می‌کردند.
+439|دیدن حکم
+440|اکثریت برد
+441|برد نسبی
+442|اکثریت باخت
+443|نتیجه
+444|اشتراک نتیجه
+445|{name} نمایش دلقک را درست اجرا کرد!
+446|{name} انتقامش را می‌برد (‎+1).
+447|{name} در انتقامش ناکام می‌ماند.
+448|{name}، خائن، شک کاشت (‎+{n}).
+449|{name}، خائن، از تور فرار کرد (‎+{n}).
+450|{name}، عروسک خیمه‌شب‌بازی، جواب اجباری‌اش را گفت و متهم نشد (‎+3).
+451|بیمار صفر: <strong>{name}</strong>
+452|آلوده بعد از دور {n}: <strong>{name}</strong>
+453|{name} شهردار بود: رأیش دو برابر حساب شد.
+454|‎−1 جان
+455|حذف‌شده
+456|رأی‌ها چطور شمرده شد
+457|خلاصهٔ شب
+458|دیدن برنده
+459|بازی بعدی
+460|بازی دوباره
+461|پایان جلسه
+462|تغییر قوانین
+463|خانه
+464|جلسه تمام شود؟
+465|رتبه‌بندی بر اساس جان‌های فعلی انجام می‌شود.
+466|توقف
+467|شمارش آرا
+468|ساختن تصویر روی این دستگاه ممکن نیست.
+469|اشتراک شب
+470|نمایش نام‌ها
+471|فقط اگر همه موافق باشند.
+472|تصویر عمودی برای اشتراک
+473|برای ذخیره یا ارسال، تصویر را لمس و نگه دار. هیچ عکس یا صدایی ضبط نمی‌شود.
+474|خلاصهٔ شب
+475|اشتراک
+476|امشب هنوز بازی‌ای نبوده
+477|خلاصه با تمام شدن بازی‌ها پر می‌شود.
+478|بازی
+479|اتهام‌های درست (رأی مخفی)
+480|اتهام‌های درست
+481|جام‌ها
+482|عنوان‌ها
+483|رتبه‌بندی
+484|{n} بازی
+485|{n} بازی
+486|{n} امتیاز
+487|شب ساعت {time} شروع شد. شب تازه بعد از ۸ ساعت بی‌بازی شروع می‌شود.
+488|شروع شب تازه
+489|شب تازه؟
+490|خلاصه از صفر شروع می‌شود. آمار کلی حفظ می‌شود.
+491|از نو
+492|جلسهٔ بقا
+493|{n} بازی انجام شد. هر بازی همچنان یک دور جداست.
+494|{n} بازی انجام شد. هر بازی همچنان یک دور جداست.
+495|تماشاگر
+496|تماشاگرها گوش می‌دهند و نظر می‌دهند، اما دیگر کارت نمی‌گیرند و رأی نمی‌دهند.
+497|پایان جلسه
+498|برد مشترک
+499|آخرین بازمانده
+500|تساوی: جان‌های باقی‌مانده، بعد کمترین اتهام، بعد امتیاز.

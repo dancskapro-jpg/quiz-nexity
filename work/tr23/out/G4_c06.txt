@@ -1,0 +1,404 @@
+@eu
+501|Pasaporteak
+502|Sortu eta eguneratu pasaporteak
+503|Pasaporte bat izen bakoitzeko, partida bakoitzaren amaieran eguneratua. Konturik gabe: telefono honetan geratzen da.
+504|Desaktibatuta: ez da pasaporte berririk sortzen, eta daudenak ez dira aldatzen. Estatistika orokorrek eta historiak jarraitzen dute.
+505|Pasaporterik ez
+506|Amaitu partida bat: jokalari bakoitzak berea izango du.
+507|Aktibatu pasaporteak hurrengo partidan sortzeko.
+508|Garaipen {n}
+509|{n} garaipen
+510|Ezabatu {name}(r)en pasaportea
+511|Ezabatu pasaporte guztiak
+512|Pasaporte bat ezabatzean, izen horren estatistikak telefono honetatik ezabatzen dira. Partiden historia gordetzen da. Ezabatutako pasaportea berriro sortzen da izen hori berriz jokatzen badu (pasaporteak desaktibatuta ez badaude).
+513|Modu pribatua aktibatuta
+514|Partida berriek ez dituzte pasaporteak eguneratzen.
+515|{name}(r)en pasaportea ezabatu?
+516|Bere estatistikak telefono honetatik ezabatuko dira. Partiden historia gordetzen da.
+517|Ezabatu
+518|Pasaportea ezabatuta.
+519|Pasaporte guztiak ezabatu?
+520|Pasaporte {n} ezabatuko da telefono honetatik. Partiden historia gordetzen da.
+521|{n} pasaporte ezabatuko dira telefono honetatik. Partiden historia gordetzen da.
+522|Ezabatu guztiak
+523|Pasaporte guztiak ezabatu dira.
+524|Pasaportea
+525|HORS SUJET pasaportea
+526|Lehen partida: {date}
+527|Aldatu avatarra
+528|partida
+529|garaipen · % {pct}
+530|garaipen · % {pct}
+531|puntu
+532|bolada onena
+533|susmagile harrapatu gabe
+534|bozketa sekretu zuzenak
+535|Tituluak
+536|Rol gogokoenak
+537|Oraindik ez da rol berezirik jokatu.
+538|Rol-bilduma · {got}/{total}
+539|Azken partida: {date}.
+540|Bufoiaren trikimailua {n} aldiz lortua.
+541|Irabazitako mendekuak: {n}.
+542|Ezabatu pasaporte hau
+543|{name}(r)en avatarra
+544|Bere estatistikak gailu honetatik ezabatuko dira. Partiden historia gordetzen da.
+545|Ezin izan da hizkuntza hau kargatu oraintxe.
+546|Bikote {n}
+547|Desblokeatuta
+548|Desblokeatu
+549|Denda
+550|Proba-bertsioa
+551|Aplikazioko erosketak (App Store, Google Play) ez daude konektatuta web-bertsio honetan. «Desblokeatu» botoiak edukia gailu honetan irekitzen du, doan, probatu ahal izateko. Erakutsitako prezioak erreferentziazkoak dira.
+552|Beti doan
+553|Desblokeatu dena
+554|Doan beren denboraldian, urte osoan «Desblokeatu dena» barruan. Erosketa bereizirik gabe.
+555|Bikote {n} · doan {window}
+556|{n} bikote · doan {window}
+557|Doan
+558|Desblokeatuta
+559|Denboraldiz kanpo
+560|Aukerak
+561|«Iragarkirik gabe»: bertsio honek ez du iragarkirik. Produktu hau aplikazio mugikorrerako aurreikusita dago.
+562|Leheneratu erosketak
+563|«{title}» desblokeatu?
+564|Proba-bertsioa: ordainketarik gabe. Edukia gailu honetan bakarrik desblokeatzen da.
+565|Desblokeatu doan
+566|{title} desblokeatuta.
+567|Elementu {n} desblokeatuta gailu honetan.
+568|{n} elementu desblokeatuta gailu honetan.
+569|Ez dago leheneratzeko erosketarik gailu honetan.
+570|Nire galderak
+571|Zure bikoteak
+572|Idatzi zure galderak, zuen txiste eta erreferentziekin. Pakete ofizialekin nahasten dira.
+573|«Nire galderak» edukia dendan desblokeatzen da.
+574|{n} aktibo
+575|{n} aktibo
+576|Azkenak
+577|Ordenatu
+578|Oraindik ez dago bikoterik
+579|Adibidea: «Zenbat behar duzu prestatzeko?» / «Zenbat behar duzu lanera iristeko?»
+580|{n}. maila
+581|Aktiboa
+582|Ez-aktiboa
+583|Haiekin jokatzeko, markatu «Nire galderak» paketea partidaren aukeretan.
+584|Gehitu bikote bat
+585|Bikote hau ezabatu?
+586|Betiko ezabatuko da gailu honetatik.
+587|Editatu bikotea
+588|Bikote berria
+589|A galdera
+590|Zein herrialde bisitatu nahiko zenuke?
+591|B galdera, ia berdina
+592|Zein herrialdetan biziko zinateke gustura?
+593|Erantzun mota
+594|Maila
+595|Aholkua: bi galderek erantzun mota bera eskatu behar dute (bi iraupen, bi herrialde…).
+596|Gorde
+597|Estatistikak
+598|Partida berriak ez dira erregistratzen.
+599|amaitutako partida
+600|jokalari
+@eo
+501|Pasportoj
+502|Krei kaj ĝisdatigi pasportojn
+503|Unu pasporto por ĉiu nomo, ĝisdatigata je la fino de ĉiu ludo. Sen konto: ĝi restas en ĉi tiu telefono.
+504|Malŝaltita: neniuj novaj pasportoj, kaj la ekzistantaj ne plu ŝanĝiĝas. Ĝeneralaj statistikoj kaj historio daŭras.
+505|Neniuj pasportoj
+506|Finu ludon: ĉiu ludanto ricevos sian.
+507|Ŝaltu la pasportojn por krei ilin en la sekva ludo.
+508|{n} venko
+509|{n} venkoj
+510|Forigi la pasporton de {name}
+511|Forigi ĉiujn pasportojn
+512|Forigi pasporton forviŝas la statistikojn de tiu nomo en ĉi tiu telefono. La historio de ludoj restas. Forigita pasporto rekreiĝas, se tiu nomo denove ludas (krom se la pasportoj estas malŝaltitaj).
+513|Privata reĝimo ŝaltita
+514|Novaj ludoj ne ĝisdatigas la pasportojn.
+515|Ĉu forigi la pasporton de {name}?
+516|Riaj statistikoj estos forviŝitaj el ĉi tiu telefono. La historio de ludoj restas.
+517|Forigi
+518|Pasporto forigita.
+519|Ĉu forigi ĉiujn pasportojn?
+520|{n} pasporto estos forigita el ĉi tiu telefono. La historio de ludoj restas.
+521|{n} pasportoj estos forigitaj el ĉi tiu telefono. La historio de ludoj restas.
+522|Forigi ĉion
+523|Ĉiuj pasportoj estis forigitaj.
+524|Pasporto
+525|Pasporto HORS SUJET
+526|Unua ludo: {date}
+527|Ŝanĝi avataron
+528|ludo
+529|venko · {pct}%
+530|venkoj · {pct}%
+531|poentoj
+532|plej bona serio
+533|suspektato sen esti kaptita
+534|ĝustaj sekretaj voĉdonoj
+535|Titoloj
+536|Ŝatataj roloj
+537|Ankoraŭ neniu speciala rolo ludita.
+538|Kolekto de roloj · {got}/{total}
+539|Lasta ludo: {date}.
+540|Bufono sukcesis {n} fojojn.
+541|Gajnitaj venĝoj: {n}.
+542|Forigi ĉi tiun pasporton
+543|Avataro de {name}
+544|Riaj statistikoj estos forviŝitaj el ĉi tiu aparato. La historio de ludoj restas.
+545|Ne eblis ŝargi ĉi tiun lingvon nun.
+546|{n} paro
+547|Malŝlosita
+548|Malŝlosi
+549|Butiko
+550|Prova versio
+551|Enaplikaj aĉetoj (App Store, Google Play) ne estas konektitaj en ĉi tiu reta versio. „Malŝlosi“ malfermas la enhavon en ĉi tiu aparato, senpage, por ke vi provu ĝin. La montritaj prezoj estas referencaj.
+552|Ĉiam senpaga
+553|Malŝlosi ĉion
+554|Senpagaj dum sia sezono, inkluzivitaj la tutan jaron en „Malŝlosi ĉion“. Sen aparta aĉeto.
+555|{n} paro · senpage {window}
+556|{n} paroj · senpage {window}
+557|Senpaga
+558|Malŝlosita
+559|Ekster sezono
+560|Opcioj
+561|„Sen reklamoj“: ĉi tiu versio enhavas neniujn reklamojn. Ĉi tiu produkto estas planita por la poŝtelefona aplikaĵo.
+562|Restarigi aĉetojn
+563|Ĉu malŝlosi „{title}“?
+564|Prova versio: sen pago. La enhavo estas malŝlosita nur en ĉi tiu aparato.
+565|Malŝlosi senpage
+566|{title} malŝlosita.
+567|{n} ero malŝlosita en ĉi tiu aparato.
+568|{n} eroj malŝlositaj en ĉi tiu aparato.
+569|Neniuj aĉetoj restarigeblaj en ĉi tiu aparato.
+570|Miaj demandoj
+571|Viaj propraj paroj
+572|Skribu viajn proprajn demandojn, kun viaj ŝercoj kaj aludoj. Ili miksiĝas kun la oficialaj pakoj.
+573|La enhavo „Miaj demandoj“ malŝlosiĝas en la butiko.
+574|{n} aktiva
+575|{n} aktivaj
+576|Lastatempaj
+577|Ordigi
+578|Ankoraŭ neniuj paroj
+579|Ekzemplo: „Kiom da tempo vi bezonas por pretiĝi?“ / „Kiom da tempo vi bezonas por veni al la laborejo?“
+580|nivelo {n}
+581|Aktiva
+582|Neaktiva
+583|Por ludi per ili, marku la pakon „Miaj demandoj“ en la ludaj opcioj.
+584|Aldoni paron
+585|Ĉu forigi ĉi tiun paron?
+586|Ĝi estos definitive forigita el ĉi tiu aparato.
+587|Redakti paron
+588|Nova paro
+589|Demando A
+590|Kiun landon vi ŝatus viziti?
+591|Demando B, preskaŭ sama
+592|En kiu lando vi ŝatus loĝi?
+593|Tipo de respondo
+594|Nivelo
+595|Konsilo: ambaŭ demandoj devus peti la saman specon de respondo (du daŭroj, du landoj…).
+596|Konservi
+597|Statistikoj
+598|Novaj ludoj ne estas registrataj.
+599|finitaj ludoj
+600|ludantoj
+@fo
+501|Pass
+502|Stovna og dagfør pass
+503|Eitt pass fyri hvørt navn, dagført við enda á hvørjum spæli. Eingin konta: tað verður á hesi telefonini.
+504|Sløkt: eingi nýggj pass, og tey verandi broytast ikki longur. Samlaðu hagtølini og søgan halda fram.
+505|Eingi pass
+506|Spælið eitt spæl liðugt: hvør spælari fær sítt egna.
+507|Tendra pass fyri at stovna tey í næsta spæli.
+508|{n} sigur
+509|{n} sigrar
+510|Strika passið hjá {name}
+511|Strika øll pass
+512|At strika eitt pass strikar hagtølini hjá tí navninum á hesi telefonini. Spælsøgan verður varðveitt. Eitt strikað pass verður stovnað aftur, um navnið spælir aftur (uttan so, at pass eru sløkt).
+513|Privatur háttur tendraður
+514|Nýggj spøl dagføra ikki passini.
+515|Strika passið hjá {name}?
+516|Hagtølini verða strikað á hesi telefonini. Spælsøgan verður varðveitt.
+517|Strika
+518|Pass strikað.
+519|Strika øll pass?
+520|{n} pass verður strikað á hesi telefonini. Spælsøgan verður varðveitt.
+521|{n} pass verða strikað á hesi telefonini. Spælsøgan verður varðveitt.
+522|Strika alt
+523|Øll pass eru strikað.
+524|Pass
+525|HORS SUJET-pass
+526|Fyrsta spæl: {date}
+527|Broyt avatar
+528|spæl
+529|sigur · {pct} %
+530|sigrar · {pct} %
+531|stig
+532|besta røð
+533|grunaður uttan at verða tikin
+534|røttar loyniligar atkvøður
+535|Heitir
+536|Yndisleiklutir
+537|Eingin serligur leiklutur spældur enn.
+538|Leiklutasavn · {got}/{total}
+539|Seinasta spæl: {date}.
+540|Narrurin eydnaðist {n} ferðir.
+541|Vunnar hevndir: {n}.
+542|Strika hetta passið
+543|Avatarurin hjá {name}
+544|Hagtølini verða strikað á hesi eindini. Spælsøgan verður varðveitt.
+545|Kundi ikki heinta hetta málið júst nú.
+546|{n} par
+547|Latið upp
+548|Lat upp
+549|Handil
+550|Royndarútgáva
+551|Keyp í appini (App Store, Google Play) eru ikki tengd í hesi vevútgávuni. „Lat upp“ opnar innihaldið á hesi eindini, ókeypis, so tú kanst royna tað. Vístu prísirnir eru vegleiðandi.
+552|Altíð ókeypis
+553|Lat alt upp
+554|Ókeypis í síni árstíð, við alt árið í „Lat alt upp“. Einki serstakt keyp.
+555|{n} par · ókeypis {window}
+556|{n} pør · ókeypis {window}
+557|Ókeypis
+558|Latið upp
+559|Uttan fyri árstíðina
+560|Møguleikar
+561|„Uttan lýsingar“: henda útgávan hevur ongar lýsingar. Vøran er ætlað til fartelefonappina.
+562|Endurstovna keyp
+563|Lat „{title}“ upp?
+564|Royndarútgáva: eingin gjalding. Innihaldið verður bert latið upp á hesi eindini.
+565|Lat upp ókeypis
+566|{title} latið upp.
+567|{n} lutur latin upp á hesi eindini.
+568|{n} lutir latnir upp á hesi eindini.
+569|Eingi keyp at endurstovna á hesi eindini.
+570|Mínir spurningar
+571|Tíni egnu pør
+572|Skriva tínar egnu spurningar við tykkara skemti og tilvísingum. Teir verða blandaðir við almennu pakkarnar.
+573|Innihaldið „Mínir spurningar“ verður latið upp í handlinum.
+574|{n} virkið
+575|{n} virkin
+576|Nýggjastu
+577|Raða
+578|Eingi pør enn
+579|Dømi: „Hvussu leingi tekur tað teg at gera teg klára(n)?“ / „Hvussu leingi tekur tað teg at koma til arbeiðis?“
+580|stig {n}
+581|Virkið
+582|Óvirkið
+583|Fyri at spæla við teimum, set kross við pakkan „Mínir spurningar“ í spælmøguleikunum.
+584|Legg eitt par afturat
+585|Strika hetta parið?
+586|Tað verður endaliga strikað á hesi eindini.
+587|Rætta par
+588|Nýtt par
+589|Spurningur A
+590|Hvørt land hevði tú viljað vitjað?
+591|Spurningur B, næstan tann sami
+592|Í hvørjum landi hevði tú viljað búð?
+593|Slag av svari
+594|Stig
+595|Ráð: báðir spurningarnir eiga at krevja sama slag av svari (tvær tíðarlongdir, tvey lond…).
+596|Goym
+597|Hagtøl
+598|Nýggj spøl verða ikki skrásett.
+599|liðug spøl
+600|spælarar
+@fa
+501|گذرنامه‌ها
+502|ساخت و به‌روزرسانی گذرنامه‌ها
+503|یک گذرنامه برای هر نام، که پایان هر بازی به‌روز می‌شود. بدون حساب کاربری: روی همین گوشی می‌ماند.
+504|خاموش: گذرنامهٔ تازه‌ای ساخته نمی‌شود و گذرنامه‌های موجود دیگر تغییر نمی‌کنند. آمار کلی و تاریخچه ادامه دارند.
+505|هیچ گذرنامه‌ای نیست
+506|یک بازی را تمام کنید: هر بازیکن گذرنامهٔ خودش را می‌گیرد.
+507|گذرنامه‌ها را روشن کن تا در بازی بعد ساخته شوند.
+508|{n} برد
+509|{n} برد
+510|حذف گذرنامهٔ {name}
+511|حذف همهٔ گذرنامه‌ها
+512|حذف یک گذرنامه آمار آن نام را از این گوشی پاک می‌کند. تاریخچهٔ بازی‌ها حفظ می‌شود. گذرنامهٔ حذف‌شده اگر آن نام دوباره بازی کند از نو ساخته می‌شود (مگر اینکه گذرنامه‌ها خاموش باشند).
+513|حالت خصوصی فعال است
+514|بازی‌های تازه گذرنامه‌ها را به‌روز نمی‌کنند.
+515|گذرنامهٔ {name} حذف شود؟
+516|آمارش از این گوشی پاک می‌شود. تاریخچهٔ بازی‌ها حفظ می‌شود.
+517|حذف
+518|گذرنامه حذف شد.
+519|همهٔ گذرنامه‌ها حذف شوند؟
+520|{n} گذرنامه از این گوشی حذف می‌شود. تاریخچهٔ بازی‌ها حفظ می‌شود.
+521|{n} گذرنامه از این گوشی حذف می‌شوند. تاریخچهٔ بازی‌ها حفظ می‌شود.
+522|حذف همه
+523|همهٔ گذرنامه‌ها حذف شدند.
+524|گذرنامه
+525|گذرنامهٔ HORS SUJET
+526|اولین بازی: {date}
+527|تغییر آواتار
+528|بازی
+529|برد · ٪{pct}
+530|برد · ٪{pct}
+531|امتیاز
+532|بهترین رکورد پیاپی
+533|مظنون بی‌آنکه لو برود
+534|رأی‌های مخفی درست
+535|عنوان‌ها
+536|نقش‌های محبوب
+537|هنوز نقش ویژه‌ای بازی نشده.
+538|مجموعهٔ نقش‌ها · {got}/{total}
+539|آخرین بازی: {date}.
+540|نمایش دلقک {n} بار موفق شد.
+541|انتقام‌های برده‌شده: {n}.
+542|حذف این گذرنامه
+543|آواتار {name}
+544|آمارش از این دستگاه پاک می‌شود. تاریخچهٔ بازی‌ها حفظ می‌شود.
+545|الان نمی‌شود این زبان را بارگذاری کرد.
+546|{n} جفت
+547|باز شده
+548|باز کردن
+549|فروشگاه
+550|نسخهٔ آزمایشی
+551|خریدهای درون‌برنامه‌ای (App Store و Google Play) در این نسخهٔ وب وصل نیستند. «باز کردن» محتوا را روی همین دستگاه، رایگان، باز می‌کند تا امتحانش کنی. قیمت‌های نشان‌داده‌شده تقریبی‌اند.
+552|همیشه رایگان
+553|باز کردن همه
+554|در فصل خودشان رایگان، تمام سال جزو «باز کردن همه». بدون خرید جداگانه.
+555|{n} جفت · رایگان {window}
+556|{n} جفت · رایگان {window}
+557|رایگان
+558|باز شده
+559|خارج از فصل
+560|گزینه‌ها
+561|«بدون تبلیغ»: این نسخه اصلاً تبلیغ ندارد. این محصول برای اپلیکیشن موبایل در نظر گرفته شده است.
+562|بازیابی خریدها
+563|«{title}» باز شود؟
+564|نسخهٔ آزمایشی: بدون پرداخت. محتوا فقط روی همین دستگاه باز می‌شود.
+565|باز کردن رایگان
+566|{title} باز شد.
+567|{n} مورد روی این دستگاه باز شد.
+568|{n} مورد روی این دستگاه باز شد.
+569|خریدی برای بازیابی روی این دستگاه نیست.
+570|سؤال‌های من
+571|جفت‌های خودت
+572|سؤال‌های خودت را بنویس، با شوخی‌ها و اشاره‌های خودتان. با بسته‌های رسمی قاطی می‌شوند.
+573|محتوای «سؤال‌های من» در فروشگاه باز می‌شود.
+574|{n} فعال
+575|{n} فعال
+576|اخیر
+577|مرتب‌سازی
+578|هنوز جفتی نیست
+579|مثال: «آماده شدنت چقدر طول می‌کشد؟» / «رسیدنت به محل کار چقدر طول می‌کشد؟»
+580|سطح {n}
+581|فعال
+582|غیرفعال
+583|برای بازی با آن‌ها، بستهٔ «سؤال‌های من» را در گزینه‌های بازی تیک بزن.
+584|افزودن جفت
+585|این جفت حذف شود؟
+586|برای همیشه از این دستگاه حذف می‌شود.
+587|ویرایش جفت
+588|جفت تازه
+589|سؤال A
+590|دوست داری به کدام کشور سفر کنی؟
+591|سؤال B، تقریباً همان
+592|دوست داری در کدام کشور زندگی کنی؟
+593|نوع جواب
+594|سطح
+595|نکته: هر دو سؤال باید یک نوع جواب بخواهند (دو مدت زمان، دو کشور…).
+596|ذخیره
+597|آمار
+598|بازی‌های تازه ثبت نمی‌شوند.
+599|بازی تمام‌شده
+600|بازیکن

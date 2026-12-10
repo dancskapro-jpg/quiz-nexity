@@ -17,6 +17,12 @@ def load_all():
     for f in sorted(glob.glob('/home/claude/hs-work/tr23/out/*.txt')):
         for l, d in parse(f).items():
             R.setdefault(l, {}).update(d)
+    for d in R.values():  # espaces de bord du texte source (ex. « et ») conservés
+        for n, t in d.items():
+            src = SRC[n - 1][0]
+            if src[:1] == ' ' and t[:1] != ' ': t = ' ' + t
+            if src[-1:] == ' ' and t[-1:] != ' ': t = t + ' '
+            d[n] = t
     return R
 if __name__ == '__main__':
     files = sys.argv[1:]

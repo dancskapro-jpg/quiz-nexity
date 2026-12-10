@@ -1,0 +1,404 @@
+@ca
+401|{title}: col·lecció gratuïta ara mateix. Les altres estan incloses a «Desbloquejar-ho tot».
+402|Cada col·lecció és gratuïta durant la seva temporada (propera: {title}, d’aquí a {n} dia) i està inclosa tot l’any a «Desbloquejar-ho tot».
+403|Cada col·lecció és gratuïta durant la seva temporada (propera: {title}, d’aquí a {n} dies) i està inclosa tot l’any a «Desbloquejar-ho tot».
+404|Cada col·lecció és gratuïta durant la seva temporada i està inclosa tot l’any a «Desbloquejar-ho tot».
+405|força fàcils
+406|força subtils
+407|de dificultat mitjana
+408|Grup nou: per començar, preguntes {level}. El nivell s’ajustarà després de cada partida.
+409|Preferència per preguntes {level}.
+410|Dificultat fixada manualment: l’ajust de les preguntes està en pausa.
+411|{n} partida jugada per aquest grup. {diff}
+412|{n} partides jugades per aquest grup. {diff}
+413| i
+414|Neutral
+415|Fora de tema
+416|Dins del tema
+417|Revelar-ho tot
+418|El veredicte…
+419|Revelar
+420|El grup ha acusat
+421|Acusat
+422|Ningú
+423|El grup ha declarat: cap intrús.
+424|Cap jugador no ha rebut prou vots.
+425|Revelar els rols
+426|Qui era qui
+427|ronda {n}
+428|bàndol adversari
+429|bàndol de la majoria
+430|«{said}»
+431|Revelar les preguntes
+432|Ronda mirall
+433|La majoria
+434|Pregunta alternativa (ningú no la tenia)
+435|{names} no tenia pregunta.
+436|{names} no tenien pregunta.
+437|{names} tenia la pregunta de la majoria… però jugava per als intrusos.
+438|{names} tenien la pregunta de la majoria… però jugaven per als intrusos.
+439|Veure el veredicte
+440|Guanya la majoria
+441|Victòria parcial
+442|Perd la majoria
+443|Resultat
+444|Compartir el resultat
+445|{name} ha clavat el número del Bufó!
+446|{name} guanya la seva Revenja (+1).
+447|{name} falla la seva Revenja.
+448|{name}, el Traïdor, ha sembrat el dubte (+{n}).
+449|{name}, el Traïdor, s’ha escapolit (+{n}).
+450|{name}, el Titella, ha dit la seva resposta imposada sense ser acusat (+3).
+451|Pacient zero: <strong>{name}</strong>
+452|contagiat després de la ronda {n}: <strong>{name}</strong>
+453|{name} era l’Alcalde: el seu vot comptava doble.
+454|−1 vida
+455|Eliminat
+456|Com s’ha comptat el vot
+457|Resum de la vetllada
+458|Veure el guanyador
+459|Partida següent
+460|Tornar a jugar
+461|Acabar la sessió
+462|Canviar les regles
+463|Inici
+464|Acabar la sessió?
+465|La classificació es farà amb les vides actuals.
+466|Aturar
+467|Recompte
+468|No es pot generar la imatge en aquest dispositiu.
+469|Compartir la vetllada
+470|Mostrar els noms
+471|Només si tothom hi està d’acord.
+472|Imatge vertical per compartir
+473|Mantén premuda la imatge per desar-la o enviar-la. No es grava cap foto ni cap so.
+474|Resum de la vetllada
+475|Compartir
+476|Encara cap partida aquesta nit
+477|El resum s’omple a mesura que s’acaben les partides.
+478|partides
+479|acusacions encertades (vot secret)
+480|acusacions encertades
+481|Trofeus
+482|Títols
+483|Classificació
+484|{n} partida
+485|{n} partides
+486|{n} pts
+487|Vetllada començada a les {time}. Una vetllada nova comença després de 8 hores sense cap partida.
+488|Començar una vetllada nova
+489|Vetllada nova?
+490|El resum torna a començar de zero. Les estadístiques generals es mantenen.
+491|Tornar a començar
+492|Sessió Supervivència
+493|{n} partida jugada. Cada partida continua sent una ronda independent.
+494|{n} partides jugades. Cada partida continua sent una ronda independent.
+495|Espectador
+496|Els espectadors escolten i comenten, però ja no reben carta ni voten.
+497|Fi de la sessió
+498|Victòria compartida
+499|Últim supervivent
+500|Desempat: vides restants, després menys vegades acusat, després punts.
+@ro
+401|{title}: colecție gratuită chiar acum. Celelalte sunt incluse în „Deblochează tot”.
+402|Fiecare colecție e gratuită în sezonul ei (următoarea: {title}, peste {n} zi) și inclusă tot anul în „Deblochează tot”.
+403|Fiecare colecție e gratuită în sezonul ei (următoarea: {title}, peste {n} zile) și inclusă tot anul în „Deblochează tot”.
+404|Fiecare colecție e gratuită în sezonul ei și inclusă tot anul în „Deblochează tot”.
+405|destul de ușoare
+406|destul de subtile
+407|de dificultate medie
+408|Grup nou: întrebări {level} pentru început. Nivelul se va ajusta după fiecare joc.
+409|Se preferă întrebări {level}.
+410|Dificultatea e setată manual: ajustarea întrebărilor e pe pauză.
+411|{n} joc jucat de acest grup. {diff}
+412|{n} jocuri jucate de acest grup. {diff}
+413| și
+414|Neutru
+415|Pe lângă subiect
+416|Pe subiect
+417|Dezvăluie tot
+418|Verdictul…
+419|Dezvăluie
+420|Grupul a acuzat
+421|Acuzat
+422|Nimeni
+423|Grupul a declarat: niciun intrus.
+424|Niciun jucător n-a primit destule voturi.
+425|Dezvăluie rolurile
+426|Cine era cine
+427|runda {n}
+428|tabăra adversă
+429|tabăra majorității
+430|„{said}”
+431|Dezvăluie întrebările
+432|Rundă oglindă
+433|Majoritatea
+434|Întrebare alternativă (n-a avut-o nimeni)
+435|{names} n-avea nicio întrebare.
+436|{names} n-aveau nicio întrebare.
+437|{names} avea întrebarea majorității… dar juca pentru intruși.
+438|{names} aveau întrebarea majorității… dar jucau pentru intruși.
+439|Vezi verdictul
+440|Majoritatea câștigă
+441|Victorie parțială
+442|Majoritatea pierde
+443|Rezultat
+444|Distribuie rezultatul
+445|{name} a reușit numărul Bufonului!
+446|{name} își câștigă Revanșa (+1).
+447|{name} își ratează Revanșa.
+448|{name}, Trădătorul, a semănat îndoiala (+{n}).
+449|{name}, Trădătorul, a scăpat printre degete (+{n}).
+450|{name}, Marioneta, și-a spus răspunsul impus fără să fie acuzat (+3).
+451|Pacientul zero: <strong>{name}</strong>
+452|infectat după runda {n}: <strong>{name}</strong>
+453|{name} era Primarul: votul lui conta dublu.
+454|−1 viață
+455|Eliminat
+456|Cum s-a numărat votul
+457|Rezumatul serii
+458|Vezi câștigătorul
+459|Jocul următor
+460|Joacă din nou
+461|Încheie sesiunea
+462|Schimbă regulile
+463|Acasă
+464|Închei sesiunea?
+465|Clasamentul se va face după viețile actuale.
+466|Oprește
+467|Numărătoare
+468|Nu se poate genera imaginea pe acest dispozitiv.
+469|Distribuie seara
+470|Arată numele
+471|Doar dacă toată lumea e de acord.
+472|Imagine verticală de distribuit
+473|Ține apăsat pe imagine ca s-o salvezi sau s-o trimiți. Nu se înregistrează nicio fotografie și niciun sunet.
+474|Rezumatul serii
+475|Distribuie
+476|Niciun joc în seara asta
+477|Rezumatul se completează pe măsură ce jocurile se termină.
+478|jocuri
+479|acuzații corecte (vot secret)
+480|acuzații corecte
+481|Trofee
+482|Titluri
+483|Clasament
+484|{n} joc
+485|{n} jocuri
+486|{n} pct
+487|Seara a început la {time}. O seară nouă începe după 8 ore fără niciun joc.
+488|Începe o seară nouă
+489|Seară nouă?
+490|Rezumatul o ia de la zero. Statisticile generale se păstrează.
+491|Ia-o de la capăt
+492|Sesiune Supraviețuire
+493|{n} joc jucat. Fiecare joc rămâne o rundă separată.
+494|{n} jocuri jucate. Fiecare joc rămâne o rundă separată.
+495|Spectator
+496|Spectatorii ascultă și comentează, dar nu mai primesc carte și nu mai votează.
+497|Sfârșitul sesiunii
+498|Victorie împărțită
+499|Ultimul supraviețuitor
+500|Departajare: vieți rămase, apoi de cele mai puține ori acuzat, apoi puncte.
+@cs
+401|{title}: kolekce je právě zdarma. Ostatní jsou součástí „Odemknout vše“.
+402|Každá kolekce je zdarma během své sezóny (další: {title}, za {n} den) a celý rok je součástí „Odemknout vše“.
+403|Každá kolekce je zdarma během své sezóny (další: {title}, za {n} dní) a celý rok je součástí „Odemknout vše“.
+404|Každá kolekce je zdarma během své sezóny a celý rok je součástí „Odemknout vše“.
+405|spíše snadné
+406|spíše jemné
+407|středně obtížné
+408|Nová skupina: na začátek {level} otázky. Úroveň se po každé hře upraví.
+409|Preferovány {level} otázky.
+410|Obtížnost je nastavena ručně: přizpůsobování otázek je pozastaveno.
+411|Tato skupina odehrála {n} hru. {diff}
+412|Tato skupina odehrála {n} her. {diff}
+413| a
+414|Neutrální
+415|Mimo téma
+416|K tématu
+417|Odhalit vše
+418|Verdikt…
+419|Odhalit
+420|Skupina obvinila
+421|Obviněný
+422|Nikdo
+423|Skupina prohlásila: žádný vetřelec.
+424|Žádný hráč nedostal dost hlasů.
+425|Odhalit role
+426|Kdo byl kdo
+427|kolo {n}
+428|strana protivníků
+429|strana většiny
+430|„{said}“
+431|Odhalit otázky
+432|Zrcadlové kolo
+433|Většina
+434|Alternativní otázka (nikdo ji neměl)
+435|{names} neměl žádnou otázku.
+436|{names} neměli žádnou otázku.
+437|{names} měl otázku většiny… a přitom hrál za vetřelce.
+438|{names} měli otázku většiny… a přitom hráli za vetřelce.
+439|Zobrazit verdikt
+440|Většina vyhrává
+441|Částečná výhra
+442|Většina prohrává
+443|Výsledek
+444|Sdílet výsledek
+445|{name} zvládl kousek Šaška!
+446|{name} vyhrává svou Odvetu (+1).
+447|{name} svou Odvetu nevyužil.
+448|{name}, Zrádce, zasel pochybnosti (+{n}).
+449|{name}, Zrádce, proklouzl sítem (+{n}).
+450|{name}, Loutka, řekl svou vynucenou odpověď a nikdo ho neobvinil (+3).
+451|Pacient nula: <strong>{name}</strong>
+452|nakažen po kole {n}: <strong>{name}</strong>
+453|{name} byl Starosta: jeho hlas se počítal dvakrát.
+454|−1 život
+455|Vyřazen
+456|Jak se sčítaly hlasy
+457|Shrnutí večera
+458|Zobrazit vítěze
+459|Další hra
+460|Hrát znovu
+461|Ukončit sérii
+462|Změnit pravidla
+463|Domů
+464|Ukončit sérii?
+465|Pořadí se určí podle aktuálních životů.
+466|Zastavit
+467|Sčítání hlasů
+468|Na tomto zařízení nelze vytvořit obrázek.
+469|Sdílet večer
+470|Zobrazit jména
+471|Jen pokud všichni souhlasí.
+472|Svislý obrázek ke sdílení
+473|Dlouhým podržením obrázek uložíš nebo pošleš. Nenahrává se žádná fotka ani zvuk.
+474|Shrnutí večera
+475|Sdílet
+476|Dnes večer zatím žádná hra
+477|Shrnutí se plní s každou dohranou hrou.
+478|her
+479|správná obvinění (tajné hlasování)
+480|správná obvinění
+481|Trofeje
+482|Tituly
+483|Pořadí
+484|{n} hra
+485|{n} her
+486|{n} b.
+487|Večer začal v {time}. Nový večer začne po 8 hodinách bez hry.
+488|Začít nový večer
+489|Nový večer?
+490|Shrnutí začne od nuly. Celkové statistiky zůstanou.
+491|Začít znovu
+492|Série Přežití
+493|Odehrána {n} hra. Každá hra zůstává samostatným kolem.
+494|Odehráno {n} her. Každá hra zůstává samostatným kolem.
+495|Divák
+496|Diváci poslouchají a komentují, ale už nedostávají kartu ani nehlasují.
+497|Konec série
+498|Společné vítězství
+499|Poslední přeživší
+500|Rozhodnutí při rovnosti: zbývající životy, pak nejméně obvinění, pak body.
+@da
+401|{title}: gratis samling lige nu. De andre er med i „Lås alt op“.
+402|Hver samling er gratis i sin sæson (næste: {title}, om {n} dag) og med hele året i „Lås alt op“.
+403|Hver samling er gratis i sin sæson (næste: {title}, om {n} dage) og med hele året i „Lås alt op“.
+404|Hver samling er gratis i sin sæson og med hele året i „Lås alt op“.
+405|ret lette
+406|ret subtile
+407|middelsvære
+408|Ny gruppe: {level} spørgsmål til at starte med. Niveauet justeres efter hvert spil.
+409|Foretrukket: {level} spørgsmål.
+410|Sværhedsgraden er sat manuelt: tilpasningen af spørgsmål er sat på pause.
+411|{n} spil spillet af denne gruppe. {diff}
+412|{n} spil spillet af denne gruppe. {diff}
+413| og
+414|Neutral
+415|Ved siden af emnet
+416|Ved emnet
+417|Afslør alt
+418|Dommen…
+419|Afslør
+420|Gruppen anklagede
+421|Anklaget
+422|Ingen
+423|Gruppen erklærede: ingen ubuden.
+424|Ingen spiller fik nok stemmer.
+425|Afslør rollerne
+426|Hvem var hvem
+427|runde {n}
+428|modstandernes side
+429|flertallets side
+430|„{said}“
+431|Afslør spørgsmålene
+432|Spejlrunde
+433|Flertallet
+434|Alternativt spørgsmål (ingen havde det)
+435|{names} havde intet spørgsmål.
+436|{names} havde intet spørgsmål.
+437|{names} havde flertallets spørgsmål… men spillede for de ubudne.
+438|{names} havde flertallets spørgsmål… men spillede for de ubudne.
+439|Se dommen
+440|Flertallet vinder
+441|Delvis sejr
+442|Flertallet taber
+443|Resultat
+444|Del resultatet
+445|{name} lykkedes med Narrens nummer!
+446|{name} vinder sin Hævn (+1).
+447|{name} misser sin Hævn.
+448|{name}, Forræderen, såede tvivl (+{n}).
+449|{name}, Forræderen, slap gennem nettet (+{n}).
+450|{name}, Marionetten, sagde sit tvungne svar uden at blive anklaget (+3).
+451|Patient nul: <strong>{name}</strong>
+452|smittet efter runde {n}: <strong>{name}</strong>
+453|{name} var Borgmesteren: stemmen talte dobbelt.
+454|−1 liv
+455|Ude
+456|Sådan blev stemmerne talt
+457|Aftenens oversigt
+458|Se vinderen
+459|Næste spil
+460|Spil igen
+461|Afslut sessionen
+462|Skift reglerne
+463|Hjem
+464|Afslut sessionen?
+465|Placeringen sker efter de nuværende liv.
+466|Stop
+467|Optælling
+468|Kan ikke lave billedet på denne enhed.
+469|Del aftenen
+470|Vis navne
+471|Kun hvis alle er enige.
+472|Lodret billede til deling
+473|Tryk længe på billedet for at gemme eller sende det. Der optages hverken foto eller lyd.
+474|Aftenens oversigt
+475|Del
+476|Ingen spil endnu i aften
+477|Oversigten fyldes ud, efterhånden som spillene slutter.
+478|spil
+479|rigtige anklager (hemmelig afstemning)
+480|rigtige anklager
+481|Trofæer
+482|Titler
+483|Placering
+484|{n} spil
+485|{n} spil
+486|{n} point
+487|Aftenen startede kl. {time}. En ny aften starter efter 8 timer uden spil.
+488|Start en ny aften
+489|Ny aften?
+490|Oversigten starter forfra. De samlede statistikker bevares.
+491|Start forfra
+492|Overlevelsessession
+493|{n} spil spillet. Hvert spil er stadig en separat runde.
+494|{n} spil spillet. Hvert spil er stadig en separat runde.
+495|Tilskuer
+496|Tilskuere lytter og kommenterer, men får ikke længere kort og stemmer ikke.
+497|Sessionen er slut
+498|Delt sejr
+499|Sidste overlevende
+500|Ved lighed: resterende liv, derefter færrest anklager, derefter point.

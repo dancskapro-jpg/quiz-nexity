@@ -1,0 +1,404 @@
+@nb
+501|Pass
+502|Opprett og oppdater pass
+503|Ett pass per navn, oppdatert på slutten av hvert spill. Ingen konto: det blir på denne telefonen.
+504|Av: ingen nye pass, og eksisterende endres ikke lenger. Totalstatistikk og historikk fortsetter.
+505|Ingen pass
+506|Spill ferdig et spill: hver spiller får sitt eget.
+507|Slå på pass for å opprette dem i neste spill.
+508|{n} seier
+509|{n} seiere
+510|Slett passet til {name}
+511|Slett alle pass
+512|Å slette et pass sletter statistikken for det navnet på denne telefonen. Spillhistorikken beholdes. Et slettet pass opprettes på nytt hvis navnet spiller igjen (med mindre pass er slått av).
+513|Privat modus på
+514|Nye spill oppdaterer ikke passene.
+515|Slette passet til {name}?
+516|Statistikken slettes fra denne telefonen. Spillhistorikken beholdes.
+517|Slett
+518|Pass slettet.
+519|Slette alle pass?
+520|{n} pass slettes fra denne telefonen. Spillhistorikken beholdes.
+521|{n} pass slettes fra denne telefonen. Spillhistorikken beholdes.
+522|Slett alt
+523|Alle pass er slettet.
+524|Pass
+525|HORS SUJET-pass
+526|Første spill: {date}
+527|Bytt avatar
+528|spill
+529|seier · {pct} %
+530|seiere · {pct} %
+531|poeng
+532|beste rekke
+533|mistenkt uten å bli tatt
+534|riktige hemmelige stemmer
+535|Titler
+536|Favorittroller
+537|Ingen spesialrolle spilt ennå.
+538|Rollesamling · {got}/{total}
+539|Siste spill: {date}.
+540|Narren lyktes {n} ganger.
+541|Vunne hevner: {n}.
+542|Slett dette passet
+543|Avataren til {name}
+544|Statistikken slettes fra denne enheten. Spillhistorikken beholdes.
+545|Klarte ikke å laste dette språket akkurat nå.
+546|{n} par
+547|Låst opp
+548|Lås opp
+549|Butikk
+550|Testversjon
+551|Kjøp i appen (App Store, Google Play) er ikke koblet til i denne nettversjonen. «Lås opp» åpner innholdet på denne enheten, gratis, så du kan prøve det. Prisene som vises, er veiledende.
+552|Alltid gratis
+553|Lås opp alt
+554|Gratis i sin sesong, med hele året i «Lås opp alt». Ikke eget kjøp.
+555|{n} par · gratis {window}
+556|{n} par · gratis {window}
+557|Gratis
+558|Låst opp
+559|Utenfor sesong
+560|Tillegg
+561|«Uten reklame»: denne versjonen inneholder ingen reklame. Produktet er planlagt for mobilappen.
+562|Gjenopprett kjøp
+563|Låse opp «{title}»?
+564|Testversjon: ingen betaling. Innholdet låses bare opp på denne enheten.
+565|Lås opp gratis
+566|{title} låst opp.
+567|{n} element låst opp på denne enheten.
+568|{n} elementer låst opp på denne enheten.
+569|Ingen kjøp å gjenopprette på denne enheten.
+570|Mine spørsmål
+571|Dine egne par
+572|Skriv egne spørsmål, med deres vitser og referanser. De blandes med de offisielle pakkene.
+573|Innholdet «Mine spørsmål» låses opp i butikken.
+574|{n} aktivt
+575|{n} aktive
+576|Nylige
+577|Sorter
+578|Ingen par ennå
+579|Eksempel: «Hvor lang tid bruker du på å gjøre deg klar?» / «Hvor lang tid bruker du til jobben?»
+580|nivå {n}
+581|Aktiv
+582|Inaktiv
+583|For å spille med dem, kryss av for pakken «Mine spørsmål» i spillinnstillingene.
+584|Legg til et par
+585|Slette dette paret?
+586|Det fjernes permanent fra denne enheten.
+587|Rediger par
+588|Nytt par
+589|Spørsmål A
+590|Hvilket land vil du besøke?
+591|Spørsmål B, nesten likt
+592|Hvilket land vil du bo i?
+593|Svartype
+594|Nivå
+595|Tips: begge spørsmålene bør kreve samme type svar (to varigheter, to land …).
+596|Lagre
+597|Statistikk
+598|Nye spill registreres ikke.
+599|fullførte spill
+600|spillere
+@fi
+501|Passit
+502|Luo ja päivitä passit
+503|Yksi passi nimeä kohden, päivitetään jokaisen pelin lopussa. Ei tiliä: se pysyy tässä puhelimessa.
+504|Pois: uusia passeja ei luoda, ja olemassa olevat eivät enää muutu. Kokonaistilastot ja historia jatkuvat.
+505|Ei passeja
+506|Pelatkaa peli loppuun: jokainen pelaaja saa omansa.
+507|Ota passit käyttöön, niin ne luodaan seuraavassa pelissä.
+508|{n} voitto
+509|{n} voittoa
+510|Poista pelaajan {name} passi
+511|Poista kaikki passit
+512|Passin poistaminen poistaa sen nimen tilastot tästä puhelimesta. Pelihistoria säilyy. Poistettu passi luodaan uudelleen, jos sama nimi pelaa taas (ellei passeja ole poistettu käytöstä).
+513|Yksityinen tila käytössä
+514|Uudet pelit eivät päivitä passeja.
+515|Poistetaanko pelaajan {name} passi?
+516|Hänen tilastonsa poistetaan tästä puhelimesta. Pelihistoria säilyy.
+517|Poista
+518|Passi poistettu.
+519|Poistetaanko kaikki passit?
+520|{n} passi poistetaan tästä puhelimesta. Pelihistoria säilyy.
+521|{n} passia poistetaan tästä puhelimesta. Pelihistoria säilyy.
+522|Poista kaikki
+523|Kaikki passit on poistettu.
+524|Passi
+525|HORS SUJET -passi
+526|Ensimmäinen peli: {date}
+527|Vaihda avatar
+528|peli
+529|voitto · {pct} %
+530|voittoa · {pct} %
+531|pistettä
+532|paras putki
+533|epäilty jäämättä kiinni
+534|osuneet salaiset äänet
+535|Tittelit
+536|Lempiroolit
+537|Ei vielä pelattuja erikoisrooleja.
+538|Roolikokoelma · {got}/{total}
+539|Viimeisin peli: {date}.
+540|Narrin temppu onnistui {n} kertaa.
+541|Voitetut kostot: {n}.
+542|Poista tämä passi
+543|Pelaajan {name} avatar
+544|Hänen tilastonsa poistetaan tästä laitteesta. Pelihistoria säilyy.
+545|Tätä kieltä ei voitu ladata juuri nyt.
+546|{n} pari
+547|Avattu
+548|Avaa
+549|Kauppa
+550|Testiversio
+551|Sovelluksen sisäiset ostot (App Store, Google Play) eivät ole käytössä tässä verkkoversiossa. ”Avaa” avaa sisällön tässä laitteessa ilmaiseksi, jotta voit kokeilla sitä. Näytetyt hinnat ovat viitteellisiä.
+552|Aina ilmainen
+553|Avaa kaikki
+554|Ilmaisia kautensa aikana, ympäri vuoden ”Avaa kaikki” -paketissa. Ei erillistä ostoa.
+555|{n} pari · ilmainen {window}
+556|{n} paria · ilmainen {window}
+557|Ilmainen
+558|Avattu
+559|Kauden ulkopuolella
+560|Lisävalinnat
+561|”Ei mainoksia”: tässä versiossa ei ole lainkaan mainoksia. Tuote on suunniteltu mobiilisovellukseen.
+562|Palauta ostot
+563|Avataanko ”{title}”?
+564|Testiversio: ei maksua. Sisältö avataan vain tässä laitteessa.
+565|Avaa ilmaiseksi
+566|{title} avattu.
+567|{n} kohde avattu tässä laitteessa.
+568|{n} kohdetta avattu tässä laitteessa.
+569|Tässä laitteessa ei ole palautettavia ostoja.
+570|Omat kysymykset
+571|Omat parisi
+572|Kirjoita omat kysymyksesi omilla vitseilläsi ja viittauksillasi. Ne sekoittuvat virallisiin paketteihin.
+573|”Omat kysymykset” -sisältö avataan kaupassa.
+574|{n} aktiivinen
+575|{n} aktiivista
+576|Viimeisimmät
+577|Lajittele
+578|Ei vielä pareja
+579|Esimerkki: ”Kauanko sinulla menee valmistautumiseen?” / ”Kauanko sinulla menee työmatkaan?”
+580|taso {n}
+581|Aktiivinen
+582|Ei aktiivinen
+583|Pelataksesi niillä valitse ”Omat kysymykset” -paketti pelin asetuksista.
+584|Lisää pari
+585|Poistetaanko tämä pari?
+586|Se poistetaan pysyvästi tästä laitteesta.
+587|Muokkaa paria
+588|Uusi pari
+589|Kysymys A
+590|Mihin maahan haluaisit matkustaa?
+591|Kysymys B, melkein sama
+592|Missä maassa haluaisit asua?
+593|Vastaustyyppi
+594|Taso
+595|Vinkki: kummankin kysymyksen pitäisi vaatia samanlainen vastaus (kaksi kestoa, kaksi maata…).
+596|Tallenna
+597|Tilastot
+598|Uusia pelejä ei tallenneta.
+599|pelattua peliä
+600|pelaajaa
+@hu
+501|Útlevelek
+502|Útlevelek létrehozása és frissítése
+503|Nevenként egy útlevél, minden játék végén frissül. Nincs fiók: ezen a telefonon marad.
+504|Ki: nem jönnek létre új útlevelek, a meglévők pedig nem változnak. Az összesített statisztika és az előzmények folytatódnak.
+505|Nincs útlevél
+506|Fejezzetek be egy játékot: minden játékos megkapja a sajátját.
+507|Kapcsold be az útleveleket, és a következő játékban létrejönnek.
+508|{n} győzelem
+509|{n} győzelem
+510|{name} útlevelének törlése
+511|Az összes útlevél törlése
+512|Egy útlevél törlése az adott név statisztikáit törli erről a telefonról. A játékelőzmények megmaradnak. A törölt útlevél újra létrejön, ha az a név újra játszik (hacsak nincsenek kikapcsolva az útlevelek).
+513|Privát mód bekapcsolva
+514|Az új játékok nem frissítik az útleveleket.
+515|Törlöd {name} útlevelét?
+516|A statisztikái törlődnek erről a telefonról. A játékelőzmények megmaradnak.
+517|Törlés
+518|Útlevél törölve.
+519|Törlöd az összes útlevelet?
+520|{n} útlevél törlődik erről a telefonról. A játékelőzmények megmaradnak.
+521|{n} útlevél törlődik erről a telefonról. A játékelőzmények megmaradnak.
+522|Összes törlése
+523|Az összes útlevél törölve.
+524|Útlevél
+525|HORS SUJET útlevél
+526|Első játék: {date}
+527|Avatar cseréje
+528|játék
+529|győzelem · {pct}%
+530|győzelem · {pct}%
+531|pont
+532|legjobb sorozat
+533|gyanúsított lebukás nélkül
+534|helyes titkos szavazat
+535|Címek
+536|Kedvenc szerepek
+537|Még nem játszott különleges szerepet.
+538|Szerepgyűjtemény · {got}/{total}
+539|Utolsó játék: {date}.
+540|A Bolond-mutatvány {n}-szer sikerült.
+541|Megnyert visszavágók: {n}.
+542|Útlevél törlése
+543|{name} avatarja
+544|A statisztikái törlődnek erről az eszközről. A játékelőzmények megmaradnak.
+545|Ezt a nyelvet most nem sikerült betölteni.
+546|{n} pár
+547|Feloldva
+548|Feloldás
+549|Bolt
+550|Tesztverzió
+551|Az alkalmazáson belüli vásárlások (App Store, Google Play) nincsenek bekötve ebben a webes verzióban. A „Feloldás” ingyen megnyitja a tartalmat ezen az eszközön, hogy kipróbálhasd. A feltüntetett árak tájékoztató jellegűek.
+552|Mindig ingyenes
+553|Minden feloldása
+554|A saját szezonjukban ingyenesek, egész évben a „Minden feloldása” részei. Nincs külön vásárlás.
+555|{n} pár · ingyenes {window}
+556|{n} pár · ingyenes {window}
+557|Ingyenes
+558|Feloldva
+559|Szezonon kívül
+560|Opciók
+561|„Reklámmentes”: ebben a verzióban egyáltalán nincs reklám. Ez a termék a mobilalkalmazásba van tervezve.
+562|Vásárlások visszaállítása
+563|Feloldod: „{title}”?
+564|Tesztverzió: nincs fizetés. A tartalom csak ezen az eszközön oldódik fel.
+565|Ingyenes feloldás
+566|{title} feloldva.
+567|{n} elem feloldva ezen az eszközön.
+568|{n} elem feloldva ezen az eszközön.
+569|Ezen az eszközön nincs visszaállítható vásárlás.
+570|Saját kérdéseim
+571|A saját párjaid
+572|Írd meg a saját kérdéseidet a saját poénjaitokkal és utalásaitokkal. Összekeverednek a hivatalos csomagokkal.
+573|A „Saját kérdéseim” tartalom a boltban oldható fel.
+574|{n} aktív
+575|{n} aktív
+576|Legutóbbiak
+577|Rendezés
+578|Még nincs pár
+579|Példa: „Mennyi idő alatt készülsz el?” / „Mennyi idő alatt érsz be a munkahelyedre?”
+580|{n}. szint
+581|Aktív
+582|Inaktív
+583|Ha játszani szeretnél velük, pipáld be a „Saját kérdéseim” csomagot a játék beállításaiban.
+584|Pár hozzáadása
+585|Törlöd ezt a párt?
+586|Véglegesen törlődik erről az eszközről.
+587|Pár szerkesztése
+588|Új pár
+589|A kérdés
+590|Melyik országba utaznál el szívesen?
+591|B kérdés, majdnem ugyanaz
+592|Melyik országban élnél szívesen?
+593|Válasz típusa
+594|Szint
+595|Tipp: mindkét kérdés ugyanolyan típusú választ kérjen (két időtartam, két ország…).
+596|Mentés
+597|Statisztika
+598|Az új játékok nem kerülnek rögzítésre.
+599|befejezett játék
+600|játékos
+@el
+501|Διαβατήρια
+502|Δημιουργία και ενημέρωση διαβατηρίων
+503|Ένα διαβατήριο ανά όνομα, ενημερώνεται στο τέλος κάθε παιχνιδιού. Χωρίς λογαριασμό: μένει σε αυτό το κινητό.
+504|Ανενεργό: δεν δημιουργούνται νέα διαβατήρια και τα υπάρχοντα δεν αλλάζουν. Τα συνολικά στατιστικά και το ιστορικό συνεχίζονται.
+505|Κανένα διαβατήριο
+506|Τελειώστε ένα παιχνίδι: κάθε παίκτης θα πάρει το δικό του.
+507|Ενεργοποίησε τα διαβατήρια για να δημιουργηθούν στο επόμενο παιχνίδι.
+508|{n} νίκη
+509|{n} νίκες
+510|Διαγραφή διαβατηρίου του/της {name}
+511|Διαγραφή όλων των διαβατηρίων
+512|Η διαγραφή ενός διαβατηρίου σβήνει τα στατιστικά αυτού του ονόματος από το κινητό. Το ιστορικό παιχνιδιών διατηρείται. Ένα διαγραμμένο διαβατήριο ξαναδημιουργείται αν το όνομα ξαναπαίξει (εκτός αν τα διαβατήρια είναι ανενεργά).
+513|Ιδιωτική λειτουργία ενεργή
+514|Τα νέα παιχνίδια δεν ενημερώνουν τα διαβατήρια.
+515|Διαγραφή του διαβατηρίου του/της {name};
+516|Τα στατιστικά του θα σβηστούν από αυτό το κινητό. Το ιστορικό παιχνιδιών διατηρείται.
+517|Διαγραφή
+518|Το διαβατήριο διαγράφηκε.
+519|Διαγραφή όλων των διαβατηρίων;
+520|{n} διαβατήριο θα διαγραφεί από αυτό το κινητό. Το ιστορικό παιχνιδιών διατηρείται.
+521|{n} διαβατήρια θα διαγραφούν από αυτό το κινητό. Το ιστορικό παιχνιδιών διατηρείται.
+522|Διαγραφή όλων
+523|Όλα τα διαβατήρια διαγράφηκαν.
+524|Διαβατήριο
+525|Διαβατήριο HORS SUJET
+526|Πρώτο παιχνίδι: {date}
+527|Αλλαγή άβαταρ
+528|παιχνίδι
+529|νίκη · {pct}%
+530|νίκες · {pct}%
+531|πόντοι
+532|καλύτερο σερί
+533|ύποπτος χωρίς να πιαστεί
+534|σωστές μυστικές ψήφοι
+535|Τίτλοι
+536|Αγαπημένοι ρόλοι
+537|Κανένας ειδικός ρόλος ακόμα.
+538|Συλλογή ρόλων · {got}/{total}
+539|Τελευταίο παιχνίδι: {date}.
+540|Ο Γελωτοποιός πέτυχε {n} φορές.
+541|Εκδικήσεις που κερδήθηκαν: {n}.
+542|Διαγραφή αυτού του διαβατηρίου
+543|Άβαταρ του/της {name}
+544|Τα στατιστικά του θα σβηστούν από αυτή τη συσκευή. Το ιστορικό παιχνιδιών διατηρείται.
+545|Δεν ήταν δυνατή η φόρτωση αυτής της γλώσσας αυτή τη στιγμή.
+546|{n} ζευγάρι
+547|Ξεκλειδωμένο
+548|Ξεκλείδωμα
+549|Κατάστημα
+550|Δοκιμαστική έκδοση
+551|Οι αγορές εντός εφαρμογής (App Store, Google Play) δεν είναι συνδεδεμένες σε αυτή την έκδοση web. Το «Ξεκλείδωμα» ανοίγει το περιεχόμενο σε αυτή τη συσκευή, δωρεάν, για να το δοκιμάσεις. Οι τιμές που εμφανίζονται είναι ενδεικτικές.
+552|Πάντα δωρεάν
+553|Ξεκλείδωμα όλων
+554|Δωρεάν στην εποχή τους, περιλαμβάνονται όλο τον χρόνο στο «Ξεκλείδωμα όλων». Χωρίς ξεχωριστή αγορά.
+555|{n} ζευγάρι · δωρεάν {window}
+556|{n} ζευγάρια · δωρεάν {window}
+557|Δωρεάν
+558|Ξεκλειδωμένο
+559|Εκτός εποχής
+560|Επιλογές
+561|«Χωρίς διαφημίσεις»: αυτή η έκδοση δεν έχει καμία διαφήμιση. Το προϊόν προορίζεται για την εφαρμογή κινητού.
+562|Επαναφορά αγορών
+563|Ξεκλείδωμα του «{title}»;
+564|Δοκιμαστική έκδοση: χωρίς πληρωμή. Το περιεχόμενο ξεκλειδώνεται μόνο σε αυτή τη συσκευή.
+565|Ξεκλείδωσε δωρεάν
+566|Το {title} ξεκλειδώθηκε.
+567|{n} στοιχείο ξεκλειδώθηκε σε αυτή τη συσκευή.
+568|{n} στοιχεία ξεκλειδώθηκαν σε αυτή τη συσκευή.
+569|Δεν υπάρχουν αγορές για επαναφορά σε αυτή τη συσκευή.
+570|Οι ερωτήσεις μου
+571|Τα δικά σου ζευγάρια
+572|Γράψε τις δικές σου ερωτήσεις, με τα αστεία και τις αναφορές της παρέας. Ανακατεύονται με τα επίσημα πακέτα.
+573|Περιεχόμενο «Οι ερωτήσεις μου» για ξεκλείδωμα στο κατάστημα.
+574|{n} ενεργό
+575|{n} ενεργά
+576|Πρόσφατα
+577|Ταξινόμηση
+578|Κανένα ζευγάρι ακόμα
+579|Παράδειγμα: «Πόση ώρα θέλεις για να ετοιμαστείς;» / «Πόση ώρα θέλεις για να φτάσεις στη δουλειά;»
+580|επίπεδο {n}
+581|Ενεργό
+582|Ανενεργό
+583|Για να παίξεις με αυτά, τσέκαρε το πακέτο «Οι ερωτήσεις μου» στις επιλογές παιχνιδιού.
+584|Προσθήκη ζευγαριού
+585|Διαγραφή αυτού του ζευγαριού;
+586|Θα αφαιρεθεί οριστικά από αυτή τη συσκευή.
+587|Επεξεργασία ζευγαριού
+588|Νέο ζευγάρι
+589|Ερώτηση A
+590|Ποια χώρα θα ήθελες να επισκεφτείς;
+591|Ερώτηση B, σχεδόν ίδια
+592|Σε ποια χώρα θα ήθελες να ζήσεις;
+593|Τύπος απάντησης
+594|Επίπεδο
+595|Συμβουλή: και οι δύο ερωτήσεις πρέπει να ζητούν το ίδιο είδος απάντησης (δύο διάρκειες, δύο χώρες…).
+596|Αποθήκευση
+597|Στατιστικά
+598|Τα νέα παιχνίδια δεν καταγράφονται.
+599|ολοκληρωμένα παιχνίδια
+600|παίκτες
