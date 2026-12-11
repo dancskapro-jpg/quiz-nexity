@@ -371,6 +371,7 @@ helpers += open(f'{W}/meute2.js', encoding='utf8').read()
 helpers += open(f'{W}/extra95.js', encoding='utf8').read()
 helpers += open(f'{W}/demo.js', encoding='utf8').read()
 helpers += open(f'{W}/v106.js', encoding='utf8').read()
+helpers += open(f'{W}/v107.js', encoding='utf8').read()
 sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();hsSeasonFix();hsAddColls();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
@@ -1289,6 +1290,7 @@ div.hs-coach { display: block; padding: 0; border: 0; background: none; }
 @media (prefers-reduced-motion: reduce) { .hs-lang-menu { animation: none; } .hs-reroll svg { transition: none; } }
 '''
 css += open(f'{W}/v106.css', encoding='utf8').read()
+css += open(f'{W}/v107.css', encoding='utf8').read()
 sub('\n</style>\n<div id="app"', css + '\n</style>\n<div id="app"')
 
 # Logo : le S de HORS (incliné) était coupé en haut -> marge du viewBox agrandie
@@ -1362,7 +1364,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.7"')
+sub('sl="6.3"', 'sl="10.8"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1411,7 +1413,7 @@ sub('o.length>0?m="partielle":m="defaite"', 'm="defaite"')
 sub(':e==="partielle"?a?g(s,', ':e!=="victoire"&&s>0?a?g(s,')
 sub('(Q.data.survival=li(Q.data.survival,e.result)),T(!0)}function Cu(', '(Q.data.survival=li(Q.data.survival,e.result)),(()=>{try{hfFinish(e)}catch(_x){console.error(_x)}})(),T(!0)}function Cu(')
 sub('function ga(e,u){var d;', 'function ga(e,u){return hfAwards(e,u);var d;')
-sub('<span class="award-ico">${A("trophy")}</span>', '<span class="award-ico">${s.emoji?`<span class="hf-emo">${s.emoji}</span>`:A("trophy")}</span>')
+sub('<span class="award-ico">${A("trophy")}</span>', '<span class="award-ico">${s.emoji?hfIc(s.emoji,"hf-aw-ic"):A("trophy")}</span>')
 sub('s.id==="tout"&&u.startsWith("pack:")', '(s.id==="tout"||s.id==="hs-plus")&&u.startsWith("pack:")')
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
