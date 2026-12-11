@@ -125,7 +125,7 @@
 .hf-foot { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 6px 0 0; color: var(--muted); font-size: .76rem; text-align: center; }
 .hf-foot .ico { width: 14px; height: 14px; }
 .hf-empty { padding: 36px 12px 24px; gap: 12px; }
-.hf-empty-ic { width: 96px; height: 96px; transform: rotate(-6deg); filter: drop-shadow(6px 6px 0 var(--rose)); margin-bottom: 6px; }
+.hf-empty-ic { width: 96px; height: 96px; filter: drop-shadow(0 6px 0 rgba(0,0,0,.28)); margin-bottom: 6px; }
 .hf-empty .btn { display: inline-flex; align-items: center; gap: 8px; }
 
 /* --- page d'un groupe --- */
