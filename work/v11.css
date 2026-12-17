@@ -1,0 +1,49 @@
+
+/* ===== v11 ===== */
+/* accueil : un seul bouton Jouer */
+.hs-play-one { justify-content: center; padding: 18px 20px; border-radius: 24px; box-shadow: 5px 5px 0 var(--rose); }
+.hs-play-one .hs-play-ic { width: 52px; height: 52px; border-radius: 16px; color: #fff; background: rgba(255,255,255,.16); }
+.hs-play-one .hs-play-ic svg { width: 28px; height: 28px; }
+.hs-play-one .hs-play-t { flex: none; }
+.hs-play-one .hs-play-t strong { font-size: 1.6rem; letter-spacing: .02em; text-transform: uppercase; }
+.hs-play-one:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--rose); }
+.home-actions { margin-bottom: 18px; }
+/* accueil : icônes sur une ligne */
+.home-nav.hs-nav11 { display: flex; justify-content: space-between; gap: 6px; grid-template-columns: none; }
+.home-nav.hs-nav11 .tile.hs-ico-tile { grid-column: auto; flex: 1 1 0; min-width: 0; max-width: 52px; aspect-ratio: 1; height: auto; padding: 0; display: grid; place-items: center; border-radius: 16px; }
+.home-nav.hs-nav11 .tile.hs-ico-tile .ico, .home-nav.hs-nav11 .tile.hs-ico-tile svg { width: 22px; height: 22px; margin: 0; color: var(--lilac, #A78BFA); }
+.home-nav.hs-nav11 .tile.hs-ico-tile:active { transform: scale(.94); }
+/* pop-up Jouer */
+.hs-play-modal .hs-play-menu { margin: 12px 0 16px; }
+.hs-play .hs-mini { display: flex; width: auto; padding: 0 6px; background: none; }
+.hs-play .hs-mini .av { margin-right: -10px; border-radius: 50%; box-shadow: 0 0 0 2px var(--card); }
+/* pop-up collection de saison */
+.hs-season-pop { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 6px 4px 4px; }
+.hs-sp-art { width: 132px; margin-bottom: 8px; transform: rotate(-4deg); filter: drop-shadow(5px 5px 0 var(--season2, var(--gold))); }
+.hs-sp-art .season-art { width: 100%; border-radius: 18px; }
+.hs-season-pop .eyebrow { color: var(--gold); }
+.hs-season-pop .h-title { margin: 0; }
+.hs-season-pop p { margin: 2px 0 0; }
+.hs-sp-btns { display: flex; flex-direction: column; gap: 8px; margin-top: 18px; }
+.hs-sp-btns .btn { width: 100%; }
+/* étape 3 : Mes packs + réglages */
+.hs-s3 { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+.hs-s3 > .h-sec { margin: 10px 0 0; }
+.hs-s3 .hf-switchrow { margin-top: 0; }
+.hs-s3-set { display: flex; flex-direction: column; gap: 12px; }
+.hs-s3-set > .panel { margin: 0; }
+.hs-packs-btn { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px; border-radius: 20px; background: var(--card); border: 2px solid var(--line); box-shadow: 4px 4px 0 var(--violet); color: var(--text); text-align: left; }
+.hs-packs-btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--violet); }
+.hs-pk-art { position: relative; flex: none; width: 74px; height: 56px; }
+.hs-pk-c { position: absolute; top: 0; left: calc(var(--i) * 14px); width: 48px; height: 48px; border-radius: 12px; overflow: hidden; transform: rotate(calc((var(--i) - 1) * 8deg)); box-shadow: 0 0 0 2px var(--card); }
+.hs-pk-c > svg, .hs-pk-c > * { width: 100%; height: 100%; display: block; }
+.hs-pk-ic { width: 48px; height: 48px; }
+.hs-pk-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.hs-pk-t strong { font: 800 1.02rem/1.2 var(--f-display); }
+.hs-pk-t small { font-size: .8rem; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hs-pk-t em { font-style: normal; font-size: .74rem; color: var(--muted); }
+[dir="rtl"] .hs-pk-c { left: auto; right: calc(var(--i) * 14px); }
+.hs-packs-page { padding-bottom: 110px; }
+/* « Qui sera là » : l'Imposteur, sans question, en cercle blanc */
+.cp-cell.hs-imp { background: #fff; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12); }
+.home-nav.hs-nav11 .tile.hs-ico-tile { height: 48px; min-height: 0; aspect-ratio: auto; max-width: none; }

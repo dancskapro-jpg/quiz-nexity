@@ -122,6 +122,7 @@ for _f in glob.glob(f'{W}/audit160/out/*.txt'):
 
 # v10.6 : textes des nouvelles fonctionnalités (feat106/out/{langue}.txt : n|texte, n = rang dans feat106/todo.txt)
 _FEAT_SRC = [ln.split('|', 1)[1] for ln in open(f'{W}/feat106/todo.txt', encoding='utf8').read().splitlines()]
+V11_TR = json.load(open(f'{W}/v11_tr.json', encoding='utf8'))
 FEAT_TR = {}
 for _f in glob.glob(f'{W}/feat106/out/*.txt'):
     _l = os.path.basename(_f)[:-4]
@@ -132,6 +133,9 @@ for _f in glob.glob(f'{W}/feat106/out/*.txt'):
 def apply_feat(l, ui):
     for k, v in FEAT_TR.get(l, {}).items():
         ui[k] = v
+    for k, v in V11_TR.items():
+        if l in v:
+            ui[k] = v[l]
 AUDIT_DONE = {}
 def apply_audit(l, packs):
     """Remplace dans packs (pack -> ['id|A|B']) les 160 paires auditées par leur nouvelle traduction.
@@ -372,6 +376,7 @@ helpers += open(f'{W}/extra95.js', encoding='utf8').read()
 helpers += open(f'{W}/demo.js', encoding='utf8').read()
 helpers += open(f'{W}/v106.js', encoding='utf8').read()
 helpers += open(f'{W}/v107.js', encoding='utf8').read()
+helpers += open(f'{W}/v11.js', encoding='utf8').read()
 sub('function lr(){var s,a;let e=document.getElementById("app");', 'function lr(){var s,a;hsAddPacks();hsPrune();hsSeasonFix();hsAddColls();try{let S=Q.data.settings;S.hsVoiceOff||(S.voice=!1,S.hsVoiceOff=1,T(!0))}catch{}let e=document.getElementById("app");')
 # Voix de l'animateur désactivée par défaut
 sub('lang:ra(),voice:!0,voiceRate:1}', 'lang:ra(),voice:!1,voiceRate:1}')
@@ -1291,6 +1296,7 @@ div.hs-coach { display: block; padding: 0; border: 0; background: none; }
 '''
 css += open(f'{W}/v106.css', encoding='utf8').read()
 css += open(f'{W}/v107.css', encoding='utf8').read()
+css += open(f'{W}/v11.css', encoding='utf8').read()
 sub('\n</style>\n<div id="app"', css + '\n</style>\n<div id="app"')
 
 # Logo : le S de HORS (incliné) était coupé en haut -> marge du viewBox agrandie
@@ -1364,7 +1370,7 @@ sub(',...Gi(e,d),cast:', ',...Gi(e,d),"hs-anon":()=>{I.anon=!I.anon,j()},cast:')
 sub('t("Personne ne verra ton vote.")', '(Q.data.settings.hsAnonAll?t("Personne ne verra ton vote."):t("Ton vote sera d\\xE9voil\\xE9 \\xE0 la fin, sauf en vote anonyme."))')
 sub('function _i(){let e=Q.data.settings,', 'function _i(){return hsSettingsWrap(_i0())}function _i0(){let e=Q.data.settings,')
 sub('<main class="page tuto">', '<main class="page tuto"><button class="hs-demo-btn sm" data-hs="demo" data-sfx="tap">${hsIc("play")}<span>${t("Essayer une partie test")}</span><small>${t("1 minute, interactif")}</small></button>')
-sub('sl="6.3"', 'sl="10.9"')
+sub('sl="6.3"', 'sl="11.0"')
 # v9.8 : collections saisonnières à venir
 sub('<h2 class="h-sec">${t("Options")}</h2>', '${hsSeasonSoon()}<h2 class="h-sec">${t("Options")}</h2>')
 # v9.6 : jauge des joueurs sur « Qui joue ? »
@@ -1415,6 +1421,7 @@ sub('(Q.data.survival=li(Q.data.survival,e.result)),T(!0)}function Cu(', '(Q.dat
 sub('function ga(e,u){var d;', 'function ga(e,u){return hfAwards(e,u);var d;')
 sub('<span class="award-ico">${A("trophy")}</span>', '<span class="award-ico">${s.emoji?hfIc(s.emoji,"hf-aw-ic"):A("trophy")}</span>')
 sub('s.id==="tout"&&u.startsWith("pack:")', '(s.id==="tout"||s.id==="hs-plus")&&u.startsWith("pack:")')
+exec(open(f'{W}/v11.py', encoding='utf8').read())
 os.makedirs(f'{OUT}/lang', exist_ok=True)
 open(f'{OUT}/index.html', 'w', encoding='utf8').write(src)
 
@@ -1559,6 +1566,7 @@ for l, _name, _sp in json.load(open(f'{T13}/langs.json', encoding='utf8'))['lang
     print(l, 'paires', sum(len(v) for v in packs.values()), 'textes', len(ui))
 # 7. Les 23 langues de la V19 : questions traduites ; interface en anglais (sauf noms des packs et des univers) en attendant
 V19 = json.load(open(f'{W}/v19/new.json', encoding='utf8'))
+CL23 = json.load(open(f'{W}/cl23/cl23.json', encoding='utf8'))
 _en = open(f'{OUT}/lang/en.js', encoding='utf8').read()
 import importlib.util as _ilu
 _sp = _ilu.spec_from_file_location('tr23check', f'{W}/tr23/check.py'); _m = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_m)
@@ -1579,7 +1587,11 @@ for l, _n, _lc, tab in L23:
         if qa and qb and rid in V14_PACK:
             packs.setdefault(V14_PACK[rid], []).append(f'{rid}|{qa}|{qb}')
     apply_audit(l, packs)
-    j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': {}, 'answers': ''}}
+    # v11 : pack Classique traduit (Excel de Dan du 11/12/2026, cl23/cl23.json)
+    _cl = CL23[tab]
+    packs['classique'] = [f'{r[0]}|{r[1]}|{r[2]}' for r in _cl]
+    _ans = '\n'.join(f'{r[0]}|{r[3]}|{r[4]}' for r in _cl if r[3] and r[4])
+    j = {'ui': ui, 'pairs': {'pairs': {pk: '\n'.join(v) for pk, v in packs.items()}, 'themes': {}, 'answers': _ans}}
     open(f'{OUT}/lang/{l}.js', 'w', encoding='utf8').write(f'window.__hsLang&&window.__hsLang("{l}",' + json.dumps(j, ensure_ascii=False, separators=(',', ':')) + ');')
     NEW_LANGS.append(l)
 print('v19 : 23 langues', sum(1 for _ in L23))
